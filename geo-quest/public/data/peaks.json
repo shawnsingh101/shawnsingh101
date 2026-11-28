@@ -537,6 +537,33 @@
    "admin1": "Gandaki Province"
   },
   {
+   "id": "Q377485",
+   "layer": "peak",
+   "name": "Mount Sinai",
+   "group": "m-icons",
+   "lon": 33.975,
+   "lat": 28.538,
+   "image": "Sinai-Katharinenberg-162-Abstieg-Oase-2009-gje.jpg",
+   "wiki": "Mount_Sinai",
+   "elevation": 2287,
+   "country": "Q79",
+   "countryName": "Egypt",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "2,287 m · Sinai mountain range · South Sinai Governorate, Egypt",
+   "native": [
+    {
+     "name": "طور سيناء",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q30815"
+   ],
+   "admin1": "South Sinai Governorate"
+  },
+  {
    "id": "Q169986",
    "layer": "peak",
    "name": "Makalu",
@@ -582,33 +609,6 @@
    "capitals": [],
    "capitalAnswer": null,
    "facts": "5,199 m · Mount Kilimanjaro · Kenya"
-  },
-  {
-   "id": "Q377485",
-   "layer": "peak",
-   "name": "Mount Sinai",
-   "group": "m-icons",
-   "lon": 33.975,
-   "lat": 28.538,
-   "image": "Sinai-Katharinenberg-162-Abstieg-Oase-2009-gje.jpg",
-   "wiki": "Mount_Sinai",
-   "elevation": 2287,
-   "country": "Q79",
-   "countryName": "Egypt",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "2,287 m · Sinai mountain range · South Sinai Governorate, Egypt",
-   "native": [
-    {
-     "name": "طور سيناء",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q30815"
-   ],
-   "admin1": "South Sinai Governorate"
   },
   {
    "id": "Q131230",

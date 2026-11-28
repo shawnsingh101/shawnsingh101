@@ -3843,7 +3843,7 @@
    "lat": -20,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Randrianirina%20in%20February%202026.jpg?width=450",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Randrianirina%20at%20the%20Kremlin%20(2026-10-30)%20(cropped).jpg?width=450",
    "party": null,
    "partyLong": null,
    "wikidata": "Q136500275",
@@ -4524,7 +4524,7 @@
    "lat": 28,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Balen%20Shah%20in%20May%202024%2001%20(cropped).jpg?width=450",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Prime%20Minister%2C%20Shri%20Narendra%20Modi%20meets%20the%20Prime%20Minister%20of%20Nepal%2C%20Mr.%20Balendra%20Shah%20at%20Hyderabad%20House%2C%20in%20New%20Delhi%20on%20November%2023%2C%202026%20(1)%20(cropped).jpg?width=450",
    "party": "Rastriya Swatantra Party",
    "partyLong": "Rastriya Swatantra Party",
    "wikidata": "Q111772343",
@@ -6108,11 +6108,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dissanayake%202026.jpg?width=450",
-   "party": "Janatha Vimukthi Peramuna",
-   "partyLong": "Janatha Vimukthi Peramuna",
+   "party": "National People's Power",
+   "partyLong": "National People's Power",
    "wikidata": "Q4777855",
    "noFace": false,
-   "facts": "President of Sri Lanka · Janatha Vimukthi Peramuna"
+   "facts": "President of Sri Lanka · National People's Power"
   },
   {
    "id": "L-Q730-president",
@@ -6834,11 +6834,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamand%C3%BA%20Orsi.jpg?width=450",
-   "party": "Movement of Popular Participation",
-   "partyLong": "Movement of Popular Participation",
+   "party": "Broad Front",
+   "partyLong": "Broad Front",
    "wikidata": "Q19946921",
    "noFace": false,
-   "facts": "President of Uruguay · Movement of Popular Participation"
+   "facts": "President of Uruguay · Broad Front"
   },
   {
    "id": "L-Q265-president",

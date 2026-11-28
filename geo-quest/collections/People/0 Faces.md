@@ -5,32 +5,32 @@ kind: person
 Everyone in People: their face, where they were born (with the flag of the time), their name in their own language. Each one's life story is in their own deck.
 
 ## Classical music
-- Wolfgang Amadeus Mozart
+- Q254 Wolfgang Amadeus Mozart
 
 ## Romantic music
-- Frédéric Chopin
-- Gustav Mahler
+- Q1268 Frédéric Chopin
+- Q7304 Gustav Mahler
 
 ## Post-Impressionism
-- Vincent van Gogh
+- Q5582 Vincent van Gogh
 
 ## Abstract Expressionism
-- Franz Kline
+- Q374492 Franz Kline
 
 ## German philosophy
-- Immanuel Kant
-- Friedrich Nietzsche
+- Q9312 Immanuel Kant
+- Q9358 Friedrich Nietzsche
 
 ## Mathematics and physics
-- John von Neumann
-- J. Robert Oppenheimer
-- Kurt Gödel
+- Q17455 John von Neumann
+- Q132537 J. Robert Oppenheimer
+- Q41390 Kurt Gödel
 
 ## Artificial intelligence
-- Demis Hassabis
+- Q3022141 Demis Hassabis
 
 ## Chinese communism
-- Mao Zedong
+- Q5816 Mao Zedong
 
 ## Czech dissent
-- Václav Havel
+- Q36233 Václav Havel

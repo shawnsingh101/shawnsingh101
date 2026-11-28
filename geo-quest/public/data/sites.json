@@ -1697,6 +1697,33 @@
    "admin1": "Central Java, Yogyakarta"
   },
   {
+   "id": "Q216243",
+   "layer": "site",
+   "name": "Nalanda Mahavihara",
+   "group": "u-as",
+   "lon": 85.444,
+   "lat": 25.137,
+   "image": "Nalanda The Great Stupa.jpg",
+   "wiki": "Nalanda_mahavihara",
+   "whsId": "1502",
+   "country": "Q668",
+   "countryName": "India",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1502 · Bihar, India",
+   "native": [
+    {
+     "name": "नालंदा",
+     "lang": "Hindi",
+     "code": "hi"
+    }
+   ],
+   "admin1Ids": [
+    "Q1165"
+   ],
+   "admin1": "Bihar"
+  },
+  {
    "id": "Q216059",
    "layer": "site",
    "name": "Mount Tai",
@@ -1802,33 +1829,6 @@
     "Q43319"
    ],
    "admin1": "Mato Grosso, Mato Grosso do Sul"
-  },
-  {
-   "id": "Q216243",
-   "layer": "site",
-   "name": "Nalanda Mahavihara",
-   "group": "u-as",
-   "lon": 85.444,
-   "lat": 25.137,
-   "image": "Nalanda The Great Stupa.jpg",
-   "wiki": "Nalanda_mahavihara",
-   "whsId": "1502",
-   "country": "Q668",
-   "countryName": "India",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1502 · Bihar, India",
-   "native": [
-    {
-     "name": "नालंदा",
-     "lang": "Hindi",
-     "code": "hi"
-    }
-   ],
-   "admin1Ids": [
-    "Q1165"
-   ],
-   "admin1": "Bihar"
   },
   {
    "id": "Q189849",
@@ -2573,6 +2573,26 @@
    }
   },
   {
+   "id": "Q4520",
+   "layer": "site",
+   "name": "Komodo National Park",
+   "group": "u-as",
+   "lon": 119.577,
+   "lat": -8.652,
+   "image": "Komodo dragon at Komodo National Park.jpg",
+   "wiki": "Komodo_National_Park",
+   "whsId": "609",
+   "country": "Q252",
+   "countryName": "Indonesia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #609 · East Nusa Tenggara, Indonesia",
+   "admin1Ids": [
+    "Q5061"
+   ],
+   "admin1": "East Nusa Tenggara"
+  },
+  {
    "id": "Q46650",
    "layer": "site",
    "name": "Macquarie Island",
@@ -2681,26 +2701,6 @@
     "Q57617"
    ],
    "admin1": "North-West District"
-  },
-  {
-   "id": "Q4520",
-   "layer": "site",
-   "name": "Komodo National Park",
-   "group": "u-as",
-   "lon": 119.577,
-   "lat": -8.652,
-   "image": "Komodo dragon at Komodo National Park.jpg",
-   "wiki": "Komodo_National_Park",
-   "whsId": "609",
-   "country": "Q252",
-   "countryName": "Indonesia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #609 · East Nusa Tenggara, Indonesia",
-   "admin1Ids": [
-    "Q5061"
-   ],
-   "admin1": "East Nusa Tenggara"
   },
   {
    "id": "Q152225",
