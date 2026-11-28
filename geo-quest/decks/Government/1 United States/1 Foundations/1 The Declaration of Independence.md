@@ -29,7 +29,7 @@ The vote of July 2 made the break; the Declaration **explained** it, to American
 ## How it came about
 - The pamphlet of January 1776 that made the case for independence to ordinary colonists was {{Common Sense|what?}}, by Thomas Paine.
 - The resolution for independence was moved on June 7, 1776, by Richard Henry {{Lee|who?}} of Virginia.
-![Charles Willson Peale - Richard Henry Lee - NPG.74.5 - National Portrait Gallery (cropped).jpg)
+![Richard Henry Lee, by Charles Willson Peale](commons:Charles Willson Peale - Richard Henry Lee - NPG.74.5 - National Portrait Gallery (cropped).jpg)
 - The body that declared independence was the {{Second Continental Congress|which body?}}.
 - The Declaration was adopted in the Pennsylvania State House in Philadelphia, known today as {{Independence Hall|what?}}.
 related: Philadelphia, Pennsylvania
@@ -80,7 +80,7 @@ The British people warned too :: Denunciation
 ```
 - The Declaration's list of grievances is addressed against King {{George III|who?}}.
 - The Declaration lists {{27|how many?}} grievances against the King.
-![United States Declaration of Independence.jpg)
+![The Declaration of Independence, the engrossed copy in the National Archives](commons:United States Declaration of Independence.jpg)
 
 ## The words
 - "We hold these truths to be self-evident, that all men are created {{equal|what?}}…"
@@ -90,7 +90,7 @@ The British people warned too :: Denunciation
 - When a government destroys these rights, "it is the Right of the People to {{alter or to abolish|do what?}} it".
 - The signers pledged "our Lives, our Fortunes and our sacred {{Honor|what?}}".
 - The English philosopher whose "life, liberty and property" lies behind the Declaration's rights is John {{Locke|who?}}.
-![Godfrey Kneller - Portrait of John Locke (Hermitage).jpg)
+![John Locke, by Godfrey Kneller](commons:Godfrey Kneller - Portrait of John Locke (Hermitage).jpg)
 - The Virginia document of June 1776 that Jefferson drew on, by George Mason, is the Virginia Declaration of {{Rights|what?}}.
 
 ## What it did

@@ -66,8 +66,17 @@ Next: International Trade, International Finance, Micro, Capital Markets, IPE, E
 
 **Classical music**: Essential themes, 63 clips so far; next free recordings from Musopen and Commons only.
 
-**Owner controls** (v1.41–v1.44) are done. Ideas left: lessons and deck intros from the app, Wikidata collections from
-the app, reorder or delete cards.
+**Owner controls** (v1.41–v1.44) are done; v1.50.1 fixed the first picture edits and makes the audit refuse an
+unreadable picture line. **Proposed next (owner asked 2026-11-28, waiting on a go):** (1) Edit on every card: collection
+cards (Art, Architecture, People, Music, Life) open a fields form (name, picture, maker, year, place) that writes
+`data/collection-fixes.json`; the sync must then apply fixes at build time too, or the edit waits for the nightly sync.
+Built cards (geologic time) stay read-only. (2) **Browse**, inside Library (not a sixth tab, §8): deck tree left, card
+list middle, the selected card's editor and a live preview right; on a phone the three panes stack. (3) A change
+basket: edits from Browse and Study collect on the device and go as one pull request (one branch, one commit per file via
+the Git trees API). (4) Own pictures: paste or drop an image in the editor, shrunk on the device (about 1600 px, JPEG),
+committed under `public/uploads/` in the same pull request, with a width set by dragging (`![caption](uploads/x.jpg =300)`
+or similar). The repo is public, so an uploaded picture is public. Also left: lessons and deck intros from the app,
+Wikidata collections from the app, reorder or delete cards.
 
 ## Queue
 
