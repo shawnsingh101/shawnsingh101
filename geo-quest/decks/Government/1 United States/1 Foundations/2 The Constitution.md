@@ -31,14 +31,17 @@ Three big ideas run through it: **separation of powers** (three branches), **che
 
 ## Why a new one
 - The national charter that came before the Constitution was the {{Articles of Confederation|what?}}.
+![Page I of the Articles of Confederation](commons:Articles page1.jpg)
 - Under the Articles of Confederation, Congress could not {{tax|do what?}} the people directly.
 - The 1786–87 uprising of Massachusetts farmers that pushed leaders toward a new constitution was {{Shays'|whose?}} Rebellion.
+![Shays forces flee Continental troops, Springfield](commons:Shays forces flee Continental troops, Springfield.jpg)
 
 ## The convention
 - The Constitutional Convention met in {{Philadelphia|which city?}} in the summer of 1787.
 related: Philadelphia
 - The convention's presiding officer was {{George Washington|who?}}.
 - The "Father of the Constitution" is {{James Madison|who?}}.
+![James Madison](commons:James Madison.jpg)
 - The large states' plan, for a strong national government with both houses by population, was the {{Virginia|which?}} Plan.
 - The small states' plan, one state one vote, was the {{New Jersey|which?}} Plan.
 - The deal giving the House seats by population and the Senate two per state is the Great Compromise, also called the {{Connecticut|which?}} Compromise.

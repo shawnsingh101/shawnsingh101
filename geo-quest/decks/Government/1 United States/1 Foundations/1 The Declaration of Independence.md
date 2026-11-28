@@ -28,9 +28,11 @@ The vote of July 2 made the break; the Declaration **explained** it, to American
 
 ## How it came about
 - The pamphlet of January 1776 that made the case for independence to ordinary colonists was {{Common Sense|what?}}, by Thomas Paine.
+![Thomas Paine|569](commons:Laurent Dabos – Thomas Paine – Google Art Project.jpg)
 - The resolution for independence was moved on June 7, 1776, by Richard Henry {{Lee|who?}} of Virginia.
 ![Richard Henry Lee, by Charles Willson Peale](commons:Charles Willson Peale - Richard Henry Lee - NPG.74.5 - National Portrait Gallery (cropped).jpg)
 - The body that declared independence was the {{Second Continental Congress|which body?}}.
+![Second Continental Congress](commons:Congress voting independence.jpg)
 - The Declaration was adopted in the Pennsylvania State House in Philadelphia, known today as {{Independence Hall|what?}}.
 related: Philadelphia, Pennsylvania
 ![Independence Hall](commons:Exterior of the Independence Hall, Aug 2019.jpg)
@@ -79,6 +81,7 @@ The British people warned too :: Denunciation
 5 | Conclusion | the resolution of independence
 ```
 - The Declaration's list of grievances is addressed against King {{George III|who?}}.
+![King George III](commons:Allan Ramsay - King George III in coronation robes - Google Art Project.jpg)
 - The Declaration lists {{27|how many?}} grievances against the King.
 ![The Declaration of Independence, the engrossed copy in the National Archives](commons:United States Declaration of Independence.jpg)
 
@@ -95,6 +98,9 @@ The British people warned too :: Denunciation
 
 ## What it did
 - The Declaration did not create a government; the first national charter was the {{Articles of Confederation|what?}}.
+![Page I of the Articles of Confederation](commons:Articles page1.jpg)
 - Besides Americans and Britain, the Declaration was written to win the help of {{France|which country?}}.
 - Lincoln's "Four score and seven years ago" counts back to {{1776|what year?}}, the Declaration, in the Gettysburg Address.
+![Abraham Lincoln at Gettysburg (seated center facing camera)](commons:Lincolnatgettysburg.jpg)
 - The 1848 women's rights convention that rewrote the Declaration as a "Declaration of Sentiments" met at {{Seneca Falls|where?}}, New York.
+![Signers of the Declaration of Sentiments at Seneca Falls in order: Lucretia Coffin Mott is on top of the list](commons:Woman's Rights Convention.jpg)

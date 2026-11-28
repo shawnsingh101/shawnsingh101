@@ -57,7 +57,7 @@ a full story below ground :: basement
 - A {{slab-on-grade|which foundation?}} is a concrete floor poured directly on the ground, usually thickened at the edges to act as its own footing.
 ![Forms for a concrete slab](commons:Concrete Slab Forms .jpg)
 - A {{crawlspace|which foundation?}} lifts the floor on short walls or piers, leaving a space under the house for pipes, ducts and wires.
-![A crawlspace access panel](commons:Crawlspace access panel.jpg)
+![Crawlspace](commons:DETAILED VIEW OF FLOOR BEAMS, FROM CRAWL SPACE - Kolb House, Powder Springs Road, Kennesaw, Cobb County, GA HABS GA,34-KENN,1A-27.tif)
 - {{Basement|which foundation?}} walls, of poured concrete or concrete block, carry the house and also hold back the soil outside.
 - The sideways push of wet soil against a basement wall is called {{hydrostatic pressure|what?}}.
 > It is why basement walls crack and leak when the ground around them stays soaked: see Drainage and grading.
