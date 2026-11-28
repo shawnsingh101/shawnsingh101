@@ -29,6 +29,7 @@ The vote of July 2 made the break; the Declaration **explained** it, to American
 ## How it came about
 - The pamphlet of January 1776 that made the case for independence to ordinary colonists was {{Common Sense|what?}}, by Thomas Paine.
 - The resolution for independence was moved on June 7, 1776, by Richard Henry {{Lee|who?}} of Virginia.
+![Charles Willson Peale - Richard Henry Lee - NPG.74.5 - National Portrait Gallery (cropped).jpg)
 - The body that declared independence was the {{Second Continental Congress|which body?}}.
 - The Declaration was adopted in the Pennsylvania State House in Philadelphia, known today as {{Independence Hall|what?}}.
 related: Philadelphia, Pennsylvania
