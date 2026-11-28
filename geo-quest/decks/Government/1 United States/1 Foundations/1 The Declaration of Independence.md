@@ -79,6 +79,7 @@ The British people warned too :: Denunciation
 ```
 - The Declaration's list of grievances is addressed against King {{George III|who?}}.
 - The Declaration lists {{27|how many?}} grievances against the King.
+![United States Declaration of Independence.jpg)
 
 ## The words
 - "We hold these truths to be self-evident, that all men are created {{equal|what?}}…"
