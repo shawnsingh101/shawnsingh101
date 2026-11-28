@@ -63,3 +63,36 @@ export function proposeEdit(o: { path: string; oldText: string; newText: string;
     return current.slice(0, at) + o.newText + current.slice(at + o.oldText.length);
   } });
 }
+
+/** One file in a batch: text worked out from the file as it is on GitHub now (`apply`, null if it doesn't exist yet),
+ *  or a picture's bytes (base64). */
+export type BatchFile = { path: string; apply: (current: string | null) => string } | { path: string; base64: string };
+
+/**
+ * Several changes as ONE pull request (Browse › Send all): every file is read fresh from GitHub, then all of them go in
+ * one commit on one new branch, built with the Git data API (blobs → tree → commit → branch). One merge, one deploy.
+ */
+export async function proposeMany(o: { files: BatchFile[]; title: string; body: string }): Promise<Sent> {
+  const ref = await gh<{ object: { sha: string } }>(`/git/ref/heads/${BASE}`);
+  const head = await gh<{ tree: { sha: string } }>(`/git/commits/${ref.object.sha}`);
+  const tree: { path: string; mode: '100644'; type: 'blob'; sha: string }[] = [];
+  for (const f of o.files) {
+    let blob: { content: string; encoding: 'utf-8' | 'base64' };
+    if ('base64' in f) blob = { content: f.base64, encoding: 'base64' };
+    else {
+      const file = await gh<{ content: string } | null>(`/contents/${encodeURI(f.path)}?ref=${ref.object.sha}`, { notFound: true });
+      blob = { content: toB64(f.apply(file ? fromB64(file.content) : null)), encoding: 'base64' };
+    }
+    const b = await gh<{ sha: string }>(`/git/blobs`, { method: 'POST', body: JSON.stringify(blob) });
+    tree.push({ path: f.path, mode: '100644', type: 'blob', sha: b.sha });
+  }
+  const t = await gh<{ sha: string }>(`/git/trees`, { method: 'POST', body: JSON.stringify({ base_tree: head.tree.sha, tree }) });
+  const commit = await gh<{ sha: string }>(`/git/commits`, { method: 'POST', body: JSON.stringify({ message: o.title, tree: t.sha, parents: [ref.object.sha] }) });
+  const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
+  const branch = `edit/batch-${stamp}`;
+  await gh(`/git/refs`, { method: 'POST', body: JSON.stringify({ ref: `refs/heads/${branch}`, sha: commit.sha }) });
+  const pr = await gh<{ html_url: string; number: number }>(`/pulls`, { method: 'POST', body: JSON.stringify({ title: o.title, head: branch, base: BASE, body: o.body }) });
+  const sent: Sent = { url: pr.html_url, number: pr.number, card: 'batch', date: new Date().toISOString() };
+  const s = read(); write({ ...s, sent: [sent, ...s.sent].slice(0, 50) });
+  return sent;
+}

@@ -28,7 +28,7 @@ export interface NoteCard {
   line?: number;                               // the line in the deck file of the bullet the card comes from (Edit a card)
   link?: string;                               // a "source: https://…" line: where the fact comes from (shown on the back)
   context: string | null;                      // the ## heading it sits under
-  picture: { file?: string | null; url?: string | null; caption: string } | null;
+  picture: { file?: string | null; url?: string | null; caption: string; width?: number } | null; // width: `![caption|300](…)`, at most that many pixels wide
   note: string | null;                         // a "> …" line: shown after the answer
   related: string[];                           // a "related: A, B" line under the heading: links to other things you're learning
   native: { name: string; lang: string; code?: string; roman?: string; for?: string }[]; // a "native: الكعبة (Arabic)" line: the name in its own language
@@ -227,7 +227,9 @@ export function parseDeck(file: string, text: string): Deck {
     if (rel) { related = rel[1].split(',').map(x => x.trim()).filter(Boolean); for (const c of cards) if (secOf.get(c.id) === section) c.card.related = related; continue; }
     const img = /^!\[([^\]]*)\]\((.+)\)$/.exec(line); // file names can contain brackets: "Golden Temple (Amritsar).jpg"
     if (img) {
-      const src = img[2], pic = src.startsWith('commons:') ? { file: src.slice(8), caption: img[1] || context || '' } : { url: src, caption: img[1] || context || '' };
+      // "![A Negroni|300](…)": shown at most 300 pixels wide (set by dragging the picture's corner in the editor).
+      const sized = /^(.*?)\s*\|\s*(\d{2,4})$/.exec(img[1]), cap = (sized ? sized[1] : img[1]) || context || '', width = sized ? { width: +sized[2] } : {};
+      const src = img[2], pic = src.startsWith('commons:') ? { file: src.slice(8), caption: cap, ...width } : { url: src, caption: cap, ...width };
       // Right after a card: that card's own picture (the oracle bone on the card about Shang writing). Otherwise the heading's.
       if (wasCard) { for (const c of lastCards()) c.card.picture = pic; lastWasCard = true; continue; }
       picture = pic; continue;

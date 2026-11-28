@@ -338,7 +338,7 @@ export interface CardFace {
   answerFlag?: boolean;           // the answer is the flag picture itself
   promptFlag?: boolean;           // show the flag as the question
   map: 'none' | 'highlight' | 'tap' | 'reveal'; // reveal: map shows the wider area, then zooms to the answer when flipped
-  picture?: { file?: string | null; wiki?: string | null; url?: string | null; caption: string; single?: boolean };
+  picture?: { file?: string | null; wiki?: string | null; url?: string | null; caption: string; single?: boolean; width?: number };
   frontBack?: boolean;            // a note card's front :: back: the answer appears below the question
   promptPicture?: boolean; // show the picture as the question (World Heritage photo cards)
   parts?: (string | { answer: string; hint?: string })[]; // a sentence with several blanks hidden together
@@ -401,9 +401,9 @@ function rawFace(ref: CardRef): CardFace {
     if (n.strata) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, strata: n.strata };
     const code = { code: n.code, source: n.source, link: n.link, practice: n.practice, asOf: n.asOf, recall: n.recall, bureau: n.bureau, members: n.members };
     return n.front
-      ? { ...code, mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, single: n.pictureFirst } : undefined, frontBack: true, promptPicture: !!(n.pictureFirst && n.picture) }
+      ? { ...code, mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, single: n.pictureFirst, width: n.picture.width } : undefined, frontBack: true, promptPicture: !!(n.pictureFirst && n.picture) }
       : { ...code, mode: 'reveal', pre: n.pre, blank: n.hint ?? 'what?', post: n.post, answer: n.answer, map: 'none', note: n.note, parts: n.parts,
-          picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, single: n.pictureFirst } : undefined, promptPicture: !!(n.pictureFirst && n.picture) };
+          picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, single: n.pictureFirst, width: n.picture.width } : undefined, promptPicture: !!(n.pictureFirst && n.picture) };
   }
   const cap = c.capitals[0];
   const capPic = cap ? { file: cap.image, wiki: cap.wiki, caption: cap.name } : undefined;

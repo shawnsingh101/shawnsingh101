@@ -300,9 +300,9 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
         )}
         {f.map !== 'none' && <button className="btn ghost small" onClick={() => setPeek(true)} title="See every answer in this deck on the map (pauses the session)"><Icon name="eye" size={15} /> Peek</button>}
         {(canUndo || tapResult) && <button className="btn ghost small undo" onClick={undo} title="Undo (⌘Z / Ctrl+Z)"><Icon name="undo" size={15} /> Undo</button>}
-        {revealed && item.ref.kind === 'note' && cardSource(item.ref.country.id) && <button className="btn ghost small" onClick={() => setEditing(true)} title="Fix this card: the change goes to GitHub for you to approve"><Icon name="pencil" size={15} /> Edit</button>}
+        {revealed && <button className="btn ghost small" onClick={() => setEditing(true)} title="Fix this card: it goes into My changes, sent to GitHub for you to approve"><Icon name="pencil" size={15} /> Edit</button>}
       </div>
-      {editing && <EditCard cardId={item.ref.country.id} onClose={() => setEditing(false)} />}
+      {editing && <EditCard cardRef={item.ref} onClose={() => setEditing(false)} />}
       {nudge && <div className="nudge">{nudge}</div>}
       {peek && (() => {
         // The answer map: every place in this deck named on the map (capitals pinned when the card is about capitals).
