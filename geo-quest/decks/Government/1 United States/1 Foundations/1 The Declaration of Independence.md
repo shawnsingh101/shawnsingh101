@@ -90,6 +90,7 @@ The British people warned too :: Denunciation
 - When a government destroys these rights, "it is the Right of the People to {{alter or to abolish|do what?}} it".
 - The signers pledged "our Lives, our Fortunes and our sacred {{Honor|what?}}".
 - The English philosopher whose "life, liberty and property" lies behind the Declaration's rights is John {{Locke|who?}}.
+![Godfrey Kneller - Portrait of John Locke (Hermitage).jpg)
 - The Virginia document of June 1776 that Jefferson drew on, by George Mason, is the Virginia Declaration of {{Rights|what?}}.
 
 ## What it did
