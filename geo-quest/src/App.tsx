@@ -16,6 +16,7 @@ import { MapView } from './views/MapView';
 import { Atlas } from './views/Atlas';
 import { Dashboard } from './views/Dashboard';
 import { Me } from './views/Me';
+import { Browse } from './views/Browse';
 
 export function App() {
   const [ds, setDs] = useState<Dataset | null>(null);
@@ -84,11 +85,12 @@ export function App() {
       <Ribbon tab={tab} setTab={t => { if (t === 'tree') { try { localStorage.removeItem('geoquest:subject'); } catch { /* ignore */ } setTreeKey(k => k + 1); window.scrollTo({ top: 0 }); } setTab(t); }} menu={menu} setMenu={setMenu} goHome={() => setLanding(true)} />
       <main className={'tab-' + tab}>
         {tab === 'home' && <Home ds={ds} onStudy={() => startStudy()} goTree={() => setTab('tree')} goQuiz={() => setTab('quiz')} />}
-        {tab === 'tree' && <Tree key={treeKey} ds={ds} startQuiz={startQuiz} startStudy={startStudy} startCards={startCards} goDashboard={() => setTab('dash')} />}
+        {tab === 'tree' && <Tree key={treeKey} ds={ds} startQuiz={startQuiz} startStudy={startStudy} startCards={startCards} goDashboard={() => setTab('dash')} goBrowse={() => setTab('browse')} />}
         {tab === 'quiz' && <Quiz ds={ds} start={startQuiz} />}
         {tab === 'map' && <MapView ds={ds} switcher={switcher} />}
         {tab === 'atlas' && <div className="atlas-page">{switcher}<Atlas ds={ds} /></div>}
         {tab === 'dash' && <Dashboard />}
+        {tab === 'browse' && <Browse ds={ds} back={() => setTab('tree')} startCards={startCards} />}
         {tab === 'me' && <Me ds={ds} startStudy={startStudy} />}
       </main>
     </div>

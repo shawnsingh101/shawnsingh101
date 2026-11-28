@@ -129,7 +129,10 @@ related: Italy, Florence
 - **`native: الكعبة (Arabic)`** (under a heading): the name in its own language, shown after the answer with a speaker
   button (the device voice reads it). Several with `;`: `native: 孔子 (Chinese); Kǒngzǐ (Pinyin)`.
 - **`![caption](commons:File name.jpg)`**: a picture from Wikimedia Commons for the cards under that heading
-  (or a full `https://…` image address).
+  (or a full `https://…` image address). `![caption|300](…)` shows it at most 300 pixels wide. `![caption](uploads/x.jpg)`
+  is the owner's own picture, kept in `public/uploads/` (sent from the app). The audit refuses a picture line it can't read.
+  In the app, **Library › Browse** and **Edit** on a card write these lines for you (Insert bar), and a picture's size
+  is set by dragging its corner in the preview.
 - **`- What is made from this? [picture] :: gin`**: the heading's picture *is* the question (its caption stays hidden until
   you flip the card).
 - A bullet with no `{{…}}` and no `::` is just a note to yourself and makes no card.

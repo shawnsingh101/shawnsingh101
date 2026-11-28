@@ -66,8 +66,12 @@ Next: International Trade, International Finance, Micro, Capital Markets, IPE, E
 
 **Classical music**: Essential themes, 63 clips so far; next free recordings from Musopen and Commons only.
 
-**Owner controls** (v1.41–v1.44) are done. Ideas left: lessons and deck intros from the app, Wikidata collections from
-the app, reorder or delete cards.
+**Owner controls** (v1.41–v1.44, v1.50.1, v1.51) are done. v1.51: Library › Browse (decks | cards | editor and preview),
+Edit on every card (deck lines; collection facts → `data/collection-fixes.json`, now also applied when the app loads, so
+a fix is live after the rebuild; anything else → `data/fix-requests.md`), the Insert bar, pasted or dropped pictures
+(`public/uploads/`, resized with `![caption|300](…)`), and My changes sent as one pull request (Git data API, one commit).
+**Next session:** act on any lines in `data/fix-requests.md`. Ideas left: lessons and deck intros from the app, Wikidata
+collections from the app, reorder or delete cards, Browse for geography places (they have no deck file).
 
 ## Queue
 

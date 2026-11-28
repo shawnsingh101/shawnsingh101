@@ -118,7 +118,7 @@ const secKey = (sec: string) => 'sec-' + sec.replace(/\W/g, '');
 
 const SUBJECT_KEY = 'geoquest:subject';
 
-export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard }: { ds: Dataset; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startCards: (cards: CardRef[]) => void; goDashboard?: () => void }) {
+export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard, goBrowse }: { ds: Dataset; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startCards: (cards: CardRef[]) => void; goDashboard?: () => void; goBrowse?: () => void }) {
   const p = useProgress();
   const [builder, setBuilder] = useState(false);
   const [sel, setSel] = useState<string | null>(null);
@@ -269,7 +269,8 @@ export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard }: { d
       <h1>Library</h1>
       <p className="muted">Everything you're learning, by subject. Reviews from all of them come together on <b>Today</b>.</p>
       <Search ds={ds} startCards={startCards} startQuiz={startQuiz} />
-      <div className="row library-actions"><button className="btn small" onClick={() => setBuilder(true)}><Icon name="plus" size={15} /> New cards or deck</button></div>
+      <div className="row library-actions"><button className="btn small" onClick={() => setBuilder(true)}><Icon name="plus" size={15} /> New cards or deck</button>
+        {goBrowse && <button className="btn small" onClick={goBrowse} title="Every deck and card in one place, to look through and fix"><Icon name="pencil" size={15} /> Browse and edit</button>}</div>
       {builder && <Builder onClose={() => setBuilder(false)} />}
       <div className="subject-cards">
         {SUBJECTS.map(sub => {

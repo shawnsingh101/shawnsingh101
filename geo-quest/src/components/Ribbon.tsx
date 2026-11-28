@@ -1,10 +1,10 @@
 import { Icon, type IconName } from './Icons';
 import { Settings } from './Settings';
 
-export type Tab = 'home' | 'tree' | 'quiz' | 'map' | 'atlas' | 'dash' | 'me';
+export type Tab = 'home' | 'tree' | 'quiz' | 'map' | 'atlas' | 'dash' | 'me' | 'browse';
 // Five tabs. The Atlas (places as lists) lives inside Map; the Dashboard is a card in the Library.
 const TABS: [Tab, string, IconName][] = [['home', 'Today', 'sun'], ['tree', 'Library', 'tree'], ['quiz', 'Quiz', 'target'], ['map', 'Map', 'map'], ['me', 'Me', 'person']];
-const TAB_OF: Partial<Record<Tab, Tab>> = { atlas: 'map', dash: 'tree' };
+const TAB_OF: Partial<Record<Tab, Tab>> = { atlas: 'map', dash: 'tree', browse: 'tree' };
 export function Ribbon({ tab, setTab, menu, setMenu, goHome }: { tab: Tab; setTab: (t: Tab) => void; menu: boolean; setMenu: (v: boolean) => void; goHome: () => void }) {
   return (
     <header className="ribbon">

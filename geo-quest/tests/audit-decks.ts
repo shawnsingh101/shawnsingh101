@@ -45,6 +45,12 @@ for (const { f, d } of decks) {
   // Edit a card opens the card's own line: every card must know it, and it must be a bullet.
   const src = files.find(x => x[0] === f)![1].split('\n');
   for (const { card: c } of d.cards) if (!c.line || !/^\s*[-*]\s/.test(src[c.line - 1] ?? '')) issues.push(`LINE ${f}: "${c.pre.slice(0, 50)}" points at line ${c.line}: "${(src[(c.line ?? 1) - 1] ?? '').slice(0, 50)}"`);
+  // A picture line the app can't read is skipped without a word, so the card just has no picture: catch it here.
+  // The form is ![caption](commons:File name.jpg) or ![caption](https://…); `![File.jpg)` (no "](commons:") is the usual slip.
+  let fence = false;
+  src.forEach((l, i) => { if (l.trim().startsWith('```')) fence = !fence; if (!fence && l.trim().startsWith('![') && !/^!\[[^\]]*\]\((commons:.+|https?:\/\/.+|figures\/.+|uploads\/.+)\)$/.test(l.trim())) issues.push(`PICTURE ${f}:${i + 1} can't be read: "${l.trim().slice(0, 70)}" (write ![caption](commons:File name.jpg))`); });
+  // A picture of the owner's own (sent from the app) must have come with the edit.
+  for (const m of files.find(x => x[0] === f)![1].matchAll(/^!\[[^\]]*\]\((uploads\/[^)]+)\)\s*$/gm)) if (!existsSync(join(process.cwd(), 'public', m[1]))) issues.push(`PICTURE missing ${f}: public/${m[1]}`);
   // A lesson's flows are checked the same way; and a lesson needs cards to go with it.
   for (const m of (d.lesson ?? '').matchAll(/```flow\n([\s\S]*?)\n```/g)) checkFlow(m[1], `${f} (lesson)`);
   for (const m of (d.lesson ?? '').matchAll(/```graph\n([\s\S]*?)\n```/g)) checkGraph(m[1], `${f} (lesson)`);

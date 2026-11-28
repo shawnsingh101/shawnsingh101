@@ -2,6 +2,7 @@ import type { Change, Dataset, Layer, Place } from './types';
 import { groupOf, registerSubdivisions } from './cards';
 import { registerNotes } from './notes';
 import { registerCollections } from './collections';
+import collectionFixes from '../data/collection-fixes.json';
 
 declare const __BUILD_ID__: string;
 export const dataUrl = (f: string) => `data/${f}?v=${__BUILD_ID__}`;
@@ -12,6 +13,10 @@ export async function loadDataset(): Promise<Dataset> {
     get('countries.json'), get('water.json'), get('cn.json'), get('rivers.json'), get('lakes.json'), get('us.json'), get('senate.json'), get('leaders.json'), get('flag-lookalikes.json').catch(() => ({ groups: [] })), get('territories.json').catch(() => ({ places: [] })), get('sites.json').catch(() => ({ places: [] })), get('peaks.json').catch(() => ({ places: [] })), get('ranges.json').catch(() => ({ places: [] })),
     get('changes.json').catch(() => []), get('subdivisions.json').catch(() => ({ sections: [], places: [] })), get('collections.json').catch(() => ({ items: {} })), get('roads.json').catch(() => ({ places: [] })), get('deserts.json').catch(() => ({ places: [] })), get('presidents.json').catch(() => ({ people: [] })),
   ]);
+  // Hand fixes to collection entries (data/collection-fixes.json) are applied here as well as by the nightly sync, so a
+  // fix sent from the app (Edit a card) is live as soon as the app is rebuilt, not the next morning. Same rule as the sync:
+  // a museum set by hand drops Wikidata's museum article unless the fix names one.
+  for (const [q, f] of Object.entries(collectionFixes as unknown as Record<string, Record<string, unknown>>)) if (!q.startsWith('_') && col.items[q]) Object.assign(col.items[q], 'museum' in f && !('museumWiki' in f) ? { museumWiki: null } : {}, f);
   registerSubdivisions(sb.sections); // prefectures, counties…: sections, groups and skills come with the data
   const norm = (layer: Layer) => (p: Place) => ({ ...p, layer, capitals: p.capitals ?? [], capitalAnswer: p.capitalAnswer ?? null });
   const countries: Place[] = c.countries.filter((x: Place) => x.capitalAnswer && x.region).map(norm('country'));
