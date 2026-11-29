@@ -64,6 +64,7 @@ export function BudgetChart() {
           <p className="when"><b>{money(sel.s.amount, 2)}</b>{sel.side !== 'gap' && <> · {pct(sel.s.amount, whole)} of {sel.side === 'rev' ? 'revenue' : 'spending'}</>} <span className="muted">· {pct(sel.s.amount, gdp, 1)} of GDP</span></p>
           {sel.s.prior != null && <p className="muted small">Fiscal year {b.fy - 1}: {money(sel.s.prior, 2)} ({sel.s.amount >= sel.s.prior ? 'up' : 'down'} {money(Math.abs(sel.s.amount - sel.s.prior))}).</p>}
           <p>{sel.s.about}.</p>
+          {sel.side === 'rev' && <p className="muted small">How each of these taxes works, its history, and a family’s return line by line: Policy › Macroeconomics › Taxes.</p>}
           {view === 'kind' && sel.side === 'spend' && sel.s.key !== 'netInterest' && <p className="muted small">The split between mandatory and discretionary comes from {b.split.source}; the total and net interest are the Treasury’s.</p>}
         </aside>
       </div>

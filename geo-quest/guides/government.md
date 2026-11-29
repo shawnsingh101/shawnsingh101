@@ -2,7 +2,8 @@
 
 - **By country**: `decks/Government/<n> <Country>/…`. The United States: 1 Foundations (Declaration, Constitution,
   Bill of Rights, amendments 11–27, the three branches, who runs foreign policy), 2 Department of State, 3 Department
-  of Defense, 4 Congress (Funding the government now, live; Major laws). Next: Congress in depth (how a bill becomes
+  of Defense, 4 Congress (Funding the government now, live; Major laws), 5 Department of the Treasury (The IRS, shown in Policy ›
+  Taxes with `shown in:`). Next: Congress in depth (how a bill becomes
   law, committees, leadership), the presidency and the courts, then the other departments.
 - **Major laws** (`4 Congress/2 Major laws/`): one deck per big law, always in one format, as lesson sections and card
   headings in this order: **What it does**, **How it passed** (reconciliation or regular order, each vote with its date

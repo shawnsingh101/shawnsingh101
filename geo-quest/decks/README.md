@@ -100,6 +100,11 @@ related: Italy, Florence
   and *how is it served?*. Up to 5 lines each; an ingredient named in the drink's name is left out (the audit checks).
 - **`- [budget: spending] The biggest slices of federal spending`**: the federal budget drawn as blocks sized by dollars, with
   their amounts and shares, names blank until flipped (`spending`, `revenue` or `kinds`; from `src/budget.ts`).
+- **`- [1040: 11a] What is line 11a?`**: a line of Form 1040 with the lines it's made from and the example family's
+  numbers; its wording and name blank until flipped, then what it is, where its number comes from and the arithmetic
+  (`src/form1040.ts`). In a lesson, a ```` ```form1040 ```` block (empty) draws the whole form, tap a line.
+- **`shown in: Taxes`** (front matter): the deck is also listed in that section, by name (the IRS, filed under the
+  Treasury, shown in Policy › Taxes). One set of progress; the audit refuses a name no deck is filed under.
 - **A bureau map card**: `- [bureau: EGY] Which regional bureau covers Egypt?` (the country's ISO 3166 alpha-3 code;
   the answer comes from `src/bureaus.ts`).
 - **Membership maps**: `- [members: NATO] Picture NATO's members.` (the world waits blank; the flip lights the members)

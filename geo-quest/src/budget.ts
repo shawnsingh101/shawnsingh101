@@ -94,7 +94,7 @@ export function budgetDeck(b = BUDGET): string {
 
   L.push('## The budget as a picture');
   L.push(`- [budget: spending] The biggest slices of federal spending in fiscal year ${fy}`, asOf);
-  L.push(`- [budget: revenue] Where the federal government’s money came from in fiscal year ${fy}`, asOf);
+  L.push(`- [budget: revenue] Where the federal government’s money came from in fiscal year ${fy}`, asOf, 'also in: How America taxes');
   L.push(`- [budget: kinds] Federal spending in fiscal year ${fy}, by kind`, asOf, 'also in: Funding the government now', `> Mandatory and discretionary are split in CBO’s proportions (${b.split.source}); net interest is the Treasury’s actual figure.`);
 
   L.push(`## Fiscal year ${fy}: the totals`);
@@ -121,11 +121,11 @@ export function budgetDeck(b = BUDGET): string {
     `> About ${money(K[0].amount)} mandatory, ${money(K[1].amount)} discretionary and ${money(K[2].amount, 2)} net interest (${b.split.source}).`);
 
   L.push('## Where the money comes from');
-  L.push(`- The biggest source of federal revenue is {{${R[0].name.toLowerCase()}|which tax?}}: ${pct(R[0].amount, rec)} of the total in fiscal year ${fy}.`, asOf, src);
-  L.push(`- The second-biggest source of federal revenue is {{${R[1].name.toLowerCase()}|which tax?}}: ${pct(R[1].amount, rec)} of the total in fiscal year ${fy}.`, asOf, src,
+  L.push(`- The biggest source of federal revenue is {{${R[0].name.toLowerCase()}|which tax?}}: ${pct(R[0].amount, rec)} of the total in fiscal year ${fy}.`, asOf, src, 'also in: How America taxes');
+  L.push(`- The second-biggest source of federal revenue is {{${R[1].name.toLowerCase()}|which tax?}}: ${pct(R[1].amount, rec)} of the total in fiscal year ${fy}.`, asOf, src, 'also in: How America taxes',
     `> ${R[1].about}.`);
   const corp = R.find(r => r.key === 'corporate')!, cus = R.find(r => r.key === 'customs')!;
-  L.push(`- Corporate income taxes brought in {{${money(corp.amount)}|how much?}} in fiscal year ${fy}, ${pct(corp.amount, rec)} of revenue.`, asOf, src);
+  L.push(`- Corporate income taxes brought in {{${money(corp.amount)}|how much?}} in fiscal year ${fy}, ${pct(corp.amount, rec)} of revenue.`, asOf, src, 'also in: How America taxes');
   L.push(`- Customs duties (tariffs) brought in {{${money(cus.amount)}|how much?}} in fiscal year ${fy}, ${pct(cus.amount, rec)} of revenue.`, asOf, src,
     `> ${money(cus.prior ?? 0)} in fiscal year ${fy - 1}.`);
 

@@ -10,6 +10,7 @@ import katex from 'katex';
 import { parseEquations } from '../src/equations';
 import { geotimeDeck, epochDeck } from '../src/geotime';
 import { budgetDeck } from '../src/budget';
+import { FORM, tableTax } from '../src/form1040';
 import { boxes } from './blackjack-check';
 import { capSub, CRS } from '../src/policy';
 const ROOT = join(process.cwd(), 'decks');
@@ -74,8 +75,9 @@ for (const { f, d } of decks) {
     if (c.hand && !c.answer) issues.push(`HAND ${f}: "${c.hand}" isn't a hand the chart covers (write it as 10S 6H | 10C)`);
     if (c.bureau && !c.answer) issues.push(`BUREAU ${f}: no regional bureau covers ${c.bureau} (src/bureaus.ts)`);
     if (c.members && !c.answer) issues.push(`MEMBERS ${f}: no group ${c.members.code} in src/memberships.ts`);
+    if (c.form1040 && !c.answer) issues.push(`1040 ${f}: line ${c.form1040} has no name in src/form1040.ts`);
     if (c.budget && !c.answer) issues.push(`BUDGET ${f}: no budget picture "${c.budget}" (src/budget.ts BUDGET_CARDS)`);
-    if (c.front && !c.strata && !c.budget && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
+    if (c.front && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
     // The question must not give the answer away: an acronym answer followed by its spelled-out name, "{{DNS}} (Domain
     // Name System)", or the answer written out elsewhere on the card. The expansion belongs in the answer, shown on the flip.
     if (!c.front && !c.practice && !c.parts) {
@@ -145,7 +147,7 @@ for (const { f, d } of decks) {
 }
 // A special card line ("- [members: …]", "- [hand: …]") that the parser didn't read becomes a silent note: refuse it.
 for (const [f, t] of files) for (const l of t.split('\n')) {
-  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|budget|practice)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
+  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|budget|1040|practice)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
   const d = decks.find(x => x.f === f)?.d;
   if (m && d && !d.cards.some(c => (m[3] && c.card.pre === m[3].trim()) || (m[1].toLowerCase() === 'practice' && c.card.practice))) issues.push(`UNREAD CARD ${f}: ${l.trim().slice(0, 70)}`);
 }
@@ -154,6 +156,15 @@ for (const { f, d } of decks) {
   for (const c of d.cap) if (!capSub(c)) issues.push(`CAP ${f}: no CAP subtopic ${c} (src/policy.ts)`);
   for (const a of d.crs) if (!CRS.includes(a)) issues.push(`CRS ${f}: "${a}" isn't one of the 32 CRS policy areas (src/policy.ts)`);
 }
+// Form 1040: the tax worked out from the brackets must match the IRS's own 2025 Tax Table (row 61,400–61,450, married
+// filing jointly: $6,894), and the example household must flow to the same line 16.
+if (tableTax(61_400) !== 6_894) issues.push(`1040 tax table: ${tableTax(61_400)} for $61,400 married filing jointly; the IRS's 2025 table says $6,894`);
+// The 1040 deck writes the household's numbers into its cards and lesson; they must be the ones src/form1040.ts works out.
+for (const [n, want] of [['11a', 94_900], ['15', 61_400], ['16', 6_894], ['19', 4_400], ['24', 2_494], ['34', 1_406]] as const)
+  if (FORM.find(l => l.n === n)?.value !== want) issues.push(`1040: line ${n} is ${FORM.find(l => l.n === n)?.value}, but The 1040 line by line says ${want}`);
+// `shown in: Taxes` must name a section some deck is filed in, or the deck is listed nowhere new.
+const sectionNames = new Set(decks.flatMap(({ d }) => [d.subject, ...d.path]));
+for (const { f, d } of decks) for (const sec of d.shownIn) if (!sectionNames.has(sec)) issues.push(`SHOWN IN ${f}: no section named "${sec}"`);
 // Blackjack: every box of the strategy chart (src/blackjack.ts) must be the best move by the odds.
 for (const b of boxes().filter(x => !x.ok)) issues.push(`BLACKJACK chart says ${b.chart} for ${b.row} vs ${b.up === 11 ? 'A' : b.up}; the odds say ${b.best}`);
 console.log(`${decks.length} decks, ${n} cards`);
