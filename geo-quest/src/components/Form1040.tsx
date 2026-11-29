@@ -1,19 +1,19 @@
 // Form 1040 as a form you can read: every line in order, the example household's numbers flowing down it, and for the
 // line you tap, what it is, where its number comes from and the arithmetic with the household's own numbers (like an
 // equation's worked example). In a lesson as a ```form1040 block; a `[1040: 11a]` card shows the line with the lines
-// it is made from, its wording and name blank until flipped (the form's own words often say the name). Lines and numbers from src/form1040.ts.
+// it is made from, asking how to fill it in; the flip shows where the number comes from and the family's arithmetic. Lines and numbers from src/form1040.ts.
 import { useState } from 'react';
 import { FORM, HOUSEHOLD, TAX_YEAR, lineOf, usd, worked, type Line, type Part } from '../form1040';
 
 const PARTS: Part[] = ['Income', 'Tax and credits', 'Payments', 'Refund or amount you owe'];
 const amt = (l: Line) => (l.value ? usd(l.value) : '—');
 
-function Row({ l, on, onPick, hideName }: { l: Line; on?: boolean; onPick?: () => void; hideName?: boolean }) {
+function Row({ l, on, onPick, hideAmount }: { l: Line; on?: boolean; onPick?: () => void; hideAmount?: boolean }) {
   return (
     <button className={'f1040-row' + (on ? ' sel' : '') + (l.value ? '' : ' empty') + (l.name ? ' named' : '')} onClick={onPick} disabled={!onPick}>
       <span className="f1040-n">{l.n}</span>
-      <span className="f1040-label">{hideName ? <span className="blank">what is this line?</span> : <>{l.label}{l.name && <small className="f1040-name">{l.name}</small>}</>}</span>
-      <span className="f1040-amt">{amt(l)}</span>
+      <span className="f1040-label">{l.label}{l.name && !hideAmount && <small className="f1040-name">{l.name}</small>}</span>
+      <span className="f1040-amt">{hideAmount ? <span className="blank">?</span> : amt(l)}</span>
     </button>
   );
 }
@@ -24,6 +24,7 @@ function Explain({ l }: { l: Line }) {
     <aside className="f1040-card">
       <p className="crumbs">Line {l.n} · {l.part}</p>
       {l.name && <h3>{l.name.charAt(0).toUpperCase() + l.name.slice(1)}</h3>}
+      {l.fill && <p><b>How to fill it in:</b> {l.fill}.</p>}
       <p>{l.about}.</p>
       {l.from && <p className="muted small">From: {l.from}.</p>}
       {w ? <p className="f1040-worked"><b>Here</b> {w}</p> : l.value ? <p className="f1040-worked"><b>Here</b> {usd(l.value)}</p> : <p className="muted small">Empty for this household.</p>}
@@ -59,7 +60,8 @@ export function Form1040View() {
   );
 }
 
-/** A `[1040: n]` card: the lines it is made from, then the line itself with its name blank. */
+/** A `[1040: n]` card: the line as printed on the form, with the lines it is made from and their numbers; the line's
+ *  own amount waits for the flip, which shows how to fill it in (the card's answer) and the family's arithmetic. */
 export function Form1040Card({ line, revealed }: { line: string; revealed: boolean }) {
   const l = lineOf(line);
   if (!l) return null;
@@ -69,7 +71,7 @@ export function Form1040Card({ line, revealed }: { line: string; revealed: boole
     <div className="f1040 f1040-mini">
       <div className="f1040-form">
         {shown.map(x => <Row key={x.n} l={x} />)}
-        <Row l={l} on hideName={!revealed} />
+        <Row l={l} on hideAmount={!revealed} />
       </div>
       {revealed && <Explain l={l} />}
     </div>

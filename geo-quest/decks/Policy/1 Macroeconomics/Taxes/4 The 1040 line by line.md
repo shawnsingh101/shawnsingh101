@@ -6,7 +6,7 @@ crs: Taxation
 shelves: Economics
 icon: pencil
 ---
-Form 1040, the federal income tax return, read from top to bottom with one example family's numbers flowing through every line, the way an equation's worked example does: income, then adjusted gross income, deductions, taxable income, the tax, credits, what was already paid, and the refund. The 2025 form, filed in 2026. Schedules C (a business) and E (rentals) come later.
+Form 1040, the federal income tax return, read from top to bottom with one example family's numbers flowing through every line, like an equation's worked example: income, then adjusted gross income, deductions, taxable income, the tax, credits, what was already paid, and the refund. The cards show a line as it is printed and ask how you fill it in (where the number comes from, or how it's worked out): understanding the form, not memorizing it. The 2025 form, filed in 2026. Schedules C (a business) and E (rentals) come later.
 
 :::lesson
 ## One return, top to bottom
@@ -35,21 +35,24 @@ Their **marginal rate** is 12%: one more dollar of income would cost 12 cents. T
 3% ($2,494 of $94,900), because of the deduction, the low first bracket and the credit.
 :::
 
-## Name the line
-- [1040: 1a] What goes on line 1a?
-- [1040: 9] What is line 9?
-- [1040: 10] What is line 10?
-- [1040: 11a] What is line 11a?
-- [1040: 12e] What is line 12e, for most families?
-- [1040: 13b] What is line 13b?
-- [1040: 15] What is line 15?
-- [1040: 16] What is line 16?
-- [1040: 19] What is line 19, for a family with children?
-- [1040: 24] What is line 24?
-- [1040: 25a] What is line 25a?
-- [1040: 33] What is line 33?
-- [1040: 34] What is line 34?
-- [1040: 37] What is line 37?
+## Fill it in
+- [1040: 1a] How do you fill in line 1a?
+- [1040: 2b] How do you fill in line 2b?
+- [1040: 8] How do you fill in line 8?
+- [1040: 9] How do you fill in line 9?
+- [1040: 10] How do you fill in line 10?
+- [1040: 11a] How do you fill in line 11a?
+- [1040: 12e] How do you fill in line 12e?
+- [1040: 13b] How do you fill in line 13b?
+- [1040: 15] How do you fill in line 15?
+- [1040: 16] How do you fill in line 16?
+- [1040: 19] How do you fill in line 19?
+- [1040: 24] How do you fill in line 24?
+- [1040: 25a] How do you fill in line 25a?
+- [1040: 26] How do you fill in line 26?
+- [1040: 33] How do you fill in line 33?
+- [1040: 34] How do you fill in line 34?
+- [1040: 37] How do you fill in line 37?
 
 ## How the lines connect
 - On Form 1040, adjusted gross income is total income minus {{adjustments to income|what?}}.

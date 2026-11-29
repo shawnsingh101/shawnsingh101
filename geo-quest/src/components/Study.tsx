@@ -379,7 +379,6 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
           </> : f.form1040 ? <>
             <p className="cloze front">{f.pre}</p>
             <Form1040Card line={f.form1040} revealed={revealed} />
-            {revealed && <p className="back"><Rich before={f.answer} /></p>}
           </> : f.budget ? <>
             <p className="cloze front">{f.pre}</p>
             <BudgetCard which={f.budget} revealed={revealed} />

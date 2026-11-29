@@ -75,7 +75,7 @@ for (const { f, d } of decks) {
     if (c.hand && !c.answer) issues.push(`HAND ${f}: "${c.hand}" isn't a hand the chart covers (write it as 10S 6H | 10C)`);
     if (c.bureau && !c.answer) issues.push(`BUREAU ${f}: no regional bureau covers ${c.bureau} (src/bureaus.ts)`);
     if (c.members && !c.answer) issues.push(`MEMBERS ${f}: no group ${c.members.code} in src/memberships.ts`);
-    if (c.form1040 && !c.answer) issues.push(`1040 ${f}: line ${c.form1040} has no name in src/form1040.ts`);
+    if (c.form1040 && !c.answer) issues.push(`1040 ${f}: line ${c.form1040} has no "fill" (how to fill it in) in src/form1040.ts`);
     if (c.budget && !c.answer) issues.push(`BUDGET ${f}: no budget picture "${c.budget}" (src/budget.ts BUDGET_CARDS)`);
     if (c.front && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
     // The question must not give the answer away: an acronym answer followed by its spelled-out name, "{{DNS}} (Domain

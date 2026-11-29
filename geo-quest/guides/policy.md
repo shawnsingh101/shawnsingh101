@@ -48,3 +48,6 @@
   year: update `RULES` and the line list from the new form and instructions (irs.gov/pub/irs-pdf was reachable from the
   cloud environment in November 2026; nj.gov and county sites were not), then the numbers in the deck and audit.
   Schedules C and E come next, as more lines feeding line 8.
+- **Form cards teach filling in, not memorizing** (the owner's rule): a `[1040: n]` card shows the line as printed and
+  asks how to fill it in; the answer is the line's `fill` (where the number comes from, or the arithmetic). Never ask
+  for a line number or a line's name from memory.
