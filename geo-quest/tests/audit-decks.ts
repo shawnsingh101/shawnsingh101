@@ -10,6 +10,7 @@ import katex from 'katex';
 import { parseEquations } from '../src/equations';
 import { geotimeDeck, epochDeck } from '../src/geotime';
 import { boxes } from './blackjack-check';
+import { capSub, CRS } from '../src/policy';
 const ROOT = join(process.cwd(), 'decks');
 const walk = (d: string): string[] => readdirSync(d).flatMap(f => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : /\.md$/.test(f) && !/README/i.test(f) ? [p] : []; });
 const files: [string, string][] = walk(ROOT).map(f => ['../decks/' + f.slice(ROOT.length + 1), readFileSync(f, 'utf8')]);
@@ -138,6 +139,17 @@ for (const { f, d } of decks) {
     for (const nn of c.native) if (!nn.code) issues.push(`NATIVE no lang code ${f}: ${nn.name} (${nn.lang})`);
     if (c.native.length && !c.front && ans && !c.native.some(() => true)) {}
   }
+}
+// A special card line ("- [members: …]", "- [hand: …]") that the parser didn't read becomes a silent note: refuse it.
+for (const [f, t] of files) for (const l of t.split('\n')) {
+  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|practice)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
+  const d = decks.find(x => x.f === f)?.d;
+  if (m && d && !d.cards.some(c => (m[3] && c.card.pre === m[3].trim()) || (m[1].toLowerCase() === 'practice' && c.card.practice))) issues.push(`UNREAD CARD ${f}: ${l.trim().slice(0, 70)}`);
+}
+// Policy: every deck's CAP subtopic code and CRS policy area must exist (src/policy.ts), or it lands in no bucket.
+for (const { f, d } of decks) {
+  for (const c of d.cap) if (!capSub(c)) issues.push(`CAP ${f}: no CAP subtopic ${c} (src/policy.ts)`);
+  for (const a of d.crs) if (!CRS.includes(a)) issues.push(`CRS ${f}: "${a}" isn't one of the 32 CRS policy areas (src/policy.ts)`);
 }
 // Blackjack: every box of the strategy chart (src/blackjack.ts) must be the best move by the odds.
 for (const b of boxes().filter(x => !x.ok)) issues.push(`BLACKJACK chart says ${b.chart} for ${b.row} vs ${b.up === 11 ? 'A' : b.up}; the odds say ${b.best}`);

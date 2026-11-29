@@ -1364,3 +1364,22 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .bj-verdict.ok b { color: var(--right); } .bj-verdict.no b { color: var(--wrong); }
 .bj-verdict .btn { margin-left: auto; }
 .bj-credit { font-size: .72rem; margin: .5rem 0 0; }
+
+/* Policy map (components/PolicyMap.tsx) */
+.pm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; margin-top: .7rem; }
+.pm-grid.crs { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.pm-tile { position: relative; text-align: left; border: 1px solid var(--line); background: var(--bg); border-radius: 10px; padding: .45rem .6rem; font-size: .85rem; line-height: 1.25; display: flex; flex-direction: column; gap: .1rem; color: var(--muted); }
+.pm-tile small { font-size: .7rem; }
+.pm-tile b { font-weight: 600; }
+.pm-tile.lit { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); color: var(--ink); }
+.pm-tile.sel { outline: 2px solid var(--ink); outline-offset: -1px; }
+.pm-n { position: absolute; top: .35rem; right: .45rem; font-size: .72rem; font-weight: 700; color: var(--accent); }
+.pm-detail { margin-top: .8rem; border-top: 1px solid var(--line); padding-top: .6rem; }
+.pm-detail p { margin: 0 0 .5rem; }
+.pm-subs { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 4px 10px; }
+.pm-sub { font-size: .85rem; color: var(--muted); padding: .15rem 0; }
+.pm-sub small { font-variant-numeric: tabular-nums; opacity: .8; }
+.pm-sub.lit { color: var(--ink); font-weight: 600; }
+.pm-decks { list-style: none; margin: .2rem 0 .3rem .6rem; padding: 0; }
+.pm-decks button { border: 0; background: none; padding: .1rem 0; text-align: left; color: var(--accent); font-weight: 600; font-size: .88rem; }
+.pm-decks small { color: var(--muted); font-weight: 400; }

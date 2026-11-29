@@ -102,7 +102,7 @@ related: Italy, Florence
   the answer comes from `src/bureaus.ts`).
 - **Membership maps**: `- [members: NATO] Picture NATO's members.` (the world waits blank; the flip lights the members)
   and `- [whose: NATO] Whose members are lit up?` (lit from the start; the answer is the group). Groups, members and
-  their `asOf` date live in `src/memberships.ts`; a change there brings the cards back.
+  their `asOf` date live in `src/memberships.ts` (a group of US states has `states:` and is drawn on the US map); a change there brings the cards back.
 - **An org chart**: an ```` ```org ```` block, one office per line, indented two spaces under the office it reports to,
   `name | detail` for a title or note; a `# Title` line first is optional. A parent whose children are all leaves shows
   them as tiles. With `{{blanks}}` it's a card of its own (one per blank), asked by the plain bullet above it.
@@ -110,6 +110,9 @@ related: Italy, Florence
   `label | name | detail` (`4 | Transport | TCP, UDP, ports`). For layers (the OSI model) and chains (root CA ›
   intermediate › site). Like a flow, it can carry `{{blanks}}` and be a card. Flows and stacks can start with a
   `# Title` line.
+- **`cap: 1709`** and **`crs: Science, Technology, Communications`** (front matter, Policy decks): the deck's Comparative
+  Agendas Project subtopic codes and Congressional Research Service policy areas (`src/policy.ts`); it lights its bucket on the
+  policy map and is also listed under By CRS policy area. Several CRS areas are separated by `;`.
 - **`objectives: 1.4, 3.3`** and **`chapter: 7`** (front matter): Security+ exam objectives and study-guide chapter
   (`src/secplus.ts`), for the By exam objective and By book chapter lenses.
 - **`follows: Russo-Ukrainian war (2022–present); …`** and **`checked: 2026-11-24`** (front matter): a live topic. The

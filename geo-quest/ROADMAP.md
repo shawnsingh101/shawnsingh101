@@ -15,6 +15,28 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Policy** (v1.53, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
+lens, the policy map on the subject page, state maps (`[members:]` with `states:`). Done: How policy works (seven
+questions, the tools of government); **step 1, AI policy › United States**: The landscape, Federal, What the states
+are doing, New Jersey (all checked November 2026). The owner's plan, one step per session, each ending with a pull
+request and the text to paste into the next session:
+1. ~~Skeleton + AI policy~~ (v1.53).
+2. **The US federal budget as a picture** (Policy › 1 Macroeconomics › The federal budget, CAP 105; also in
+   Economics): a built-in chart like the time scale from Treasury Fiscal Data (mandatory, discretionary, net interest;
+   revenue beside it), refreshed by the nightly sync; cards on the top categories and shares, mandatory vs.
+   discretionary, deficit vs. debt (held by the public vs. total; % of GDP), the debt limit, supplementals, the budget
+   calendar. Sources: fiscaldata.treasury.gov (America's Finance Guide), Wikipedia "United States federal budget".
+3. **Big bills, broken down** (Government › United States › Congress, with a Major laws shelf; each bill also tagged
+   in its Policy buckets): one format (what, how it passed, title by title, money by area, CBO score, the fight).
+   One Big Beautiful Bill Act, the NDAA, and **Funding the government now** (live: which of the 12 appropriations
+   bills are law, the continuing resolution, the next shutdown deadline).
+4. **Taxes** (Policy › 1 Macroeconomics › Taxes, CAP 107): how America taxes (federal, state, local; types; what
+   each pays for), tax history and major laws, the IRS (Government › Treasury, shown here), **a South Jersey
+   township** (Deptford's numbers, never named: NJ income tax, sales tax, a property tax bill split county / township /
+   schools, ANCHOR, Stay NJ, Senior Freeze), and **the 1040 line by line** (a built-in form view, one example
+   household flowing through every line, like the equations' worked examples; later Schedules C and E).
+Ideas: AI policy for other countries (EU AI Act, China), local AI policy, a "which bucket?" card type.
+
 **Games** (v1.52, new subject): Games › Casino games. Blackjack: basic strategy in `src/blackjack.ts`, checked
 against the odds by the audit (guides/games.md); a panel on the Games page with Deal me a hand and the color chart;
 `[hand: …]` cards with Commons card pictures; How blackjack works (lesson) and Basic strategy decks. Craps: How craps
