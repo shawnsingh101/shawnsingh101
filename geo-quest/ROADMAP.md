@@ -15,7 +15,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
-**Policy** (v1.53–v1.54, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
+**Policy** (v1.53–v1.56, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
 lens, the policy map on the subject page, state maps (`[members:]` with `states:`). Done: How policy works (seven
 questions, the tools of government); **step 1, AI policy › United States**: The landscape, Federal, What the states
 are doing, New Jersey (all checked November 2026); **step 2, the federal budget** (v1.54): `BudgetChart` on the Policy
@@ -32,12 +32,22 @@ step per session, each ending with a pull request and the text to paste into the
    (live; FY2027: no bill law, the CR to Dec 11, 2026; FY2026's shutdowns), Major laws › One Big Beautiful Bill Act and
    NDAA for fiscal year 2026 (with FY2027's status). The format is in guides/government.md. The CRS lens now always
    files under Policy. Budget cards shown in these decks with `also in:`. Next bills when the owner names them; check
-   Funding the government now right after December 11, 2026 (new CR, bills enacted, or a lapse).
-4. **Taxes** (Policy › 1 Macroeconomics › Taxes, CAP 107): how America taxes (federal, state, local; types; what
-   each pays for), tax history and major laws, the IRS (Government › Treasury, shown here), **a South Jersey
-   township** (Deptford's numbers, never named: NJ income tax, sales tax, a property tax bill split county / township /
-   schools, ANCHOR, Stay NJ, Senior Freeze), and **the 1040 line by line** (a built-in form view, one example
-   household flowing through every line, like the equations' worked examples; later Schedules C and E).
+   Funding the government now right after December 11, 2026 (new CR, bills enacted, or a lapse); on 2026-11-29 the
+   deadline hadn't passed (the White House had asked for a CR to March 31; nothing enacted).
+4. ~~Taxes~~ (v1.56): `decks/Policy/1 Macroeconomics/Taxes/` (How America taxes, Tax history and major laws, A South
+   Jersey township, The 1040 line by line) and `decks/Government/1 United States/5 Department of the Treasury/The IRS`
+   (`shown in: Taxes`, a new front-matter key). New: `src/form1040.ts` + `components/Form1040.tsx`, the 2025 Form 1040
+   with the Rivera family flowing through every line (```` ```form1040 ```` in the lesson, `[1040: n]` cards); the audit
+   checks the tax against the IRS Tax Table. Checked 2026-11-29. Open: the township's county/township/school split
+   (0.634 / 0.903 / 1.812 + library 0.049, open space 0.042 = 3.440) is from the county's rate table as republished;
+   the state's list confirms only the 3.440 total (nj.gov blocked): ask the owner to compare with a 2025 bill. Stay NJ's
+   2026 tiers ($6,500 under $100,000, then less up to $200,000) are from news reports of the June 2026 budget; the exact
+   tier amounts above $100,000 were left off the cards. Next: step 5.
+5. **Business and rental income on the 1040** (proposed): Schedule C (a small business: a store with sales, cost of
+   goods sold, expenses, net profit), Schedule SE (self-employment tax → line 23), Schedule E (a rental property:
+   rents, expenses, depreciation over 27.5 years) feeding Schedule 1 → line 8, on the same form view with a second
+   example household; the QBI deduction (line 13a); estimated tax (line 26); New Jersey's own versions. Then check
+   Funding the government now (the December 11 deadline).
 Ideas: AI policy for other countries (EU AI Act, China), local AI policy, a "which bucket?" card type.
 
 **Games** (v1.52, new subject): Games › Casino games. Blackjack: basic strategy in `src/blackjack.ts`, checked

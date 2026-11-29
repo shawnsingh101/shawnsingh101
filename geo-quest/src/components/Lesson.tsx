@@ -1,7 +1,7 @@
 // A lesson: the short read before a deck's cards, like a textbook section. What it is, why it exists, how it works, where
 // it fits, what it's confused with, with flow diagrams to step through. Written in a deck's `:::lesson … :::` block in
 // plain Markdown: ## and ### headings, paragraphs, - lists, > callouts, **bold**, `code`, pictures, | tables |,
-// ```flow, ```stack, ```org and code blocks.
+// ```flow, ```stack, ```org, ```form1040 (the 1040 line by line, components/Form1040.tsx) and code blocks.
 import { Fragment, useEffect, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { CodeBlock, Rich } from './Code';
@@ -11,6 +11,7 @@ import { Org } from './Org';
 import { Picture } from './Picture';
 import { Graph } from './Graph';
 import { Derive } from './Derive';
+import { Form1040View } from './Form1040';
 import { Icon } from './Icons';
 import { chapterName, objectiveName } from '../secplus';
 
@@ -31,7 +32,7 @@ export function LessonBody({ text }: { text: string }) {
       flush();
       const lang = l.slice(3).trim() || 'text', body: string[] = [];
       while (++i < lines.length && !lines[i].trim().startsWith('```')) body.push(lines[i]);
-      out.push(lang === 'flow' ? <Flow key={out.length} text={body.join('\n')} stepper /> : lang === 'stack' ? <Stack key={out.length} text={body.join('\n')} /> : lang === 'org' ? <Org key={out.length} text={body.join('\n')} /> : lang === 'graph' ? <Graph key={out.length} text={body.join('\n')} interactive /> : lang === 'derive' ? <Derive key={out.length} text={body.join('\n')} stepper /> : <CodeBlock key={out.length} text={body.join('\n')} lang={lang} />);
+      out.push(lang === 'flow' ? <Flow key={out.length} text={body.join('\n')} stepper /> : lang === 'stack' ? <Stack key={out.length} text={body.join('\n')} /> : lang === 'org' ? <Org key={out.length} text={body.join('\n')} /> : lang === 'graph' ? <Graph key={out.length} text={body.join('\n')} interactive /> : lang === 'derive' ? <Derive key={out.length} text={body.join('\n')} stepper /> : lang === 'form1040' ? <Form1040View key={out.length} /> : <CodeBlock key={out.length} text={body.join('\n')} lang={lang} />);
       continue;
     }
     // A picture: ![caption](commons:File.svg), shown whole (a diagram), tap to enlarge. A full https:// address or one of

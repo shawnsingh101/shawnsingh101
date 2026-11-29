@@ -2,9 +2,10 @@
 // Each card becomes a small "item" (layer 'note') so it schedules, quizzes and shows progress like a place does.
 import type { Place } from './types';
 import type { IconName } from './components/Icons';
-import { GROUPS, claimSection } from './cards';
+import { GROUPS, SECTIONS, claimSection } from './cards';
 import { epochDeck, geotimeDeck } from './geotime';
 import { BUDGET_CARDS, budgetDeck } from './budget';
+import { FORM_CARDS } from './form1040';
 import { chapterName, objectiveName } from './secplus';
 import { bureauOf, bureauAnswer } from './bureaus';
 import { membership, memberCount } from './memberships';
@@ -18,6 +19,7 @@ export interface NoteCard {
   parts?: (string | { answer: string; hint?: string })[]; // a grouped cloze ({{c1::…}}): the sentence with several blanks
   strata?: string;                             // "[strata: Phanerozoic]": a geologic time card showing the unit's blocks (src/geotime.ts)
   budget?: string;                             // "[budget: spending]": the federal budget as blocks, names blank (src/budget.ts)
+  form1040?: string;                           // "[1040: 11a]": a line of Form 1040 with the example household's numbers, its name blank (src/form1040.ts)
   also?: string[];                             // an "also in: Philadelphia" line after it: the card is also in that deck
   species?: string;                            // a "species: Juniperus communis" line: the scientific name of the plant or animal
   eq?: { name: string; tex: string | null };   // an "eq: IS curve | Y = C + I + G" line: the card is about that equation (the Equations lens)
@@ -77,6 +79,7 @@ export interface Deck { file: string; id: string; title: string; subject: string
   follows: string[]; checked: string | null; // a live topic: the Wikipedia articles the weekly briefing reads, and when it last did
   cap: number[]; crs: string[];             // Policy: CAP subtopic codes and CRS policy areas (src/policy.ts), `cap: 1709`, `crs: …`
   shelves: string[];                         // `shelves: Music, Philosophy` (front matter): also listed in those subjects (People decks)
+  shownIn: string[];                         // `shown in: Taxes` (front matter): also listed in those sections, by name (the IRS, filed under Treasury, shown in Taxes)
   icon?: string;                             // `icon: star` (front matter): the deck's icon in the Library (an IconName)
   device?: boolean;                          // made in the app and kept on this device only (Progress.myDecks)
   cards: { id: string; card: NoteCard }[] }
@@ -91,7 +94,7 @@ const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+
 export function parseDeck(file: string, text: string): Deck {
   const fm = /^---\n([\s\S]*?)\n---\n?/.exec(text);
   const meta: Record<string, string> = {};
-  for (const line of fm?.[1].split('\n') ?? []) { const m = /^(\w+):\s*(.*)$/.exec(line); if (m) meta[m[1]] = m[2].trim(); }
+  for (const line of fm?.[1].split('\n') ?? []) { const m = /^(\w+(?: \w+)?):\s*(.*)$/.exec(line); if (m) meta[m[1]] = m[2].trim(); }
   let body = fm ? text.slice(fm[0].length) : text;
   // A lesson: everything between a `:::lesson` line and a `:::` line, read before the cards (components/Lesson.tsx).
   let lesson: string | null = null;
@@ -258,6 +261,10 @@ export function parseDeck(file: string, text: string): Deck {
     // the names, biggest first, so a new year's numbers that reorder them bring the card back.
     const bg = /^\[budget:\s*([a-z]+)\]\s*(.*)$/i.exec(t);
     if (bg) { const k = bg[1].toLowerCase(), sl = BUDGET_CARDS[k]?.(); add({ pre: bg[2] || 'The federal budget', answer: sl ? sl.filter(x => x.key !== 'rest').map(x => x.name).join(', ') : '', post: '', front: true, budget: k }, 'budget:' + k); continue; }
+    // "[1040: 11a] Line 11a of Form 1040": the line with the lines it's made from and the example household's numbers
+    // (src/form1040.ts); the answer is the line's name.
+    const fm1040 = /^\[1040:\s*([0-9]+[a-z]?)\]\s*(.*)$/i.exec(t);
+    if (fm1040) { const n = fm1040[1].toLowerCase(); add({ pre: fm1040[2] || `Line ${n} of Form 1040`, answer: FORM_CARDS(n) ?? '', post: '', front: true, form1040: n }, '1040:' + n); continue; }
     // "[bureau: EGY] Which regional bureau covers Egypt?": a map card; the answer comes from src/bureaus.ts.
     const bu = /^\[bureau:\s*([A-Za-z]{3})\]\s*(.+)$/i.exec(t);
     if (bu) { const b = bureauOf(bu[1]); add({ pre: bu[2], answer: b ? bureauAnswer(b) : '', post: '', front: true, bureau: bu[1].toUpperCase() }, 'bureau:' + bu[1].toUpperCase()); continue; }
@@ -320,7 +327,7 @@ export function parseDeck(file: string, text: string): Deck {
   // The intro keeps its lines (a book's summary page has paragraphs); `depth: deep` marks a deck of deep cuts.
   return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, deep: meta.depth === 'deep', lesson,
     objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null,
-    cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), ...(meta.icon ? { icon: meta.icon } : {}), cards };
+    cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), shownIn: (meta['shown in'] ?? '').split(',').map(s => s.trim()).filter(Boolean), ...(meta.icon ? { icon: meta.icon } : {}), cards };
 }
 
 // Every deck file under geo-quest/decks (bundled at build time; README files are documentation, not decks).
@@ -440,6 +447,13 @@ export function registerNotes(): Place[] {
   for (const d of DECKS) for (const shelf of d.shelves) {
     const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(`${shelf}: ${d.subject.toLowerCase()}`, claimSection(shelf, null));
     if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
+  }
+  // Shown in: a deck filed in one place and listed in another section too, by that section's name (`shown in: Taxes`:
+  // the IRS lives under Government › United States › Department of the Treasury and is listed under Policy › Taxes).
+  // One set of progress. A name that matches no section is ignored (the audit refuses it).
+  for (const d of DECKS) for (const sec of d.shownIn) {
+    const g = GROUPS.find(x => x.id === 'n-' + d.id)!;
+    if (SECTIONS.includes(sec) && g.section !== sec && !g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
   }
   // Equations: one group per equation, filed under Equations › <the course it first appears in> (Macroeconomics for
   // Public Policy…), and also under every other course that uses it. A card's progress is shared with its own deck.

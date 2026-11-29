@@ -1417,3 +1417,28 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .pm-decks { list-style: none; margin: .2rem 0 .3rem .6rem; padding: 0; }
 .pm-decks button { border: 0; background: none; padding: .1rem 0; text-align: left; color: var(--accent); font-weight: 600; font-size: .88rem; }
 .pm-decks small { color: var(--muted); font-weight: 400; }
+/* Form 1040 line by line (components/Form1040.tsx): the form as rows, the household's numbers on the right. */
+.f1040 { margin: .8rem 0; display: grid; gap: .5rem; }
+.f1040 header h3 { margin: 0; font-size: 1rem; }
+.f1040 header p { margin: .2rem 0; }
+.f1040-toggle { display: inline-flex; gap: .35rem; align-items: center; color: var(--muted); }
+.f1040-body { display: grid; gap: .6rem; }
+@media (min-width: 761px) { .f1040-body { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; } .f1040-body .f1040-card { position: sticky; top: .5rem; } }
+.f1040-form { display: grid; gap: 2px; min-width: 0; }
+.f1040-part h4 { margin: .5rem 0 .2rem; font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.f1040-row { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) auto; gap: .5rem; align-items: center; width: 100%; text-align: left; border: 0; border-radius: 6px; padding: .3rem .5rem; background: color-mix(in srgb, #a9c8e6 22%, var(--bg)); color: var(--ink); font-size: .8rem; line-height: 1.25; cursor: pointer; margin-bottom: 2px; }
+.f1040-row:disabled { cursor: default; }
+.f1040-row.named { background: color-mix(in srgb, #a8d5c2 34%, var(--bg)); }
+.f1040-row.empty { opacity: .6; }
+.f1040-row.sel { outline: 2px solid var(--ink); outline-offset: -2px; opacity: 1; }
+.f1040-n { font-weight: 700; font-variant-numeric: tabular-nums; }
+.f1040-amt { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.f1040-label { min-width: 0; overflow-wrap: anywhere; }
+.f1040-card { border-radius: 10px; background: var(--surface); border: 1px solid var(--line); padding: .6rem .8rem; }
+.f1040-card h3 { margin: .1rem 0 .3rem; font-size: 1rem; }
+.f1040-card p { margin: .25rem 0; }
+.f1040-worked { font-variant-numeric: tabular-nums; }
+.f1040-worked b { margin-right: .3rem; }
+.f1040-mini { margin: .6rem 0 .2rem; }
+.f1040-name { display: block; font-size: .72rem; font-weight: 600; color: var(--muted); }
+.f1040-name .blank { font-weight: 400; }

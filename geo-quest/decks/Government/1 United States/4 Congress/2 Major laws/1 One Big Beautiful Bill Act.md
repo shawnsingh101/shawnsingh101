@@ -79,6 +79,7 @@ going to continue anyway (the baseline Senate Republicans used), CBO found the l
 - The One Big Beautiful Bill Act was signed on {{July 4, 2025|what date?}}.
 - The One Big Beautiful Bill Act is Public Law {{119-21|number?}}.
 - The One Big Beautiful Bill Act made the 2017 individual income-tax cuts {{permanent|for how long?}}.
+also in: Tax history and major laws
 > They were due to expire at the end of 2025.
 - The Senate struck the bill's short title, so the law officially has {{no short title|what?}}.
 
@@ -108,10 +109,14 @@ going to continue anyway (the baseline Senate Republicans used), CBO found the l
 
 ## Money by area
 - The One Big Beautiful Bill Act raised the cap on the state and local tax (SALT) deduction from $10,000 to {{$40,000|how much?}}.
+also in: Tax history and major laws
 > Through 2029, for incomes under $500,000; then it goes back to $10,000.
 - Under the One Big Beautiful Bill Act, workers can deduct up to {{$25,000|how much?}} a year of tips, through 2028.
+also in: Tax history and major laws
 - Under the One Big Beautiful Bill Act, people 65 and over get an extra deduction of up to {{$6,000|how much?}}, through 2028.
+also in: Tax history and major laws
 - The One Big Beautiful Bill Act raised the child tax credit from $2,000 to {{$2,200|how much?}} per child.
+also in: Tax history and major laws
 - The One Big Beautiful Bill Act puts {{$1,000|how much?}} into a "Trump account" for each child born from 2025 to 2028.
 - The One Big Beautiful Bill Act requires adults in Medicaid expansion to work, study or volunteer {{80 hours|how many?}} a month, from 2027.
 - The One Big Beautiful Bill Act requires Medicaid expansion states to check enrollees' eligibility every {{six months|how often?}}, instead of once a year.
@@ -120,6 +125,7 @@ going to continue anyway (the baseline Senate Republicans used), CBO found the l
 > Including $29 billion for shipbuilding and $25 billion for the "Golden Dome" missile defense.
 - The One Big Beautiful Bill Act gave {{$46.5 billion|how much?}} to build the wall on the border with Mexico.
 - The One Big Beautiful Bill Act ended most of the clean-energy tax credits of the {{Inflation Reduction Act|which law?}} (2022).
+also in: Tax history and major laws
 > The tax credit for buying an electric vehicle ended in September 2025.
 
 ## The CBO score

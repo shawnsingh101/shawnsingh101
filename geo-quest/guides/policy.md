@@ -34,3 +34,20 @@
 - **Shelves**: `shelves: Economics` lists a Policy deck under Economics › "Economics: policy".
 - **State maps**: groups of states live in `src/memberships.ts` with `states: L('CA NY')` and `answer:`; the card is
   `[members: AI-FRONTIER]` (codes may contain hyphens).
+- **Taxes** (`decks/Policy/1 Macroeconomics/Taxes/`): How America taxes, Tax history and major laws, A South Jersey
+  township, The 1040 line by line. Tax cards that live elsewhere are shown here, not copied: the budget's revenue cards
+  (`also in: How America taxes`, written in `src/budget.ts`), the One Big Beautiful Bill Act's tax cards
+  (`also in: Tax history and major laws`), and the IRS deck (`shown in: Taxes`, filed under Government › Treasury).
+- **A real place, unnamed.** The township deck uses one South Jersey township's own published numbers (the state's 2025
+  General Tax Rates; the county's rate table for the split) without naming it, in the deck or in notes. Its rates and
+  the state relief programs change every year: update them each fall, when the state publishes the new rates (the deck
+  carries `checked:`).
+- **The 1040 is data, not prose.** `src/form1040.ts` holds every line of the current Form 1040 (the IRS's own wording,
+  shortened) and one example household; the form view, the `[1040: n]` cards and the household's numbers in the deck all
+  come from it, and the audit checks the tax against the IRS Tax Table and the numbers the deck writes out. A new tax
+  year: update `RULES` and the line list from the new form and instructions (irs.gov/pub/irs-pdf was reachable from the
+  cloud environment in November 2026; nj.gov and county sites were not), then the numbers in the deck and audit.
+  Schedules C and E come next, as more lines feeding line 8.
+- **Form cards teach filling in, not memorizing** (the owner's rule): a `[1040: n]` card shows the line as printed and
+  asks how to fill it in; the answer is the line's `fill` (where the number comes from, or the arithmetic). Never ask
+  for a line number or a line's name from memory.

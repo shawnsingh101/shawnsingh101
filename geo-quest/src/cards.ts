@@ -355,6 +355,7 @@ export interface CardFace {
   lineage?: { steps: Step[]; label: string }; // shown with the answer: the animal's place in the tree, or the dinosaur's in time
   strata?: string;         // a geologic time card: the unit's place in the time scale and its (blank) parts
   budget?: string;         // a federal budget card: the blocks sized by dollars, names blank (src/budget.ts)
+  form1040?: string;       // a Form 1040 line with the example household's numbers, its name blank (src/form1040.ts)
   note?: string | null;
   audio?: { file: string; start: number }; // a recording is the question (music)
   origin?: Origin | null;         // the answer is a person: where they're from (flag of the time), shown with the answer
@@ -401,6 +402,7 @@ function rawFace(ref: CardRef): CardFace {
     // Note decks: a cloze ("Equal parts {{gin}}, Campari…") or a front :: back card.
     const n = c.card;
     if (n.strata) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, strata: n.strata };
+    if (n.form1040) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, form1040: n.form1040, link: n.link, asOf: n.asOf };
     if (n.budget) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, budget: n.budget, link: n.link, asOf: n.asOf };
     const code = { code: n.code, source: n.source, link: n.link, practice: n.practice, asOf: n.asOf, recall: n.recall, bureau: n.bureau, members: n.members, hand: n.hand };
     return n.front

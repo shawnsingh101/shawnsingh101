@@ -38,6 +38,7 @@ import { Related } from './Related';
 import { commonsUrl } from '../data';
 import { StrataCard } from './GeoTime';
 import { BudgetCard } from './Budget';
+import { Form1040Card } from './Form1040';
 import { PlaceSheet } from '../views/Atlas';
 
 interface Item { ref: CardRef; isNew: boolean }
@@ -375,6 +376,9 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
             : f.code.lang === 'flow' || f.code.lang === 'stack' || f.code.lang === 'org'
               ? (f.code.lang === 'flow' ? <Flow text={f.code.text} blank={revealed ? <span className="fill"><Rich before={f.answer} /></span> : <span className="blank">{f.blank}</span>} /> : f.code.lang === 'org' ? <Org text={f.code.text} blank={revealed ? <span className="fill"><Rich before={f.answer} /></span> : <span className="blank">{f.blank}</span>} /> : <Stack text={f.code.text} blank={revealed ? <span className="fill"><Rich before={f.answer} /></span> : <span className="blank">{f.blank}</span>} />)
               : <CodeBlock text={f.code.text} lang={f.code.lang} blank={revealed ? <span className="fill">{f.answer}</span> : <span className="blank">{f.blank}</span>} />}
+          </> : f.form1040 ? <>
+            <p className="cloze front">{f.pre}</p>
+            <Form1040Card line={f.form1040} revealed={revealed} />
           </> : f.budget ? <>
             <p className="cloze front">{f.pre}</p>
             <BudgetCard which={f.budget} revealed={revealed} />
