@@ -2,7 +2,15 @@
 
 - **By country**: `decks/Government/<n> <Country>/…`. The United States: 1 Foundations (Declaration, Constitution,
   Bill of Rights, amendments 11–27, the three branches, who runs foreign policy), 2 Department of State, 3 Department
-  of Defense. Next: Congress, the presidency and the courts in depth, then the other departments.
+  of Defense, 4 Congress (Funding the government now, live; Major laws). Next: Congress in depth (how a bill becomes
+  law, committees, leadership), the presidency and the courts, then the other departments.
+- **Major laws** (`4 Congress/2 Major laws/`): one deck per big law, always in one format, as lesson sections and card
+  headings in this order: **What it does**, **How it passed** (reconciliation or regular order, each vote with its date
+  and tally, who broke ranks), **Title by title** (titles or divisions, and which committee wrote each), **Money by
+  area**, **The CBO score** (the baseline it's measured against; for an authorization, "subject to appropriation"),
+  **The arguments** (each side quoted, with whose words they are). Tagged `cap:` and `crs:` so it lights its Policy
+  buckets; `follows:` its Wikipedia article. Cards the budget decks already have are shown here with `also in:`, not
+  copied. A law still being amended or a yearly bill (the NDAA) ends with "Next" as `as of:` cards.
 - **International organizations and treaties** sit beside the countries (`decks/Government/2 International…`): how
   treaties work, the membership map, the UN family, landmark treaties, the US and the world now (live).
 - **Org charts** (```` ```org ```` blocks, indented two spaces per level) are the default for any reporting structure;

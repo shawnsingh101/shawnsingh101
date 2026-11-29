@@ -27,7 +27,10 @@
   the Daily Treasury Statement; GDP from FRED) and its cards are built from it (`src/budget.ts`), so the chart and the
   cards always agree and come back for review when a new year closes. Only the mandatory/discretionary split is
   written by hand (`split`, CBO's). api.fiscaldata.treasury.gov and fred.stlouisfed.org were reachable in November
-  2026; cbo.gov, crfb.org and americanactionforum.org were not.
+  2026; cbo.gov, crfb.org and americanactionforum.org were not (cbo.gov still didn't resolve on 2026-11-29; congress.gov and govinfo.gov didn't either). Web search finds CBO, CRS and House Clerk pages by title, enough to confirm a figure.
+- **Laws live in Government, tagged here.** A big law is filed once under Government › United States › Congress ›
+  Major laws (format in guides/government.md) and tagged `cap:`/`crs:`; it lights its buckets on the policy map and
+  is listed under Policy › By CRS policy area (that lens always files under Policy, whatever the deck's subject).
 - **Shelves**: `shelves: Economics` lists a Policy deck under Economics › "Economics: policy".
 - **State maps**: groups of states live in `src/memberships.ts` with `states: L('CA NY')` and `answer:`; the card is
   `[members: AI-FRONTIER]` (codes may contain hyphens).

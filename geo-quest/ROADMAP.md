@@ -24,14 +24,15 @@ debt against the limit), `data/budget.json` synced nightly by `scripts/sync-budg
 the Penny, DTS debt limit; GDP from FRED), decks How the budget works (hand-written) and The numbers (built from the
 data, `[budget: spending|revenue|kinds]` cards). Filed at Policy › Macroeconomics › The federal budget without a country
 folder, as the owner named it. Open: the mandatory/discretionary split is CBO's February 2026 estimate (cbo.gov was
-blocked); replace `split` in `data/budget.json` with CBO's final FY2026 split when it can be read. The owner's plan, one
+blocked, again on 2026-11-29); replace `split` in `data/budget.json` with CBO's final FY2026 split when it can be read. The owner's plan, one
 step per session, each ending with a pull request and the text to paste into the next session:
 1. ~~Skeleton + AI policy~~ (v1.53).
 2. ~~The US federal budget as a picture~~ (v1.54).
-3. **Big bills, broken down** (Government › United States › Congress, with a Major laws shelf; each bill also tagged
-   in its Policy buckets): one format (what, how it passed, title by title, money by area, CBO score, the fight).
-   One Big Beautiful Bill Act, the NDAA, and **Funding the government now** (live: which of the 12 appropriations
-   bills are law, the continuing resolution, the next shutdown deadline).
+3. ~~Big bills, broken down~~ (v1.55): `decks/Government/1 United States/4 Congress/`: Funding the government now
+   (live; FY2027: no bill law, the CR to Dec 11, 2026; FY2026's shutdowns), Major laws › One Big Beautiful Bill Act and
+   NDAA for fiscal year 2026 (with FY2027's status). The format is in guides/government.md. The CRS lens now always
+   files under Policy. Budget cards shown in these decks with `also in:`. Next bills when the owner names them; check
+   Funding the government now right after December 11, 2026 (new CR, bills enacted, or a lapse).
 4. **Taxes** (Policy › 1 Macroeconomics › Taxes, CAP 107): how America taxes (federal, state, local; types; what
    each pays for), tax history and major laws, the IRS (Government › Treasury, shown here), **a South Jersey
    township** (Deptford's numbers, never named: NJ income tax, sales tax, a property tax bill split county / township /

@@ -95,7 +95,7 @@ export function budgetDeck(b = BUDGET): string {
   L.push('## The budget as a picture');
   L.push(`- [budget: spending] The biggest slices of federal spending in fiscal year ${fy}`, asOf);
   L.push(`- [budget: revenue] Where the federal government’s money came from in fiscal year ${fy}`, asOf);
-  L.push(`- [budget: kinds] Federal spending in fiscal year ${fy}, by kind`, asOf, `> Mandatory and discretionary are split in CBO’s proportions (${b.split.source}); net interest is the Treasury’s actual figure.`);
+  L.push(`- [budget: kinds] Federal spending in fiscal year ${fy}, by kind`, asOf, 'also in: Funding the government now', `> Mandatory and discretionary are split in CBO’s proportions (${b.split.source}); net interest is the Treasury’s actual figure.`);
 
   L.push(`## Fiscal year ${fy}: the totals`);
   L.push(`- In fiscal year ${fy} (${fyRange(fy)}) the federal government spent {{${money(out)}|how much?}}.`, asOf, src,
