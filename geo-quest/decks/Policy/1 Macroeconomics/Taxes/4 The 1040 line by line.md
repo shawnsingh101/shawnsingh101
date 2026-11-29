@@ -6,7 +6,7 @@ crs: Taxation
 shelves: Economics
 icon: pencil
 ---
-Form 1040, the federal income tax return, read from top to bottom with one example family's numbers flowing through every line, like an equation's worked example: income, then adjusted gross income, deductions, taxable income, the tax, credits, what was already paid, and the refund. The cards show a line as it is printed and ask how you fill it in (where the number comes from, or how it's worked out): understanding the form, not memorizing it. The 2025 form, filed in 2026. Schedules C (a business) and E (rentals) come later.
+Form 1040, the federal income tax return, read from top to bottom with one example family's numbers flowing through every line, like an equation's worked example: income, then adjusted gross income, deductions, taxable income, the tax, credits, what was already paid, and the refund. The cards show a line as it is printed and ask how you fill it in (where the number comes from, or how it's worked out): understanding the form, not memorizing it. The 2025 form, filed in 2026. A business and a rental (Schedules C, SE and E) are in Business and rental income, with a second family; the form view below shows both.
 
 :::lesson
 ## One return, top to bottom

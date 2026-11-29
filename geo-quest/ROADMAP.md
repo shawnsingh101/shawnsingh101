@@ -15,7 +15,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
-**Policy** (v1.53–v1.56, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
+**Policy** (v1.53–v1.57, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
 lens, the policy map on the subject page, state maps (`[members:]` with `states:`). Done: How policy works (seven
 questions, the tools of government); **step 1, AI policy › United States**: The landscape, Federal, What the states
 are doing, New Jersey (all checked November 2026); **step 2, the federal budget** (v1.54): `BudgetChart` on the Policy
@@ -43,11 +43,21 @@ step per session, each ending with a pull request and the text to paste into the
    the state's list confirms only the 3.440 total (nj.gov blocked): ask the owner to compare with a 2025 bill. Stay NJ's
    2026 tiers ($6,500 under $100,000, then less up to $200,000) are from news reports of the June 2026 budget; the exact
    tier amounts above $100,000 were left off the cards. Next: step 5.
-5. **Business and rental income on the 1040** (proposed): Schedule C (a small business: a store with sales, cost of
-   goods sold, expenses, net profit), Schedule SE (self-employment tax → line 23), Schedule E (a rental property:
-   rents, expenses, depreciation over 27.5 years) feeding Schedule 1 → line 8, on the same form view with a second
-   example household; the QBI deduction (line 13a); estimated tax (line 26); New Jersey's own versions. Then check
-   Funding the government now (the December 11 deadline).
+5. ~~Business and rental income on the 1040~~ (v1.57): `decks/Policy/1 Macroeconomics/Taxes/5 Business and rental
+   income.md` (lesson, 54 cards) and a second household in `src/form1040.ts`, Jordan and Casey Brooks (a convenience
+   store as a sole proprietorship, a W-2 job, a rental house): Schedule C → SE → E → 1 → 2 → Form 8995 → 1040, one tab
+   per form in the form view, a household switch, `[1040: C 31]`-style cards. Checked 2026-11-29 against the 2025 IRS
+   forms and instructions (irs.gov/pub/irs-prior/…--2025.pdf; the current irs-pdf copies of Schedules C and SE are
+   already 2026). NJ cards: NJ-BUS-1 (lines 18 and 23 of the 2025 NJ-1040, from search results), no QBI deduction, losses
+   stay in their category, estimated tax over $400; nj.gov still blocked. Not done, and why: CBO's final FY2026 split
+   (cbo.gov still blocked; its Monthly Budget Review summary of Nov 9, 2026 exists, but no search result gives the
+   mandatory/discretionary split, so `split` is unchanged); Funding the government now (the December 11 deadline is
+   still ahead on 2026-11-29).
+6. **An employer's taxes** (proposed): payroll (Forms W-2, 941 and 940; Social Security, Medicare and unemployment tax,
+   what's withheld and what the employer adds), New Jersey's NJ-927/WR-30 and sales tax (ST-50), as the Brooks store's
+   payroll and register; and selling a rental (depreciation recapture, Form 4797). First: check Funding the government
+   now after December 11, 2026, and replace `split` in `data/budget.json` with CBO's final FY2026 figures if cbo.gov
+   can be read.
 Ideas: AI policy for other countries (EU AI Act, China), local AI policy, a "which bucket?" card type.
 
 **Games** (v1.52, new subject): Games › Casino games. Blackjack: basic strategy in `src/blackjack.ts`, checked
