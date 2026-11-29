@@ -15,17 +15,19 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
-**Policy** (v1.53, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
+**Policy** (v1.53–v1.54, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
 lens, the policy map on the subject page, state maps (`[members:]` with `states:`). Done: How policy works (seven
 questions, the tools of government); **step 1, AI policy › United States**: The landscape, Federal, What the states
-are doing, New Jersey (all checked November 2026). The owner's plan, one step per session, each ending with a pull
-request and the text to paste into the next session:
+are doing, New Jersey (all checked November 2026); **step 2, the federal budget** (v1.54): `BudgetChart` on the Policy
+and Economics pages (spending and revenue columns on one scale, the deficit as the gap; by category or by kind; the
+debt against the limit), `data/budget.json` synced nightly by `scripts/sync-budget.mjs` (Treasury MTS Table 9, Debt to
+the Penny, DTS debt limit; GDP from FRED), decks How the budget works (hand-written) and The numbers (built from the
+data, `[budget: spending|revenue|kinds]` cards). Filed at Policy › Macroeconomics › The federal budget without a country
+folder, as the owner named it. Open: the mandatory/discretionary split is CBO's February 2026 estimate (cbo.gov was
+blocked); replace `split` in `data/budget.json` with CBO's final FY2026 split when it can be read. The owner's plan, one
+step per session, each ending with a pull request and the text to paste into the next session:
 1. ~~Skeleton + AI policy~~ (v1.53).
-2. **The US federal budget as a picture** (Policy › 1 Macroeconomics › The federal budget, CAP 105; also in
-   Economics): a built-in chart like the time scale from Treasury Fiscal Data (mandatory, discretionary, net interest;
-   revenue beside it), refreshed by the nightly sync; cards on the top categories and shares, mandatory vs.
-   discretionary, deficit vs. debt (held by the public vs. total; % of GDP), the debt limit, supplementals, the budget
-   calendar. Sources: fiscaldata.treasury.gov (America's Finance Guide), Wikipedia "United States federal budget".
+2. ~~The US federal budget as a picture~~ (v1.54).
 3. **Big bills, broken down** (Government › United States › Congress, with a Major laws shelf; each bill also tagged
    in its Policy buckets): one format (what, how it passed, title by title, money by area, CBO score, the fight).
    One Big Beautiful Bill Act, the NDAA, and **Funding the government now** (live: which of the 12 appropriations
