@@ -7,6 +7,7 @@ import { epochDeck, geotimeDeck } from './geotime';
 import { chapterName, objectiveName } from './secplus';
 import { bureauOf, bureauAnswer } from './bureaus';
 import { membership } from './memberships';
+import { parseHand, answerFor } from './blackjack';
 
 export interface NoteCard {
   pre: string; answer: string; post: string;  // cloze: "pre [answer] post"; front/back: pre = front, answer = back
@@ -21,6 +22,7 @@ export interface NoteCard {
   asOf?: string;                               // an "as of: November 2026" line: true for now, not for good (a live topic's current state)
   code?: { lang: string; text: string };       // a fenced code block: shown with the question. A \u0000 in it marks the card's blank
   bureau?: string;                             // "[bureau: EGY] Which bureau covers Egypt?": a map card (src/bureaus.ts), the country's ISO code
+  hand?: string;                               // "[hand: 10S 6H | 10C] What do you do?": a blackjack hand (src/blackjack.ts), your cards | the dealer's
   members?: { code: string; whose: boolean }; // "[members: NATO]" / "[whose: NATO]": a membership map card (src/memberships.ts)
   recall?: Recall;                             // a parts card: a ```parts block under a plain bullet, recalled one part at a time
   practice?: Practice;                         // a "[practice]" card: write a program; it's run and checked (src/python.ts)
@@ -252,6 +254,10 @@ export function parseDeck(file: string, text: string): Deck {
     // "[bureau: EGY] Which regional bureau covers Egypt?": a map card; the answer comes from src/bureaus.ts.
     const bu = /^\[bureau:\s*([A-Za-z]{3})\]\s*(.+)$/i.exec(t);
     if (bu) { const b = bureauOf(bu[1]); add({ pre: bu[2], answer: b ? bureauAnswer(b) : '', post: '', front: true, bureau: bu[1].toUpperCase() }, 'bureau:' + bu[1].toUpperCase()); continue; }
+    // "[hand: 10S 6H | 10C] What do you do?": a blackjack hand drawn as cards; the move comes from the strategy chart in
+    // src/blackjack.ts (checked against the odds by the audit), and is part of the fingerprint, so a fix brings it back.
+    const hd = /^\[hand:\s*([^\]]+)\]\s*(.+)$/i.exec(t);
+    if (hd) { const h = parseHand(hd[1]); add({ pre: hd[2], answer: h ? answerFor(h) : '', post: '', front: true, hand: hd[1].trim().toUpperCase().replace(/\s+/g, ' ') }, 'hand:' + hd[1].trim().toUpperCase().replace(/\s+/g, ' ')); continue; }
     // "[members: NATO] Picture NATO's members" (the name → its members lit on the map) and "[whose: NATO] Whose members
     // are these?" (the map → the name): membership map cards; the members come from src/memberships.ts, and a change in
     // them changes the fingerprint, so the card comes back.

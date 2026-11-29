@@ -15,6 +15,13 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Games** (v1.52, new subject): Games › Casino games. Blackjack: basic strategy in `src/blackjack.ts`, checked
+against the odds by the audit (guides/games.md); a panel on the Games page with Deal me a hand and the color chart;
+`[hand: …]` cards with Commons card pictures; How blackjack works (lesson) and Basic strategy decks. Craps: How craps
+works (lesson, table picture, dice) and Craps bets. Rules assumed: dealer hits soft 17 (owner unsure), no surrender,
+double after split. Next: a payout drill for craps (odds and place bets, numbers that change each time: queue #2),
+a Card games section if the owner wants poker or others; confirm hits/stands soft 17 at the owner's casino.
+
 **People** (v1.50, new subject): one deck per life (lesson + 14–22 cards) under Composers, Painters, Philosophers,
 Scientists and mathematicians, Political leaders; listed in other subjects with `shelves:` (guides/people.md). Done:
 Mozart, Chopin, Mahler, Van Gogh, Kline, Kant, Nietzsche, von Neumann, Oppenheimer, Gödel, Hassabis, Mao, Havel; a

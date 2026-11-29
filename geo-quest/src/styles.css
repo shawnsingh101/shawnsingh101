@@ -1334,3 +1334,33 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .resize-handle { position: absolute; right: -6px; bottom: 1.6rem; width: 22px; height: 22px; border-radius: 6px; border: 2px solid var(--surface); background: var(--accent); cursor: nwse-resize; touch-action: none; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
 .resize-size { display: block; margin-top: .2rem; }
 .gallery.sized { margin-left: auto; margin-right: auto; }
+
+/* Blackjack (components/Blackjack.tsx): a hand on a felt table, the strategy chart, the drill. */
+:root { --bj-h: #f6c9bd; --bj-s: #bfe3cf; --bj-d: #bcd5f2; --bj-ds: #dbe8f8; --bj-p: #dccbf0; --bj-felt: #2f6f52; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bj-h: #7a3b30; --bj-s: #285c45; --bj-d: #2d4f78; --bj-ds: #3a4d66; --bj-p: #5a427a; --bj-felt: #1f4a37; } }
+:root[data-theme="dark"] { --bj-h: #7a3b30; --bj-s: #285c45; --bj-d: #2d4f78; --bj-ds: #3a4d66; --bj-p: #5a427a; --bj-felt: #1f4a37; }
+.bj-table { background: var(--bj-felt); border-radius: 14px; padding: .7rem .8rem; margin: .6rem 0; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; color: #fff; }
+.bj-side span { font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; opacity: .85; }
+.bj-cards { display: flex; gap: .35rem; }
+.pcard { width: clamp(54px, 17vw, 84px); aspect-ratio: 4 / 5; object-fit: contain; background: #fff; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.bj-why { flex-basis: 100%; background: var(--surface); color: var(--ink); border-radius: 10px; padding: .45rem .5rem; }
+.bj-strip { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px; margin-top: .25rem; }
+.bj-strip span { display: flex; flex-direction: column; align-items: center; font-weight: 600; font-size: .8rem; border-radius: 4px; padding: .1rem 0; }
+.bj-strip small { font-weight: 400; font-size: .68rem; opacity: .8; }
+.bj-strip .here { outline: 2px solid var(--ink); outline-offset: -1px; }
+.bj-m.h { background: var(--bj-h); } .bj-m.s { background: var(--bj-s); } .bj-m.d { background: var(--bj-d); } .bj-m.ds { background: var(--bj-ds); } .bj-m.p { background: var(--bj-p); }
+.bj-charts { margin-top: .6rem; }
+.bj-chart { width: 100%; max-width: 520px; border-collapse: separate; border-spacing: 2px; margin: 0 0 .8rem; font-size: .8rem; table-layout: fixed; }
+.bj-chart th { font-weight: 600; text-align: center; padding: .15rem 0; }
+.bj-chart th:first-child { text-align: left; width: 4.4em; white-space: nowrap; }
+.bj-chart td { text-align: center; border-radius: 4px; padding: .2rem 0; font-weight: 600; }
+.bj-legend { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .45rem; }
+.bj-legend .bj-m { display: inline-block; min-width: 1.9em; text-align: center; border-radius: 4px; font-weight: 600; }
+.bj-choices { display: flex; flex-wrap: wrap; gap: .4rem; }
+.bj-choices .btn:disabled { opacity: .4; cursor: default; }
+.bj-choices .btn.right { background: var(--right); border-color: var(--right); color: #fff; }
+.bj-choices .btn.wrong { background: var(--wrong); border-color: var(--wrong); color: #fff; }
+.bj-verdict { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; margin: .6rem 0 .2rem; }
+.bj-verdict.ok b { color: var(--right); } .bj-verdict.no b { color: var(--wrong); }
+.bj-verdict .btn { margin-left: auto; }
+.bj-credit { font-size: .72rem; margin: .5rem 0 0; }
