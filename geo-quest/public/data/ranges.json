@@ -954,6 +954,20 @@
    }
   },
   {
+   "id": "Q1124584",
+   "layer": "range",
+   "name": "Sierra Madre Occidental",
+   "image": "Sierra Madre Occidental.jpg",
+   "lon": -108.058,
+   "lat": 26.746,
+   "wiki": "Sierra_Madre_Occidental",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Madre Occidental",
+   "facts": "Mexico",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
    "id": "Q1898305",
    "layer": "range",
    "name": "Saharan Atlas",
@@ -973,20 +987,6 @@
      "code": "ar"
     }
    ]
-  },
-  {
-   "id": "Q1124584",
-   "layer": "range",
-   "name": "Sierra Madre Occidental",
-   "image": "Sierra Madre Occidental.jpg",
-   "lon": -108.058,
-   "lat": 26.746,
-   "wiki": "Sierra_Madre_Occidental",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Madre Occidental",
-   "facts": "Mexico",
-   "capitals": [],
-   "capitalAnswer": null
   },
   {
    "id": "Q804330",
@@ -1091,20 +1091,6 @@
    "capitalAnswer": null
   },
   {
-   "id": "Q1817102",
-   "layer": "range",
-   "name": "Mackenzie Mountains",
-   "image": "Keelepeak.jpg",
-   "lon": -132,
-   "lat": 64.667,
-   "wiki": "Mackenzie_Mountains",
-   "group": "m-ranges2",
-   "nameThe": "the Mackenzie Mountains",
-   "facts": "Canada",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q1132302",
    "layer": "range",
    "name": "Cordillera Real",
@@ -1115,6 +1101,20 @@
    "group": "m-ranges2",
    "nameThe": "the Cordillera Real",
    "facts": "Bolivia",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
+   "id": "Q1817102",
+   "layer": "range",
+   "name": "Mackenzie Mountains",
+   "image": "Keelepeak.jpg",
+   "lon": -132,
+   "lat": 64.667,
+   "wiki": "Mackenzie_Mountains",
+   "group": "m-ranges2",
+   "nameThe": "the Mackenzie Mountains",
+   "facts": "Canada",
    "capitals": [],
    "capitalAnswer": null
   },

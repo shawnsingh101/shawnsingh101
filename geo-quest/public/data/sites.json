@@ -260,10 +260,10 @@
    "wiki": "Phong_Nha–Kẻ_Bàng_National_Park",
    "whsId": "951",
    "country": "Q881",
-   "countryName": "Vietnam",
+   "countryName": "Vietnam and Laos",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #951 · Quảng Trị, Vietnam",
+   "facts": "UNESCO World Heritage Site #951 · Vietnam, Laos",
    "native": [
     {
      "name": "Vườn quốc gia Phong Nha – Kẻ Bàng",
@@ -702,6 +702,33 @@
    "admin1": "Tigray Region"
   },
   {
+   "id": "Q190165",
+   "layer": "site",
+   "name": "Luang Prabang",
+   "group": "u-icons",
+   "lon": 102.135,
+   "lat": 19.89,
+   "image": "Luang Prabang, Laos. III.jpg",
+   "wiki": "Luang_Prabang",
+   "whsId": "479",
+   "country": "Q819",
+   "countryName": "Laos",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #479 · Luang Prabang Province, Laos",
+   "native": [
+    {
+     "name": "ນະຄອນຫຼວງພະບາງ",
+     "lang": "Lao",
+     "code": "lo"
+    }
+   ],
+   "admin1Ids": [
+    "Q747881"
+   ],
+   "admin1": "Luang Prabang Province"
+  },
+  {
    "id": "Q203197",
    "layer": "site",
    "name": "Kandy",
@@ -738,33 +765,6 @@
     "Q190716"
    ],
    "admin1": "Central Province"
-  },
-  {
-   "id": "Q190165",
-   "layer": "site",
-   "name": "Luang Prabang",
-   "group": "u-icons",
-   "lon": 102.135,
-   "lat": 19.89,
-   "image": "Luang Prabang, Laos. III.jpg",
-   "wiki": "Luang_Prabang",
-   "whsId": "479",
-   "country": "Q819",
-   "countryName": "Laos",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #479 · Luang Prabang Province, Laos",
-   "native": [
-    {
-     "name": "ນະຄອນຫຼວງພະບາງ",
-     "lang": "Lao",
-     "code": "lo"
-    }
-   ],
-   "admin1Ids": [
-    "Q747881"
-   ],
-   "admin1": "Luang Prabang Province"
   },
   {
    "id": "Q62378",
@@ -1265,6 +1265,33 @@
    "admin1": "Şanlıurfa Province"
   },
   {
+   "id": "Q29317",
+   "layer": "site",
+   "name": "Bagan",
+   "group": "u-as",
+   "lon": 94.86,
+   "lat": 21.172,
+   "image": "Old Bagan, Myanmar, Bagan plains at sunset.jpg",
+   "wiki": "Bagan",
+   "whsId": "1588",
+   "country": "Q836",
+   "countryName": "Myanmar",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1588 · Mandalay Region, Myanmar",
+   "native": [
+    {
+     "name": "ပုဂံ",
+     "lang": "Burmese",
+     "code": "my"
+    }
+   ],
+   "admin1Ids": [
+    "Q119494"
+   ],
+   "admin1": "Mandalay Region"
+  },
+  {
    "id": "Q223589",
    "layer": "site",
    "name": "Virunga National Park",
@@ -1316,33 +1343,6 @@
     "Q82112"
    ],
    "admin1": "State of Mexico"
-  },
-  {
-   "id": "Q29317",
-   "layer": "site",
-   "name": "Bagan",
-   "group": "u-as",
-   "lon": 94.86,
-   "lat": 21.172,
-   "image": "Old Bagan, Myanmar, Bagan plains at sunset.jpg",
-   "wiki": "Bagan",
-   "whsId": "1588",
-   "country": "Q836",
-   "countryName": "Myanmar",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1588 · Mandalay Region, Myanmar",
-   "native": [
-    {
-     "name": "ပုဂံ",
-     "lang": "Burmese",
-     "code": "my"
-    }
-   ],
-   "admin1Ids": [
-    "Q119494"
-   ],
-   "admin1": "Mandalay Region"
   },
   {
    "id": "Q171857",
@@ -1418,6 +1418,34 @@
     "Q1164"
    ],
    "admin1": "Assam"
+  },
+  {
+   "id": "Q188754",
+   "layer": "site",
+   "name": "Himeji Castle",
+   "group": "u-as",
+   "lon": 134.694,
+   "lat": 34.839,
+   "image": "Himeji castle in may 2015.jpg",
+   "wiki": "Himeji_Castle",
+   "whsId": "661",
+   "country": "Q17",
+   "countryName": "Japan",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #661 · Hyōgo Prefecture, Japan",
+   "native": [
+    {
+     "name": "姫路城",
+     "lang": "Japanese",
+     "code": "ja",
+     "roman": "Himejijō"
+    }
+   ],
+   "admin1Ids": [
+    "Q130290"
+   ],
+   "admin1": "Hyōgo Prefecture"
   },
   {
    "id": "Q9213",
@@ -1505,34 +1533,6 @@
     "Q1191"
    ],
    "admin1": "Maharashtra"
-  },
-  {
-   "id": "Q188754",
-   "layer": "site",
-   "name": "Himeji Castle",
-   "group": "u-as",
-   "lon": 134.694,
-   "lat": 34.839,
-   "image": "Himeji castle in may 2015.jpg",
-   "wiki": "Himeji_Castle",
-   "whsId": "661",
-   "country": "Q17",
-   "countryName": "Japan",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #661 · Hyōgo Prefecture, Japan",
-   "native": [
-    {
-     "name": "姫路城",
-     "lang": "Japanese",
-     "code": "ja",
-     "roman": "Himejijō"
-    }
-   ],
-   "admin1Ids": [
-    "Q130290"
-   ],
-   "admin1": "Hyōgo Prefecture"
   },
   {
    "id": "Q156093",
@@ -1934,6 +1934,34 @@
    "admin1": "Ilocos Sur, Ilocos Region"
   },
   {
+   "id": "Q191763",
+   "layer": "site",
+   "name": "Itsukushima Shrine",
+   "group": "u-as",
+   "lon": 132.32,
+   "lat": 34.296,
+   "image": "Itsukushima Gate.jpg",
+   "wiki": "Itsukushima_Shrine",
+   "whsId": "776",
+   "country": "Q17",
+   "countryName": "Japan",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #776 · Hiroshima Prefecture, Japan",
+   "native": [
+    {
+     "name": "厳島神社",
+     "lang": "Japanese",
+     "code": "ja",
+     "roman": "Itsukushima Jinja"
+    }
+   ],
+   "admin1Ids": [
+    "Q617375"
+   ],
+   "admin1": "Hiroshima Prefecture"
+  },
+  {
    "id": "Q125445",
    "layer": "site",
    "name": "Temple of Heaven",
@@ -2169,34 +2197,6 @@
     "Q272784"
    ],
    "admin1": "La Paz Department"
-  },
-  {
-   "id": "Q191763",
-   "layer": "site",
-   "name": "Itsukushima Shrine",
-   "group": "u-as",
-   "lon": 132.32,
-   "lat": 34.296,
-   "image": "Itsukushima Gate.jpg",
-   "wiki": "Itsukushima_Shrine",
-   "whsId": "776",
-   "country": "Q17",
-   "countryName": "Japan",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #776 · Hiroshima Prefecture, Japan",
-   "native": [
-    {
-     "name": "厳島神社",
-     "lang": "Japanese",
-     "code": "ja",
-     "roman": "Itsukushima Jinja"
-    }
-   ],
-   "admin1Ids": [
-    "Q617375"
-   ],
-   "admin1": "Hiroshima Prefecture"
   },
   {
    "id": "Q4513",
@@ -2845,6 +2845,26 @@
    "admin1": "Central Province"
   },
   {
+   "id": "Q4516",
+   "layer": "site",
+   "name": "Lorentz National Park",
+   "group": "u-as",
+   "lon": 137.973,
+   "lat": -4.63,
+   "image": "Taman Nasional Lorentz.jpg",
+   "wiki": "Lorentz_National_Park",
+   "whsId": "955",
+   "country": "Q252",
+   "countryName": "Indonesia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #955 · Papua, Indonesia",
+   "admin1Ids": [
+    "Q5095"
+   ],
+   "admin1": "Papua"
+  },
+  {
    "id": "Q767128",
    "layer": "site",
    "name": "Dasht-e Lut",
@@ -2982,26 +3002,6 @@
    "admin1": "Nineveh Governorate"
   },
   {
-   "id": "Q4516",
-   "layer": "site",
-   "name": "Lorentz National Park",
-   "group": "u-as",
-   "lon": 137.973,
-   "lat": -4.63,
-   "image": "Taman Nasional Lorentz.jpg",
-   "wiki": "Lorentz_National_Park",
-   "whsId": "955",
-   "country": "Q252",
-   "countryName": "Indonesia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #955 · Papua, Indonesia",
-   "admin1Ids": [
-    "Q5095"
-   ],
-   "admin1": "Papua"
-  },
-  {
    "id": "Q178124",
    "layer": "site",
    "name": "Surtsey",
@@ -3063,7 +3063,11 @@
    "countryName": "United States",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #75 · United States"
+   "facts": "UNESCO World Heritage Site #75 · Arizona, United States",
+   "admin1Ids": [
+    "Q816"
+   ],
+   "admin1": "Arizona"
   },
   {
    "id": "Q207917",
