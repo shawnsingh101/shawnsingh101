@@ -6,7 +6,8 @@ import { GROUPS, claimSection } from './cards';
 import { epochDeck, geotimeDeck } from './geotime';
 import { chapterName, objectiveName } from './secplus';
 import { bureauOf, bureauAnswer } from './bureaus';
-import { membership } from './memberships';
+import { membership, memberCount } from './memberships';
+import { parseHand, answerFor } from './blackjack';
 
 export interface NoteCard {
   pre: string; answer: string; post: string;  // cloze: "pre [answer] post"; front/back: pre = front, answer = back
@@ -21,6 +22,7 @@ export interface NoteCard {
   asOf?: string;                               // an "as of: November 2026" line: true for now, not for good (a live topic's current state)
   code?: { lang: string; text: string };       // a fenced code block: shown with the question. A \u0000 in it marks the card's blank
   bureau?: string;                             // "[bureau: EGY] Which bureau covers Egypt?": a map card (src/bureaus.ts), the country's ISO code
+  hand?: string;                               // "[hand: 10S 6H | 10C] What do you do?": a blackjack hand (src/blackjack.ts), your cards | the dealer's
   members?: { code: string; whose: boolean }; // "[members: NATO]" / "[whose: NATO]": a membership map card (src/memberships.ts)
   recall?: Recall;                             // a parts card: a ```parts block under a plain bullet, recalled one part at a time
   practice?: Practice;                         // a "[practice]" card: write a program; it's run and checked (src/python.ts)
@@ -71,6 +73,7 @@ export interface Deck { file: string; id: string; title: string; subject: string
   lesson: string | null;                     // a `:::lesson … :::` block: a short read that comes before the cards
   objectives: string[]; chapter: string | null; // Security+ tags (src/secplus.ts): exam objectives, study-guide chapter
   follows: string[]; checked: string | null; // a live topic: the Wikipedia articles the weekly briefing reads, and when it last did
+  cap: number[]; crs: string[];             // Policy: CAP subtopic codes and CRS policy areas (src/policy.ts), `cap: 1709`, `crs: …`
   shelves: string[];                         // `shelves: Music, Philosophy` (front matter): also listed in those subjects (People decks)
   icon?: string;                             // `icon: star` (front matter): the deck's icon in the Library (an IconName)
   device?: boolean;                          // made in the app and kept on this device only (Progress.myDecks)
@@ -252,14 +255,18 @@ export function parseDeck(file: string, text: string): Deck {
     // "[bureau: EGY] Which regional bureau covers Egypt?": a map card; the answer comes from src/bureaus.ts.
     const bu = /^\[bureau:\s*([A-Za-z]{3})\]\s*(.+)$/i.exec(t);
     if (bu) { const b = bureauOf(bu[1]); add({ pre: bu[2], answer: b ? bureauAnswer(b) : '', post: '', front: true, bureau: bu[1].toUpperCase() }, 'bureau:' + bu[1].toUpperCase()); continue; }
+    // "[hand: 10S 6H | 10C] What do you do?": a blackjack hand drawn as cards; the move comes from the strategy chart in
+    // src/blackjack.ts (checked against the odds by the audit), and is part of the fingerprint, so a fix brings it back.
+    const hd = /^\[hand:\s*([^\]]+)\]\s*(.+)$/i.exec(t);
+    if (hd) { const h = parseHand(hd[1]); add({ pre: hd[2], answer: h ? answerFor(h) : '', post: '', front: true, hand: hd[1].trim().toUpperCase().replace(/\s+/g, ' ') }, 'hand:' + hd[1].trim().toUpperCase().replace(/\s+/g, ' ')); continue; }
     // "[members: NATO] Picture NATO's members" (the name → its members lit on the map) and "[whose: NATO] Whose members
     // are these?" (the map → the name): membership map cards; the members come from src/memberships.ts, and a change in
     // them changes the fingerprint, so the card comes back.
-    const mem = /^\[(members|whose):\s*([A-Za-z0-9]+)\]\s*(.+)$/i.exec(t);
+    const mem = /^\[(members|whose):\s*([A-Za-z0-9-]+)\]\s*(.+)$/i.exec(t);
     if (mem) {
       const m = membership(mem[2]), whose = mem[1].toLowerCase() === 'whose';
-      add({ pre: mem[3], answer: m ? (whose ? m.name : `${m.iso3.length} members`) : '', post: '', front: true, members: { code: mem[2].toUpperCase(), whose }, ...(m ? { asOf: m.asOf } : {}) }, mem[1].toLowerCase() + ':' + mem[2].toUpperCase());
-      if (m) cards[cards.length - 1].card.fp += '|' + m.iso3.join(' ');
+      add({ pre: mem[3], answer: m ? (whose ? m.name : memberCount(m)) : '', post: '', front: true, members: { code: mem[2].toUpperCase(), whose }, ...(m ? { asOf: m.asOf } : {}) }, mem[1].toLowerCase() + ':' + mem[2].toUpperCase());
+      if (m) cards[cards.length - 1].card.fp += '|' + (m.states ?? m.iso3).join(' ');
       continue;
     }
     // "[picture]" in a cloze: the heading's picture is shown as the question.
@@ -306,7 +313,8 @@ export function parseDeck(file: string, text: string): Deck {
   }
   // The intro keeps its lines (a book's summary page has paragraphs); `depth: deep` marks a deck of deep cuts.
   return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, deep: meta.depth === 'deep', lesson,
-    objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null, shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), ...(meta.icon ? { icon: meta.icon } : {}), cards };
+    objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null,
+    cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), ...(meta.icon ? { icon: meta.icon } : {}), cards };
 }
 
 // Every deck file under geo-quest/decks (bundled at build time; README files are documentation, not decks).
@@ -403,6 +411,13 @@ export function registerNotes(): Place[] {
   }
   for (const ch of [...new Set(DECKS.map(d => d.chapter).filter((c): c is string => !!c))].sort(byCode)) for (const d of DECKS.filter(x => x.chapter === ch)) {
     const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(chapterName(ch), claimSection('By book chapter', d.subject));
+    if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
+  }
+  // Policy: a deck tagged `crs: Science, Technology, Communications` (the Congressional Research Service's policy area,
+  // src/policy.ts) is also listed under Policy › By CRS policy area, beside every other deck in that area. Filed once,
+  // under its CAP topic; one set of progress.
+  for (const area of [...new Set(DECKS.flatMap(d => d.crs))].sort()) for (const d of DECKS.filter(x => x.crs.includes(area))) {
+    const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(area, claimSection('By CRS policy area', d.subject));
     if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
   }
   // Live topics: a deck that follows Wikipedia articles (`follows:`) is also listed under Live topics, its own subject,

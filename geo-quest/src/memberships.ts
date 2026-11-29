@@ -10,11 +10,24 @@ export interface Membership {
   asOf: string;
   note?: string;         // shown on the back: the newest member, who's suspended, who's invited
   iso3: string[];
+  states?: string[];     // a group of US states instead (postal codes): drawn on the US map
+  answer?: string;       // the answer to "picture its members" when the members can be named: "California and New York"
 }
 
 const L = (s: string) => s.split(' ');
 
+/** How many members, in words: "32 members" or "2 states". */
+export const memberCount = (m: Membership) => m.answer ?? (m.states ? `${m.states.length} state${m.states.length === 1 ? '' : 's'}` : `${m.iso3.length} members`);
+
 export const MEMBERSHIPS: Membership[] = [
+  // US states by the kind of AI law they have passed (decks/Policy/…/AI policy). Checked November 2026 against Wikipedia
+  // and state news coverage; the AI policy deck follows "Regulation of artificial intelligence in the United States".
+  { code: 'AI-FRONTIER', name: 'states with a safety law for the most powerful (frontier) AI models', color: '#7a4fc9', asOf: 'November 2026',
+    note: 'California’s SB 53 (2025, in force since January 2026) and New York’s RAISE Act (signed December 2025, due to take effect January 2027).',
+    iso3: [], states: L('CA NY'), answer: 'California and New York' },
+  { code: 'AI-BROAD', name: 'states with a broad law on how AI may be used', color: '#2f8f73', asOf: 'November 2026',
+    note: 'Texas’s TRAIGA (in force January 2026) and Colorado, whose 2024 AI Act was replaced in 2026 by a narrower disclosure law taking effect January 2027.',
+    iso3: [], states: L('TX CO'), answer: 'Texas and Colorado' },
   { code: 'NATO', name: 'NATO (North Atlantic Treaty Organization)', color: '#3d6fd6', asOf: 'November 2026',
     note: '32 members. Founded 1949 with 12; the newest are Finland (2023) and Sweden (2024).',
     iso3: L('ALB BEL BGR CAN HRV CZE DNK EST FIN FRA DEU GRC HUN ISL ITA LVA LTU LUX MNE NLD MKD NOR POL PRT ROU SVK SVN ESP SWE TUR GBR USA') },

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Lineage } from './Lineage';
 import { CodeBlock, REPO_FILE, Rich, blankTex } from './Code';
 import { BureauMap } from './BureauMap';
+import { HandView } from './Blackjack';
 import { RecallCard, recallGrade, RECALL_LABEL, type RecallGrade } from './Recall';
 import { PracticeCard } from './Practice';
 import { Flow } from './Flow';
@@ -362,6 +363,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
           {f.person && <Portrait photo={f.person.photo} wiki={c.wiki} show={f.person.when === 'before' || revealed} name={revealed ? c.name : undefined} party={c.party} />}
           {/* Code with the question: above the sentence ("This prints ___."), or holding the blank itself */}
           {f.code && !f.code.text.includes('\u0000') && (f.code.lang === 'flow' ? <Flow text={f.code.text} /> : f.code.lang === 'stack' ? <Stack text={f.code.text} /> : f.code.lang === 'org' ? <Org text={f.code.text} /> : f.code.lang === 'graph' ? <Graph text={f.code.text} revealed={revealed} /> : f.code.lang === 'derive' ? <Derive text={f.code.text} /> : <CodeBlock text={f.code.text} lang={f.code.lang} />)}
+          {f.hand && <HandView hand={f.hand} revealed={revealed} />}
           {f.bureau && <BureauMap ds={ds} iso3={f.bureau} revealed={revealed} />}
           {f.members && <MemberMap ds={ds} code={f.members.code} whose={f.members.whose} revealed={revealed} />}
           {f.recall ? <RecallCard key={item.ref.id + ':' + done} r={f.recall} prompt={f.pre} done={revealed} onDone={(got, n) => { setRecallG(recallGrade(got, n)); reveal(); }} />

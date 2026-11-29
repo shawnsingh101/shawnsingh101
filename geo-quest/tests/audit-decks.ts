@@ -9,6 +9,8 @@ import { parseGraph } from '../src/graph';
 import katex from 'katex';
 import { parseEquations } from '../src/equations';
 import { geotimeDeck, epochDeck } from '../src/geotime';
+import { boxes } from './blackjack-check';
+import { capSub, CRS } from '../src/policy';
 const ROOT = join(process.cwd(), 'decks');
 const walk = (d: string): string[] => readdirSync(d).flatMap(f => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : /\.md$/.test(f) && !/README/i.test(f) ? [p] : []; });
 const files: [string, string][] = walk(ROOT).map(f => ['../decks/' + f.slice(ROOT.length + 1), readFileSync(f, 'utf8')]);
@@ -67,9 +69,10 @@ for (const { f, d } of decks) {
     const text = `${c.pre} ${c.answer} ${c.post}`;
     if (!c.answer?.trim() && !c.strata) issues.push(`NO ANSWER ${f}: ${c.pre.slice(0, 60)}`);
     if ((/\{\{|::/.test(text) || (/\}\}/.test(text) && !text.includes('$'))) && !c.front) issues.push(`MARKUP LEFT ${f}: ${text.slice(0, 80)}`); // TeX may end in }}
+    if (c.hand && !c.answer) issues.push(`HAND ${f}: "${c.hand}" isn't a hand the chart covers (write it as 10S 6H | 10C)`);
     if (c.bureau && !c.answer) issues.push(`BUREAU ${f}: no regional bureau covers ${c.bureau} (src/bureaus.ts)`);
     if (c.members && !c.answer) issues.push(`MEMBERS ${f}: no group ${c.members.code} in src/memberships.ts`);
-    if (c.front && !c.strata && !c.pictureFirst && !c.recall && !c.bureau && !c.members) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
+    if (c.front && !c.strata && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
     // The question must not give the answer away: an acronym answer followed by its spelled-out name, "{{DNS}} (Domain
     // Name System)", or the answer written out elsewhere on the card. The expansion belongs in the answer, shown on the flip.
     if (!c.front && !c.practice && !c.parts) {
@@ -137,6 +140,19 @@ for (const { f, d } of decks) {
     if (c.native.length && !c.front && ans && !c.native.some(() => true)) {}
   }
 }
+// A special card line ("- [members: …]", "- [hand: …]") that the parser didn't read becomes a silent note: refuse it.
+for (const [f, t] of files) for (const l of t.split('\n')) {
+  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|practice)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
+  const d = decks.find(x => x.f === f)?.d;
+  if (m && d && !d.cards.some(c => (m[3] && c.card.pre === m[3].trim()) || (m[1].toLowerCase() === 'practice' && c.card.practice))) issues.push(`UNREAD CARD ${f}: ${l.trim().slice(0, 70)}`);
+}
+// Policy: every deck's CAP subtopic code and CRS policy area must exist (src/policy.ts), or it lands in no bucket.
+for (const { f, d } of decks) {
+  for (const c of d.cap) if (!capSub(c)) issues.push(`CAP ${f}: no CAP subtopic ${c} (src/policy.ts)`);
+  for (const a of d.crs) if (!CRS.includes(a)) issues.push(`CRS ${f}: "${a}" isn't one of the 32 CRS policy areas (src/policy.ts)`);
+}
+// Blackjack: every box of the strategy chart (src/blackjack.ts) must be the best move by the odds.
+for (const b of boxes().filter(x => !x.ok)) issues.push(`BLACKJACK chart says ${b.chart} for ${b.row} vs ${b.up === 11 ? 'A' : b.up}; the odds say ${b.best}`);
 console.log(`${decks.length} decks, ${n} cards`);
 console.log(issues.join('\n') || 'no issues');
 require('fs').writeFileSync(join(process.cwd(), 'tests/.deck-pics.json'), JSON.stringify({ files: [...pics], urls: [...urls] }));
