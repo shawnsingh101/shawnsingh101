@@ -8,7 +8,7 @@ icon: coin
 follows: United States federal budget; United States debt ceiling
 checked: 2026-11-29
 ---
-How Washington decides what to spend: the three kinds of spending, the deficit and the debt, the debt limit, emergency money, and the calendar from the president's request to October 1. The numbers for the latest year are in the chart on the Policy page and in The numbers.
+How Washington decides what to spend: the three kinds of spending, the deficit and the debt, the debt limit, emergency money, and the calendar from the president's request to October 1. The numbers for the latest year are in the chart on the Policy page and in The numbers. Big bills broken down, and where this year's funding stands, are under Government › United States › Congress.
 
 :::lesson
 ## Three kinds of spending
@@ -59,6 +59,7 @@ Congressional Budget Office (CBO), Congress's nonpartisan scorekeeper.
 - Spending Congress sets each year in appropriations bills is called {{discretionary|what kind?}} spending.
 - Programs that pay everyone who meets the rules, such as Social Security and Medicare, are often called {{entitlements|what word?}}.
 - Discretionary spending is set each year in {{12|how many?}} regular appropriations bills.
+also in: Funding the government now
 - About half of discretionary spending goes to {{defense|what?}}.
 - Interest on the debt is counted on its own, as {{net interest|what?}}, neither mandatory nor discretionary.
 > It is owed by law, so Congress doesn't vote on it.
@@ -81,6 +82,7 @@ Congressional Budget Office (CBO), Congress's nonpartisan scorekeeper.
 - The 2011 debt-limit standoff led to the first-ever downgrade of the United States' credit rating, by {{Standard & Poor's|which agency?}}.
 - In July 2025 the {{One Big Beautiful Bill Act|which law?}} raised the debt limit by $5 trillion.
 as of: November 2026
+also in: One Big Beautiful Bill Act
 
 ## Money outside the regular bills
 - A bill that adds money during the year for something the regular bills didn't foresee, such as a hurricane or a war, is a {{supplemental appropriation|what kind of bill?}}.
@@ -101,10 +103,15 @@ October 1 :: the fiscal year begins
 - The president's budget request is prepared by the {{Office of Management and Budget (OMB)|which office?}}.
 - Congress's budget resolution isn't signed by the president, so it is not {{a law|what?}}.
 - A budget resolution can order a {{reconciliation|what kind of?}} bill, which can pass the Senate by a simple majority.
+also in: One Big Beautiful Bill Act
 > It can't be filibustered, and debate is limited to 20 hours; the Byrd rule keeps out provisions that don't change spending or revenue.
 - Congress's budget process, with its budget resolution, was set up by the {{Congressional Budget and Impoundment Control Act|which law?}} of 1974.
 - Congress's nonpartisan scorekeeper, which estimates what bills will cost, is the {{Congressional Budget Office (CBO)|which office?}}.
 - If the appropriations bills aren't law by October 1, Congress can pass a {{continuing resolution|what?}} that keeps funding going at last year's level for a while.
+also in: Funding the government now
 - Without appropriations or a continuing resolution, the government {{shuts down|what happens?}}.
-- The longest government shutdown in US history lasted {{43 days|how long?}}, from October 1 to November 12, 2025.
+also in: Funding the government now
+- The longest full government shutdown in US history lasted {{43 days|how long?}}, from October 1 to November 12, 2025.
 as of: November 2026
+also in: Funding the government now
+> A shutdown of the Department of Homeland Security alone, from February 14 to April 30, 2026, lasted longer.

@@ -422,9 +422,10 @@ export function registerNotes(): Place[] {
   }
   // Policy: a deck tagged `crs: Science, Technology, Communications` (the Congressional Research Service's policy area,
   // src/policy.ts) is also listed under Policy › By CRS policy area, beside every other deck in that area. Filed once,
-  // under its CAP topic; one set of progress.
+  // under its CAP topic, or in another subject (a law under Government › Congress); one set of progress. Always under
+  // Policy, whatever the deck's own subject, so every bucket is in one place.
   for (const area of [...new Set(DECKS.flatMap(d => d.crs))].sort()) for (const d of DECKS.filter(x => x.crs.includes(area))) {
-    const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(area, claimSection('By CRS policy area', d.subject));
+    const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(area, claimSection('By CRS policy area', 'Policy'));
     if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
   }
   // Live topics: a deck that follows Wikipedia articles (`follows:`) is also listed under Live topics, its own subject,
