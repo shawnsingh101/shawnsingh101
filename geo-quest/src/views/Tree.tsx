@@ -214,7 +214,9 @@ export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard, goBro
     const studyAll = () => { update(x => { x.active = [...new Set([...x.active, ...branch])]; }); startStudy(branch); };
     // Open by default: a notes subject's first level (History of China), not deeper folds or the By era lens, so a
     // subject page stays short; Geography starts closed. `open` holds the sections you've flipped from their default.
-    const byDefault = !geo && depth <= 1 && !/^By (era|exam objective|book chapter)/.test(sec); // lenses start closed
+    // A subject with a single outline section (Games › Casino games) opens one level deeper, so its decks show at once.
+    const onlyChild = depth === 2 && childSections(sectionChain(sec)[0]).length === 1;
+    const byDefault = !geo && (depth <= 1 || onlyChild) && !/^By (era|exam objective|book chapter)/.test(sec); // lenses start closed
     const isOpen = open.has(sec) ? !byDefault : byDefault;
     const bare = !geo && depth === 0; // a notes subject's own section: the page title already names it
     return (
