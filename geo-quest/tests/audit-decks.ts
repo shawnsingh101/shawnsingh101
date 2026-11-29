@@ -10,7 +10,7 @@ import katex from 'katex';
 import { parseEquations } from '../src/equations';
 import { geotimeDeck, epochDeck } from '../src/geotime';
 import { budgetDeck } from '../src/budget';
-import { FORM, tableTax } from '../src/form1040';
+import { FORM, RETURNS, cardLine, lineOf, tableTax, type FormId } from '../src/form1040';
 import { boxes } from './blackjack-check';
 import { capSub, CRS } from '../src/policy';
 const ROOT = join(process.cwd(), 'decks');
@@ -161,7 +161,16 @@ for (const { f, d } of decks) {
 if (tableTax(61_400) !== 6_894) issues.push(`1040 tax table: ${tableTax(61_400)} for $61,400 married filing jointly; the IRS's 2025 table says $6,894`);
 // The 1040 deck writes the household's numbers into its cards and lesson; they must be the ones src/form1040.ts works out.
 for (const [n, want] of [['11a', 94_900], ['15', 61_400], ['16', 6_894], ['19', 4_400], ['24', 2_494], ['34', 1_406]] as const)
-  if (FORM.find(l => l.n === n)?.value !== want) issues.push(`1040: line ${n} is ${FORM.find(l => l.n === n)?.value}, but The 1040 line by line says ${want}`);
+  if (lineOf(n, FORM)?.value !== want) issues.push(`1040: line ${n} is ${lineOf(n, FORM)?.value}, but The 1040 line by line says ${want}`);
+// The business household (Business and rental income): its tax against the IRS's 2025 Tax Table (row 58,600–58,650,
+// married filing jointly: $6,558), and every number the deck writes out against what src/form1040.ts works out.
+if (tableTax(58_628) !== 6_558) issues.push(`1040 tax table: ${tableTax(58_628)} for $58,628 married filing jointly; the IRS's 2025 table says $6,558`);
+for (const [form, n, want] of [['C', '42', 310_000], ['C', '5', 110_000], ['C', '28', 64_000], ['C', '31', 46_000], ['SE', '4a', 42_481], ['SE', '10', 5_268], ['SE', '11', 1_232], ['SE', '12', 6_500], ['SE', '13', 3_250],
+  ['E', '18', 7_272], ['E', '20', 21_272], ['E', '21', 3_928], ['S1', '10', 49_928], ['F8995', '1i', 42_750], ['F8995', '15', 8_550], ['1040', '9', 101_928], ['1040', '11a', 98_678], ['1040', '14', 40_050],
+  ['1040', '15', 58_628], ['1040', '16', 6_558], ['1040', '23', 6_500], ['1040', '24', 10_858], ['1040', '33', 10_600], ['1040', '37', 258]] as [FormId, string, number][])
+  if (lineOf(n, RETURNS.brooks, form)?.value !== want) issues.push(`1040 (Brooks): ${form} line ${n} is ${lineOf(n, RETURNS.brooks, form)?.value}, but Business and rental income says ${want}`);
+// Every [1040: …] card must name a line that exists.
+for (const [f, t] of files) for (const m of t.matchAll(/^[-*]\s+\[1040:\s*([^\]]+)\]/gm)) if (!cardLine(m[1])) issues.push(`1040 ${f}: no line "${m[1]}" in src/form1040.ts`);
 // `shown in: Taxes` must name a section some deck is filed in, or the deck is listed nowhere new.
 const sectionNames = new Set(decks.flatMap(({ d }) => [d.subject, ...d.path]));
 for (const { f, d } of decks) for (const sec of d.shownIn) if (!sectionNames.has(sec)) issues.push(`SHOWN IN ${f}: no section named "${sec}"`);

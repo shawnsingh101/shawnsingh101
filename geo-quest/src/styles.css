@@ -1426,7 +1426,7 @@ button.link:disabled { color: var(--ink); cursor: default; }
 @media (min-width: 761px) { .f1040-body { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; } .f1040-body .f1040-card { position: sticky; top: .5rem; } }
 .f1040-form { display: grid; gap: 2px; min-width: 0; }
 .f1040-part h4 { margin: .5rem 0 .2rem; font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
-.f1040-row { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) auto; gap: .5rem; align-items: center; width: 100%; text-align: left; border: 0; border-radius: 6px; padding: .3rem .5rem; background: color-mix(in srgb, #a9c8e6 22%, var(--bg)); color: var(--ink); font-size: .8rem; line-height: 1.25; cursor: pointer; margin-bottom: 2px; }
+.f1040-row { display: grid; grid-template-columns: minmax(2.6rem, auto) minmax(0, 1fr) auto; gap: .5rem; align-items: center; width: 100%; text-align: left; border: 0; border-radius: 6px; padding: .3rem .5rem; background: color-mix(in srgb, #a9c8e6 22%, var(--bg)); color: var(--ink); font-size: .8rem; line-height: 1.25; cursor: pointer; margin-bottom: 2px; }
 .f1040-row:disabled { cursor: default; }
 .f1040-row.named { background: color-mix(in srgb, #a8d5c2 34%, var(--bg)); }
 .f1040-row.empty { opacity: .6; }
@@ -1440,5 +1440,11 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .f1040-worked { font-variant-numeric: tabular-nums; }
 .f1040-worked b { margin-right: .3rem; }
 .f1040-mini { margin: .6rem 0 .2rem; }
+.f1040-who { margin: .35rem 0 .1rem; }
+.f1040-tabs { display: flex; flex-wrap: wrap; gap: .3rem; margin: .2rem 0; }
+.f1040-tabs button { border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 999px; padding: .25rem .65rem; font-size: .78rem; }
+.f1040-tabs button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.f1040-title { margin: .2rem 0; }
+.f1040-n small { font-weight: 600; font-size: .62rem; color: var(--muted); }
 .f1040-name { display: block; font-size: .72rem; font-weight: 600; color: var(--muted); }
 .f1040-name .blank { font-weight: 400; }

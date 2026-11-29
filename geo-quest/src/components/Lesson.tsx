@@ -32,7 +32,7 @@ export function LessonBody({ text }: { text: string }) {
       flush();
       const lang = l.slice(3).trim() || 'text', body: string[] = [];
       while (++i < lines.length && !lines[i].trim().startsWith('```')) body.push(lines[i]);
-      out.push(lang === 'flow' ? <Flow key={out.length} text={body.join('\n')} stepper /> : lang === 'stack' ? <Stack key={out.length} text={body.join('\n')} /> : lang === 'org' ? <Org key={out.length} text={body.join('\n')} /> : lang === 'graph' ? <Graph key={out.length} text={body.join('\n')} interactive /> : lang === 'derive' ? <Derive key={out.length} text={body.join('\n')} stepper /> : lang === 'form1040' ? <Form1040View key={out.length} /> : <CodeBlock key={out.length} text={body.join('\n')} lang={lang} />);
+      out.push(lang === 'flow' ? <Flow key={out.length} text={body.join('\n')} stepper /> : lang === 'stack' ? <Stack key={out.length} text={body.join('\n')} /> : lang === 'org' ? <Org key={out.length} text={body.join('\n')} /> : lang === 'graph' ? <Graph key={out.length} text={body.join('\n')} interactive /> : lang === 'derive' ? <Derive key={out.length} text={body.join('\n')} stepper /> : lang === 'form1040' ? <Form1040View key={out.length} start={body.join(' ')} /> : <CodeBlock key={out.length} text={body.join('\n')} lang={lang} />);
       continue;
     }
     // A picture: ![caption](commons:File.svg), shown whole (a diagram), tap to enlarge. A full https:// address or one of

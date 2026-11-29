@@ -5,7 +5,7 @@ import type { IconName } from './components/Icons';
 import { GROUPS, SECTIONS, claimSection } from './cards';
 import { epochDeck, geotimeDeck } from './geotime';
 import { BUDGET_CARDS, budgetDeck } from './budget';
-import { FORM_CARDS } from './form1040';
+import { FORM_CARDS, cardId } from './form1040';
 import { chapterName, objectiveName } from './secplus';
 import { bureauOf, bureauAnswer } from './bureaus';
 import { membership, memberCount } from './memberships';
@@ -261,10 +261,11 @@ export function parseDeck(file: string, text: string): Deck {
     // the names, biggest first, so a new year's numbers that reorder them bring the card back.
     const bg = /^\[budget:\s*([a-z]+)\]\s*(.*)$/i.exec(t);
     if (bg) { const k = bg[1].toLowerCase(), sl = BUDGET_CARDS[k]?.(); add({ pre: bg[2] || 'The federal budget', answer: sl ? sl.filter(x => x.key !== 'rest').map(x => x.name).join(', ') : '', post: '', front: true, budget: k }, 'budget:' + k); continue; }
-    // "[1040: 11a] Line 11a of Form 1040": the line with the lines it's made from and the example household's numbers
-    // (src/form1040.ts); the answer is the line's name.
-    const fm1040 = /^\[1040:\s*([0-9]+[a-z]?)\]\s*(.*)$/i.exec(t);
-    if (fm1040) { const n = fm1040[1].toLowerCase(); add({ pre: fm1040[2] || `Line ${n} of Form 1040`, answer: FORM_CARDS(n) ?? '', post: '', front: true, form1040: n }, '1040:' + n); continue; }
+    // "[1040: 11a] How do you fill in line 11a?": the line with the lines it's made from and an example household's
+    // numbers (src/form1040.ts); the answer is how to fill it in. A schedule's line: "[1040: C 31]", "[1040: SE 12]",
+    // "[1040: 1 10]" (Schedule 1); a household can be named at the end ("[1040: 13a brooks]").
+    const fm1040 = /^\[1040:\s*((?:(?:C|SE|E|S1|S2|1|2|8995)\s+)?[0-9]+[a-z]?(?:\s+[a-z]+)?)\]\s*(.*)$/i.exec(t);
+    if (fm1040) { const n = fm1040[1].trim(); add({ pre: fm1040[2] || `Line ${n} of Form 1040`, answer: FORM_CARDS(n) ?? '', post: '', front: true, form1040: n }, cardId(n)); continue; }
     // "[bureau: EGY] Which regional bureau covers Egypt?": a map card; the answer comes from src/bureaus.ts.
     const bu = /^\[bureau:\s*([A-Za-z]{3})\]\s*(.+)$/i.exec(t);
     if (bu) { const b = bureauOf(bu[1]); add({ pre: bu[2], answer: b ? bureauAnswer(b) : '', post: '', front: true, bureau: bu[1].toUpperCase() }, 'bureau:' + bu[1].toUpperCase()); continue; }

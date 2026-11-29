@@ -47,7 +47,13 @@
   come from it, and the audit checks the tax against the IRS Tax Table and the numbers the deck writes out. A new tax
   year: update `RULES` and the line list from the new form and instructions (irs.gov/pub/irs-pdf was reachable from the
   cloud environment in November 2026; nj.gov and county sites were not), then the numbers in the deck and audit.
-  Schedules C and E come next, as more lines feeding line 8.
+  A second household (`BUSINESS_HOUSEHOLD`, the Brookses: a store and a rental) carries Schedules C, SE, E, 1, 2 and
+  Form 8995; each line has a `form`, and `how` names another form's line as `C:31`. Cards: `[1040: 13a]` (Form 1040),
+  `[1040: C 31]`, `[1040: SE 12]`, `[1040: E 18]`, `[1040: 1 10]` (Schedule 1), `[1040: 2 4]`, `[1040: 8995 15]`; a
+  card uses the first household with a number on that line, or one named at the end (`[1040: 13a brooks]`). The audit
+  checks the Brookses' Tax Table row ($58,628 → $6,558) and every number the deck writes out. Depreciation uses Pub.
+  946 Table A-6's 3.636% (recovery years 2–9 only; the code refuses others). New Jersey's rules are hand-written cards
+  (nj.gov was blocked; confirmed through search results quoting the state's forms and N.J.S.A. 54A:5-15).
 - **Form cards teach filling in, not memorizing** (the owner's rule): a `[1040: n]` card shows the line as printed and
   asks how to fill it in; the answer is the line's `fill` (where the number comes from, or the arithmetic). Never ask
   for a line number or a line's name from memory.
