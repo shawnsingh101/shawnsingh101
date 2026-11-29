@@ -805,6 +805,40 @@ main.tab-map { max-width: none; padding: 0; position: relative; }
 .sc-block small { display: block; font-weight: 400; font-size: .68rem; opacity: .85; }
 .sc-block.blank { background: var(--ink); color: var(--bg); opacity: .85; font-size: 1.1rem; }
 .sc-block.shown { animation: rise .25s ease; }
+/* The federal budget (components/Budget.tsx): two columns on one scale, the deficit as the gap over revenue. */
+.bud-cols { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.bud-col { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.bud-col .col-head { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); height: 18px; }
+.bud-stack { display: flex; flex-direction: column; gap: 2px; justify-content: flex-start; }
+.bud-block { border: 0; border-radius: 6px; padding: 0 .5rem; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; text-align: left; font-size: .8rem; line-height: 1.15; overflow: hidden; min-height: 2px; cursor: pointer; }
+.bud-block b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.bud-block small { font-size: .7rem; opacity: .8; }
+.bud-block.sel { outline: 2px solid var(--ink); outline-offset: -2px; }
+.bud-gap { background: repeating-linear-gradient(135deg, transparent 0 6px, color-mix(in srgb, var(--muted) 18%, transparent) 6px 8px); border: 1.5px dashed color-mix(in srgb, var(--muted) 60%, transparent); color: var(--ink); align-items: center; }
+.bud-small { margin: -.4rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem; align-items: center; color: var(--muted); }
+.bud-chip { display: inline-flex; align-items: center; gap: .3rem; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: .15rem .55rem; font-size: .75rem; cursor: pointer; }
+.bud-chip i { width: .65rem; height: .65rem; border-radius: 2px; display: inline-block; }
+.bud-chip.sel { outline: 2px solid var(--ink); outline-offset: -1px; }
+@media (min-width: 761px) { .bud .geotime-card { grid-column: 2; grid-row: 1 / span 2; } }
+.bud-debt { margin-top: 1rem; display: grid; gap: .4rem; }
+.bud-debt h3 { margin: 0; font-size: 1rem; }
+.bud-debt p { margin: 0; }
+.bud-bar { position: relative; display: flex; height: 26px; border-radius: 6px; background: var(--bg); overflow: visible; }
+.bud-bar i { display: block; height: 100%; }
+.bud-bar i.pub, .bud-legend i.pub { background: #c9b6e4; }
+.bud-bar i.intra, .bud-legend i.intra { background: #b5dcc4; }
+.bud-bar i.pub { border-radius: 6px 0 0 6px; }
+.bud-bar .limit { position: absolute; top: -5px; bottom: -5px; width: 2px; background: var(--ink); transform: translateX(-1px); }
+.bud-legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+.bud-legend span { display: inline-flex; align-items: center; gap: .35rem; }
+.bud-legend i { width: .8rem; height: .8rem; border-radius: 3px; display: inline-block; }
+.bud-legend i.limit { width: 2px; height: 1rem; background: var(--ink); border-radius: 0; }
+.bud-src { margin: .8rem 0 0; }
+.bud-card { display: flex; flex-direction: column; gap: 3px; height: 300px; margin: .8rem 0 .2rem; }
+.bud-cblock { flex-basis: 0; min-height: 30px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: 0 .6rem; font-size: .82rem; background: var(--ink); color: var(--bg); opacity: .85; }
+.bud-cblock.shown { opacity: 1; animation: rise .25s ease; }
+.bud-cblock small { font-size: .72rem; opacity: .85; font-variant-numeric: tabular-nums; }
+
 /* Me: progress across every subject. */
 .me h2 { margin: 1.6rem 0 .3rem; font-size: 1.15rem; }
 .me-totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: .6rem; margin: 1rem 0; }

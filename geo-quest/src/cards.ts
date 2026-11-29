@@ -354,6 +354,7 @@ export interface CardFace {
   picture2?: { file: string; caption: string; prompt: boolean }; // a second picture: with the question (a fossil), or after it (a range map)
   lineage?: { steps: Step[]; label: string }; // shown with the answer: the animal's place in the tree, or the dinosaur's in time
   strata?: string;         // a geologic time card: the unit's place in the time scale and its (blank) parts
+  budget?: string;         // a federal budget card: the blocks sized by dollars, names blank (src/budget.ts)
   note?: string | null;
   audio?: { file: string; start: number }; // a recording is the question (music)
   origin?: Origin | null;         // the answer is a person: where they're from (flag of the time), shown with the answer
@@ -400,6 +401,7 @@ function rawFace(ref: CardRef): CardFace {
     // Note decks: a cloze ("Equal parts {{gin}}, Campari…") or a front :: back card.
     const n = c.card;
     if (n.strata) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, strata: n.strata };
+    if (n.budget) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, budget: n.budget, link: n.link, asOf: n.asOf };
     const code = { code: n.code, source: n.source, link: n.link, practice: n.practice, asOf: n.asOf, recall: n.recall, bureau: n.bureau, members: n.members, hand: n.hand };
     return n.front
       ? { ...code, mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, single: n.pictureFirst, width: n.picture.width } : undefined, frontBack: true, promptPicture: !!(n.pictureFirst && n.picture) }

@@ -111,7 +111,7 @@ food-and-drink, home-systems, people, games, policy). Read this page plus the gu
 | US presidents | `data/presidents.json` → `scripts/sync-presidents.mjs` |
 | Regions inside a country | `data/subdivisions.json` |
 | Hand fixes | `data/overrides.json`, `data/collection-fixes.json`, `data/interstates.json` (each has a `_readme`) |
-| Built-in data with its own view | `src/*.ts` (e.g. `src/geotime.ts`) |
+| Built-in data with its own view | `src/*.ts` (e.g. `src/geotime.ts`; the budget: `src/budget.ts` + `data/budget.json`, synced nightly) |
 
 Never commit copyrighted sources or the owner's notes (the repo is public); write in our own words.
 

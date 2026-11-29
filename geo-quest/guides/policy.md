@@ -22,5 +22,12 @@
   Axios). From this cloud environment the .gov sites (federalregister.gov, nj.gov, njleg.state.nj.us, leg.colorado.gov,
   capitol.texas.gov, governor.ny.gov) were blocked in November 2026; Wikipedia and web search worked. Leave off a fact
   you couldn't confirm.
+- **Numbers that a source updates go in data, not in the deck.** The federal budget's figures live in
+  `data/budget.json` (`scripts/sync-budget.mjs`, nightly, from Treasury Fiscal Data: MTS Table 9, Debt to the Penny,
+  the Daily Treasury Statement; GDP from FRED) and its cards are built from it (`src/budget.ts`), so the chart and the
+  cards always agree and come back for review when a new year closes. Only the mandatory/discretionary split is
+  written by hand (`split`, CBO's). api.fiscaldata.treasury.gov and fred.stlouisfed.org were reachable in November
+  2026; cbo.gov, crfb.org and americanactionforum.org were not.
+- **Shelves**: `shelves: Economics` lists a Policy deck under Economics › "Economics: policy".
 - **State maps**: groups of states live in `src/memberships.ts` with `states: L('CA NY')` and `answer:`; the card is
   `[members: AI-FRONTIER]` (codes may contain hyphens).

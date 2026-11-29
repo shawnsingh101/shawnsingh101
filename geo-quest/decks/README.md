@@ -98,6 +98,8 @@ related: Italy, Florence
   `bitters`, `juice`, `top`, `cream`, `other`; for how it's served: `method`, `glass`, `garnish`, `rim`. It makes two
   parts cards: *what goes in?*, drawn as a glass filling with one colored block per ingredient (sized by the amount),
   and *how is it served?*. Up to 5 lines each; an ingredient named in the drink's name is left out (the audit checks).
+- **`- [budget: spending] The biggest slices of federal spending`**: the federal budget drawn as blocks sized by dollars, with
+  their amounts and shares, names blank until flipped (`spending`, `revenue` or `kinds`; from `src/budget.ts`).
 - **A bureau map card**: `- [bureau: EGY] Which regional bureau covers Egypt?` (the country's ISO 3166 alpha-3 code;
   the answer comes from `src/bureaus.ts`).
 - **Membership maps**: `- [members: NATO] Picture NATO's members.` (the world waits blank; the flip lights the members)

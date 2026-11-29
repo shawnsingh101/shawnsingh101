@@ -13,6 +13,7 @@ import type { QuizSpec } from '../components/Study';
 import type { Dataset } from '../types';
 import { COLLECTION_SUBJECTS } from '../collections';
 import { GeoTime } from '../components/GeoTime';
+import { BudgetChart } from '../components/Budget';
 import { BlackjackPanel } from '../components/Blackjack';
 import { PolicyMap } from '../components/PolicyMap';
 import { SUBJECTS, isGeography } from '../subjects';
@@ -315,6 +316,7 @@ export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard, goBro
       {subject.name === 'Earth history' && <GeoTime />}
       {subject.name === 'Games' && <BlackjackPanel />}
       {subject.name === 'Policy' && <PolicyMap onDeck={id => { const g = groupById('n-' + id); if (g) setSel(nodeId(g.id, g.topics[0].id)); }} />}
+      {(subject.name === 'Policy' || subject.name === 'Economics') && <BudgetChart />}
       {top.length > 1 && <nav className="jumpbar">
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}

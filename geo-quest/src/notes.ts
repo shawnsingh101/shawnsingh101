@@ -4,6 +4,7 @@ import type { Place } from './types';
 import type { IconName } from './components/Icons';
 import { GROUPS, claimSection } from './cards';
 import { epochDeck, geotimeDeck } from './geotime';
+import { BUDGET_CARDS, budgetDeck } from './budget';
 import { chapterName, objectiveName } from './secplus';
 import { bureauOf, bureauAnswer } from './bureaus';
 import { membership, memberCount } from './memberships';
@@ -16,6 +17,7 @@ export interface NoteCard {
   hint?: string;                               // what the blank says before you flip: {{Milan|what city?}} → "what city?"
   parts?: (string | { answer: string; hint?: string })[]; // a grouped cloze ({{c1::…}}): the sentence with several blanks
   strata?: string;                             // "[strata: Phanerozoic]": a geologic time card showing the unit's blocks (src/geotime.ts)
+  budget?: string;                             // "[budget: spending]": the federal budget as blocks, names blank (src/budget.ts)
   also?: string[];                             // an "also in: Philadelphia" line after it: the card is also in that deck
   species?: string;                            // a "species: Juniperus communis" line: the scientific name of the plant or animal
   eq?: { name: string; tex: string | null };   // an "eq: IS curve | Y = C + I + G" line: the card is about that equation (the Equations lens)
@@ -252,6 +254,10 @@ export function parseDeck(file: string, text: string): Deck {
     // "[strata: Mesozoic]": a time-scale card drawn from src/geotime.ts (the unit's place and its blank parts).
     const st = /^\[strata:\s*([^\]]+)\]\s*(.*)$/i.exec(t);
     if (st) { add({ pre: st[2] || `The parts of the ${st[1]}, oldest at the bottom`, answer: st[1], post: '', front: true, strata: st[1].trim() }, 'strata:' + st[1]); continue; }
+    // "[budget: spending]": the budget drawn as blocks sized by dollars, their names blank (src/budget.ts). The answer is
+    // the names, biggest first, so a new year's numbers that reorder them bring the card back.
+    const bg = /^\[budget:\s*([a-z]+)\]\s*(.*)$/i.exec(t);
+    if (bg) { const k = bg[1].toLowerCase(), sl = BUDGET_CARDS[k]?.(); add({ pre: bg[2] || 'The federal budget', answer: sl ? sl.filter(x => x.key !== 'rest').map(x => x.name).join(', ') : '', post: '', front: true, budget: k }, 'budget:' + k); continue; }
     // "[bureau: EGY] Which regional bureau covers Egypt?": a map card; the answer comes from src/bureaus.ts.
     const bu = /^\[bureau:\s*([A-Za-z]{3})\]\s*(.+)$/i.exec(t);
     if (bu) { const b = bureauOf(bu[1]); add({ pre: bu[2], answer: b ? bureauAnswer(b) : '', post: '', front: true, bureau: bu[1].toUpperCase() }, 'bureau:' + bu[1].toUpperCase()); continue; }
@@ -354,8 +360,9 @@ export function cardBlock(text: string, line: number): [number, number] {
   }
   return [start, end];
 }
-// Decks built from data in the app itself (the geologic time scale, shared with its chart).
-const BUILT: [string, string][] = [['../decks/Earth history/Geologic time scale.md', geotimeDeck()], ['../decks/Earth history/Epochs of the Cenozoic.md', epochDeck()]];
+// Decks built from data in the app itself (the geologic time scale and the federal budget, each shared with its chart).
+const BUILT: [string, string][] = [['../decks/Earth history/Geologic time scale.md', geotimeDeck()], ['../decks/Earth history/Epochs of the Cenozoic.md', epochDeck()],
+  ['../decks/Policy/1 Macroeconomics/The federal budget/2 The numbers.md', budgetDeck()]];
 const REPO_DECKS = [...Object.entries(files).filter(([f]) => !/README\.md$/i.test(f)), ...BUILT].map(([f, t]) => parseDeck(f, t));
 /** Device decks now in the repo too (published and merged): skipped, and dropped from progress by the app. */
 export const PUBLISHED_DEVICE = deviceFiles.filter(x => REPO_DECKS.some(d => d.file === x.file || d.id === parseDeck(x.file, x.text).id)).map(x => x.file);
@@ -427,9 +434,10 @@ export function registerNotes(): Place[] {
     if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
   }
   // Shelves: a deck tagged `shelves: Music` (a person's life, filed once under People) is also listed under
-  // Music › "Music: people", so a life that crosses subjects shows in each of them with one set of progress.
+  // Music › "Music: people" (a Policy deck shelved in Economics, under "Economics: policy"), so a deck that crosses
+  // subjects shows in each of them with one set of progress.
   for (const d of DECKS) for (const shelf of d.shelves) {
-    const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(`${shelf}: people`, claimSection(shelf, null));
+    const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(`${shelf}: ${d.subject.toLowerCase()}`, claimSection(shelf, null));
     if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
   }
   // Equations: one group per equation, filed under Equations › <the course it first appears in> (Macroeconomics for

@@ -9,12 +9,14 @@ import { parseGraph } from '../src/graph';
 import katex from 'katex';
 import { parseEquations } from '../src/equations';
 import { geotimeDeck, epochDeck } from '../src/geotime';
+import { budgetDeck } from '../src/budget';
 import { boxes } from './blackjack-check';
 import { capSub, CRS } from '../src/policy';
 const ROOT = join(process.cwd(), 'decks');
 const walk = (d: string): string[] => readdirSync(d).flatMap(f => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : /\.md$/.test(f) && !/README/i.test(f) ? [p] : []; });
 const files: [string, string][] = walk(ROOT).map(f => ['../decks/' + f.slice(ROOT.length + 1), readFileSync(f, 'utf8')]);
-files.push(['../decks/Earth history/Geologic time scale.md', geotimeDeck()], ['../decks/Earth history/Epochs of the Cenozoic.md', epochDeck()]);
+files.push(['../decks/Earth history/Geologic time scale.md', geotimeDeck()], ['../decks/Earth history/Epochs of the Cenozoic.md', epochDeck()],
+  ['../decks/Policy/1 Macroeconomics/The federal budget/2 The numbers.md', budgetDeck()]);
 const decks = files.map(([f, t]) => ({ f, d: parseDeck(f, t) }));
 const issues: string[] = []; const pics = new Set<string>(); const urls = new Set<string>();
 const titles = new Set(decks.map(x => x.d.title.toLowerCase()));
@@ -72,7 +74,8 @@ for (const { f, d } of decks) {
     if (c.hand && !c.answer) issues.push(`HAND ${f}: "${c.hand}" isn't a hand the chart covers (write it as 10S 6H | 10C)`);
     if (c.bureau && !c.answer) issues.push(`BUREAU ${f}: no regional bureau covers ${c.bureau} (src/bureaus.ts)`);
     if (c.members && !c.answer) issues.push(`MEMBERS ${f}: no group ${c.members.code} in src/memberships.ts`);
-    if (c.front && !c.strata && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
+    if (c.budget && !c.answer) issues.push(`BUDGET ${f}: no budget picture "${c.budget}" (src/budget.ts BUDGET_CARDS)`);
+    if (c.front && !c.strata && !c.budget && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
     // The question must not give the answer away: an acronym answer followed by its spelled-out name, "{{DNS}} (Domain
     // Name System)", or the answer written out elsewhere on the card. The expansion belongs in the answer, shown on the flip.
     if (!c.front && !c.practice && !c.parts) {
@@ -84,7 +87,7 @@ for (const { f, d } of decks) {
     }
     // the heading must not give the answer away
     const ans = c.answer.toLowerCase().replace(/^(the|a|an) /, '');
-    if (c.context && ans.length > 3 && c.context.toLowerCase().includes(ans) && !c.strata) issues.push(`SPOILER ${f}: heading "${c.context}" ⊇ answer "${c.answer}"`);
+    if (c.context && ans.length > 3 && c.context.toLowerCase().includes(ans) && !c.strata && !c.budget) issues.push(`SPOILER ${f}: heading "${c.context}" ⊇ answer "${c.answer}"`);
     for (const a of c.also ?? []) if (!titles.has(a.toLowerCase())) issues.push(`ALSO-IN target missing ${f}: ${a}`);
     // Code quoted from the app (Under the hood): the file must exist and still contain the code, blank filled in, so a card
     // never teaches a line that has since changed. Spacing is ignored.
@@ -142,7 +145,7 @@ for (const { f, d } of decks) {
 }
 // A special card line ("- [members: …]", "- [hand: …]") that the parser didn't read becomes a silent note: refuse it.
 for (const [f, t] of files) for (const l of t.split('\n')) {
-  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|practice)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
+  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|budget|practice)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
   const d = decks.find(x => x.f === f)?.d;
   if (m && d && !d.cards.some(c => (m[3] && c.card.pre === m[3].trim()) || (m[1].toLowerCase() === 'practice' && c.card.practice))) issues.push(`UNREAD CARD ${f}: ${l.trim().slice(0, 70)}`);
 }

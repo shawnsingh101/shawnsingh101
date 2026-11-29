@@ -1,0 +1,115 @@
+{
+ "split": {
+  "_readme": "Mandatory vs. discretionary, as a share of GDP. Treasury doesn't classify outlays this way; CBO does. Written by hand (scripts/sync-budget.mjs never touches it): update from CBO's Monthly Budget Review summary for the year, or its Budget and Economic Outlook. Net interest in the chart is Treasury's actual figure; this block only splits the rest. Source for FY2026: CBO, The Budget and Economic Outlook: 2026 to 2036 (February 2026): mandatory 14.2% and discretionary 5.6% of GDP, as given in Wikipedia's United States federal budget; mandatory $4.5 trillion confirmed by the House Budget Committee's summary. CBO's final split for the year (Monthly Budget Review, November 2026) couldn't be reached from the cloud environment.",
+  "fy": 2026,
+  "mandatoryPctGdp": 14.2,
+  "discretionaryPctGdp": 5.6,
+  "kind": "estimate",
+  "source": "CBO’s February 2026 estimate for the year"
+ },
+ "fy": 2026,
+ "source": "Monthly Treasury Statement, Table 9, fiscal year 2026 (record of 2026-09-30)",
+ "year": {
+  "outlays": {
+   "defense": 965.2,
+   "international": 48,
+   "science": 39.9,
+   "energy": 21,
+   "environment": 57.1,
+   "agriculture": 52.6,
+   "commerce": -15.5,
+   "transportation": 142.9,
+   "community": 62.4,
+   "education": 107.6,
+   "health": 1025.6,
+   "medicare": 1072.6,
+   "incomeSecurity": 694.2,
+   "socialSecurity": 1667.1,
+   "veterans": 416.2,
+   "justice": 109.9,
+   "government": 32.3,
+   "netInterest": 1051.8,
+   "offsetting": -155
+  },
+  "receipts": {
+   "individual": 2845.5,
+   "corporate": 381.4,
+   "payroll": 1754.3,
+   "unemployment": 49.1,
+   "otherRetirement": 8.4,
+   "excise": 106,
+   "estate": 38.7,
+   "customs": 173.2,
+   "misc": 46.7
+  },
+  "totalReceipts": 5403.3,
+  "totalOutlays": 7395.8
+ },
+ "prior": {
+  "outlays": {
+   "defense": 916.6,
+   "international": 45.2,
+   "science": 42.1,
+   "energy": 20.9,
+   "environment": 88.3,
+   "agriculture": 49.4,
+   "commerce": -28.6,
+   "transportation": 145.8,
+   "community": 84.5,
+   "education": 71,
+   "health": 978.9,
+   "medicare": 996.7,
+   "incomeSecurity": 701.6,
+   "socialSecurity": 1580.7,
+   "veterans": 377.2,
+   "justice": 85.2,
+   "government": 34.5,
+   "netInterest": 970.4,
+   "offsetting": -150.2
+  },
+  "receipts": {
+   "individual": 2656,
+   "corporate": 452.1,
+   "payroll": 1685.6,
+   "unemployment": 54,
+   "otherRetirement": 8.6,
+   "excise": 105.9,
+   "estate": 29.5,
+   "customs": 194.9,
+   "misc": 47.9
+  },
+  "totalReceipts": 5234.6,
+  "totalOutlays": 7010
+ },
+ "debt": {
+  "end": {
+   "date": "2026-09-30",
+   "public": 32425,
+   "intragov": 7746.8,
+   "total": 40171.8
+  },
+  "endPrior": {
+   "date": "2025-09-30",
+   "public": 30277.8,
+   "intragov": 7359.8,
+   "total": 37637.6
+  }
+ },
+ "limit": {
+  "date": "2026-11-25",
+  "limit": 41104,
+  "subject": 40571.2
+ },
+ "debtNow": {
+  "date": "2026-11-25",
+  "public": 32954.7,
+  "intragov": 7816,
+  "total": 40770.7
+ },
+ "gdp": {
+  "year": 32247,
+  "prior": 30478,
+  "source": "BEA nominal GDP (FRED series GDP), average of the fiscal year’s four quarters"
+ },
+ "updated": "2026-11-29"
+}
