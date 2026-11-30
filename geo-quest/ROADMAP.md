@@ -26,9 +26,15 @@ Singh, Manmohan Singh and Sant Singh Khalsa differ, one card per reading, named;
 guide's scheme (word count checked); ghar 5–17 shown as beats and claps only (no standard form). The owner's plan, one
 step per session, each ending with a pull request and the text to paste into the next session:
 1. ~~Structure, map, three-line rule, How the Granth is built (62 cards), Japji Sahib (103 cards)~~ (v1.58).
-2. **So Dar, So Purakh, Sohila** (`1 Before the raags/`), and **History › History of Sikhism, chapter 1** (the Guru
-   period, 1469–1708, one section per Guru; `shown in: Sikhism`, `era: Early modern`). Add So Dar's shabads to
-   `BANIS` only if a card needs them.
+2. ~~So Dar, So Purakh, Sohila; History of Sikhism, chapter 1~~ (v1.59): `1 Before the raags/` 2 So Dar, 3 So Purakh,
+   4 Sohila (anchors, a table of where each shabad stands again in its raag, literal/inferential/evaluative cards);
+   `decks/History/History of Sikhism/1 Early modern (1469–1708).md` (Wikipedia's chapter title; one section per Guru,
+   portraits from each Guru's Wikipedia lead image on Commons, a Which Guru? section with Gurmukhi names; `shown in:
+   Sikhism`). Decisions: the headings on angs 8–13 name no ghar, so So Dar's `ghar: 1` is the one its first shabad
+   carries at ang 347 (said in the lesson), So Purakh and Sohila say "none named"; a compound verse number (॥੪॥੩॥)
+   fails the word count, so quote it with the first number only (guides/religion.md). No new `BANIS` entries were
+   needed. Facts Wikipedia's chapter leaves out were kept to the standard ones (1606 at Lahore, 1675, Vaisakhi 1699,
+   Chamkaur, Nanded 1708, Baba Bakale).
 3. **After the raags** (`3 After the raags/`: Salok Sahaskriti, Gatha, Phunhe, Chaubole, Salok Kabir, Salok Farid,
    the Swayye, Salok Vaaran te Vadheek, Salok Mahala 9, Mundavani, Raagmala; core cards each) and **the Dasam Granth's
    Nitnem banis** (`2 Banis of the Dasam Granth/`: Jaap Sahib, Tav Prasad Savaiye, Benti Chaupai, with

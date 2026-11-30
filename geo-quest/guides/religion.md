@@ -29,6 +29,8 @@ How does one become {{true|what?}}, and how is the wall of falsehood torn down?
 
 - Gurmukhi exactly as the database has it (vishraam marks `;` `,` `.` left out); transliteration; English. Several
   verses follow each other, three lines each. A blank goes in the transliteration or the English, never the Gurmukhi.
+- A closing verse number is quoted with its first number only (`॥੪॥`, not `॥੪॥੩॥`): the audit counts the second as a
+  word. A Rahao line keeps `ਰਹਾਉ` and its transliteration ends "Rahāu."
 - After a card the block is that card's quote; with a blank in it, it's a card of its own, asked by the plain bullet
   above. Where the card's answer would show in the English, put the blank in the block (as above), or render the
   disputed word untranslated ("By soch, soch is not reached…") and ask about it in the cards below.
