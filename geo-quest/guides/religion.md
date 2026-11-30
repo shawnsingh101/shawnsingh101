@@ -6,7 +6,9 @@ Rules for `decks/Religion/`. Sikhism is the first full topic; Sacred places is a
 
 - `decks/Religion/Sikhism/1 Sri Guru Granth Sahib/`: `0 How the Granth is built` (structure), then the Granth in its own
   order: `1 Before the raags/` (Japji, So Dar, So Purakh, Sohila), `2 The raags/` (one folder per raag, in the Granth's
-  order, numbered 1–31; a well-known bani is a deck inside its raag's folder), `3 After the raags/` (one deck per part in
+  order, numbered 1–31; in each, `1 Raag <name>.md`, the raag's core deck in one template: angs, sub-raags and ghars
+  from the headings, mood and time "as commonly given" with the source named, authors, vars and their dhunis, one or
+  two shabads; a well-known bani is a deck after it, `2 <bani>.md`), `3 After the raags/` (one deck per part in
   the Granth's order, 1–12; the swayye are two decks, Guru Arjan's Swayye Sri Mukhbak and the Swayye of the Bhatts;
   `raag: none (after the raags)`), `4 Authors/`.
 - `decks/Religion/Sikhism/2 Banis of the Dasam Granth/`: Jaap Sahib, Tav Prasad Savaiye, Benti Chaupai and the rest of
@@ -34,6 +36,9 @@ How does one become {{true|what?}}, and how is the wall of falsehood torn down?
 
 - Gurmukhi exactly as the database has it (vishraam marks `;` `,` `.` left out); transliteration; English. Several
   verses follow each other, three lines each. A blank goes in the transliteration or the English, never the Gurmukhi.
+- A line that stands at two angs (the Aarti on ang 13 in Sohila and on ang 663 in Dhanasri; So Dar's shabads again in
+  Asa and Gujri) can be quoted at only one of them: `data/gurbani-checked.json` keys a line by its text, so a second
+  quote at another ang unchecks the first. Quote it where it stands first in the deck's story, and name the other ang.
 - A block has one ang: a verse that runs over two angs is two blocks, and a second block after a card needs its own
   plain bullet above it (the audit calls a blank in an unattached block "markup left").
 - A closing verse number is quoted with its first number only (`॥੪॥`, not `॥੪॥੩॥`): the audit counts the second as a
