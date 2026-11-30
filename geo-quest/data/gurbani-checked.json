@@ -1,0 +1,345 @@
+{
+ "_readme": "Built by scripts/build-sggs.mjs: every Gurmukhi line quoted in a ```gurbani block, found in the Shabad OS database at the ang the block names. The audit refuses a quoted line missing here.",
+ "lines": {
+  "ਰਾਗੁਸਿਰੀਰਾਗੁਮਹਲਾਪਹਿਲਾਘਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 14,
+   "line": "ਰਾਗੁ ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਪਹਿਲਾ ੧ ਘਰੁ ੧ ॥"
+  },
+  "ਹਰਿਬਿਨੁਜੀਉਜਲਿਬਲਿਜਾਉ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 14,
+   "line": "ਹਰਿ ਬਿਨੁ ਜੀਉ ਜਲਿ ਬਲਿ ਜਾਉ ॥"
+  },
+  "ਮੈਆਪਣਾਗੁਰੁਪੂਛਿਦੇਖਿਆਅਵਰੁਨਾਹੀਥਾਉਰਹਾਉ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 14,
+   "line": "ਮੈ ਆਪਣਾ ਗੁਰੁ ਪੂਛਿ ਦੇਖਿਆ ਅਵਰੁ ਨਾਹੀ ਥਾਉ ॥੧॥ ਰਹਾਉ ॥"
+  },
+  "ਥਾਲਵਿਚਿਤਿੰਨਿਵਸਤੂਪਈਓਸਤੁਸੰਤੋਖੁਵੀਚਾਰੋ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1429,
+   "line": "ਥਾਲ ਵਿਚਿ ਤਿੰਨਿ ਵਸਤੂ ਪਈਓ ਸਤੁ ਸੰਤੋਖੁ ਵੀਚਾਰੋ ॥"
+  },
+  "ੴਸਤਿਨਾਮੁਕਰਤਾਪੁਰਖੁਨਿਰਭਉਨਿਰਵੈਰੁਅਕਾਲਮੂਰਤਿਅਜੂਨੀਸੈਭੰਗੁਰਪ੍ਰਸਾਦਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ ॥"
+  },
+  "ਆਦਿਸਚੁਜੁਗਾਦਿਸਚੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥"
+  },
+  "ਹੈਭੀਸਚੁਨਾਨਕਹੋਸੀਭੀਸਚੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਹੈ ਭੀ ਸਚੁ ਨਾਨਕ ਹੋਸੀ ਭੀ ਸਚੁ ॥੧॥"
+  },
+  "ਸੋਚੈਸੋਚਿਨਹੋਵਈਜੇਸੋਚੀਲਖਵਾਰ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਸੋਚੈ ਸੋਚਿ ਨ ਹੋਵਈ ਜੇ ਸੋਚੀ ਲਖ ਵਾਰ ॥"
+  },
+  "ਕਿਵਸਚਿਆਰਾਹੋਈਐਕਿਵਕੂੜੈਤੁਟੈਪਾਲਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਕਿਵ ਸਚਿਆਰਾ ਹੋਈਐ ਕਿਵ ਕੂੜੈ ਤੁਟੈ ਪਾਲਿ ॥"
+  },
+  "ਹੁਕਮਿਰਜਾਈਚਲਣਾਨਾਨਕਲਿਖਿਆਨਾਲਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਹੁਕਮਿ ਰਜਾਈ ਚਲਣਾ ਨਾਨਕ ਲਿਖਿਆ ਨਾਲਿ ॥੧॥"
+  },
+  "ਹੁਕਮੀਹੋਵਨਿਆਕਾਰਹੁਕਮੁਨਕਹਿਆਜਾਈ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਹੁਕਮੀ ਹੋਵਨਿ ਆਕਾਰ ਹੁਕਮੁ ਨ ਕਹਿਆ ਜਾਈ ॥"
+  },
+  "ਹੁਕਮੈਅੰਦਰਿਸਭੁਕੋਬਾਹਰਿਹੁਕਮਨਕੋਇ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਹੁਕਮੈ ਅੰਦਰਿ ਸਭੁ ਕੋ ਬਾਹਰਿ ਹੁਕਮ ਨ ਕੋਇ ॥"
+  },
+  "ਨਾਨਕਹੁਕਮੈਜੇਬੁਝੈਤਹਉਮੈਕਹੈਨਕੋਇ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਨਾਨਕ ਹੁਕਮੈ ਜੇ ਬੁਝੈ ਤ ਹਉਮੈ ਕਹੈ ਨ ਕੋਇ ॥੨॥"
+  },
+  "ਹੁਕਮੀਉਤਮੁਨੀਚੁਹੁਕਮਿਲਿਖਿਦੁਖਸੁਖਪਾਈਅਹਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 1,
+   "line": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ ਹੁਕਮਿ ਲਿਖਿ ਦੁਖ ਸੁਖ ਪਾਈਅਹਿ ॥"
+  },
+  "ਆਪੇਬੀਜਿਆਪੇਹੀਖਾਹੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਆਪੇ ਬੀਜਿ ਆਪੇ ਹੀ ਖਾਹੁ ॥"
+  },
+  "ਅੰਮ੍ਰਿਤਵੇਲਾਸਚੁਨਾਉਵਡਿਆਈਵੀਚਾਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ ਵਡਿਆਈ ਵੀਚਾਰੁ ॥"
+  },
+  "ਕਰਮੀਆਵੈਕਪੜਾਨਦਰੀਮੋਖੁਦੁਆਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ ॥"
+  },
+  "ਗੁਰੁਈਸਰੁਗੁਰੁਗੋਰਖੁਬਰਮਾਗੁਰੁਪਾਰਬਤੀਮਾਈ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਗੁਰੁ ਈਸਰੁ ਗੁਰੁ ਗੋਰਖੁ ਬਰਮਾ ਗੁਰੁ ਪਾਰਬਤੀ ਮਾਈ ॥"
+  },
+  "ਸਭਨਾਜੀਆਕਾਇਕੁਦਾਤਾਸੋਮੈਵਿਸਰਿਨਜਾਈ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਸਭਨਾ ਜੀਆ ਕਾ ਇਕੁ ਦਾਤਾ ਸੋ ਮੈ ਵਿਸਰਿ ਨ ਜਾਈ ॥੫॥"
+  },
+  "ਤੀਰਥਿਨਾਵਾਜੇਤਿਸੁਭਾਵਾਵਿਣੁਭਾਣੇਕਿਨਾਇਕਰੀ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਤੀਰਥਿ ਨਾਵਾ ਜੇ ਤਿਸੁ ਭਾਵਾ ਵਿਣੁ ਭਾਣੇ ਕਿ ਨਾਇ ਕਰੀ ॥"
+  },
+  "ਅੰਤਰਗਤਿਤੀਰਥਿਮਲਿਨਾਉ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥"
+  },
+  "ਜੇਤਿਸੁਨਦਰਿਨਆਵਈਤਵਾਤਨਪੁਛੈਕੇ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਜੇ ਤਿਸੁ ਨਦਰਿ ਨ ਆਵਈ ਤ ਵਾਤ ਨ ਪੁਛੈ ਕੇ ॥"
+  },
+  "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥"
+  },
+  "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 2,
+   "line": "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੮॥"
+  },
+  "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਐਸਾ ਨਾਮੁ ਨਿਰੰਜਨੁ ਹੋਇ ॥"
+  },
+  "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ ॥੧੨॥"
+  },
+  "ਕਾਗਦਿਕਲਮਨਲਿਖਣਹਾਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਕਾਗਦਿ ਕਲਮ ਨ ਲਿਖਣਹਾਰੁ ॥"
+  },
+  "ਪੰਚਪਰਵਾਣਪੰਚਪਰਧਾਨੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਪੰਚ ਪਰਵਾਣ ਪੰਚ ਪਰਧਾਨੁ ॥"
+  },
+  "ਧੌਲੁਧਰਮੁਦਇਆਕਾਪੂਤੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਧੌਲੁ ਧਰਮੁ ਦਇਆ ਕਾ ਪੂਤੁ ॥"
+  },
+  "ਸੰਤੋਖੁਥਾਪਿਰਖਿਆਜਿਨਿਸੂਤਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਸੰਤੋਖੁ ਥਾਪਿ ਰਖਿਆ ਜਿਨਿ ਸੂਤਿ ॥"
+  },
+  "ਧਰਤੀਹੋਰੁਪਰੈਹੋਰੁਹੋਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਧਰਤੀ ਹੋਰੁ ਪਰੈ ਹੋਰੁ ਹੋਰੁ ॥"
+  },
+  "ਤਿਸਤੇਭਾਰੁਤਲੈਕਵਣੁਜੋਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਤਿਸ ਤੇ ਭਾਰੁ ਤਲੈ ਕਵਣੁ ਜੋਰੁ ॥"
+  },
+  "ਕੀਤਾਪਸਾਉਏਕੋਕਵਾਉ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਕੀਤਾ ਪਸਾਉ ਏਕੋ ਕਵਾਉ ॥"
+  },
+  "ਤਿਸਤੇਹੋਏਲਖਦਰੀਆਉ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਤਿਸ ਤੇ ਹੋਏ ਲਖ ਦਰੀਆਉ ॥"
+  },
+  "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਜੋ ਤੁਧੁ ਭਾਵੈ ਸਾਈ ਭਲੀ ਕਾਰ ॥"
+  },
+  "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 3,
+   "line": "ਤੂ ਸਦਾ ਸਲਾਮਤਿ ਨਿਰੰਕਾਰ ॥੧੬॥"
+  },
+  "ਨਾਨਕੁਨੀਚੁਕਹੈਵੀਚਾਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਨਾਨਕੁ ਨੀਚੁ ਕਹੈ ਵੀਚਾਰੁ ॥"
+  },
+  "ਅਖਰੀਨਾਮੁਅਖਰੀਸਾਲਾਹ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਅਖਰੀ ਨਾਮੁ ਅਖਰੀ ਸਾਲਾਹ ॥"
+  },
+  "ਭਰੀਐਮਤਿਪਾਪਾਕੈਸੰਗਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਭਰੀਐ ਮਤਿ ਪਾਪਾ ਕੈ ਸੰਗਿ ॥"
+  },
+  "ਓਹੁਧੋਪੈਨਾਵੈਕੈਰੰਗਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਓਹੁ ਧੋਪੈ ਨਾਵੈ ਕੈ ਰੰਗਿ ॥"
+  },
+  "ਵੇਲਨਪਾਈਆਪੰਡਤੀਜਿਹੋਵੈਲੇਖੁਪੁਰਾਣੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਵੇਲ ਨ ਪਾਈਆ ਪੰਡਤੀ ਜਿ ਹੋਵੈ ਲੇਖੁ ਪੁਰਾਣੁ ॥"
+  },
+  "ਵਖਤੁਨਪਾਇਓਕਾਦੀਆਜਿਲਿਖਨਿਲੇਖੁਕੁਰਾਣੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਵਖਤੁ ਨ ਪਾਇਓ ਕਾਦੀਆ ਜਿ ਲਿਖਨਿ ਲੇਖੁ ਕੁਰਾਣੁ ॥"
+  },
+  "ਜਾਕਰਤਾਸਿਰਠੀਕਉਸਾਜੇਆਪੇਜਾਣੈਸੋਈ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 4,
+   "line": "ਜਾ ਕਰਤਾ ਸਿਰਠੀ ਕਉ ਸਾਜੇ ਆਪੇ ਜਾਣੈ ਸੋਈ ॥"
+  },
+  "ਪਾਤਾਲਾਪਾਤਾਲਲਖਆਗਾਸਾਆਗਾਸ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 5,
+   "line": "ਪਾਤਾਲਾ ਪਾਤਾਲ ਲਖ ਆਗਾਸਾ ਆਗਾਸ ॥"
+  },
+  "ਨਾਨਕਵਡਾਆਖੀਐਆਪੇਜਾਣੈਆਪੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 5,
+   "line": "ਨਾਨਕ ਵਡਾ ਆਖੀਐ ਆਪੇ ਜਾਣੈ ਆਪੁ ॥੨੨॥"
+  },
+  "ਅਮੁਲਗੁਣਅਮੁਲਵਾਪਾਰ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 5,
+   "line": "ਅਮੁਲ ਗੁਣ ਅਮੁਲ ਵਾਪਾਰ ॥"
+  },
+  "ਮੁੰਦਾਸੰਤੋਖੁਸਰਮੁਪਤੁਝੋਲੀਧਿਆਨਕੀਕਰਹਿਬਿਭੂਤਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 6,
+   "line": "ਮੁੰਦਾ ਸੰਤੋਖੁ ਸਰਮੁ ਪਤੁ ਝੋਲੀ ਧਿਆਨ ਕੀ ਕਰਹਿ ਬਿਭੂਤਿ ॥"
+  },
+  "ਆਈਪੰਥੀਸਗਲਜਮਾਤੀਮਨਿਜੀਤੈਜਗੁਜੀਤੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 6,
+   "line": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ ॥"
+  },
+  "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 6,
+   "line": "ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥"
+  },
+  "ਇਕਦੂਜੀਭੌਲਖਹੋਹਿਲਖਹੋਵਹਿਲਖਵੀਸ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 7,
+   "line": "ਇਕ ਦੂ ਜੀਭੌ ਲਖ ਹੋਹਿ ਲਖ ਹੋਵਹਿ ਲਖ ਵੀਸ ॥"
+  },
+  "ਆਖਣਿਜੋਰੁਚੁਪੈਨਹਜੋਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 7,
+   "line": "ਆਖਣਿ ਜੋਰੁ ਚੁਪੈ ਨਹ ਜੋਰੁ ॥"
+  },
+  "ਨਾਨਕਉਤਮੁਨੀਚੁਨਕੋਇ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 7,
+   "line": "ਨਾਨਕ ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ ॥੩੩॥"
+  },
+  "ਤਿਸੁਵਿਚਿਧਰਤੀਥਾਪਿਰਖੀਧਰਮਸਾਲ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 7,
+   "line": "ਤਿਸੁ ਵਿਚਿ ਧਰਤੀ ਥਾਪਿ ਰਖੀ ਧਰਮ ਸਾਲ ॥"
+  },
+  "ਕਰਮੀਕਰਮੀਹੋਇਵੀਚਾਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 7,
+   "line": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ ॥"
+  },
+  "ਕਚਪਕਾਈਓਥੈਪਾਇ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 7,
+   "line": "ਕਚ ਪਕਾਈ ਓਥੈ ਪਾਇ ॥"
+  },
+  "ਗਿਆਨਖੰਡਮਹਿਗਿਆਨੁਪਰਚੰਡੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 7,
+   "line": "ਗਿਆਨ ਖੰਡ ਮਹਿ ਗਿਆਨੁ ਪਰਚੰਡੁ ॥"
+  },
+  "ਸਰਮਖੰਡਕੀਬਾਣੀਰੂਪੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਸਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਰੂਪੁ ॥"
+  },
+  "ਕਰਮਖੰਡਕੀਬਾਣੀਜੋਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ ॥"
+  },
+  "ਸਚਖੰਡਿਵਸੈਨਿਰੰਕਾਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਸਚ ਖੰਡਿ ਵਸੈ ਨਿਰੰਕਾਰੁ ॥"
+  },
+  "ਨਾਨਕਕਥਨਾਕਰੜਾਸਾਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਨਾਨਕ ਕਥਨਾ ਕਰੜਾ ਸਾਰੁ ॥੩੭॥"
+  },
+  "ਘੜੀਐਸਬਦੁਸਚੀਟਕਸਾਲ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਘੜੀਐ ਸਬਦੁ ਸਚੀ ਟਕਸਾਲ ॥"
+  },
+  "ਜਤੁਪਾਹਾਰਾਧੀਰਜੁਸੁਨਿਆਰੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਜਤੁ ਪਾਹਾਰਾ ਧੀਰਜੁ ਸੁਨਿਆਰੁ ॥"
+  },
+  "ਪਵਣੁਗੁਰੂਪਾਣੀਪਿਤਾਮਾਤਾਧਰਤਿਮਹਤੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ ਮਾਤਾ ਧਰਤਿ ਮਹਤੁ ॥"
+  },
+  "ਦਿਵਸੁਰਾਤਿਦੁਇਦਾਈਦਾਇਆਖੇਲੈਸਗਲਜਗਤੁ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਦਿਵਸੁ ਰਾਤਿ ਦੁਇ ਦਾਈ ਦਾਇਆ ਖੇਲੈ ਸਗਲ ਜਗਤੁ ॥"
+  },
+  "ਚੰਗਿਆਈਆਬੁਰਿਆਈਆਵਾਚੈਧਰਮੁਹਦੂਰਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਚੰਗਿਆਈਆ ਬੁਰਿਆਈਆ ਵਾਚੈ ਧਰਮੁ ਹਦੂਰਿ ॥"
+  },
+  "ਕਰਮੀਆਪੋਆਪਣੀਕੇਨੇੜੈਕੇਦੂਰਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥"
+  },
+  "ਜਿਨੀਨਾਮੁਧਿਆਇਆਗਏਮਸਕਤਿਘਾਲਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥"
+  },
+  "ਨਾਨਕਤੇਮੁਖਉਜਲੇਕੇਤੀਛੁਟੀਨਾਲਿ": {
+   "granth": "Sri Guru Granth Sahib",
+   "ang": 8,
+   "line": "ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥"
+  }
+ }
+}

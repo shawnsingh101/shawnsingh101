@@ -77,6 +77,7 @@ export interface Group {
   id: string; section: string; name: string; layer: Place['layer'];
   subregions?: string[]; topics: TopicSlot[]; note?: string;
   lesson?: string;     // a note deck's lesson: a short read before its cards (components/Lesson.tsx)
+  anchors?: { key: string; value: string }[]; // a Gurbani deck's angs, raag, author, form, ghar (shown atop its lesson)
   secplus?: { objectives: string[]; chapter: string | null }; // Security+ tags, for the lesson's pointer back to the Study Lab
   requires?: string;   // a node from another group that must be half-known first (e.g. great rivers → more rivers)
   alsoInSections?: string[];
@@ -342,6 +343,7 @@ export interface CardFace {
   frontBack?: boolean;            // a note card's front :: back: the answer appears below the question
   promptPicture?: boolean; // show the picture as the question (World Heritage photo cards)
   parts?: (string | { answer: string; hint?: string })[]; // a sentence with several blanks hidden together
+  granth?: string;                       // a [granth: …] card: the map of the Guru Granth Sahib (components/Granth.tsx)
   hand?: string;                         // a blackjack hand: "10S 6H | 10C" (components/Blackjack.tsx)
   bureau?: string;                       // a map card: which regional bureau covers this country (components/BureauMap.tsx)
   members?: { code: string; whose: boolean }; // a membership map card (components/MemberMap.tsx)
@@ -404,7 +406,7 @@ function rawFace(ref: CardRef): CardFace {
     if (n.strata) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, strata: n.strata };
     if (n.form1040) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, form1040: n.form1040, link: n.link, asOf: n.asOf };
     if (n.budget) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, budget: n.budget, link: n.link, asOf: n.asOf };
-    const code = { code: n.code, source: n.source, link: n.link, practice: n.practice, asOf: n.asOf, recall: n.recall, bureau: n.bureau, members: n.members, hand: n.hand };
+    const code = { code: n.code, source: n.source, link: n.link, practice: n.practice, asOf: n.asOf, recall: n.recall, bureau: n.bureau, members: n.members, hand: n.hand, granth: n.granth };
     return n.front
       ? { ...code, mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, single: n.pictureFirst, width: n.picture.width } : undefined, frontBack: true, promptPicture: !!(n.pictureFirst && n.picture) }
       : { ...code, mode: 'reveal', pre: n.pre, blank: n.hint ?? 'what?', post: n.post, answer: n.answer, map: 'none', note: n.note, parts: n.parts,

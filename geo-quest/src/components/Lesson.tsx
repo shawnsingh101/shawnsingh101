@@ -12,6 +12,9 @@ import { Picture } from './Picture';
 import { Graph } from './Graph';
 import { Derive } from './Derive';
 import { Form1040View } from './Form1040';
+import { Gurbani } from './Gurbani';
+import { GranthMap } from './Granth';
+import { GharTaal, TaalTable } from './Taal';
 import { Icon } from './Icons';
 import { chapterName, objectiveName } from '../secplus';
 
@@ -32,7 +35,7 @@ export function LessonBody({ text }: { text: string }) {
       flush();
       const lang = l.slice(3).trim() || 'text', body: string[] = [];
       while (++i < lines.length && !lines[i].trim().startsWith('```')) body.push(lines[i]);
-      out.push(lang === 'flow' ? <Flow key={out.length} text={body.join('\n')} stepper /> : lang === 'stack' ? <Stack key={out.length} text={body.join('\n')} /> : lang === 'org' ? <Org key={out.length} text={body.join('\n')} /> : lang === 'graph' ? <Graph key={out.length} text={body.join('\n')} interactive /> : lang === 'derive' ? <Derive key={out.length} text={body.join('\n')} stepper /> : lang === 'form1040' ? <Form1040View key={out.length} start={body.join(' ')} /> : <CodeBlock key={out.length} text={body.join('\n')} lang={lang} />);
+      out.push(lang === 'flow' ? <Flow key={out.length} text={body.join('\n')} stepper /> : lang === 'stack' ? <Stack key={out.length} text={body.join('\n')} /> : lang === 'org' ? <Org key={out.length} text={body.join('\n')} /> : lang === 'graph' ? <Graph key={out.length} text={body.join('\n')} interactive /> : lang === 'derive' ? <Derive key={out.length} text={body.join('\n')} stepper /> : lang === 'form1040' ? <Form1040View key={out.length} start={body.join(' ')} /> : lang === 'gurbani' ? <Gurbani key={out.length} text={body.join('\n')} /> : lang === 'granth' ? <GranthMap key={out.length} highlight={/^highlight:\s*(.+)$/m.exec(body.join('\n'))?.[1]} /> : lang === 'taal' ? <TaalTable key={out.length} /> : <CodeBlock key={out.length} text={body.join('\n')} lang={lang} />);
       continue;
     }
     // A picture: ![caption](commons:File.svg), shown whole (a diagram), tap to enlarge. A full https:// address or one of
@@ -72,7 +75,17 @@ export function LessonBody({ text }: { text: string }) {
   return <div className="lesson-body">{out}</div>;
 }
 
-export function LessonReader({ title, text, secplus, onClose, onStudy }: { title: string; text: string; secplus?: { objectives: string[]; chapter: string | null }; onClose: () => void; onStudy?: () => void }) {
+const ANCHOR_LABEL: Record<string, string> = { granth: 'Granth', angs: 'Angs', raag: 'Raag', author: 'Author', form: 'Form', ghar: 'Ghar' };
+/** A Gurbani deck's anchors: where it is (angs), the raag, who wrote it, its form, its ghar (with the taal it's sung in). */
+function Anchors({ list }: { list: { key: string; value: string }[] }) {
+  const ghar = Number(list.find(a => a.key === 'ghar')?.value);
+  return <div className="anchors">
+    <dl>{list.map(a => <div key={a.key} className={a.key === 'granth' && /dasam/i.test(a.value) ? 'dasam' : ''}><dt>{ANCHOR_LABEL[a.key] ?? a.key}</dt><dd>{a.value}</dd></div>)}</dl>
+    {ghar > 0 && <GharTaal ghar={ghar} />}
+  </div>;
+}
+
+export function LessonReader({ title, text, secplus, anchors, onClose, onStudy }: { title: string; text: string; secplus?: { objectives: string[]; chapter: string | null }; anchors?: { key: string; value: string }[]; onClose: () => void; onStudy?: () => void }) {
   useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [onClose]);
   return createPortal(
     <div className="lesson" role="dialog" aria-label={`Lesson: ${title}`}>
@@ -81,6 +94,7 @@ export function LessonReader({ title, text, secplus, onClose, onStudy }: { title
         <p className="muted small lesson-kicker">Lesson</p>
         <h1>{title}</h1>
         {secplus && <p className="lesson-tags">{secplus.objectives.map(o => <span key={o}>Objective {objectiveName(o)}</span>)}{secplus.chapter && <span>{chapterName(secplus.chapter)}</span>}</p>}
+        {anchors?.length ? <Anchors list={anchors} /> : null}
         <LessonBody text={text} />
         <div className="lesson-end">
           {onStudy && <button className="btn primary" onClick={onStudy}><Icon name="play" /> Study these cards</button>}

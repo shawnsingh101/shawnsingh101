@@ -13,6 +13,8 @@ import { budgetDeck } from '../src/budget';
 import { FORM, RETURNS, cardLine, lineOf, tableTax, type FormId } from '../src/form1040';
 import { boxes } from './blackjack-check';
 import { capSub, CRS } from '../src/policy';
+import { parseGurbani, squash, GURMUKHI } from '../src/gurbani';
+import checkedGurbani from '../data/gurbani-checked.json';
 const ROOT = join(process.cwd(), 'decks');
 const walk = (d: string): string[] => readdirSync(d).flatMap(f => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : /\.md$/.test(f) && !/README/i.test(f) ? [p] : []; });
 const files: [string, string][] = walk(ROOT).map(f => ['../decks/' + f.slice(ROOT.length + 1), readFileSync(f, 'utf8')]);
@@ -72,12 +74,13 @@ for (const { f, d } of decks) {
     const text = `${c.pre} ${c.answer} ${c.post}`;
     if (!c.answer?.trim() && !c.strata) issues.push(`NO ANSWER ${f}: ${c.pre.slice(0, 60)}`);
     if ((/\{\{|::/.test(text) || (/\}\}/.test(text) && !text.includes('$'))) && !c.front) issues.push(`MARKUP LEFT ${f}: ${text.slice(0, 80)}`); // TeX may end in }}
+    if (c.granth && !c.answer) issues.push(`GRANTH ${f}: "${c.granth}" is no section, bani or part of the Granth src/sggs.ts knows`);
     if (c.hand && !c.answer) issues.push(`HAND ${f}: "${c.hand}" isn't a hand the chart covers (write it as 10S 6H | 10C)`);
     if (c.bureau && !c.answer) issues.push(`BUREAU ${f}: no regional bureau covers ${c.bureau} (src/bureaus.ts)`);
     if (c.members && !c.answer) issues.push(`MEMBERS ${f}: no group ${c.members.code} in src/memberships.ts`);
     if (c.form1040 && !c.answer) issues.push(`1040 ${f}: line ${c.form1040} has no "fill" (how to fill it in) in src/form1040.ts`);
     if (c.budget && !c.answer) issues.push(`BUDGET ${f}: no budget picture "${c.budget}" (src/budget.ts BUDGET_CARDS)`);
-    if (c.front && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
+    if (c.front && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand && !c.granth) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
     // The question must not give the answer away: an acronym answer followed by its spelled-out name, "{{DNS}} (Domain
     // Name System)", or the answer written out elsewhere on the card. The expansion belongs in the answer, shown on the flip.
     if (!c.front && !c.practice && !c.parts) {
@@ -147,9 +150,29 @@ for (const { f, d } of decks) {
 }
 // A special card line ("- [members: …]", "- [hand: …]") that the parser didn't read becomes a silent note: refuse it.
 for (const [f, t] of files) for (const l of t.split('\n')) {
-  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|budget|1040|practice)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
+  const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|budget|1040|practice|granth)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
   const d = decks.find(x => x.f === f)?.d;
   if (m && d && !d.cards.some(c => (m[3] && c.card.pre === m[3].trim()) || (m[1].toLowerCase() === 'practice' && c.card.practice))) issues.push(`UNREAD CARD ${f}: ${l.trim().slice(0, 70)}`);
+}
+// Gurbani: every quoted line is in a ```gurbani block, in three lines (Gurmukhi, transliteration, English), and found by
+// scripts/build-sggs.mjs in the Shabad OS database at the ang the block names (data/gurbani-checked.json). So a typo in
+// the Gurmukhi, a wrong ang, or a line outside the three-line form can't reach a card. A name in Gurmukhi (three words
+// or fewer) may sit anywhere; a longer run of Gurmukhi outside a block is a quote without its block.
+const CHECKED = (checkedGurbani as { lines: Record<string, { granth: string; ang: number }> }).lines;
+for (const [f, t] of files) {
+  const blocks = [...t.matchAll(/^\s*```gurbani\s*\n([\s\S]*?)\n\s*```/gm)];
+  for (const m of blocks) {
+    const g = parseGurbani(m[1].replace(/\{\{([^|}]*)(\|[^}]*)?\}\}/g, '$1'));
+    for (const e of g.errors) issues.push(`GURBANI ${f}: ${e}`);
+    for (const v of g.verses) { const c = CHECKED[squash(v.gurmukhi)]; if (!c || c.granth !== g.granth || c.ang !== g.ang) issues.push(`GURBANI ${f}: "${v.gurmukhi.slice(0, 50)}" isn't checked at ${g.granth}, ang ${g.ang} (run node scripts/build-sggs.mjs)`); }
+    if (/\{\{/.test(m[1].split('\n').filter(l => GURMUKHI.test(l)).join(''))) issues.push(`GURBANI ${f}: a blank in the Gurmukhi line (blank the transliteration or the English)`);
+  }
+  const rest = t.replace(/^\s*```gurbani\s*\n[\s\S]*?\n\s*```/gm, '');
+  for (const l of rest.split('\n')) {
+    if (/^\s*(native|local):/i.test(l)) continue;
+    const run = l.match(/[\u0A00-\u0A7F]+(?:[\s,;]+[\u0A00-\u0A7F]+){3,}/);
+    if (run) issues.push(`GURBANI ${f}: Gurmukhi outside a gurbani block: "${run[0].slice(0, 50)}" (quote it in a \`\`\`gurbani block)`);
+  }
 }
 // Policy: every deck's CAP subtopic code and CRS policy area must exist (src/policy.ts), or it lands in no bucket.
 for (const { f, d } of decks) {

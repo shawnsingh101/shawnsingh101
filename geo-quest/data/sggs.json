@@ -1,0 +1,829 @@
+{
+ "_readme": "Built by scripts/build-sggs.mjs from the Shabad OS database (@shabados/database 5.0.0-next.0). Do not edit by hand: run the script.",
+ "angs": 1430,
+ "lines": 60555,
+ "sections": [
+  {
+   "n": 1,
+   "name": "Jap",
+   "from": 1,
+   "to": 8,
+   "lines": 385,
+   "ghar": []
+  },
+  {
+   "n": 2,
+   "name": "So Dar",
+   "from": 8,
+   "to": 10,
+   "lines": 84,
+   "ghar": []
+  },
+  {
+   "n": 3,
+   "name": "So Purakh",
+   "from": 10,
+   "to": 12,
+   "lines": 64,
+   "ghar": []
+  },
+  {
+   "n": 4,
+   "name": "Sohila",
+   "from": 12,
+   "to": 13,
+   "lines": 54,
+   "ghar": []
+  },
+  {
+   "n": 5,
+   "name": "Siree Raag",
+   "from": 14,
+   "to": 93,
+   "lines": 3161,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Raag Maajh",
+   "from": 94,
+   "to": 150,
+   "lines": 2517,
+   "ghar": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Raag Gauree",
+   "from": 151,
+   "to": 346,
+   "lines": 9604,
+   "ghar": []
+  },
+  {
+   "n": 8,
+   "name": "Raag Aasaa",
+   "from": 347,
+   "to": 488,
+   "lines": 6185,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Raag Gujri",
+   "from": 489,
+   "to": 526,
+   "lines": 1467,
+   "ghar": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "n": 10,
+   "name": "Raag Dayv Gandhaaree",
+   "from": 527,
+   "to": 536,
+   "lines": 344,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "n": 11,
+   "name": "Raag Bihaagraa",
+   "from": 537,
+   "to": 556,
+   "lines": 710,
+   "ghar": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 12,
+   "name": "Raag Vadhans",
+   "from": 557,
+   "to": 594,
+   "lines": 1424,
+   "ghar": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "n": 13,
+   "name": "Raag Sorath",
+   "from": 595,
+   "to": 659,
+   "lines": 2642,
+   "ghar": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "n": 14,
+   "name": "Raag Dhanaasree",
+   "from": 660,
+   "to": 695,
+   "lines": 1413,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12
+   ]
+  },
+  {
+   "n": 15,
+   "name": "Raag Jaithsree",
+   "from": 696,
+   "to": 710,
+   "lines": 590,
+   "ghar": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "n": 16,
+   "name": "Raag Todee",
+   "from": 711,
+   "to": 718,
+   "lines": 282,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "n": 17,
+   "name": "Raag Bairaaree",
+   "from": 719,
+   "to": 720,
+   "lines": 51,
+   "ghar": [
+    1
+   ]
+  },
+  {
+   "n": 18,
+   "name": "Raag Tilang",
+   "from": 721,
+   "to": 727,
+   "lines": 273,
+   "ghar": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": 19,
+   "name": "Raag Soohee",
+   "from": 728,
+   "to": 794,
+   "lines": 2655,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "n": 20,
+   "name": "Raag Bilaaval",
+   "from": 795,
+   "to": 858,
+   "lines": 2608,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "n": 21,
+   "name": "Raag Gond",
+   "from": 859,
+   "to": 875,
+   "lines": 831,
+   "ghar": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 22,
+   "name": "Raag Raamkalee",
+   "from": 876,
+   "to": 974,
+   "lines": 4464,
+   "ghar": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": 23,
+   "name": "Raag Nat Naaraayan",
+   "from": 975,
+   "to": 983,
+   "lines": 289,
+   "ghar": []
+  },
+  {
+   "n": 24,
+   "name": "Raag Maalee Gauraa",
+   "from": 984,
+   "to": 988,
+   "lines": 200,
+   "ghar": []
+  },
+  {
+   "n": 25,
+   "name": "Raag Maaroo",
+   "from": 989,
+   "to": 1106,
+   "lines": 5182,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "n": 26,
+   "name": "Raag Tukhaari",
+   "from": 1107,
+   "to": 1117,
+   "lines": 380,
+   "ghar": []
+  },
+  {
+   "n": 27,
+   "name": "Raag Kaydaaraa",
+   "from": 1118,
+   "to": 1124,
+   "lines": 226,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "n": 28,
+   "name": "Raag Bhairao",
+   "from": 1125,
+   "to": 1167,
+   "lines": 2131,
+   "ghar": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": 29,
+   "name": "Raag Basant",
+   "from": 1168,
+   "to": 1196,
+   "lines": 1443,
+   "ghar": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 30,
+   "name": "Raag Saarang",
+   "from": 1197,
+   "to": 1253,
+   "lines": 2205,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "n": 31,
+   "name": "Raag Malaar",
+   "from": 1254,
+   "to": 1293,
+   "lines": 1631,
+   "ghar": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": 32,
+   "name": "Raag Kaanraa",
+   "from": 1294,
+   "to": 1318,
+   "lines": 904,
+   "ghar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "n": 33,
+   "name": "Raag Kalyaan",
+   "from": 1319,
+   "to": 1326,
+   "lines": 258,
+   "ghar": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 34,
+   "name": "Raag Prabhaatee",
+   "from": 1327,
+   "to": 1351,
+   "lines": 1072,
+   "ghar": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 35,
+   "name": "Raag Jaijaavantee",
+   "from": 1352,
+   "to": 1353,
+   "lines": 33,
+   "ghar": []
+  },
+  {
+   "n": 36,
+   "name": "Salok Sehshkritee",
+   "from": 1353,
+   "to": 1360,
+   "lines": 259,
+   "ghar": []
+  },
+  {
+   "n": 37,
+   "name": "Gaathaa Fifth Mehl",
+   "from": 1360,
+   "to": 1361,
+   "lines": 55,
+   "ghar": []
+  },
+  {
+   "n": 38,
+   "name": "Phunhay Fifth Mehl",
+   "from": 1361,
+   "to": 1363,
+   "lines": 94,
+   "ghar": []
+  },
+  {
+   "n": 39,
+   "name": "Chaubolas Fifth Mehl",
+   "from": 1363,
+   "to": 1364,
+   "lines": 24,
+   "ghar": []
+  },
+  {
+   "n": 40,
+   "name": "Salok Kabeer Jee",
+   "from": 1364,
+   "to": 1377,
+   "lines": 494,
+   "ghar": []
+  },
+  {
+   "n": 41,
+   "name": "Salok Fareed Jee",
+   "from": 1377,
+   "to": 1384,
+   "lines": 297,
+   "ghar": []
+  },
+  {
+   "n": 42,
+   "name": "Svaiyay Sri Mukhbak Mehl 5",
+   "from": 1385,
+   "to": 1389,
+   "lines": 125,
+   "ghar": []
+  },
+  {
+   "n": 43,
+   "name": "Svaiyay First Mehl",
+   "from": 1389,
+   "to": 1390,
+   "lines": 52,
+   "ghar": []
+  },
+  {
+   "n": 44,
+   "name": "Svaiyay Second Mehl",
+   "from": 1391,
+   "to": 1392,
+   "lines": 52,
+   "ghar": []
+  },
+  {
+   "n": 45,
+   "name": "Svaiyay Third Mehl",
+   "from": 1392,
+   "to": 1396,
+   "lines": 124,
+   "ghar": []
+  },
+  {
+   "n": 46,
+   "name": "Svaiyay Fourth Mehl",
+   "from": 1396,
+   "to": 1406,
+   "lines": 322,
+   "ghar": []
+  },
+  {
+   "n": 47,
+   "name": "Svaiyay Fifth Mehl",
+   "from": 1406,
+   "to": 1409,
+   "lines": 105,
+   "ghar": []
+  },
+  {
+   "n": 48,
+   "name": "Salok Vaaran Thay Vadheek",
+   "from": 1410,
+   "to": 1426,
+   "lines": 600,
+   "ghar": []
+  },
+  {
+   "n": 49,
+   "name": "Salok Ninth Mehl",
+   "from": 1426,
+   "to": 1429,
+   "lines": 117,
+   "ghar": []
+  },
+  {
+   "n": 50,
+   "name": "Mundhaavanee Fifth Mehl",
+   "from": 1429,
+   "to": 1429,
+   "lines": 11,
+   "ghar": []
+  },
+  {
+   "n": 51,
+   "name": "Raagmala",
+   "from": 1429,
+   "to": 1430,
+   "lines": 62,
+   "ghar": []
+  }
+ ],
+ "authors": [
+  {
+   "id": "ARJN",
+   "name": "Guru Arjan",
+   "gurmukhi": "ਗੁਰੂ ਅਰਜਨ",
+   "lines": 24887,
+   "groups": 2374
+  },
+  {
+   "id": "NANK",
+   "name": "Guru Nanak",
+   "gurmukhi": "ਗੁਰੂ ਨਾਨਕ",
+   "lines": 12181,
+   "groups": 793
+  },
+  {
+   "id": "AMAR",
+   "name": "Guru Amardas",
+   "gurmukhi": "ਗੁਰੂ ਅਮਰਦਾਸ",
+   "lines": 9999,
+   "groups": 749
+  },
+  {
+   "id": "RAMD",
+   "name": "Guru Ramdas",
+   "gurmukhi": "ਗੁਰੂ ਰਾਮਦਾਸ",
+   "lines": 6560,
+   "groups": 610
+  },
+  {
+   "id": "KABI",
+   "name": "Bhagat Kabir",
+   "gurmukhi": "ਭਗਤ ਕਬੀਰ",
+   "lines": 3385,
+   "groups": 472
+  },
+  {
+   "id": "NMDV",
+   "name": "Bhagat Namdev",
+   "gurmukhi": "ਭਗਤ ਨਾਮਦੇਵ",
+   "lines": 751,
+   "groups": 60
+  },
+  {
+   "id": "TGBD",
+   "name": "Guru Tegh Bahadur",
+   "gurmukhi": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦੁਰ",
+   "lines": 591,
+   "groups": 116
+  },
+  {
+   "id": "RAVI",
+   "name": "Bhagat Ravidas",
+   "gurmukhi": "ਭਗਤ ਰਵਿਦਾਸ",
+   "lines": 462,
+   "groups": 38
+  },
+  {
+   "id": "FRID",
+   "name": "Sheikh Farid",
+   "gurmukhi": "ਸੇਖ ਫਰੀਦ",
+   "lines": 318,
+   "groups": 121
+  },
+  {
+   "id": "ANGD",
+   "name": "Guru Angad",
+   "gurmukhi": "ਗੁਰੂ ਅੰਗਦ",
+   "lines": 295,
+   "groups": 63
+  },
+  {
+   "id": "KLSR",
+   "name": "Bhatt Kalh Sahar",
+   "gurmukhi": "ਭਟ ਕਲ-ਸਹਾਰ",
+   "lines": 283,
+   "groups": 53
+  },
+  {
+   "id": "SETB",
+   "name": "Satta and Balwand",
+   "gurmukhi": "ਸਤਾ ਤੇ ਬਲਵੰਡਿ",
+   "lines": 90,
+   "groups": 8
+  },
+  {
+   "id": "BENI",
+   "name": "Bhagat Bēṇi",
+   "gurmukhi": "ਭਗਤ ਬੈਣੀ",
+   "lines": 89,
+   "groups": 3
+  },
+  {
+   "id": "NALH",
+   "name": "Bhatt Nalh",
+   "gurmukhi": "ਭਟ ਨਲ੍ਹ",
+   "lines": 84,
+   "groups": 16
+  },
+  {
+   "id": "GYND",
+   "name": "Bhatt Gayand",
+   "gurmukhi": "ਭਟ ਗਯੰਦ",
+   "lines": 80,
+   "groups": 13
+  },
+  {
+   "id": "MTHR",
+   "name": "Bhatt Mathura",
+   "gurmukhi": "ਭਟ ਮਥੁਰਾ",
+   "lines": 64,
+   "groups": 14
+  },
+  {
+   "id": "ALAM",
+   "name": "Poet Alam",
+   "gurmukhi": " ਜੀ",
+   "lines": 62,
+   "groups": 1
+  },
+  {
+   "id": "TRIL",
+   "name": "Bhagat Trilochan",
+   "gurmukhi": "ਭਗਤ ਤ੍ਰਿਲੋਚਨ",
+   "lines": 57,
+   "groups": 4
+  },
+  {
+   "id": "KIRT",
+   "name": "Bhatt Keerat",
+   "gurmukhi": "ਭਟ ਕੀਰਤ",
+   "lines": 40,
+   "groups": 8
+  },
+  {
+   "id": "SNDR",
+   "name": "Baba Sundar",
+   "gurmukhi": "ਬਾਬਾ ਸੁੰਦਰ",
+   "lines": 38,
+   "groups": 1
+  },
+  {
+   "id": "JALP",
+   "name": "Bhatt Jaalap",
+   "gurmukhi": "ਭਟ ਜਾਲਪ",
+   "lines": 31,
+   "groups": 5
+  },
+  {
+   "id": "DHNA",
+   "name": "Bhagat Dhanna",
+   "gurmukhi": "ਭਗਤ ਧੰਨਾ",
+   "lines": 31,
+   "groups": 3
+  },
+  {
+   "id": "BALH",
+   "name": "Bhatt Balh",
+   "gurmukhi": "ਭਟ ਬਲ੍ਹ",
+   "lines": 26,
+   "groups": 5
+  },
+  {
+   "id": "JEDV",
+   "name": "Bhagat Jaidev",
+   "gurmukhi": "ਭਟ ਜੈਦੇਵ",
+   "lines": 23,
+   "groups": 2
+  },
+  {
+   "id": "BKHA",
+   "name": "Bhatt Bhikha",
+   "gurmukhi": "ਭਟ ਭਿਖਾ",
+   "lines": 19,
+   "groups": 3
+  },
+  {
+   "id": "RMND",
+   "name": "Bhagat Ramanand",
+   "gurmukhi": "ਭਗਤ ਰਾਮਾਨੰਦ",
+   "lines": 16,
+   "groups": 1
+  },
+  {
+   "id": "BKHN",
+   "name": "Bhagat Bheekhan",
+   "gurmukhi": "ਭਗਤ ਭੀਖਨ",
+   "lines": 16,
+   "groups": 2
+  },
+  {
+   "id": "SDNA",
+   "name": "Bhagat Sadhna",
+   "gurmukhi": "ਭਗਤ ਸਧਨਾ",
+   "lines": 12,
+   "groups": 1
+  },
+  {
+   "id": "SALH",
+   "name": "Bhatt Salh",
+   "gurmukhi": "ਭਟ ਸਲ੍ਹ",
+   "lines": 12,
+   "groups": 2
+  },
+  {
+   "id": "HRBN",
+   "name": "Bhatt Harbans",
+   "gurmukhi": "ਭਟ ਹਿਰਬੰਸ",
+   "lines": 12,
+   "groups": 2
+  },
+  {
+   "id": "SAIN",
+   "name": "Bhagat Sain",
+   "gurmukhi": "ਭਗਤ ਸੈਣ",
+   "lines": 11,
+   "groups": 1
+  },
+  {
+   "id": "PMND",
+   "name": "Bhagat Parmanand",
+   "gurmukhi": "ਭਗਤ ਪਰਮਾਨੰਦ",
+   "lines": 10,
+   "groups": 1
+  },
+  {
+   "id": "SRDS",
+   "name": "Bhagat Surdas",
+   "gurmukhi": "ਭਗਤ ਸੂਰਦਾਸ",
+   "lines": 9,
+   "groups": 2
+  },
+  {
+   "id": "PIPA",
+   "name": "Bhagat Pipa",
+   "gurmukhi": "ਭਗਤ ਪੀਪਾ",
+   "lines": 7,
+   "groups": 1
+  },
+  {
+   "id": "BHLH",
+   "name": "Bhatt Bhalh",
+   "gurmukhi": "ਭਟ ਭਲ੍ਹ",
+   "lines": 4,
+   "groups": 1
+  }
+ ]
+}

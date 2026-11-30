@@ -105,6 +105,13 @@ related: Italy, Florence
   is, and the arithmetic (`src/form1040.ts`). In a lesson, a ```` ```form1040 ```` block (empty) draws the whole form, tap a line.
 - **`shown in: Taxes`** (front matter): the deck is also listed in that section, by name (the IRS, filed under the
   Treasury, shown in Policy › Taxes). One set of progress; the audit refuses a name no deck is filed under.
+- **Gurbani**: a ```` ```gurbani ```` block: `ang: 1`, optionally `bani: Japji Sahib, pauri 1` and `granth: Dasam Granth`,
+  then three lines per verse: the Gurmukhi, its transliteration, the English (a blank may sit in either of the last two).
+  Every line is checked against the Shabad OS database (`node scripts/build-sggs.mjs`); rules in guides/religion.md.
+  In a lesson, a ```` ```granth ```` block draws the map of the Guru Granth Sahib (`highlight: Sukhmani Sahib`), a
+  ```` ```taal ```` block the ghar → taal table. **`- [granth: Sukhmani Sahib] Where in the Granth is it?`**: the map,
+  its place lit on the flip (`src/sggs.ts`). **`angs:`, `raag:`, `author:`, `form:`, `ghar:`, `granth:`** (front
+  matter): a bani's anchors, shown atop its lesson (`ghar:` with its taal).
 - **A bureau map card**: `- [bureau: EGY] Which regional bureau covers Egypt?` (the country's ISO 3166 alpha-3 code;
   the answer comes from `src/bureaus.ts`).
 - **Membership maps**: `- [members: NATO] Picture NATO's members.` (the world waits blank; the flip lights the members)
