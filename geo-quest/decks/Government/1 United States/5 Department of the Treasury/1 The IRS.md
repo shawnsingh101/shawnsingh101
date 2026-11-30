@@ -55,6 +55,7 @@ lobbied against it.
 ## Where it came from
 - The IRS goes back to 1862, when an office was created to collect the {{Civil War|which war's?}} income tax.
 - The first Commissioner of Internal Revenue, under Abraham Lincoln, was {{George S. Boutwell|who?}}.
+![George Boutwell](commons:George Boutwell, Brady-Handy photo portrait, ca1870-1880.jpg)
 - Before 1953 the IRS was called the {{Bureau of Internal Revenue|what?}}.
 > Renamed in President Truman's reorganization after bribery scandals.
 

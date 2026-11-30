@@ -30,6 +30,7 @@ as of: November 2026
 ![Jacob Helberg](commons:Jacob Helberg at DLD Munich Conference 2024 (cropped).jpg)
 - Jason Evans is the Under Secretary for {{Management|which?}}.
 as of: November 2026
+![Jason Evans](uploads/jason-evans-20261130030044.jpg)
 - Sarah Rogers is the Under Secretary for {{Public Diplomacy|which?}} and Public Affairs.
 as of: November 2026
 - Thomas DiNanno is the Under Secretary for {{Arms Control and International Security|which?}}.
@@ -41,8 +42,10 @@ as of: November 2026
 ## The regional bureaus
 - The Assistant Secretary for Western Hemisphere Affairs is {{Juan Pablo Segura|who?}}.
 as of: November 2026
+![Juan Pablo Segura](uploads/juan-pablo-segura-20261130025845.jpg)
 - The Assistant Secretary for European and Eurasian Affairs is {{Brendan Hanrahan|who?}}.
 as of: November 2026
+![Brendan Hanrahan](uploads/brendan-hanrahan-20261130025925.jpg)
 - The Assistant Secretary for Near Eastern Affairs is {{Donald Blome|who?}}.
 as of: November 2026
 ![Donald Blome](commons:Donald Blome, U.S. Ambassador (cropped).jpg)
