@@ -10,6 +10,7 @@ import { chapterName, objectiveName } from './secplus';
 import { bureauOf, bureauAnswer } from './bureaus';
 import { membership, memberCount } from './memberships';
 import { parseHand, answerFor } from './blackjack';
+import { lookup as granthPlace } from './sggs';
 
 export interface NoteCard {
   pre: string; answer: string; post: string;  // cloze: "pre [answer] post"; front/back: pre = front, answer = back
@@ -26,6 +27,7 @@ export interface NoteCard {
   asOf?: string;                               // an "as of: November 2026" line: true for now, not for good (a live topic's current state)
   code?: { lang: string; text: string };       // a fenced code block: shown with the question. A \u0000 in it marks the card's blank
   bureau?: string;                             // "[bureau: EGY] Which bureau covers Egypt?": a map card (src/bureaus.ts), the country's ISO code
+  granth?: string;                             // "[granth: Sukhmani Sahib] Where is it?": the map of the Guru Granth Sahib, the place lit on the flip (src/sggs.ts)
   hand?: string;                               // "[hand: 10S 6H | 10C] What do you do?": a blackjack hand (src/blackjack.ts), your cards | the dealer's
   members?: { code: string; whose: boolean }; // "[members: NATO]" / "[whose: NATO]": a membership map card (src/memberships.ts)
   recall?: Recall;                             // a parts card: a ```parts block under a plain bullet, recalled one part at a time
@@ -80,12 +82,16 @@ export interface Deck { file: string; id: string; title: string; subject: string
   cap: number[]; crs: string[];             // Policy: CAP subtopic codes and CRS policy areas (src/policy.ts), `cap: 1709`, `crs: …`
   shelves: string[];                         // `shelves: Music, Philosophy` (front matter): also listed in those subjects (People decks)
   shownIn: string[];                         // `shown in: Taxes` (front matter): also listed in those sections, by name (the IRS, filed under Treasury, shown in Taxes)
+  anchors: { key: string; value: string }[]; // Gurbani decks: `angs:`, `raag:`, `author:`, `form:`, `ghar:`, `granth:` (front matter), shown atop the lesson
   icon?: string;                             // `icon: star` (front matter): the deck's icon in the Library (an IconName)
   device?: boolean;                          // made in the app and kept on this device only (Progress.myDecks)
   cards: { id: string; card: NoteCard }[] }
 
 // Language names a deck can use → codes for the device voice.
 const LANG_CODE: Record<string, string> = { maori: 'mi', 'māori': 'mi', catalan: 'ca', croatian: 'hr', czech: 'cs', danish: 'da', swedish: 'sv', arabic: 'ar', punjabi: 'pa', hebrew: 'he', italian: 'it', hindi: 'hi', greek: 'el', latin: 'it', sanskrit: 'hi', japanese: 'ja', chinese: 'zh', mandarin: 'zh', spanish: 'es', french: 'fr', german: 'de', persian: 'fa', portuguese: 'pt', russian: 'ru', korean: 'ko', turkish: 'tr', urdu: 'ur', polish: 'pl', hungarian: 'hu', vietnamese: 'vi', swahili: 'sw', amharic: 'am', armenian: 'hy', georgian: 'ka', tibetan: 'bo', thai: 'th', dutch: 'nl', bulgarian: 'bg', finnish: 'fi', norwegian: 'nb', icelandic: 'is', ukrainian: 'uk', romanian: 'ro', indonesian: 'id', malay: 'ms' };
+
+/** A Gurbani deck's anchors (front matter), in the order the lesson shows them. */
+export const ANCHORS = ['granth', 'angs', 'raag', 'author', 'form', 'ghar'];
 
 /** Short, stable hash for card ids (FNV-1a, base 36). */
 function hash(s: string) { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
@@ -269,6 +275,10 @@ export function parseDeck(file: string, text: string): Deck {
     // "[bureau: EGY] Which regional bureau covers Egypt?": a map card; the answer comes from src/bureaus.ts.
     const bu = /^\[bureau:\s*([A-Za-z]{3})\]\s*(.+)$/i.exec(t);
     if (bu) { const b = bureauOf(bu[1]); add({ pre: bu[2], answer: b ? bureauAnswer(b) : '', post: '', front: true, bureau: bu[1].toUpperCase() }, 'bureau:' + bu[1].toUpperCase()); continue; }
+    // "[granth: Sukhmani Sahib] Where in the Granth is Sukhmani Sahib?": the strip of the Granth's angs, the place lit
+    // once flipped; the answer (its angs and raag) comes from src/sggs.ts.
+    const gr = /^\[granth:\s*([^\]]+)\]\s*(.+)$/i.exec(t);
+    if (gr) { const g = granthPlace(gr[1]); add({ pre: gr[2], answer: g ? g.where.charAt(0).toUpperCase() + g.where.slice(1) : '', post: '', front: true, granth: gr[1].trim() }, 'granth:' + gr[1].trim().toLowerCase()); continue; }
     // "[hand: 10S 6H | 10C] What do you do?": a blackjack hand drawn as cards; the move comes from the strategy chart in
     // src/blackjack.ts (checked against the odds by the audit), and is part of the fingerprint, so a fix brings it back.
     const hd = /^\[hand:\s*([^\]]+)\]\s*(.+)$/i.exec(t);
@@ -328,7 +338,8 @@ export function parseDeck(file: string, text: string): Deck {
   // The intro keeps its lines (a book's summary page has paragraphs); `depth: deep` marks a deck of deep cuts.
   return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, deep: meta.depth === 'deep', lesson,
     objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null,
-    cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), shownIn: (meta['shown in'] ?? '').split(',').map(s => s.trim()).filter(Boolean), ...(meta.icon ? { icon: meta.icon } : {}), cards };
+    cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), shownIn: (meta['shown in'] ?? '').split(',').map(s => s.trim()).filter(Boolean),
+    anchors: ANCHORS.filter(k => meta[k]).map(k => ({ key: k, value: meta[k] })), ...(meta.icon ? { icon: meta.icon } : {}), cards };
 }
 
 // Every deck file under geo-quest/decks (bundled at build time; README files are documentation, not decks).
@@ -405,7 +416,7 @@ export function registerNotes(): Place[] {
     // Deep cuts unlock once half of the core deck beside them (same folder, not deep) is known.
     const core = d.deep ? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/') && d.title.startsWith(x.title)) ?? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/')) : undefined;
     if (!GROUPS.some(g => g.id === gid)) GROUPS.push({ id: gid, section: chain[chain.length - 1], name: d.title, layer: 'note', topics: [{ id: 'notes', name: 'Cards', icon: (d.icon ?? 'book') as IconName }], note: d.intro ?? undefined, ...(d.device ? { device: true } : {}), ...(core ? { requires: `n-${core.id}/notes` } : {}),
-      ...(d.lesson ? { lesson: d.lesson } : {}), ...(d.objectives.length || d.chapter ? { secplus: { objectives: d.objectives, chapter: d.chapter } } : {}) });
+      ...(d.lesson ? { lesson: d.lesson } : {}), ...(d.objectives.length || d.chapter ? { secplus: { objectives: d.objectives, chapter: d.chapter } } : {}), ...(d.anchors.length ? { anchors: d.anchors } : {}) });
     for (const { id, card } of d.cards) out.push({ id, layer: 'note', group: gid, name: card.context ?? d.title, capitals: [], capitalAnswer: null, card, deckTitle: d.title, deckPath: [d.subject, ...d.path], native: card.native.length ? card.native : undefined, species: card.species } as unknown as Place);
   }
   // Lenses: a deck tagged `era: Prehistory` is also listed under <subject> › By era › All prehistory, next to every

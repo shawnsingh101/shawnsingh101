@@ -15,6 +15,35 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Sikhism** (v1.58, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
+from Wikipedia's History of Sikhism, Nitnem's Dasam Granth banis kept apart. Built for it: the ```` ```gurbani ```` block
+(Gurmukhi, transliteration, English, with the ang; every line checked against the Shabad OS database by
+`scripts/build-sggs.mjs` → `data/gurbani-checked.json`, refused by the audit otherwise; Dasam Granth lines purple and
+labelled), the map of the Granth (`data/sggs.json`, `src/sggs.ts`, ```` ```granth ```` in lessons, `[granth: …]` cards),
+the ghar → taal table with beats, claps and waves (```` ```taal ````, `ghar:` anchor), and a bani's anchors atop its
+lesson (`granth`, `angs`, `raag`, `author`, `form`, `ghar`). Decisions: English in our own words; where Prof. Sahib
+Singh, Manmohan Singh and Sant Singh Khalsa differ, one card per reading, named; transliteration hand-written to the
+guide's scheme (word count checked); ghar 5–17 shown as beats and claps only (no standard form). The owner's plan, one
+step per session, each ending with a pull request and the text to paste into the next session:
+1. ~~Structure, map, three-line rule, How the Granth is built (62 cards), Japji Sahib (103 cards)~~ (v1.58).
+2. **So Dar, So Purakh, Sohila** (`1 Before the raags/`), and **History › History of Sikhism, chapter 1** (the Guru
+   period, 1469–1708, one section per Guru; `shown in: Sikhism`, `era: Early modern`). Add So Dar's shabads to
+   `BANIS` only if a card needs them.
+3. **After the raags** (`3 After the raags/`: Salok Sahaskriti, Gatha, Phunhe, Chaubole, Salok Kabir, Salok Farid,
+   the Swayye, Salok Vaaran te Vadheek, Salok Mahala 9, Mundavani, Raagmala; core cards each) and **the Dasam Granth's
+   Nitnem banis** (`2 Banis of the Dasam Granth/`: Jaap Sahib, Tav Prasad Savaiye, Benti Chaupai, with
+   `granth: Dasam Granth` on every deck and block).
+4. **The raags** (`2 The raags/`, 31 folders in order, a short deck each: angs, sub-raags, ghars used, mood, authors),
+   with the well-known banis as decks inside their raag: Sukhmani Sahib, Asa di Var, Anand Sahib, Laavan, Alahniyan
+   first; then By raag / By author lenses if the owner wants them.
+5. **Authors** (`4 Authors/`: the six Gurus' bani, the 15 Bhagats, the 11 Bhatts, the others) and **History chapters
+   2–8** (Banda Singh Bahadur to the present). After that, deep dives where the owner points (Guru Nanak as a People
+   deck; a bani's section, a line, a word).
+Open: the Commons pictures used were picked from a search (Kartarpur Bir, Takht Sri Damdama Sahib); the API was rate
+limited when checking sizes. Raag Gauri's headings show no ghar numbers in the database (`data/sggs.json`); check
+before writing step 4's Gauri deck. The landing page's What's new is now clamped to two lines (a long note had covered
+Start on phones).
+
 **Policy** (v1.53–v1.57, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
 lens, the policy map on the subject page, state maps (`[members:]` with `states:`). Done: How policy works (seven
 questions, the tools of government); **step 1, AI policy › United States**: The landscape, Federal, What the states

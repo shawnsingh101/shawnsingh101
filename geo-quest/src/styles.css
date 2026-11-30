@@ -1448,3 +1448,66 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .f1040-n small { font-weight: 600; font-size: .62rem; color: var(--muted); }
 .f1040-name { display: block; font-size: .72rem; font-weight: 600; color: var(--muted); }
 .f1040-name .blank { font-weight: 400; }
+
+/* Gurbani: a quoted line in three lines (Gurmukhi, transliteration, English). Dasam Granth lines in their own color. */
+.gurbani { --gb: #c49a1d; margin: .7rem 0 .9rem; padding: .8rem .95rem .7rem; border-radius: 14px; background: color-mix(in srgb, var(--gb) 7%, var(--surface)); border: 1px solid color-mix(in srgb, var(--gb) 30%, var(--line)); border-left: 4px solid var(--gb); text-align: left; }
+.gurbani.dasam { --gb: #8a56c9; }
+.gurbani figcaption { display: flex; flex-wrap: wrap; gap: .15rem .6rem; align-items: baseline; font-size: .7rem; letter-spacing: .03em; color: var(--muted); margin-bottom: .45rem; }
+.gurbani figcaption b { color: color-mix(in srgb, var(--gb) 75%, var(--ink)); text-transform: uppercase; letter-spacing: .06em; }
+.gurbani figcaption em { font-style: normal; font-weight: 700; color: var(--gb); }
+.gb-verse + .gb-verse { margin-top: .6rem; padding-top: .55rem; border-top: 1px dashed color-mix(in srgb, var(--gb) 25%, var(--line)); }
+.gurbani p { margin: 0; }
+.gb-gm { font-family: 'Noto Sans Gurmukhi', 'Raavi', 'Mukta Mahee', var(--font); font-size: 1.18rem; line-height: 1.55; color: var(--ink); }
+.gb-gm .say { vertical-align: middle; margin-left: .35rem; }
+.gb-roman { font-style: italic; font-size: .92rem; color: color-mix(in srgb, var(--ink) 80%, var(--muted)); margin-top: .15rem !important; }
+.gb-en { font-size: .92rem; margin-top: .2rem !important; }
+.gurbani .blank, .gurbani .fill { font-size: .85rem; font-style: normal; }
+
+/* The map of the Guru Granth Sahib: the angs as a strip, the sections as tiles. */
+.granth { margin: .8rem 0 1rem; padding: .85rem .9rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); }
+.granth > p { margin: 0 0 .5rem; }
+.granth-strip { position: relative; height: 26px; border-radius: 8px; overflow: hidden; background: var(--line); }
+.gs-seg { position: absolute; top: 0; bottom: 0; padding: 0; border: 0; border-right: 1px solid color-mix(in srgb, var(--surface) 70%, transparent); opacity: .75; cursor: pointer; }
+.gs-seg.sel, .gs-seg:hover { opacity: 1; }
+.gs-lit { position: absolute; top: -2px; bottom: -2px; border-radius: 4px; background: var(--accent); box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent); animation: rise .3s ease both; pointer-events: none; }
+.granth-parts { display: flex; justify-content: space-between; gap: .4rem; font-size: .68rem; color: var(--muted); margin-top: .3rem; }
+.granth-parts span { display: flex; flex-direction: column; line-height: 1.3; } .granth-parts span:nth-child(2) { align-items: center; } .granth-parts span:last-child { align-items: flex-end; }
+.granth-parts b { font-weight: 700; }
+.granth-parts .gp-before b { color: #a07d10; } .granth-parts .gp-raag b { color: #3d6fd6; } .granth-parts .gp-after b { color: #1f8f62; }
+.granth-pick { margin: .55rem 0 .2rem; font-size: .88rem; }
+.granth-pick span[lang] { font-family: 'Noto Sans Gurmukhi', var(--font); margin-left: .2rem; }
+.granth-banis { display: block; font-size: .8rem; color: var(--muted); margin-top: .2rem; }
+.granth-tiles h4 { margin: .7rem 0 .3rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.granth-tiles > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 4px; }
+.gt { display: flex; flex-direction: column; align-items: flex-start; padding: .35rem .5rem; border-radius: 8px; border: 1px solid transparent; background: color-mix(in srgb, var(--c) 13%, var(--surface)); border-left: 3px solid color-mix(in srgb, var(--c) 70%, transparent); color: var(--ink); text-align: left; cursor: pointer; }
+.gt b { font-size: .78rem; } .gt small { font-size: .66rem; color: var(--muted); }
+.gt.sel { border-color: var(--accent); }
+.granth-card { margin: .4rem 0 .6rem; }
+
+/* A ghar's taal: the beats grouped into divisions, each opened by its clap (X, 2, 3…) or wave (0). */
+.taal { margin: .6rem 0; }
+.taal > p { margin: 0 0 .4rem; font-size: .88rem; }
+.taal-row { margin-top: .6rem; } .taal-row p { margin: 0 0 .25rem; }
+.taal-beats { display: flex; flex-wrap: wrap; gap: 6px; }
+.taal-vib { display: flex; align-items: stretch; gap: 3px; padding: 3px; border-radius: 9px; background: color-mix(in srgb, #3d6fd6 10%, var(--surface)); }
+.taal-vib.khali { background: color-mix(in srgb, var(--muted) 10%, var(--surface)); }
+.taal-vib > div { display: flex; gap: 3px; }
+.taal-mark { display: grid; place-items: center; min-width: 1.4rem; font-weight: 800; font-size: .8rem; color: #3d6fd6; }
+.taal-vib.khali .taal-mark { color: var(--muted); }
+.taal-beat { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 2.3rem; padding: .2rem .25rem; border-radius: 6px; background: var(--surface); font-size: .74rem; font-weight: 600; }
+.taal-beat small { font-size: .58rem; color: var(--muted); font-weight: 400; }
+
+/* A Gurbani deck's anchors, atop its lesson. */
+.anchors { margin: .2rem 0 1rem; padding: .7rem .85rem; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.anchors dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: .35rem .9rem; margin: 0; }
+.anchors dt { font-size: .64rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.anchors dd { margin: 0; font-size: .88rem; font-weight: 600; }
+.anchors .dasam dd { color: #8a56c9; }
+
+/* The landing's "What's new" is the first two lines of the latest note: a long note must never cover Start. */
+.landing-version .muted { display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 40rem; }
+
+/* The speaker: a note when the device has no voice for the language. */
+.say-wrap { position: relative; display: inline-flex; align-items: center; vertical-align: middle; }
+.say-none { position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%); white-space: nowrap; z-index: 5; font: 500 .72rem/1.2 var(--font); color: var(--surface); background: var(--ink); padding: .3rem .55rem; border-radius: 8px; animation: rise .2s ease both; }
+.gb-voice { font-family: var(--font); font-size: .62rem; color: var(--muted); margin-left: .3rem; vertical-align: middle; white-space: nowrap; }
