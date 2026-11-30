@@ -18,7 +18,7 @@ export function Gurbani({ text, blank }: { text: string; blank?: ReactNode }) {
       </figcaption>
       {g.verses.map((v, i) => (
         <div key={i} className="gb-verse">
-          <p className="gb-gm" lang="pa"><bdi>{v.gurmukhi.replace(/ (?=॥)/g, '\u00a0')}</bdi><Say text={v.gurmukhi.replace(/[॥੦-੯;,]/g, ' ')} code="pa" /></p>
+          <p className="gb-gm" lang="pa"><bdi>{v.gurmukhi.replace(/ (?=॥)/g, '\u00a0')}</bdi><Say text={v.gurmukhi.replace(/[॥੦-੯;,]/g, ' ')} code="pa" label="Your device's voice reads modern Punjabi (or Hindi, if it has no Punjabi voice), not Gurbani pronunciation: follow the transliteration" /><small className="gb-voice">device voice, not Gurbani pronunciation</small></p>
           <p className="gb-roman">{show(v.roman)}</p>
           <p className="gb-en">{show(v.english)}</p>
         </div>

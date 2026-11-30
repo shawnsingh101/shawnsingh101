@@ -1,6 +1,10 @@
 import type { Audio, Capital, Chinese, NativeName, Place } from '../types';
 import { useProgress } from '../srs';
+import { useState } from 'react';
 import { Icon } from './Icons';
+import { gurmukhiToDevanagari } from '../gurmukhi';
+
+const GURMUKHI = /[\u0A00-\u0A7F]/;
 
 // ---- pronunciation ------------------------------------------------------------------
 // A real recording from Wikimedia Commons when Wikidata has one in that language,
@@ -9,23 +13,42 @@ import { Icon } from './Icons';
 const NEAREST: Record<string, string> = { grc: 'el', la: 'it', sa: 'hi', lzh: 'zh-CN', nn: 'nb', no: 'nb', akk: 'ar' };
 const bcp47 = (code?: string) => (!code ? undefined : code === 'zh-hans' || code === 'zh' ? 'zh-CN' : code === 'zh-hant' ? 'zh-TW' : NEAREST[code] ?? code);
 
-function speak(text: string, code?: string) {
-  if (!('speechSynthesis' in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
-  const lang = bcp47(code);
-  if (lang) {
-    u.lang = lang;
-    // Prefer the device's best voices (Apple "Premium/Enhanced", Google, Microsoft "Natural"/neural) over the basic default.
-    const all = speechSynthesis.getVoices();
-    const match = all.filter(v => v.lang.toLowerCase().startsWith(lang.toLowerCase()));
-    const pool = match.length ? match : all.filter(v => v.lang.toLowerCase().startsWith(lang.split('-')[0]));
-    const score = (v: SpeechSynthesisVoice) => (/premium/i.test(v.name) ? 5 : /enhanced|natural|neural/i.test(v.name) ? 4 : /google/i.test(v.name) ? 3 : /siri/i.test(v.name) ? 2 : 0) + (v.localService ? 0 : 0.5);
-    const v = [...pool].sort((a, b) => score(b) - score(a))[0];
-    if (v) u.voice = v;
+// The voice list loads late in some browsers (Chrome returns none on the first call), so it's read once early and
+// kept up to date; speaking itself must stay synchronous inside the tap, or iPhones refuse to speak.
+let VOICES: SpeechSynthesisVoice[] = [];
+if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+  const load = () => { VOICES = speechSynthesis.getVoices(); };
+  load(); speechSynthesis.addEventListener?.('voiceschanged', load);
+}
+function bestVoice(lang: string): SpeechSynthesisVoice | undefined {
+  const all = VOICES.length ? VOICES : (VOICES = speechSynthesis.getVoices());
+  const match = all.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(lang.toLowerCase()));
+  const pool = match.length ? match : all.filter(v => v.lang.toLowerCase().startsWith(lang.split('-')[0].toLowerCase()));
+  // Prefer the device's best voices (Apple "Premium/Enhanced", Google, Microsoft "Natural"/neural) over the basic default.
+  const score = (v: SpeechSynthesisVoice) => (/premium/i.test(v.name) ? 5 : /enhanced|natural|neural/i.test(v.name) ? 4 : /google/i.test(v.name) ? 3 : /siri/i.test(v.name) ? 2 : 0) + (v.localService ? 0 : 0.5);
+  return [...pool].sort((a, b) => score(b) - score(a))[0];
+}
+
+/** Says the text; returns false when the device has no voice that can read it. Punjabi: most devices have no
+ *  Punjabi voice (none on iPhone, iPad, Mac or Windows), and asking for one is silent; Gurmukhi is then written in
+ *  Devanagari (src/gurmukhi.ts) and read by the Hindi voice, which says Punjabi words closely. */
+function speak(text: string, code?: string): boolean {
+  if (!('speechSynthesis' in window)) return false;
+  let lang = bcp47(code), say = text;
+  let v = lang ? bestVoice(lang) : undefined;
+  if (!v && (lang?.startsWith('pa') || GURMUKHI.test(text))) {
+    const hi = bestVoice('hi');
+    if (hi) { v = hi; lang = hi.lang; say = gurmukhiToDevanagari(text); }
   }
+  // No voice for the language: say nothing rather than read the word in the wrong language (or stay silently stuck).
+  if (lang && !v && VOICES.length) return false;
+  const u = new SpeechSynthesisUtterance(say);
+  if (lang) u.lang = lang;
+  if (v) u.voice = v;
   u.rate = 0.85;
   speechSynthesis.cancel();
   speechSynthesis.speak(u);
+  return true;
 }
 
 function play(urls: string[], fallback: () => void) {
@@ -37,14 +60,19 @@ function play(urls: string[], fallback: () => void) {
   a.play().catch(next);
 }
 
-export function Say({ text, code, audio }: { text: string; code?: string; audio?: Audio }) {
+export function Say({ text, code, audio, label }: { text: string; code?: string; audio?: Audio; label?: string }) {
   const base = code?.split('-')[0];
   const urls = audio && base ? Object.entries(audio).find(([k]) => k.split('-')[0] === base)?.[1] ?? [] : [];
+  const [none, setNone] = useState(false);
+  const title = urls.length ? 'Recording by a native speaker' : label ?? 'Device voice';
   return (
-    <button className={'say' + (urls.length ? ' rec' : '')} aria-label={`Pronounce ${text}`} title={urls.length ? 'Recording by a native speaker' : 'Device voice'}
-      onClick={e => { e.stopPropagation(); play(urls, () => speak(text, code)); }}>
-      <Icon name="sound" size={14} />
-    </button>
+    <span className="say-wrap">
+      <button className={'say' + (urls.length ? ' rec' : '')} aria-label={`Pronounce ${text}`} title={title}
+        onClick={e => { e.stopPropagation(); play(urls, () => { if (!speak(text, code)) { setNone(true); setTimeout(() => setNone(false), 3500); } }); }}>
+        <Icon name="sound" size={14} />
+      </button>
+      {none && <span className="say-none" role="status">No voice for this language on this device</span>}
+    </span>
   );
 }
 
