@@ -47,6 +47,7 @@ related: Philadelphia
 - The deal giving the House seats by population and the Senate two per state is the Great Compromise, also called the {{Connecticut|which?}} Compromise.
 - The compromise that counted enslaved people as three of every five persons for representation was the {{Three-Fifths|what?}} Compromise.
 - The delegate who wrote the Constitution's final wording, including the Preamble, was Gouverneur {{Morris|who?}}.
+![Gouverneur Morris](commons:Portrait of Gouverneur Morris (1752-1816), 1817 (cropped).jpg)
 - The Constitution was signed on {{September 17|what date?}}, 1787, now Constitution Day.
 - The Constitution was signed by {{39|how many?}} delegates.
 - The famous painting of the signing in the Capitol is by Howard Chandler {{Christy|which painter?}}.

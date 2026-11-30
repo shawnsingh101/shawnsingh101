@@ -20,19 +20,24 @@ In January 2025 the new administration announced it would leave the **World Heal
 ## Leaving
 - The US withdrawal from the World Health Organization took effect in {{January 2026|when?}}, one year after notice.
 as of: November 2026
+![World Health Organization Flag](commons:World Health Organization Flag.jpg)
 - The US withdrawal from the Paris Agreement took effect in {{January 2026|when?}}, the second time it has left.
 as of: November 2026
+![Secretary Kerry Holds Granddaughter Dobbs-Higginson on Lap While Signing COP21 Climate Change Agreement at UN General Assembly Hall in New York (26512345421)](commons:Secretary Kerry Holds Granddaughter Dobbs-Higginson on Lap While Signing COP21 Climate Change Agreement at UN General Assembly Hall in New York (26512345421).jpg)
 - The UN agency the US announced in July 2025 it would leave for the second time, effective December 31, 2026, is {{UNESCO|which agency?}}.
 as of: November 2026
+![Flag of UNESCO](commons:Flag of UNESCO.svg)
 - A January 2026 presidential memorandum ordered the US to withdraw from {{66|how many?}} international organizations, among them the UN climate convention.
 as of: November 2026
 
 ## Lapsed
 - When New START expired in February 2026, the US said any new nuclear arms deal should also include {{China|which country?}}.
 as of: November 2026
+![Obama and Medvedev sign Prague Treaty 2010](commons:Obama and Medvedev sign Prague Treaty 2010.jpeg)
 
 ## Being decided
 - The race to succeed Guterres as UN Secretary-General is being decided by straw polls in the {{Security Council|which body?}}, where each permanent member holds a veto.
 as of: November 2026
+![United Nations Headquarters - Security Council chamber, straight-on view](commons:United Nations Headquarters - Security Council chamber, straight-on view.jpg)
 - By the informal rotation, the next UN Secretary-General is expected to come from {{Latin America and the Caribbean|which region?}}.
 as of: November 2026
