@@ -36,19 +36,25 @@ the Nazis claim him. He died in 1900 and is buried in Röcken.
 related: Röcken, Germany
 - Nietzsche was born in 1844 in the village of {{Röcken|which village?}}, near Leipzig, where his father was the Lutheran pastor.
 native: Röcken (German)
+![Nietzche's childhood home](commons:Geburtshaus Friedrich Nietzsches mit Skulpturengruppe Röcken.jpg)
 - He went to {{Schulpforta|which school?}}, an elite boarding school in a former monastery.
 native: Schulpforta (German)
+![Schulpforta 1900](commons:Schulpforta 1900.jpg)
 - As a student in Leipzig he discovered the philosophy of {{Arthur Schopenhauer|whom?}}.
 native: Arthur Schopenhauer (German)
+![Arthur Schopenhauer](commons:Arthur Schopenhauer by J Schäfer, 1859b.jpg)
 
 ## The young professor
 related: Basel, Switzerland
 - In 1869, aged only 24, he became a professor at the University of {{Basel|which city?}}.
 native: Basel (German)
+![University of Basel (Switzerland)](commons:11-11-24-basel-by-ralfr-035.jpg)
 - On moving to Switzerland he gave up his Prussian citizenship and remained {{stateless|what?}} for the rest of his life.
 - He became a close friend of the composer {{Richard Wagner|whom?}}, and later broke with him.
 native: Richard Wagner (German)
+![Richard Wagner](commons:RichardWagner.jpg)
 - His first book, The Birth of Tragedy (1872), sets Apollonian order against {{Dionysian|what?}} frenzy in Greek art.
+![Bacchus by Paulus Bor](commons:Paulus Bor - Bacchus - WGA02449.jpg)
 
 ## The wanderer
 related: Sils Maria, Nice, Genoa, Turin
@@ -58,6 +64,7 @@ related: Sils Maria, Nice, Genoa, Turin
 native: ewige Wiederkunft (German)
 - In 1882 he proposed to {{Lou Salomé|whom?}}, who turned him down; the three of them posed for a photograph with their friend Paul Rée.
 native: Lou Salomé (German)
+![Lou Salomé, Paul Rée, and Friedrich Nietzche](commons:Nietzsche paul-ree lou-von-salome188.jpg)
 
 ## The books
 - The line {{God is dead|what line?}} comes from The Gay Science (1882).
@@ -75,5 +82,7 @@ related: Turin, Weimar
 native: Torino (Italian)
 - His sister, {{Elisabeth Förster-Nietzsche|who?}}, controlled his papers after his collapse and bent them to her nationalist and antisemitic views.
 native: Elisabeth Förster-Nietzsche (German)
+![Elisabeth Förster-Nietzsche](commons:Elisabeth förster 1894a.JPG)
 - He spent his last years in his sister's care in {{Weimar|which city?}}, where he died in 1900.
 native: Weimar (German)
+![Nietzche](commons:Nietzsche Olde 11.JPG)

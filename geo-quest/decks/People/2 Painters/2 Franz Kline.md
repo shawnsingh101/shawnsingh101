@@ -38,6 +38,7 @@ related: Wilkes-Barre, Pennsylvania, Philadelphia
 ![Wilkes-Barre, Kline's hometown](commons:Wilkes-Barre.jpg)
 - Kline was born in 1910 in {{Wilkes-Barre|which city?}}, a coal and railroad city in northeastern Pennsylvania.
 - After his father's death he was sent to {{Girard College|which school?}} in Philadelphia, a boarding school for fatherless boys.
+![Girard College](commons:PH(1897) p21 GIRARD COLLEGE.jpg)
 
 ## Training
 related: Boston, London
@@ -47,8 +48,10 @@ related: Boston, London
 ## New York
 related: New York City, Greenwich Village
 - In 1938 he settled in {{Greenwich Village|which neighborhood?}}, painting cityscapes, portraits and murals for bars to get by.
+![Greenwich Village](commons:Greenwich Village (27483343909).jpg)
 - Around 1949, a friend's projector blew his small sketches up on the wall and showed him pure abstraction; the friend was {{Willem de Kooning|who?}}.
 native: Willem de Kooning (Dutch)
+![Willem de Kooning](uploads/willem-de-kooning-20261130192308.jpg)
 - His first solo show, in 1950 at the {{Egan Gallery|which gallery?}}, introduced his black-and-white abstractions.
 
 ## The paintings
@@ -56,7 +59,9 @@ native: Willem de Kooning (Dutch)
 - He belonged to the {{Abstract Expressionists|which movement?}} of the New York School, with Jackson Pollock and Willem de Kooning.
 - For his strokes he often used {{house painters' brushes|what?}} and cheap commercial enamel paint.
 - Many titles name places and trains of his Pennsylvania youth: {{Chief|which painting?}} (1950), at MoMA, is named after a train.
+![Franz Kline Chief 1950](uploads/franz-kline-chief-1950-20261130194032.jpg)
 - In the late 1950s he brought {{color|what?}} back into some of his paintings.
+![Franz Kline Black Reflections 1959](uploads/franz-kline-black-reflections-1959-20261130194312.jpg)
 
 ## Last years
 related: North Carolina
