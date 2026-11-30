@@ -45,16 +45,24 @@ step per session, each ending with a pull request and the text to paste into the
    (page 290) quoted and the longer traditions mentioned, not quoted. Code: lessons now render `*italic*` (it had shown
    raw asterisks in about 60 decks, the earlier Sikhism lessons among them). Counts per author follow the database's
    headings (Farid 130 with 3 of Guru Amar Das and 8 of Guru Arjan; Kabir 243 with 1 and 5; Vadheek 152).
-4. **The raags** (`2 The raags/`, 31 folders in order, a short deck each: angs, sub-raags, ghars used, mood, authors),
-   with the well-known banis as decks inside their raag: Sukhmani Sahib, Asa di Var, Anand Sahib, Laavan, Alahniyan
-   first; then By raag / By author lenses if the owner wants them.
+4. ~~The raags~~ (v1.61): `2 The raags/` 1 Sri … 31 Jaijavanti, each `1 Raag <name>.md` (one template: angs, place in
+   order, sub-raags and ghars from the headings, mood, time where a source gives one, Gurus and Bhagats, vars and their
+   dhunis, one or two shabads; 10–22 cards each), and five bani decks inside their raags: Sukhmani Sahib (Gauri), Asa di
+   Var (Asa), Anand Sahib (Ramkali), Laavan (Suhi), Alahniyan (Vadhans) (33–45 cards each; about 670 cards in all). Decisions: Gauri's
+   headings name no ghar (checked: none from ang 151 to 346), said on a card; Laavan carry `ghar: 1` (the chhant heading
+   above them) and Alahniyan `ghar: 5`; the other banis name none. Moods are Wikipedia's *Sikh music* list (the list
+   SikhiWiki gives); times from SearchGurbani's and SikhiWiki's time tables as quoted in search results, since
+   sikhiwiki.org, searchgurbani.com and fandom.com were blocked from this environment. A line standing at two angs can
+   be checked at only one (the Aarti: Dhanasri quotes another shabad instead; rule in guides/religion.md). No new
+   `BANIS` entries were needed. Not built: By raag / By author lenses (ask the owner).
 5. **Authors** (`4 Authors/`: the six Gurus' bani, the 15 Bhagats, the 11 Bhatts, the others) and **History chapters
    2–8** (Banda Singh Bahadur to the present). After that, deep dives where the owner points (Guru Nanak as a People
    deck; a bani's section, a line, a word).
-Next: step 4 (the raags). Open: the Commons pictures used were picked from a search (Kartarpur Bir, Takht Sri Damdama Sahib); the API was rate
-limited when checking sizes. Raag Gauri's headings show no ghar numbers in the database (`data/sggs.json`); check
-before writing step 4's Gauri deck. The landing page's What's new is now clamped to two lines (a long note had covered
-Start on phones).
+Next: step 5 (Authors, History chapters 2–8). Open: times are missing for 11 raags (Gauri, Vadhans, Jaitsri, Bairari,
+Tilang, Gond, Mali Gaura, Maru, Tukhari, Kedara, Kalyan): fill them, and check the moods, against SikhiWiki's raag pages
+and "Timings For Gurbani Raag" when the site can be reached (or ask the owner to paste them). The Commons pictures used
+were picked from a search (Kartarpur Bir, Takht Sri Damdama Sahib); the API was rate limited when checking sizes. The
+landing page's What's new is clamped to two lines.
 
 **Policy** (v1.53–v1.57, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
 lens, the policy map on the subject page, state maps (`[members:]` with `states:`). Done: How policy works (seven
