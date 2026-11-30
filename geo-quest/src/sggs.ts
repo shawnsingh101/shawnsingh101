@@ -55,6 +55,11 @@ export const BANIS: Bani[] = [
   { name: 'Oankar', gurmukhi: 'ਓਅੰਕਾਰੁ', from: 929, to: 938, section: 'ramkali', author: 'Guru Nanak', form: 'an acrostic of 54 pauris' },
   { name: 'Sidh Gosht', gurmukhi: 'ਸਿਧ ਗੋਸਟਿ', from: 938, to: 946, section: 'ramkali', author: 'Guru Nanak', form: 'a dialogue with the Siddhas, 73 pauris' },
   { name: 'Barah Maha (Tukhari)', gurmukhi: 'ਬਾਰਹ ਮਾਹਾ ਤੁਖਾਰੀ', from: 1107, to: 1110, section: 'tukhari', author: 'Guru Nanak', form: 'twelve months, seventeen stanzas' },
+  { name: 'Majh ki Var', gurmukhi: 'ਵਾਰ ਮਾਝ ਕੀ', from: 137, to: 150, section: 'majh', author: 'Guru Nanak, with saloks of Guru Angad and Guru Amar Das', form: 'a var of 27 pauris with saloks' },
+  { name: 'Bavan Akhri (Kabir)', gurmukhi: 'ਬਾਵਨ ਅਖਰੀ ਕਬੀਰ', from: 340, to: 343, section: 'gauri', author: 'Bhagat Kabir', form: 'an acrostic on the letters' },
+  { name: 'Patti (Guru Nanak)', gurmukhi: 'ਪਟੀ', from: 432, to: 434, section: 'asa', author: 'Guru Nanak', form: 'an acrostic on the letters, 35 stanzas' },
+  { name: 'Ghoriaan', gurmukhi: 'ਘੋੜੀਆ', from: 575, to: 576, section: 'vadhans', author: 'Guru Ram Das', form: 'two wedding songs' },
+  { name: 'Ramkali ki Var (Satta and Balwand)', gurmukhi: 'ਰਾਮਕਲੀ ਕੀ ਵਾਰ ਰਾਇ ਬਲਵੰਡਿ ਤਥਾ ਸਤੈ ਡੂਮਿ', from: 966, to: 968, section: 'ramkali', author: 'Satta and Balwand', form: 'a var of eight pauris' },
   { name: 'Salok Mahala 9', gurmukhi: 'ਸਲੋਕ ਮਹਲਾ ੯', from: 1426, to: 1429, section: 'salok-mahala-9', author: 'Guru Tegh Bahadur', form: '57 saloks' },
 ];
 
