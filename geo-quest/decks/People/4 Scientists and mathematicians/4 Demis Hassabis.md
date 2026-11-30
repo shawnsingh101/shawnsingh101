@@ -72,3 +72,4 @@ native: 이세돌 I Sedol (Korean)
 ![David Baker, Demis Hassabis, and John Jumper](commons:David Baker, Demis Hassabis, and John Jumper at 2024 Nobel Prize Conference.jpg)
 - He also heads {{Isomorphic Labs|which company?}}, which uses AI to discover new drugs.
 ![Isomorphic Labs](uploads/isomorphic-labs-20261130201632.jpg)
+![Isomorphic Labs](uploads/isomorphic-labs-20261130201632.jpg)
