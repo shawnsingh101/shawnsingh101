@@ -72,7 +72,7 @@ related: Italy, Florence
   and ```` ```output ```` one test case (repeat for more), ```` ```check ```` asserts run after the program, and
   ```` ```solution ```` a model answer (the audit makes sure it passes).
 - **A lesson**: everything between a `:::lesson` line and a `:::` line is a short read shown before the deck's cards
-  (Read the lesson). Markdown: `##` and `###` headings, paragraphs, `-` lists, `>` callouts, `**bold**`, `` `code` ``,
+  (Read the lesson). Markdown: `##` and `###` headings, paragraphs, `-` lists, `>` callouts, `**bold**`, `*italic*`, `` `code` ``,
   code blocks, flows, derivations, graphs, and tables (`| a | b |` rows, the first one the header).
 - **A flow diagram**: a ```` ```flow ```` block. The first line names the actors (`Browser | Server`); then one step per line,
   `Browser -> Server: what it sends` or `Browser: what it does`. In a lesson you step through it; after a card it's shown

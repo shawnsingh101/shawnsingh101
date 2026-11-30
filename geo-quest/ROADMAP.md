@@ -35,17 +35,23 @@ step per session, each ending with a pull request and the text to paste into the
    fails the word count, so quote it with the first number only (guides/religion.md). No new `BANIS` entries were
    needed. Facts Wikipedia's chapter leaves out were kept to the standard ones (1606 at Lahore, 1675, Vaisakhi 1699,
    Chamkaur, Nanded 1708, Baba Bakale).
-3. **After the raags** (`3 After the raags/`: Salok Sahaskriti, Gatha, Phunhe, Chaubole, Salok Kabir, Salok Farid,
-   the Swayye, Salok Vaaran te Vadheek, Salok Mahala 9, Mundavani, Raagmala; core cards each) and **the Dasam Granth's
-   Nitnem banis** (`2 Banis of the Dasam Granth/`: Jaap Sahib, Tav Prasad Savaiye, Benti Chaupai, with
-   `granth: Dasam Granth` on every deck and block).
+3. ~~After the raags and the Dasam Granth's Nitnem banis~~ (v1.60): `3 After the raags/` 1–12 (Salok Sahaskriti,
+   Gatha, Phunhe, Chaubole, Salok Kabir, Salok Farid, Swayye Sri Mukhbak, Swayye of the Bhatts, Salok Vaaran te
+   Vadheek, Salok Mahala 9, Mundavani, Raagmala; 409 cards) and `2 Banis of the Dasam Granth/` (Jaap Sahib, Tav Prasad
+   Savaiye, Benti Chaupai; 105 cards). Decisions: the Swayye are two decks (the Guru's own and the Bhatts'); no `BANIS`
+   entries were needed, since every part after the raags is its own section; Raagmala's place is given as each side's
+   view plus the Rehat Maryada's ruling, one card each; the Dasam Granth decks name Kohli and Jaggi (the database's two
+   translations) and their `angs:` anchor is labelled Pages; Benti Chaupai is the core 377–401, with the Rehras dohra
+   (page 290) quoted and the longer traditions mentioned, not quoted. Code: lessons now render `*italic*` (it had shown
+   raw asterisks in about 60 decks, the earlier Sikhism lessons among them). Counts per author follow the database's
+   headings (Farid 130 with 3 of Guru Amar Das and 8 of Guru Arjan; Kabir 243 with 1 and 5; Vadheek 152).
 4. **The raags** (`2 The raags/`, 31 folders in order, a short deck each: angs, sub-raags, ghars used, mood, authors),
    with the well-known banis as decks inside their raag: Sukhmani Sahib, Asa di Var, Anand Sahib, Laavan, Alahniyan
    first; then By raag / By author lenses if the owner wants them.
 5. **Authors** (`4 Authors/`: the six Gurus' bani, the 15 Bhagats, the 11 Bhatts, the others) and **History chapters
    2–8** (Banda Singh Bahadur to the present). After that, deep dives where the owner points (Guru Nanak as a People
    deck; a bani's section, a line, a word).
-Open: the Commons pictures used were picked from a search (Kartarpur Bir, Takht Sri Damdama Sahib); the API was rate
+Next: step 4 (the raags). Open: the Commons pictures used were picked from a search (Kartarpur Bir, Takht Sri Damdama Sahib); the API was rate
 limited when checking sizes. Raag Gauri's headings show no ghar numbers in the database (`data/sggs.json`); check
 before writing step 4's Gauri deck. The landing page's What's new is now clamped to two lines (a long note had covered
 Start on phones).
