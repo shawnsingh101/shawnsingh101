@@ -15,7 +15,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
-**Sikhism** (v1.58, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
+**Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
 from Wikipedia's History of Sikhism, Nitnem's Dasam Granth banis kept apart. Built for it: the ```` ```gurbani ```` block
 (Gurmukhi, transliteration, English, with the ang; every line checked against the Shabad OS database by
 `scripts/build-sggs.mjs` → `data/gurbani-checked.json`, refused by the audit otherwise; Dasam Granth lines purple and
@@ -55,13 +55,25 @@ step per session, each ending with a pull request and the text to paste into the
    sikhiwiki.org, searchgurbani.com and fandom.com were blocked from this environment. A line standing at two angs can
    be checked at only one (the Aarti: Dhanasri quotes another shabad instead; rule in guides/religion.md). No new
    `BANIS` entries were needed. Not built: By raag / By author lenses (ask the owner).
-5. **Authors** (`4 Authors/`: the six Gurus' bani, the 15 Bhagats, the 11 Bhatts, the others) and **History chapters
-   2–8** (Banda Singh Bahadur to the present). After that, deep dives where the owner points (Guru Nanak as a People
-   deck; a bani's section, a line, a word).
-Next: step 5 (Authors, History chapters 2–8). Open: times are missing for 11 raags (Gauri, Vadhans, Jaitsri, Bairari,
-Tilang, Gond, Mali Gaura, Maru, Tukhari, Kedara, Kalyan): fill them, and check the moods, against SikhiWiki's raag pages
-and "Timings For Gurbani Raag" when the site can be reached (or ask the owner to paste them). The Commons pictures used
-were picked from a search (Kartarpur Bir, Takht Sri Damdama Sahib); the API was rate limited when checking sizes. The
+5. ~~Authors and History chapters 2–8~~ (v1.62): `4 Authors/` 1 The Gurus (six decks), 2 The Bhagats (fifteen, by
+   share: Kabir … Pipa), 3 The Bhatts (one deck, a section each), 4 Satta, Balwand, Sundar and Mardana (about 330 cards);
+   `decks/History/History of Sikhism/` 2–8 with Wikipedia's chapter titles (Late modern age 1708–1748 … Present day
+   1978–present; about 180 cards), `shown in: Sikhism`. Decisions: shares are the database's lines (headings included),
+   given as shares, not hymn counts (only Guru Nanak's commonly cited 974 is used); the database files Mardana's saloks
+   under Guru Nanak and the "Mahala 5, Surdas" shabad under Surdas, so both are given as each reading's view; the
+   Bhatts are one deck, not eleven; Chhota Ghallughara and the SGPC are placed by date (chapters 3 and 6), where
+   Wikipedia's chapters put them a chapter off; contested death tolls are given as the official count plus "others
+   higher". New `BANIS`: Majh ki Var, Bavan Akhri (Kabir), Patti (Guru Nanak), Ghoriaan, Ramkali ki Var (Satta and
+   Balwand). Code: `marathi`, `rajasthani`, `braj` speaker codes (src/notes.ts). The Laavan deck moved from a stray
+   `19 Suhi/` folder into `15 Suhi/`. Pictures checked on Commons with Special:Redirect/file (rule in the guide).
+Next: deep dives where the owner points. Proposed, in order: (a) Guru Nanak as a People deck (life, udasis, Kartarpur;
+guides/people.md), listed in Sikhism; (b) Japji Sahib by sections (`depth: deep`: pauris 1–7, 8–15, 16–27, 28–38);
+(c) Sukhmani Sahib by ashtpadi groups; (d) Kabir's Bavan Akhri and Salok Kabir in depth; (e) a word deck (hukam, nām,
+haumai, gurmukh/manmukh, sahaj, nadar), each word with its lines across the Granth; (f) By raag / By author lenses.
+Open: times are still missing for 11 raags (Gauri, Vadhans, Jaitsri, Bairari, Tilang, Gond, Mali Gaura, Maru, Tukhari,
+Kedara, Kalyan): sikhiwiki.org and searchgurbani.com were unreachable again on 2026-11-30 (DNS from the fetch tool, 403
+from the sandbox proxy), so the owner was asked to paste SikhiWiki's "Timings For Gurbani Raag" table. The moods in the
+raag decks match Wikipedia's *Sikh music* list (read 2026-11-30); SikhiWiki's own wording not yet compared. The
 landing page's What's new is clamped to two lines.
 
 **Policy** (v1.53–v1.57, new subject; guides/policy.md): CAP's 21 topics as the outline (`src/policy.ts`), CRS's 32 areas as a
