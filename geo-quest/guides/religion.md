@@ -6,10 +6,15 @@ Rules for `decks/Religion/`. Sikhism is the first full topic; Sacred places is a
 
 - `decks/Religion/Sikhism/1 Sri Guru Granth Sahib/`: `0 How the Granth is built` (structure), then the Granth in its own
   order: `1 Before the raags/` (Japji, So Dar, So Purakh, Sohila), `2 The raags/` (one folder per raag, in the Granth's
-  order, numbered 1–31; a well-known bani is a deck inside its raag's folder), `3 After the raags/`, `4 Authors/`.
+  order, numbered 1–31; a well-known bani is a deck inside its raag's folder), `3 After the raags/` (one deck per part in
+  the Granth's order, 1–12; the swayye are two decks, Guru Arjan's Swayye Sri Mukhbak and the Swayye of the Bhatts;
+  `raag: none (after the raags)`), `4 Authors/`.
 - `decks/Religion/Sikhism/2 Banis of the Dasam Granth/`: Jaap Sahib, Tav Prasad Savaiye, Benti Chaupai and the rest of
   Nitnem's Dasam Granth banis. A separate folder **and** `granth: Dasam Granth` on the deck and on every quoted line, so
-  it can never be mistaken for the Guru Granth Sahib (its lines are drawn purple and labelled).
+  it can never be mistaken for the Guru Granth Sahib (its lines are drawn purple and labelled). Its `angs:` anchor holds
+  the Dasam Granth's page numbers (as the Shabad OS database numbers them) and is labelled Pages in the lesson. Its
+  readings are **Dr. Surinder Singh Kohli** (English, `DSKO`) and **Dr. Rattan Singh Jaggi** (Punjabi, `RSJD`), the two
+  Dasam Granth translations in the database; name them as the Guru Granth Sahib's translators are named.
 - Sikh history is filed in History (`decks/History/History of Sikhism/`, following Wikipedia's History of Sikhism
   chapters) with `shown in: Sikhism`. A Guru's life in depth is a People deck (guides/people.md) listed in Sikhism.
 - Depth goes by drilling down: Granth › part › bani › section of a bani (`depth: deep`, e.g. "Japji, pauris 1–7") ›
@@ -29,6 +34,8 @@ How does one become {{true|what?}}, and how is the wall of falsehood torn down?
 
 - Gurmukhi exactly as the database has it (vishraam marks `;` `,` `.` left out); transliteration; English. Several
   verses follow each other, three lines each. A blank goes in the transliteration or the English, never the Gurmukhi.
+- A block has one ang: a verse that runs over two angs is two blocks, and a second block after a card needs its own
+  plain bullet above it (the audit calls a blank in an unattached block "markup left").
 - A closing verse number is quoted with its first number only (`॥੪॥`, not `॥੪॥੩॥`): the audit counts the second as a
   word. A Rahao line keeps `ਰਹਾਉ` and its transliteration ends "Rahāu."
 - After a card the block is that card's quote; with a blank in it, it's a card of its own, asked by the plain bullet
@@ -71,4 +78,5 @@ is debated: cards say "commonly sung in".
 headings use; the authors' lines. `src/sggs.ts` names them (English and Gurmukhi), lists the well-known banis with
 their angs (`BANIS`), and `lookup()` finds a section, bani, part or "262-296". A ```` ```granth ```` block in a lesson
 draws the map (`highlight: Sukhmani Sahib` lights one); `- [granth: Sukhmani Sahib] Where in the Granth is it?` is a
-card whose answer (angs and raag) comes from the data. Add a bani to `BANIS` before writing a card about it.
+card whose answer (angs and raag) comes from the data. Add a bani to `BANIS` before writing a card about it, unless it
+is a section of its own: the parts after the raags (Salok Kabir, Mundavani, Raagmala…) are found by their section names.
