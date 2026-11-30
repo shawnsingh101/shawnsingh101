@@ -19,10 +19,10 @@ The world's clubs on the map: picture who belongs to NATO, the EU, BRICS, OPEC a
 :::
 
 ## Picture the members
-- [members: NATO] Picture NATO's members.
-- [members: EU] Picture the members of the European Union.
-- [members: EURO] Picture the countries that use the euro.
-- [members: SCHENGEN] Picture the Schengen Area.
+- [members: NATO] Picture NATO's members (how many).
+- [members: EU] Picture the members of the European Union (how many).
+- [members: EURO] Picture the countries that use the euro (how many).
+- [members: SCHENGEN] Picture the Schengen Area (how many).
 - [members: G7] Picture the G7.
 - [members: G20] Picture the G20's member countries.
 - [members: BRICS] Picture the members of BRICS.
