@@ -15,6 +15,21 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Thinkers, leaders, writers and the International relations reading list** (v1.63, People + new subjects Sociology, Psychology,
+International relations…; list and statuses in [QUEUE-people-ir.md](QUEUE-people-ir.md); rules in guides/people.md "Thinkers"):
+about 125 people and a 134-book reading list, built a few per session. Decisions (owner, 2026-12-03): one Life deck and
+one Ideas deck per thinker (Life under People by field; Ideas under the discipline's own subject, tagged `school:` so
+*By school of thought* compares figures across folders); Che Guevara and Fidel Castro separate; International relations is
+a new subject (reading list as 8 decks, one per Part); card counts stay as the guides set them (deeper dives later as
+`depth: deep` decks); no bare tally cards; criticism/limitations cards only for ideas, books, laws, arguments; leaders and
+the controversial get the same care for failures as for achievements. Built so far (v1.63): the `school:` lens (code,
+`src/notes.ts`), rules in GUIDELINES §1 (8, 9, 10, 14) and the guides, the queue file, and the pilot, Émile Durkheim
+(Life in `decks/People/6 Social scientists/`, Ideas in `decks/Sociology/1 Classical theory/`, about 50 cards).
+Next: the owner reviews the Durkheim pilot (pictures, depth, how the Ideas deck reads); then batches in the queue's order:
+Weber, Marx, Comte, Du Bois; Skinner, Piaget, Freud, Jung; Lévi-Strauss, Mead; then the IR scholars with Parts I–II of the
+reading list. Open: Sociology/Psychology need a subject icon and blurb (`src/subjects.ts`) once there is more than one deck;
+a Faces portrait for Durkheim needs the nightly collection sync to fetch it.
+
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
 from Wikipedia's History of Sikhism, Nitnem's Dasam Granth banis kept apart. Built for it: the ```` ```gurbani ```` block
 (Gurmukhi, transliteration, English, with the ang; every line checked against the Shabad OS database by

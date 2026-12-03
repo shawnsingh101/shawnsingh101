@@ -34,3 +34,6 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Czech dissent
 - Q36233 Václav Havel
+
+## French sociology
+- Q15948 Émile Durkheim

@@ -75,7 +75,7 @@ export function parseRecall(text: string): Recall {
   return { steps, anyOrder };
 }
 export interface Practice { starter: string; cases: { input: string; output: string | null }[]; check: string; solution: string }
-export interface Deck { file: string; id: string; title: string; subject: string; path: string[]; intro: string | null; eras: string[]; deep: boolean;
+export interface Deck { file: string; id: string; title: string; subject: string; path: string[]; intro: string | null; eras: string[]; schools: string[]; deep: boolean;
   lesson: string | null;                     // a `:::lesson … :::` block: a short read that comes before the cards
   objectives: string[]; chapter: string | null; // Security+ tags (src/secplus.ts): exam objectives, study-guide chapter
   follows: string[]; checked: string | null; // a live topic: the Wikipedia articles the weekly briefing reads, and when it last did
@@ -115,6 +115,8 @@ export function parseDeck(file: string, text: string): Deck {
   const id = slug([subject, ...path, title].join(' '));
   // era: Prehistory, Ancient… (front matter): files the deck under its subject's "By era" lens as well.
   const eras = (meta.era ?? '').split(',').map(s => s.trim()).filter(Boolean);
+  // school: Functionalism, Sociology of religion (front matter, an Ideas deck): the schools of thought the ideas belong to.
+  const schools = (meta.school ?? '').split(',').map(s => s.trim()).filter(Boolean);
   const cards: Deck['cards'] = [];
   // Lines like related: / native: / species: apply to the cards under *this* heading, wherever they sit in it. The same
   // heading can appear twice ("Which spirit?"), so cards remember which occurrence they're under.
@@ -336,7 +338,7 @@ export function parseDeck(file: string, text: string): Deck {
     });
   }
   // The intro keeps its lines (a book's summary page has paragraphs); `depth: deep` marks a deck of deep cuts.
-  return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, deep: meta.depth === 'deep', lesson,
+  return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, schools, deep: meta.depth === 'deep', lesson,
     objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null,
     cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), shownIn: (meta['shown in'] ?? '').split(',').map(s => s.trim()).filter(Boolean),
     anchors: ANCHORS.filter(k => meta[k]).map(k => ({ key: k, value: meta[k] })), ...(meta.icon ? { icon: meta.icon } : {}), cards };
@@ -425,6 +427,13 @@ export function registerNotes(): Place[] {
   for (const era of ERAS) for (const d of DECKS.filter(x => x.eras.some(e => e.toLowerCase() === era.key))) {
     const g = GROUPS.find(x => x.id === 'n-' + d.id)!;
     const sec = claimSection(era.section, claimSection('By era', d.subject));
+    if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
+  }
+  // Schools of thought: an Ideas deck tagged `school: Functionalism` is also listed under <subject> › By school of thought ›
+  // "Functionalism", beside every other thinker's ideas in that school, so you can compare figures across the people
+  // folders. Filed once under its person, one set of progress; the names are free text and listed A to Z.
+  for (const school of [...new Set(DECKS.flatMap(d => d.schools))].sort((a, b) => a.localeCompare(b, 'en'))) for (const d of DECKS.filter(x => x.schools.includes(school))) {
+    const g = GROUPS.find(x => x.id === 'n-' + d.id)!, sec = claimSection(school, claimSection('By school of thought', d.subject));
     if (!g.alsoInSections?.includes(sec)) g.alsoInSections = [...(g.alsoInSections ?? []), sec];
   }
   // Security+ lenses: a lesson tagged `objectives: 1.4` is also listed under Cybersecurity › By exam objective ›

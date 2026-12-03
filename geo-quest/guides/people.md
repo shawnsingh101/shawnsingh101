@@ -16,3 +16,18 @@ subjects it belongs to with `shelves:` (Music, Art, Philosophy, Math, Science, H
   Paintings still in copyright (Kline) are not copied; leave them out or hot-link the Wikipedia lead image.
 - **Fair to the record**: leaders get their crimes and failures with the same care as their achievements (Mao's
   famine and Cultural Revolution; Oppenheimer's hearing).
+
+## Thinkers: a Life deck and an Ideas deck (the people list in QUEUE-people-ir.md)
+
+For someone whose ideas matter as much as their life, two decks, so the owner can quiz the lives, the ideas, or one school across people.
+- **Life deck**: as above, in `decks/People/<field>/`, `shelves:` their discipline.
+- **Ideas deck**: in the discipline's own subject (`decks/Sociology/1 Classical theory/`), titled "Name: ideas", tagged
+  `school:` (it then shows under *By school of thought*, so thinkers can be compared). A short lesson first, then
+  headings that follow the thinker's argument, not the book list: the **concepts** (what each term means), the
+  **mechanism** that links them, the **argument** of the key work as steps (a parts card for the whole chain), and a closing
+  **Criticism and legacy** (evidence against, limits, later adaptations, kept apart from the thinker's own claims). A claim
+  is attributed ("Durkheim argued"), never stated as settled fact.
+- **Deep dives** (one argument in one book) are `depth: deep` decks beside the Ideas deck, written when the owner asks.
+- **No bare facts for their own sake**: a date, a count or a name appears only inside what it explains (GUIDELINES §1).
+- Sources: the thinker's Wikipedia article and the works themselves; claims that are contested get a note saying who disputes them.
+- Leaders and writers: a Life deck; an Ideas or Works deck only if there is a doctrine or an oeuvre to teach (QUEUE file).
