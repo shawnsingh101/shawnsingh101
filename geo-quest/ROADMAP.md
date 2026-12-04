@@ -64,8 +64,18 @@ cards rely on the Art of War article (Yinqueshan slips). Not from Wikipedia: Mor
 Carr (his 1948 review), Clausewitz's trinity as people / army / government (Howard–Paret wording), Keohane's
 sensitivity/vulnerability, harmony/cooperation, Grieco and Mearsheimer's critiques (standard textbook content).
 Carr's Life deck carries his appeasement and pro-Soviet record (Mirsky, Katyn, Orwell); his Ideas deck the critiques.
-Next: the owner reviews batches 2–5; then Joseph Nye, Samuel Huntington, J. Ann Tickner, Alexander Wendt (batch 6) with
-reading list Part II; then Mearsheimer, Fearon, Walt, Buzan, Finnemore with Part III. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
+Batch 6 (v1.70): Nye, Huntington, Tickner, Wendt: Life decks in `decks/People/12 International relations scholars/5–8`,
+Ideas decks in `decks/International relations/1 Major thinkers/5–8` (`school:` Neoliberal institutionalism, Liberalism;
+Historical institutionalism, Conservatism; Feminism; Constructivism), `bengali` speaker code; Faces Q210362, Q19074,
+Q608112, Q68578. Reading list Part II as one deck, `decks/International relations/2 Reading list/2 Part II States power and
+international order.md` (13 books). Thin sources, marked on the cards: Goldstein, Hudson, Hironaka, Liberman, Barnhart (no
+book article), Copeland and Fieldhouse (authors' articles only); those cards follow publishers' descriptions and common
+summaries. Tickner is thin on Wikipedia: her Life deck is short, her Ideas deck follows her works as commonly summarized
+(1988 reformulation of Morgenthau, multidimensional security, hegemonic masculinity, "You Just Don't Understand").
+Not from Wikipedia: Nye's three-level chessboard, Huntington's three marks of professionalism and snowballing, Wendt's
+500 British vs 5 North Korean weapons (standard textbook content). Huntington's Life deck carries his apartheid-era advice
+and the Lang affair; his Ideas deck the critiques of the clash thesis.
+Next: the owner reviews batches 2–6; then Mearsheimer, Fearon, Walt, Buzan, Finnemore with Part III. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history

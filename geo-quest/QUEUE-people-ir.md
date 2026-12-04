@@ -25,8 +25,8 @@ Psychology: B. F. Skinner (done), Jean Piaget (done), Sigmund Freud (done), Carl
 Anthropology: Claude Lévi-Strauss (done), Margaret Mead (done); Ideas in `decks/Anthropology/1 Major thinkers/`
 
 ### 12 International relations scholars (Ideas in a new subject, International relations)
-Kenneth Waltz (done), Hans Morgenthau (done), Robert O. Keohane (done), E. H. Carr (done), Joseph Nye, Samuel Huntington, J. Ann Tickner,
-Alexander Wendt, John Mearsheimer, James Fearon, Stephen Walt, Barry Buzan, Martha Finnemore
+Kenneth Waltz (done), Hans Morgenthau (done), Robert O. Keohane (done), E. H. Carr (done), Joseph Nye (done), Samuel Huntington (done), J. Ann Tickner (done),
+Alexander Wendt (done), John Mearsheimer, James Fearon, Stephen Walt, Barry Buzan, Martha Finnemore
 
 ### 7 Critical and literary theorists
 Ferdinand de Saussure, Jacques Derrida, Mikhail Bakhtin, Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
@@ -71,7 +71,7 @@ Core = marked `*` (about 22; 10–15 cards each; the rest 3–6). Repeats become
 of Our Nature* · 6* Braumoeller, *Only the Dead* · 7 Doyle, *Ways of War and Peace* · 8 Van Evera, *Causes of War* ·
 9 Mearsheimer, *The Great Delusion* · 10 Howard, *The Invention of Peace*
 
-**Part II: States, power and international order** 11* Goldstein, *War and Gender* · 12 Hudson et al., *Sex and World Peace* ·
+**Part II: States, power and international order** (done, v1.70: `decks/International relations/2 Reading list/2 Part II States power and international order.md`) 11* Goldstein, *War and Gender* · 12 Hudson et al., *Sex and World Peace* ·
 13 Niebuhr, *Moral Man and Immoral Society* · 14 Hironaka, *Tokens of Power* · 15 Copeland, *Economic Interdependence and War* ·
 16 Liberman, *Does Conquest Pay?* · 17 Yan Xuetong, *Leadership and the Rise of Great Powers* · 18 Kissinger, *World Order* ·
 19 Kissinger, *A World Restored* · 20 Finnemore, *The Purpose of Intervention* · 21 Fortna, *Does Peacekeeping Work?* ·

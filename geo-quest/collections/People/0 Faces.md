@@ -73,3 +73,13 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Neoliberal institutionalism
 - Q544500 Robert O. Keohane
+- Q210362 Joseph Nye
+
+## Political order
+- Q19074 Samuel P. Huntington
+
+## Feminist international relations
+- Q608112 J. Ann Tickner
+
+## Constructivism
+- Q68578 Alexander Wendt
