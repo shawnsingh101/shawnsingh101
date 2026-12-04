@@ -1,0 +1,126 @@
+# Queue: thinkers, leaders, writers and the international affairs reading list
+
+The working list for the big People and International-relations build (see ROADMAP.md *In progress*). Statuses:
+`todo`, `life`, `ideas`, `done` (both). Titles and authors only: no commentary from the owner's notes (the repo is public).
+Spelling is already corrected (Angela Davis, Paul Krugman, Chekhov, Solzhenitsyn, Samuel Huntington).
+
+## How each person is built
+- **Two decks per thinker.** *Life* in `decks/People/<field>/` (a walk through the life; `shelves:` its discipline).
+  *Ideas* in the discipline's own subject (`decks/Sociology/…`, `decks/Psychology/…`, `decks/Philosophy/…`, …), tagged
+  `school:` so it also shows under **By school of thought**. Pilot: Durkheim (`decks/People/6 Social scientists/` and
+  `decks/Sociology/1 Classical theory/`).
+- **Leaders, writers and filmmakers:** Life deck always; an Ideas deck only when they argued a doctrine (Lenin, Trotsky,
+  Mao, Castro, Che, Ho Chi Minh); for writers, a *Works* deck instead.
+- **Ideas decks** carry the criticism-and-legacy section (theories, arguments, books); Life decks never do.
+- **Add every person** to `collections/People/0 Faces.md` (heading = the movement).
+- **Fair to the record** for Stalin, Schmitt, Heidegger, Mao, Lenin and others: failures and crimes with the same care as achievements.
+- **Comparison comes from tags:** `school:` (and later school-overview decks that say who belongs and how neighbors differ).
+- 4–5 people per session. Each session ends with: pull request, this file's statuses, ROADMAP *In progress*, next prompt.
+
+## People (status after each name)
+
+### 6 Social scientists (decks/People/6 Social scientists/; Ideas in Sociology / Psychology / Anthropology)
+Sociology: Émile Durkheim (life, ideas: pilot, built), Max Weber, Karl Marx (filed under 9; Ideas also in Sociology), Auguste Comte, W. E. B. Du Bois
+Psychology: B. F. Skinner, Jean Piaget, Sigmund Freud, Carl Jung
+Anthropology: Claude Lévi-Strauss, Margaret Mead
+
+### 12 International relations scholars (Ideas in a new subject, International relations)
+Kenneth Waltz, Hans Morgenthau, Robert O. Keohane, E. H. Carr, Joseph Nye, Samuel Huntington, J. Ann Tickner,
+Alexander Wendt, John Mearsheimer, James Fearon, Stephen Walt, Barry Buzan, Martha Finnemore
+
+### 7 Critical and literary theorists
+Ferdinand de Saussure, Jacques Derrida, Mikhail Bakhtin, Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
+Jean-François Lyotard, Jean Baudrillard, Susan Sontag, Theodor Adorno, Max Horkheimer, Herbert Marcuse, Jürgen Habermas,
+Slavoj Žižek, Antonio Gramsci, Frantz Fanon, Simone de Beauvoir, bell hooks
+
+### 3 Philosophers (existing: Kant, Nietzsche)
+Analytic: Bertrand Russell, Ludwig Wittgenstein, G. E. Moore, W. V. O. Quine, Rudolf Carnap, Saul Kripke, David Lewis, Daniel Dennett
+Phenomenology and existentialism: Edmund Husserl, Martin Heidegger, Jean-Paul Sartre
+Pragmatism and science: John Dewey, Karl Popper
+
+### 9 Political thinkers
+Classical: Niccolò Machiavelli, Thomas Hobbes, John Locke, Montesquieu, Jean-Jacques Rousseau, Thomas Paine, Edmund Burke,
+Mary Wollstonecraft, John Stuart Mill, Alexis de Tocqueville
+Marxist and anarchist: Karl Marx, Friedrich Engels, Pierre-Joseph Proudhon, Mikhail Bakunin, Peter Kropotkin, Emma Goldman
+Twentieth century: Carl Schmitt, Russell Kirk, Michael Oakeshott, William F. Buckley, John Rawls, Francis Fukuyama,
+Hannah Arendt, Noam Chomsky, Paul Goodman
+
+### 10 Economists
+Adam Smith, John Maynard Keynes, Friedrich Hayek, Milton Friedman, John Kenneth Galbraith, Henry George, Thomas Sowell,
+Amartya Sen, Thomas Piketty, Abhijit Banerjee, Paul Krugman
+
+### 11 Reformers and activists
+Jane Addams, Eugene V. Debs, Louis Brandeis, Ida B. Wells, John Muir, Angela Davis, Elizabeth Cady Stanton, Susan B. Anthony,
+Sojourner Truth, Betty Friedan, Gloria Steinem
+
+### 5 Political leaders (existing: Mao Zedong, Václav Havel)
+Vladimir Lenin, Leon Trotsky, Joseph Stalin, Ho Chi Minh, Fidel Castro, Che Guevara (separate decks), Rosa Luxemburg
+
+### 8 Writers and filmmakers
+Russian: Alexander Pushkin, Leo Tolstoy, Fyodor Dostoevsky, Anton Chekhov, Nikolai Gogol, Mikhail Bulgakov, Vladimir Nabokov,
+Aleksandr Solzhenitsyn
+Others: Jorge Luis Borges, Thomas Pynchon, Charles Bukowski
+Film: Andrei Tarkovsky, Charlie Kaufman, Billy Wilder, Anita Loos, Paddy Chayefsky
+
+## Reading list: International relations (8 decks, one per Part; subject International relations)
+A reading list, not read: cards in our own words from Wikipedia and publisher descriptions; thin sources are marked thin.
+Core = marked `*` (about 22; 10–15 cards each; the rest 3–6). Repeats become `also in:`. Status: todo for all.
+
+**Part I: The foundations** 1* Clausewitz, *On War* (Howard and Paret tr.) · 2* Sun Tzu, *The Art of Warfare* (Ames tr.) ·
+3* Waltz, *Man, the State, and War* · 4* Betts (ed.), *Conflict After the Cold War* (5th ed.) · 5* Pinker, *The Better Angels
+of Our Nature* · 6* Braumoeller, *Only the Dead* · 7 Doyle, *Ways of War and Peace* · 8 Van Evera, *Causes of War* ·
+9 Mearsheimer, *The Great Delusion* · 10 Howard, *The Invention of Peace*
+
+**Part II: States, power and international order** 11* Goldstein, *War and Gender* · 12 Hudson et al., *Sex and World Peace* ·
+13 Niebuhr, *Moral Man and Immoral Society* · 14 Hironaka, *Tokens of Power* · 15 Copeland, *Economic Interdependence and War* ·
+16 Liberman, *Does Conquest Pay?* · 17 Yan Xuetong, *Leadership and the Rise of Great Powers* · 18 Kissinger, *World Order* ·
+19 Kissinger, *A World Restored* · 20 Finnemore, *The Purpose of Intervention* · 21 Fortna, *Does Peacekeeping Work?* ·
+22 Fieldhouse, *The Colonial Empires* · 23 Barnhart, *Japan Prepares for Total War*
+
+**Part III: Military institutions** 24* Howard, *War in European History* · 25* Biddle, *Military Power* · 26* Shaara, *The Killer
+Angels* · 27 Huntington, *The Soldier and the State* · 28 Finer, *The Man on Horseback* · 29 Cohen, *Supreme Command* ·
+30 Brooks and Stanley (eds.), *Creating Military Power* · 31 Millett and Murray (eds.), *Military Effectiveness* ·
+32 Posen, *The Sources of Military Doctrine* · 33 Rosen, *Winning the Next War* · 34 Adamsky, *The Culture of Military
+Innovation* · 35 Kier, *Imagining War* · 36 Snyder, *The Ideology of the Offensive* · 37 van Creveld, *Fighting Power* ·
+38 Pollack, *Arabs at War* · 39 Talmadge, *The Dictator's Army* · 40 Tilly (ed.), *The Formation of National States in Western
+Europe* · 41 Mukhopadhyay, *Warlords, Strongman Governors, and the State in Afghanistan* · 42 Marten, *Warlords* ·
+43 Stouffer et al., *The American Soldier, Vol. II* · 44 Tuunainen, *Finnish Military Effectiveness in the Winter War*
+
+**Part IV: Strategy and operational art** 45* Schelling, *Arms and Influence* · 46* Pape, *Bombing to Win* · 47 Nolan, *The Allure
+of Battle* · 48 Keegan, *The Face of Battle* · 49 Hattaway and Jones, *How the North Won* · 50 Mahan, *The Influence of Sea Power
+upon History* · 51 Corbett, *Some Principles of Maritime Strategy* · 52 Brodie, *A Guide to Naval Strategy* · 53 Spykman,
+*America's Strategy in World Politics* · 54 Kaplan, *The Revenge of Geography* · 55 O'Hanlon, *The Science of War* ·
+56 van Creveld, *Supplying War* · 57 Pagonis, *Moving Mountains* · 58 Leighton and Coakley, *Global Logistics and Strategy
+1940–1943* · 59 Coakley and Leighton, *… 1943–1945* · 60 Betts, *Military Readiness* · 61 Kapstein, *The Political Economy
+of National Security*
+
+**Part V: Insurgency, terrorism, unconventional war** 62* (core-adjacent) Malkasian, *The American War in Afghanistan* ·
+63 Galula, *Counterinsurgency Warfare* · 64 Porch, *Counterinsurgency* · 65 Gentile, *Wrong Turn* · 66 Hazelton, *Bullets Not
+Ballots* · 67 Long, *On "Other War"* · 68 Long, *The Soul of Armies* · 69 Malkasian, *War Comes to Garmser* · 70 Malkasian,
+*Illusions of Victory* · 71 Krepinevich, *The Army and Vietnam* · 72 Summers, *On Strategy* · 73 Hoffman, *Inside Terrorism* ·
+74 Pape, *Dying to Win* · 75 *The 9/11 Commission Report* · 76 Blaufarb, *The Counterinsurgency Era* · 77 = 62 (duplicate) ·
+78 T. E. Lawrence, *Revolt in the Desert* · 79 Mao, *On Guerrilla Warfare* · 80 Mao, *On the Protracted War* ·
+81 van Creveld, *The Transformation of War* · 82 Biddle, *Nonstate Warfare* · 83 Orwell, *Homage to Catalonia*
+
+**Part VI: Total war, limited war, political decisions** 84* Fussell, *Wartime* · 85 Fussell, *The Boys' Crusade* · 86 Tuchman,
+*The Guns of August* · 87 Overy, *Blood and Ruins* · 88 Greenfield, *American Strategy in World War II* · 89 Morison, *Strategy
+and Compromise* · 90 Gordon and Trainor, *The Generals' War* · 91 Gordon and Trainor, *Cobra II* · 92 Gordon and Trainor,
+*The Endgame* · 93 Woodward, *Obama's Wars* · 94 Clark, *Waging Modern War* · 95 Gelb with Betts, *The Irony of Vietnam* ·
+96 Rich, *Hitler's War Aims* · 97 Paret (ed.), *Makers of Modern Strategy*
+
+**Part VII: Nuclear weapons, deterrence, existential risk** 98* Jervis, *The Meaning of the Nuclear Revolution* ·
+99* Green, *The Revolution That Failed* · 100* Ellsberg, *The Doomsday Machine* · 101* Narang, *Nuclear Strategy in the Modern
+Era* · 102* Freedman and Michaels, *The Evolution of Nuclear Strategy* · 103 Lieber and Press, *The Myth of the Nuclear
+Revolution* · 104 Sagan, *The Limits of Safety* · 105 Brodie (ed.), *The Absolute Weapon* · 106 Kaplan, *The Wizards of
+Armageddon* · 107 Kahn, *On Thermonuclear War* · 108 Kahn, *On Escalation* · 109 Schelling, *The Strategy of Conflict* ·
+110 G. Snyder, *Deterrence and Defense* · 111 Jervis, *The Illogic of American Nuclear Strategy* · 112 Kroenig, *The Logic of
+American Nuclear Strategy* · 113 Sagan, *Moving Targets* · 114 Schwartz, *NATO's Nuclear Dilemmas* · 115 Betts, *Nuclear
+Blackmail and Nuclear Balance* · 116 Hoffman, *The Dead Hand* · 117 Futter, *Hacking the Bomb* · 118 Krepon, *Winning and
+Losing the Nuclear Peace* · 119 Levi and O'Hanlon, *The Future of Arms Control* · 120 Martin, *Arms and Strategy*
+
+**Part VIII: Intelligence, threat assessment, grand strategy** 121* Betts, *Enemies of Intelligence* · 122 Betts, *Surprise
+Attack* · 123 Wohlstetter, *Pearl Harbor: Warning and Decision* · 124 May (ed.), *Knowing One's Enemies* · 125 Jervis,
+*Perception and Misperception in International Politics* · 126 Jervis, *Why Intelligence Fails* · 127 Yarhi-Milo, *Knowing the
+Adversary* · 128 Pillar, *Intelligence and U.S. Foreign Policy* · 129 Freedman, *U.S. Intelligence and the Soviet Strategic
+Threat* · 130 Enthoven and Smith, *How Much Is Enough?* · 131 = 61 (duplicate) · 132 Krebs and Balzacq (eds.), *The Oxford
+Handbook of Grand Strategy* · 133 Lindley-French and Boyer (eds.), *The Oxford Handbook of War* · 134 = 55 (duplicate)

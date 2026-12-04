@@ -36,11 +36,15 @@ food-and-drink, home-systems, people, games, policy, religion). Read this page p
 6. **Every card links to what it's connected to** (`related:`): place, person, region. The reverse shows on the place
    ("Also in your decks"). A place the app teaches opens its sheet; anything else opens Wikipedia.
 7. **Facts come with a little context** after the answer: dates, size, who made it, which division it's in.
-8. **Ask both ways when both are fair** (capital ↔ country). Skip a direction that gives itself away or has many answers.
+8. **Ask both ways when both are fair** (capital ↔ country, term ↔ definition). Skip a direction that gives itself away or
+   has many answers. A cause or an argument is asked forward only.
 9. **Cloze first.** A sentence with a blank; front :: back only when a sentence would be forced; never a paragraph back.
+   A whole argument or mechanism is a **parts card** (§4i), one cued step at a time.
 10. **One fact per card.** A list is a **grouped cloze** (about three blanks per card, the rest as clues:
     `{{c1::order}}, {{c1::sensitivity}}, {{c2::adaptation}}`), a **structure card** when the shape is the fact
-    (`[strata: Mesozoic]`), or a **parts card** (§4i).
+    (`[strata: Mesozoic]`), or a **parts card** (§4i). One fact means one coherent idea (a cause and its effect is one),
+    not one number: **no bare tally cards** (a vote count, a page count). A figure goes in a card only with what it
+    shows ("passed 51–50 because {{the vice president broke the tie}}").
 11. **The local-language name goes with the card whose answer is that name.** If none exists, add one under a neutral
     heading.
 12. **People get their face and their own name**: portrait from their Wikipedia article; a name from another language
@@ -51,7 +55,9 @@ food-and-drink, home-systems, people, games, policy, religion). Read this page p
     American nation gets that nation's flag.
 13. **Dates are rarely the answer.** Keep the date in the sentence and blank the event, person or place, unless the
     date itself is the landmark (July 4, 1776).
-14. **Cards teach facts, not analogies.** An analogy is a picture to look at, not something to memorize.
+14. **Cards teach claims and relationships, not analogies.** A definition, a mechanism, an argument and a criticism are
+    all claims. An analogy is a picture to look at, not something to memorize. Say whose claim it is (the author's,
+    a critic's) when it is not settled fact.
 15. **The question never contains its answer.** An acronym's expansion goes *in the answer*
     (`{{DNS (Domain Name System)|which system?}}`); the answer may not appear elsewhere on the card; a card asking only
     for a mnemonic's letters tests nothing. `npm run audit` checks this.
