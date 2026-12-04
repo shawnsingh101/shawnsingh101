@@ -63,13 +63,25 @@ function withMath(text: string, blank: ReactNode, blankTeX: string | undefined, 
   return <Fragment key={key}>{out}</Fragment>;
 }
 
-/** A card sentence with `inline code` and $math$: before + blank + after, where the backticks or dollar signs may open
- *  before the blank and close after it (`print({{"Hello"}})`, $N^{ {{1-\alpha}} }$), so the blank sits inside them. */
-export function Rich({ before, blank, after, blankTeX }: { before: string; blank?: ReactNode; after?: string; blankTeX?: string }) {
-  const whole = before + (blank !== undefined ? '\u0000' : '') + (after ?? '');
-  if (!whole.includes('`') && !whole.includes('$')) return <>{before}{blank}{after}</>;
+/** *italic* inside a line: a single asterisk hugging a word on each side (`2 * 3`, `*.example.com` and math are left alone). */
+export const ITALIC = /(?<![\w*])\*(?=[^\s*])([^*]+?)(?<=[^\s*])\*(?![\w*])/g;
+
+/** One stretch of card text (no italics left in it) with `inline code` and $math$: the blank (\u0000), if it's here, goes in its place. */
+function plainRich(whole: string, blank: ReactNode, blankTeX: string | undefined): ReactNode {
+  if (!whole.includes('`') && !whole.includes('$')) { const p = whole.split('\u0000'); return p.length > 1 ? <>{p[0]}{blank}{p[1]}</> : <>{whole}</>; }
   return <>{whole.split('`').map((seg, i) => {
     if (i % 2) { const parts = seg.split('\u0000'); return <code key={i} className="inline-code">{parts.length > 1 ? <>{parts[0]}{blank}{parts[1]}</> : seg}</code>; }
     return withMath(seg, blank, blankTeX, i);
   })}</>;
+}
+
+/** A card sentence with `inline code`, $math$ and *italics*: before + blank + after, where the backticks or dollar signs may open
+ *  before the blank and close after it (`print({{"Hello"}})`, $N^{ {{1-\alpha}} }$), so the blank sits inside them.
+ *  Italics are only looked for between code spans and math, which keep their asterisks; a blank may sit inside an italic. */
+export function Rich({ before, blank, after, blankTeX }: { before: string; blank?: ReactNode; after?: string; blankTeX?: string }) {
+  const whole = before + (blank !== undefined ? '\u0000' : '') + (after ?? '');
+  if (!whole.includes('*')) return plainRich(whole, blank, blankTeX);
+  return <>{whole.split(/(`[^`]*`|\$[^$]*\$)/).map((piece, j) => j % 2
+    ? <Fragment key={j}>{plainRich(piece, blank, blankTeX)}</Fragment>
+    : <Fragment key={j}>{piece.split(ITALIC).map((t, k) => !t ? null : k % 2 ? <i key={k}>{plainRich(t, blank, blankTeX)}</i> : <Fragment key={k}>{plainRich(t, blank, blankTeX)}</Fragment>)}</Fragment>)}</>;
 }

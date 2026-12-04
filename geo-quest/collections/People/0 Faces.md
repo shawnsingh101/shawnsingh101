@@ -47,3 +47,13 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## African American thought
 - Q158060 W. E. B. Du Bois
+
+## Behaviorism
+- Q213195 B. F. Skinner
+
+## Developmental psychology
+- Q123190 Jean Piaget
+
+## Depth psychology
+- Q9215 Sigmund Freud
+- Q41532 Carl Jung

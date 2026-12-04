@@ -32,10 +32,16 @@ Wikidata ids checked against Wikipedia (Comte Q12718, Du Bois Q158060, Weber Q93
 Decisions: Marx's Ideas deck sits in Sociology (his `shelves:` list Economics and Philosophy); the Life decks leave
 criticism out, so Du Bois's Stalin eulogy sits in his Life deck as part of the record and the regimes-in-Marx's-name
 question sits in Marx's Ideas deck with both readings; headings must not contain an answer (the audit refuses it).
-Next: the owner reviews batch 2; then Skinner, Piaget, Freud, Jung; Lévi-Strauss, Mead; then the IR scholars with
-Parts I–II of the reading list. Open: Sociology/Psychology need a subject icon and blurb (`src/subjects.ts`) now that
-Sociology has five decks; Faces portraits for the new people need the nightly collection sync; Marx's Life is the
-only deck in folder 9, so decide whether the Political thinkers folder shows as a row or waits for more.
+Batch 3 (v1.65): Skinner, Piaget, Freud, Jung. Life decks `decks/People/6 Social scientists/5–8`; Ideas decks
+`decks/Psychology/1 Major thinkers/1–4` (`school:` Behaviorism; Constructivism, Developmental psychology; Psychoanalysis,
+Depth psychology; Analytical psychology, Depth psychology), so Freud and Jung compare under Depth psychology. Added the
+`people` and `brain` icons (the Sociology Ideas decks had used `people`, which didn't exist and drew blank), and blurbs for
+Sociology and Psychology in `src/subjects.ts`. Fixed italics in card text (`Rich` in `src/components/Code.tsx` now draws
+`*italic*`, also around a blank; Lessons use the same rule). Jung's Nazi-era record and the Spielrein relationship are in
+his Life deck; the Temple Grandin allegation about Skinner was left out as not established.
+Next: the owner reviews batches 2–3; then Lévi-Strauss, Mead (Anthropology); then the IR scholars with Parts I–II of the
+reading list. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
+(row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
 from Wikipedia's History of Sikhism, Nitnem's Dasam Granth banis kept apart. Built for it: the ```` ```gurbani ```` block
