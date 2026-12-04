@@ -47,8 +47,13 @@ Depth psychology; Analytical psychology, Depth psychology), so Freud and Jung co
 Sociology and Psychology in `src/subjects.ts`. Fixed italics in card text (`Rich` in `src/components/Code.tsx` now draws
 `*italic*`, also around a blank; Lessons use the same rule). Jung's Nazi-era record and the Spielrein relationship are in
 his Life deck; the Temple Grandin allegation about Skinner was left out as not established.
-Next: the owner reviews batches 2–3; then Lévi-Strauss, Mead (Anthropology); then the IR scholars with Parts I–II of the
-reading list. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
+Batch 4 (v1.68): Lévi-Strauss and Mead, a new subject, Anthropology. Life decks `decks/People/6 Social scientists/9–10`;
+Ideas decks `decks/Anthropology/1 Major thinkers/1–2` (`school:` Structuralism; Culture and personality, Cultural
+relativism), `globe` icon, Anthropology blurb, `samoan` speaker code. Wikidata Q128126, Q180099 (Faces headings
+Structuralism, Cultural anthropology). Sources: both Wikipedia articles (read 2026-12-04); Mead's *Culture and
+Commitment* three cultures and the Arapesh/Mundugumor/Tchambuli temperaments are the standard summaries of her books,
+not from the article. Her criticism (Freeman, Fortune, the covert Omaha notes, the Manus photos) is in the Ideas deck.
+Next: the owner reviews batches 2–4; then the IR scholars with Parts I–II of the reading list. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history

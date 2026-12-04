@@ -22,7 +22,7 @@ Spelling is already corrected (Angela Davis, Paul Krugman, Chekhov, Solzhenitsyn
 ### 6 Social scientists (decks/People/6 Social scientists/; Ideas in Sociology / Psychology / Anthropology)
 Sociology: Émile Durkheim (done: pilot), Max Weber (done), Karl Marx (done; Life under 9 Political thinkers, Ideas in Sociology), Auguste Comte (done), W. E. B. Du Bois (done)
 Psychology: B. F. Skinner (done), Jean Piaget (done), Sigmund Freud (done), Carl Jung (done); Ideas in `decks/Psychology/1 Major thinkers/`
-Anthropology: Claude Lévi-Strauss, Margaret Mead
+Anthropology: Claude Lévi-Strauss (done), Margaret Mead (done); Ideas in `decks/Anthropology/1 Major thinkers/`
 
 ### 12 International relations scholars (Ideas in a new subject, International relations)
 Kenneth Waltz, Hans Morgenthau, Robert O. Keohane, E. H. Carr, Joseph Nye, Samuel Huntington, J. Ann Tickner,
