@@ -20,7 +20,7 @@ Spelling is already corrected (Angela Davis, Paul Krugman, Chekhov, Solzhenitsyn
 ## People (status after each name)
 
 ### 6 Social scientists (decks/People/6 Social scientists/; Ideas in Sociology / Psychology / Anthropology)
-Sociology: Émile Durkheim (life, ideas: pilot, built), Max Weber, Karl Marx (filed under 9; Ideas also in Sociology), Auguste Comte, W. E. B. Du Bois
+Sociology: Émile Durkheim (done: pilot), Max Weber (done), Karl Marx (done; Life under 9 Political thinkers, Ideas in Sociology), Auguste Comte (done), W. E. B. Du Bois (done)
 Psychology: B. F. Skinner, Jean Piaget, Sigmund Freud, Carl Jung
 Anthropology: Claude Lévi-Strauss, Margaret Mead
 

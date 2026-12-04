@@ -15,7 +15,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
-**Thinkers, leaders, writers and the International relations reading list** (v1.63, People + new subjects Sociology, Psychology,
+**Thinkers, leaders, writers and the International relations reading list** (v1.64, People + new subjects Sociology, Psychology,
 International relations…; list and statuses in [QUEUE-people-ir.md](QUEUE-people-ir.md); rules in guides/people.md "Thinkers"):
 about 125 people and a 134-book reading list, built a few per session. Decisions (owner, 2026-12-03): one Life deck and
 one Ideas deck per thinker (Life under People by field; Ideas under the discipline's own subject, tagged `school:` so
@@ -25,10 +25,17 @@ a new subject (reading list as 8 decks, one per Part); card counts stay as the g
 the controversial get the same care for failures as for achievements. Built so far (v1.63): the `school:` lens (code,
 `src/notes.ts`), rules in GUIDELINES §1 (8, 9, 10, 14) and the guides, the queue file, and the pilot, Émile Durkheim
 (Life in `decks/People/6 Social scientists/`, Ideas in `decks/Sociology/1 Classical theory/`, about 50 cards).
-Next: the owner reviews the Durkheim pilot (pictures, depth, how the Ideas deck reads); then batches in the queue's order:
-Weber, Marx, Comte, Du Bois; Skinner, Piaget, Freud, Jung; Lévi-Strauss, Mead; then the IR scholars with Parts I–II of the
-reading list. Open: Sociology/Psychology need a subject icon and blurb (`src/subjects.ts`) once there is more than one deck;
-a Faces portrait for Durkheim needs the nightly collection sync to fetch it.
+Batch 2 (v1.64): Max Weber, Auguste Comte, W. E. B. Du Bois (Life in `decks/People/6 Social scientists/`) and Karl Marx
+(Life in `decks/People/9 Political thinkers/`, a new folder); all four Ideas decks in `decks/Sociology/1 Classical theory/`
+(`school:` Interpretive sociology, Antipositivism; Marxism, Conflict theory; Positivism; Atlanta School, Pan-Africanism).
+Wikidata ids checked against Wikipedia (Comte Q12718, Du Bois Q158060, Weber Q9387, Marx Q9061) and added to Faces.
+Decisions: Marx's Ideas deck sits in Sociology (his `shelves:` list Economics and Philosophy); the Life decks leave
+criticism out, so Du Bois's Stalin eulogy sits in his Life deck as part of the record and the regimes-in-Marx's-name
+question sits in Marx's Ideas deck with both readings; headings must not contain an answer (the audit refuses it).
+Next: the owner reviews batch 2; then Skinner, Piaget, Freud, Jung; Lévi-Strauss, Mead; then the IR scholars with
+Parts I–II of the reading list. Open: Sociology/Psychology need a subject icon and blurb (`src/subjects.ts`) now that
+Sociology has five decks; Faces portraits for the new people need the nightly collection sync; Marx's Life is the
+only deck in folder 9, so decide whether the Political thinkers folder shows as a row or waits for more.
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
 from Wikipedia's History of Sikhism, Nitnem's Dasam Granth banis kept apart. Built for it: the ```` ```gurbani ```` block

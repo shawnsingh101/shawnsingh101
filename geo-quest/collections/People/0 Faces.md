@@ -37,3 +37,13 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## French sociology
 - Q15948 Émile Durkheim
+- Q12718 Auguste Comte
+
+## German sociology
+- Q9387 Max Weber
+
+## Marxism
+- Q9061 Karl Marx
+
+## African American thought
+- Q158060 W. E. B. Du Bois
