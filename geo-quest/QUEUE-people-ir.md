@@ -25,7 +25,7 @@ Psychology: B. F. Skinner (done), Jean Piaget (done), Sigmund Freud (done), Carl
 Anthropology: Claude Lévi-Strauss (done), Margaret Mead (done); Ideas in `decks/Anthropology/1 Major thinkers/`
 
 ### 12 International relations scholars (Ideas in a new subject, International relations)
-Kenneth Waltz, Hans Morgenthau, Robert O. Keohane, E. H. Carr, Joseph Nye, Samuel Huntington, J. Ann Tickner,
+Kenneth Waltz (done), Hans Morgenthau (done), Robert O. Keohane (done), E. H. Carr (done), Joseph Nye, Samuel Huntington, J. Ann Tickner,
 Alexander Wendt, John Mearsheimer, James Fearon, Stephen Walt, Barry Buzan, Martha Finnemore
 
 ### 7 Critical and literary theorists
@@ -66,7 +66,7 @@ Film: Andrei Tarkovsky, Charlie Kaufman, Billy Wilder, Anita Loos, Paddy Chayefs
 A reading list, not read: cards in our own words from Wikipedia and publisher descriptions; thin sources are marked thin.
 Core = marked `*` (about 22; 10–15 cards each; the rest 3–6). Repeats become `also in:`. Status: todo for all.
 
-**Part I: The foundations** 1* Clausewitz, *On War* (Howard and Paret tr.) · 2* Sun Tzu, *The Art of Warfare* (Ames tr.) ·
+**Part I: The foundations** (done, v1.69: `decks/International relations/2 Reading list/1 Part I The foundations.md`) 1* Clausewitz, *On War* (Howard and Paret tr.) · 2* Sun Tzu, *The Art of Warfare* (Ames tr.) ·
 3* Waltz, *Man, the State, and War* · 4* Betts (ed.), *Conflict After the Cold War* (5th ed.) · 5* Pinker, *The Better Angels
 of Our Nature* · 6* Braumoeller, *Only the Dead* · 7 Doyle, *Ways of War and Peace* · 8 Van Evera, *Causes of War* ·
 9 Mearsheimer, *The Great Delusion* · 10 Howard, *The Invention of Peace*
