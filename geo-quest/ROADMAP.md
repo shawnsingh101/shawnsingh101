@@ -15,6 +15,14 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Math rebuild** (v1.67; owner request 2026-12-04): the old single Calculus deck (built from Wikipedia, no structure) is replaced by
+`decks/Math/1 Prelude to calculus/` (Active Calculus: Prelude to Calculus, Boelkins, CC BY-SA 4.0; chapters 1–5 as 14 decks)
+and `decks/Math/2 Calculus/` (CLP-1 Differential Calculus, Feldman, Rechnitzer and Yeager, UBC, CC BY-NC-SA 4.0; limits,
+derivatives, applications, antiderivatives as 11 decks). Cards are in our own words, each deck credits and licenses its source.
+Equation definitions in `equations/Calculus.md`. Next: Active Calculus Multivariable (`activecalculus.org/multi/`, chapters 9–13:
+vectors, vector-valued functions, partial derivatives, multiple integrals, vector calculus), then CLP-2 (integral calculus) if
+wanted; worked-example practice cards need the Practice mode (row 2 below).
+
 **Thinkers, leaders, writers and the International relations reading list** (v1.64, People + new subjects Sociology, Psychology,
 International relations…; list and statuses in [QUEUE-people-ir.md](QUEUE-people-ir.md); rules in guides/people.md "Thinkers"):
 about 125 people and a 134-book reading list, built a few per session. Decisions (owner, 2026-12-03): one Life deck and

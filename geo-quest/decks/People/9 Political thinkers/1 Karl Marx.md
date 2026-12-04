@@ -42,7 +42,7 @@ native: Jenny von Westphalen (German)
 related: Cologne, Paris, Brussels
 - In 1842 he began writing for the radical newspaper {{Rheinische Zeitung|which newspaper?}} in Cologne, and became its editor.
 native: Rheinische Zeitung (German)
-- Prussia banned the paper in 1843 after it criticized the Russian monarchy and Tsar {{Nicholas I|which tsar?}} asked for it to be shut.
+- Prussia banned the Rheinische Zeitung in 1843 after it criticized the Russian monarchy and Tsar {{Nicholas I|which tsar?}} asked for it to be shut.
 native: Николай I Nikolay I (Russian)
 - In Paris, in August 1844, Marx met {{Friedrich Engels|whom?}}, starting a collaboration that lasted for the rest of his life.
 native: Friedrich Engels (German)

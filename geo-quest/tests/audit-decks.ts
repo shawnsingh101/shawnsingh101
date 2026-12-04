@@ -93,6 +93,9 @@ for (const { f, d } of decks) {
     // the heading must not give the answer away
     const ans = c.answer.toLowerCase().replace(/^(the|a|an) /, '');
     if (c.context && ans.length > 3 && c.context.toLowerCase().includes(ans) && !c.strata && !c.budget) issues.push(`SPOILER ${f}: heading "${c.context}" ⊇ answer "${c.answer}"`);
+    // A card stands alone: cards are shuffled, so one that opens "That book…" or "Its first building…" points at a card you may
+    // not have seen. Name the thing instead. (A card with code, a diagram or parts shown with it carries its own context.)
+    if (!c.front && !c.code && !c.practice && !c.parts && !c.pictureFirst && !/\[picture\]/.test(c.pre) && /^(That|These|Its|The same|There (he|she|they|it)|Then|Afterward)\b/.test(c.pre.trim())) issues.push(`DANGLING ${f}: "${c.pre.trim().slice(0, 50)}" refers to another card; name the thing`);
     for (const a of c.also ?? []) if (!titles.has(a.toLowerCase())) issues.push(`ALSO-IN target missing ${f}: ${a}`);
     // Code quoted from the app (Under the hood): the file must exist and still contain the code, blank filled in, so a card
     // never teaches a line that has since changed. Spacing is ignored.

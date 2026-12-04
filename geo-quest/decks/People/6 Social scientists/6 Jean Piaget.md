@@ -43,7 +43,7 @@ related: Geneva, Switzerland
 - In 1921 Piaget returned to Switzerland to take a senior post at the {{Jean-Jacques Rousseau Institute|which institute?}} in Geneva.
 native: Institut Jean-Jacques Rousseau (French)
 ![Piaget with Pierre Bovet, 1925](commons:JPiaget-PBovet-1925.jpg)
-- The institute was then led by {{Édouard Claparède|whom?}}, whose ideas about learning by trial and error Piaget knew well.
+- The Jean-Jacques Rousseau Institute in Geneva was then led by {{Édouard Claparède|whom?}}, whose ideas about learning by trial and error Piaget knew well.
 native: Édouard Claparède (French)
 - In 1923 he married {{Valentine Châtenay|whom?}}, and he observed their three children as infants for his books on early intelligence.
 native: Valentine Châtenay (French)

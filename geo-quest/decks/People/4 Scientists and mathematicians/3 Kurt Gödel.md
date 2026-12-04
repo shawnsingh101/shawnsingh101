@@ -66,7 +66,7 @@ related: Princeton, New Jersey
 native: Albert Einstein (German)
 - For Einstein's 70th birthday he found a solution to Einstein's equations, a {{rotating universe|what?}}, in which time travel is possible.
 - At his 1947 citizenship hearing he began explaining to the judge a flaw he had found in the US {{Constitution|which document?}}.
-- His witnesses at the hearing were Einstein and the economist {{Oskar Morgenstern|who?}}.
+- His witnesses at his 1947 citizenship hearing were Einstein and the economist {{Oskar Morgenstern|who?}}.
 native: Oskar Morgenstern (German)
 
 ## The end

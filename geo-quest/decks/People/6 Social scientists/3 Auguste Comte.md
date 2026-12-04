@@ -32,7 +32,7 @@ native: Montpellier (French)
 ![Place de la Comédie, Montpellier](commons:Montpellier Place de la Comédie.jpg)
 - He was admitted to the {{École Polytechnique|which school?}} in Paris, a school known for republican ideals of progress.
 native: École polytechnique (French)
-- When the school closed for reorganization in 1816 and reopened, Comte {{did not ask to return|what did he do?}}.
+- When the École Polytechnique closed for reorganization in 1816 and later reopened, Comte {{did not ask to return|what did he do?}}.
 
 ## Saint-Simon and a first system
 related: Henri de Saint-Simon

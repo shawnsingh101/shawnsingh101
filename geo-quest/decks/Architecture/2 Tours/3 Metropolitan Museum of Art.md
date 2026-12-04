@@ -9,7 +9,7 @@ related: New York City, Metropolitan Museum of Art
 ![John Taylor Johnston](commons:John Taylor Johnston cph.3a03196.jpg)
 - In 1880 the museum moved to its present site, in {{Central Park|which park?}} on Fifth Avenue.
 ![Central Park](commons:Southwest corner of Central Park, looking east, NYC.jpg)
-- Its first building there, in red-brick Gothic Revival, was designed by {{Calvert Vaux|who?}}, co-designer of Central Park.
+- The Met's first building in Central Park, in red-brick Gothic Revival, was designed by {{Calvert Vaux|who?}}, co-designer of Central Park.
 ![Calvert Vaux](commons:CVaux.jpg)
 - The grand Fifth Avenue front, opened in 1902, was designed by {{Richard Morris Hunt|who?}}.
 ![Richard Morris Hunt](commons:Richard Morris Hunt.jpg)
