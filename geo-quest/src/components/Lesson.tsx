@@ -4,7 +4,7 @@
 // ```flow, ```stack, ```org, ```form1040 (the 1040 line by line, components/Form1040.tsx) and code blocks.
 import { Fragment, useEffect, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { CodeBlock, Rich } from './Code';
+import { CodeBlock, ITALIC, Rich } from './Code';
 import { Flow } from './Flow';
 import { Stack } from './Stack';
 import { Org } from './Org';
@@ -18,8 +18,6 @@ import { GharTaal, TaalTable } from './Taal';
 import { Icon } from './Icons';
 import { chapterName, objectiveName } from '../secplus';
 
-/** *italic* inside a line: a single asterisk hugging a word on each side (`2 * 3`, `*.example.com` and math are left alone). */
-const ITALIC = /(?<![\w*])\*(?=[^\s*])([^*]+?)(?<=[^\s*])\*(?![\w*])/g;
 const italic = (s: string, key: number): ReactNode => {
   // Code spans and $math$ keep their asterisks: italics are only looked for between them.
   const pieces = s.split(/(`[^`]*`|\$[^$]*\$)/);

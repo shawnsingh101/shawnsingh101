@@ -380,19 +380,19 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
               ? (f.code.lang === 'flow' ? <Flow text={f.code.text} blank={revealed ? <span className="fill"><Rich before={f.answer} /></span> : <span className="blank">{f.blank}</span>} /> : f.code.lang === 'org' ? <Org text={f.code.text} blank={revealed ? <span className="fill"><Rich before={f.answer} /></span> : <span className="blank">{f.blank}</span>} /> : <Stack text={f.code.text} blank={revealed ? <span className="fill"><Rich before={f.answer} /></span> : <span className="blank">{f.blank}</span>} />)
               : <CodeBlock text={f.code.text} lang={f.code.lang} blank={revealed ? <span className="fill">{f.answer}</span> : <span className="blank">{f.blank}</span>} />}
           </> : f.form1040 ? <>
-            <p className="cloze front">{f.pre}</p>
+            <p className="cloze front"><Rich before={f.pre} /></p>
             <Form1040Card line={f.form1040} revealed={revealed} />
           </> : f.budget ? <>
-            <p className="cloze front">{f.pre}</p>
+            <p className="cloze front"><Rich before={f.pre} /></p>
             <BudgetCard which={f.budget} revealed={revealed} />
           </> : f.strata ? <>
-            <p className="cloze front">{f.pre}</p>
+            <p className="cloze front"><Rich before={f.pre} /></p>
             <StrataCard unit={f.strata} revealed={revealed} />
           </> : f.parts ? <p className="cloze">
             {f.parts.map((x, i) => typeof x === 'string' ? <span key={i}><Rich before={x} /></span>
               : revealed ? <span key={i} className="fill">{x.answer}</span> : <span key={i} className="blank">{x.hint ?? 'what?'}</span>)}
           </p> : f.granth ? <>
-            <p className="cloze front">{f.pre}</p>
+            <p className="cloze front"><Rich before={f.pre} /></p>
             <GranthCard name={f.granth} revealed={revealed} />
           </> : f.frontBack ? <>
             <p className="cloze front"><Rich before={f.pre} /></p>
