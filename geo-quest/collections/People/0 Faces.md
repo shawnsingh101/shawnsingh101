@@ -57,3 +57,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 ## Depth psychology
 - Q9215 Sigmund Freud
 - Q41532 Carl Jung
+
+## Structuralism
+- Q128126 Claude Lévi-Strauss
+
+## Cultural anthropology
+- Q180099 Margaret Mead
