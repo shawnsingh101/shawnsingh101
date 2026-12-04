@@ -55,7 +55,7 @@ related: Princeton, New Jersey
 - His 1932 book gave {{quantum mechanics|which theory?}} its rigorous mathematical foundations.
 - With the economist {{Oskar Morgenstern|whom?}} he wrote Theory of Games and Economic Behavior (1944).
 native: Oskar Morgenstern (German)
-- That book founded {{game theory|which field?}}, built on his minimax theorem of 1928.
+- Von Neumann and Morgenstern's 1944 book, *Theory of Games and Economic Behavior*, founded {{game theory|which field?}}, building on his minimax theorem of 1928.
 
 ## Los Alamos
 related: Los Alamos, New Mexico

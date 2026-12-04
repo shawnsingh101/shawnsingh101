@@ -66,7 +66,7 @@ native: Alldeutscher Verband (German)
 related: Heidelberg, United States
 - In 1904 he became an editor of the journal {{Archiv für Sozialwissenschaft und Sozialpolitik|which journal?}}, where he first published *The Protestant Ethic and the Spirit of Capitalism*.
 native: Archiv für Sozialwissenschaft und Sozialpolitik (German)
-- That same year he visited the {{United States|which country?}}, where he met W. E. B. Du Bois again; he later cited Du Bois against racist claims of Black inferiority.
+- In 1904 he visited the {{United States|which country?}}, where he met W. E. B. Du Bois again; he later cited Du Bois against racist claims of Black inferiority.
 - Back in Heidelberg, he and Marianne became the center of a circle of scholars that included Georg Jellinek, Ernst Troeltsch and {{Werner Sombart|whom?}}.
 native: Werner Sombart (German)
 - In 1909 he co-founded the {{German Sociological Association|which society?}}, and he resigned as its treasurer in 1912 over his insistence on value-freedom.

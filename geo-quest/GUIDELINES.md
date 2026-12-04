@@ -61,6 +61,9 @@ food-and-drink, home-systems, people, games, policy, religion). Read this page p
 15. **The question never contains its answer.** An acronym's expansion goes *in the answer*
     (`{{DNS (Domain Name System)|which system?}}`); the answer may not appear elsewhere on the card; a card asking only
     for a mnemonic's letters tests nothing. `npm run audit` checks this.
+16. **A card stands alone.** Cards are shuffled, so never rely on the card before: no "That book…", "There he…", "Its first
+    building…", "The same war…". Name the thing ("Von Neumann and Morgenstern's 1944 book…"). A bare *he/she* is fine in a
+    person's own deck, where the deck title is shown; anywhere else name the person. `npm run audit` flags the clear cases.
 
 ## 2. Pictures
 

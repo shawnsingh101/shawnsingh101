@@ -79,7 +79,7 @@ Whoever knows {{pleasure and pain as the same|what?}}, and honor and dishonor to
 Harakh sog te rahai atītā tin jag tat pachhānā.
 and stays {{beyond joy and grief|where?}}, has known the essence of the world.
 ```
-- The same evenness, pain that is not felt as pain, is the theme of his best-known shabad in Raag {{Sorath|which raag?}}, "Jo nar dukh mai dukh nahī mānai".
+- Guru Tegh Bahadur's best-known shabad, "Jo nar dukh mai dukh nahī mānai", has the same theme as his Gauri shabad on pleasure and pain taken alike, evenness in pain. It is in Raag {{Sorath|which raag?}}.
 > An inferential card: the two shabads describe one person, the one Salok Mahala 9 calls giānī.
 
 ## The fearless one

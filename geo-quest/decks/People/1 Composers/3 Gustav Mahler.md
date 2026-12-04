@@ -49,7 +49,7 @@ related: Budapest, Hamburg, Vienna
 - From 1897 to 1907 he was director of the {{Vienna Court Opera|which opera house?}}, today the State Opera.
 native: Wiener Hofoper (German)
 ![The Vienna Court Opera, now the State Opera](commons:Staatsoper Wien DSC 5273w.jpg)
-- At the opera he dimmed the house lights during performances and refused to let {{latecomers|whom?}} in until the act was over.
+- At the Vienna Court Opera he dimmed the house lights during performances and refused to let {{latecomers|whom?}} in until the act was over.
 
 ## The composing huts
 related: Attersee, Wörthersee, Toblach

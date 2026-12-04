@@ -7,9 +7,9 @@ Exam-style practice on Lecture 5: recording transactions in the balance of payme
 ## Recording transactions
 - The US government pays off a 1 million dollar Treasury bill held by an Italian with dollar banknotes: US foreign liabilities in bills fall by 1 and in currency {{rise by 1|what happens?}}, so the balance is unchanged.
 eq: Balance of payments | CA + KA = \Delta FA - \Delta FL
-- It pays instead with a check on a US deposit in a Swiss bank: $\Delta FL = -1$ and $\Delta FA = $ {{-1|how much?}}.
+- The US government pays off a 1 million dollar Treasury bill held by an Italian with a check on a US deposit in a Swiss bank instead of banknotes: $\Delta FL = -1$ and $\Delta FA = $ {{-1|how much?}}.
 eq: Balance of payments | CA + KA = \Delta FA - \Delta FL
-- It pays instead by shipping 1 million dollars of corn: US exports rise by 1, so the current account rises by {{1|how much?}} and foreign debt falls by 1.
+- The US pays off a 1 million dollar debt to an Italian by shipping 1 million dollars of corn instead: US exports rise by 1, so the current account rises by {{1|how much?}} and foreign debt falls by 1.
 eq: Balance of payments | CA + KA = \Delta FA - \Delta FL
 - Under the older BPM5 convention, $KA - \Delta FA + \Delta FL$ was called the capital and {{financial|what?}} account.
 

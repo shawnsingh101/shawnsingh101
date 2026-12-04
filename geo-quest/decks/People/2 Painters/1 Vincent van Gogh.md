@@ -61,7 +61,7 @@ native: Theo van Gogh (Dutch)
 related: Arles, Provence, France
 - In February 1888 he moved south to {{Arles|which town?}} in Provence, hoping to found a colony of artists.
 native: Arles (French)
-- There he rented four rooms in the {{Yellow House|which building?}} and painted his bedroom in it.
+- In Arles he rented four rooms in the {{Yellow House|which building?}} and painted his bedroom in it.
 ![The Yellow House (1888)](commons:Vincent van Gogh - The yellow house ('The street').jpg)
 - To decorate the guest room he painted a series of {{sunflowers|what?}} in a vase.
 ![Sunflowers (1888)](commons:Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg)

@@ -270,7 +270,7 @@ Don't heat the body like an oven; don't burn the bones like firewood.
 Sir pairī kiā pheṛiā andar pirī nihāl.
 What harm have your head and feet done? {{See your Beloved within|do what?}}.
 ```
-- The same couplet, almost word for word, stands among Guru Nanak's saloks in {{Salok Vaaran te Vadheek|which part?}}, on ang 1411.
+- Farid's salok 120 has a near twin, almost word for word, among Guru Nanak's saloks in {{Salok Vaaran te Vadheek|which part?}}, on ang 1411.
 ```gurbani
 ang: 1411
 bani: Salok Vaaran te Vadheek, Mahala 1, salok 18

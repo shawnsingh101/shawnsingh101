@@ -245,7 +245,7 @@ Kabir: if you long to play love's game, cut off your {{head|what?}} and make it 
 Khelat khelat hāl kar jo kichh hoe ta hoe.
 play on and on, lose yourself in it, and {{let whatever happens, happen|what?}}.
 ```
-- The same picture stands in Guru Nanak's salok on ang 1412:
+- Guru Nanak's salok on ang 1412 draws the same picture as Kabir's salok 239: love as a game, with a price to play it:
 ```gurbani
 ang: 1412
 bani: Salok Vaaran te Vadheek, Mahala 1, salok 20
