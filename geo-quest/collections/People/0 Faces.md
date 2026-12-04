@@ -63,3 +63,13 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Cultural anthropology
 - Q180099 Margaret Mead
+
+## Classical realism
+- Q274764 E. H. Carr
+- Q77161 Hans Morgenthau
+
+## Neorealism
+- Q356069 Kenneth Waltz
+
+## Neoliberal institutionalism
+- Q544500 Robert O. Keohane

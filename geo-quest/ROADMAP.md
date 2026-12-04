@@ -53,7 +53,19 @@ relativism), `globe` icon, Anthropology blurb, `samoan` speaker code. Wikidata Q
 Structuralism, Cultural anthropology). Sources: both Wikipedia articles (read 2026-12-04); Mead's *Culture and
 Commitment* three cultures and the Arapesh/Mundugumor/Tchambuli temperaments are the standard summaries of her books,
 not from the article. Her criticism (Freeman, Fortune, the covert Omaha notes, the Manus photos) is in the Ideas deck.
-Next: the owner reviews batches 2–4; then the IR scholars with Parts I–II of the reading list. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
+Batch 5 (v1.69): a new subject, International relations. Carr, Morgenthau, Waltz, Keohane: Life decks in
+`decks/People/12 International relations scholars/1–4`, Ideas decks in `decks/International relations/1 Major thinkers/1–4`
+(`school:` Classical realism; Neorealism, Defensive realism; Neoliberal institutionalism, Liberalism), `flag` icon, blurb,
+`latvian` speaker code; Faces Q274764, Q77161, Q356069, Q544500. Reading list Part I as one deck,
+`decks/International relations/2 Reading list/1 Part I The foundations.md` (a table of the ten books in the lesson, a section
+per book, a Which book? section); *Man, the State, and War* is taught in Waltz's Ideas deck and shown in Part I with `also in:`.
+Thin sources, marked on the cards: Betts's anthology, Braumoeller, Doyle, Howard (only the authors' articles); Ames's Sun Tzu
+cards rely on the Art of War article (Yinqueshan slips). Not from Wikipedia: Morgenthau's "a Machiavelli without virtù" on
+Carr (his 1948 review), Clausewitz's trinity as people / army / government (Howard–Paret wording), Keohane's
+sensitivity/vulnerability, harmony/cooperation, Grieco and Mearsheimer's critiques (standard textbook content).
+Carr's Life deck carries his appeasement and pro-Soviet record (Mirsky, Katyn, Orwell); his Ideas deck the critiques.
+Next: the owner reviews batches 2–5; then Joseph Nye, Samuel Huntington, J. Ann Tickner, Alexander Wendt (batch 6) with
+reading list Part II; then Mearsheimer, Fearon, Walt, Buzan, Finnemore with Part III. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
