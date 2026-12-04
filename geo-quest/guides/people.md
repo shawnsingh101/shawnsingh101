@@ -31,3 +31,4 @@ For someone whose ideas matter as much as their life, two decks, so the owner ca
 - **No bare facts for their own sake**: a date, a count or a name appears only inside what it explains (GUIDELINES §1).
 - Sources: the thinker's Wikipedia article and the works themselves; claims that are contested get a note saying who disputes them.
 - Leaders and writers: a Life deck; an Ideas or Works deck only if there is a doctrine or an oeuvre to teach (QUEUE file).
+- **Headings in Ideas decks name the theme, not the term** ("Method", "Modernity", "Inequality", not "Class, status and party"); the audit refuses a heading that contains a card's answer. Look up a person's Wikidata id before adding them to Faces (a guessed id points at someone else).
