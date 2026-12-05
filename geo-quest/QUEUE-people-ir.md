@@ -26,7 +26,7 @@ Anthropology: Claude Lévi-Strauss (done), Margaret Mead (done); Ideas in `decks
 
 ### 12 International relations scholars (Ideas in a new subject, International relations)
 Kenneth Waltz (done), Hans Morgenthau (done), Robert O. Keohane (done), E. H. Carr (done), Joseph Nye (done), Samuel Huntington (done), J. Ann Tickner (done),
-Alexander Wendt (done), John Mearsheimer (done), James Fearon (done), Stephen Walt (done), Barry Buzan (done), Martha Finnemore (done)
+Alexander Wendt (done), John Mearsheimer (done), James Fearon (done), Stephen Walt (done), Barry Buzan (done), Martha Finnemore (done), Thomas Schelling (done, added by the owner)
 
 ### 7 Critical and literary theorists
 Ferdinand de Saussure, Jacques Derrida, Mikhail Bakhtin, Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
@@ -94,7 +94,7 @@ upon History* · 51 Corbett, *Some Principles of Maritime Strategy* · 52 Brodie
 1940–1943* · 59 Coakley and Leighton, *… 1943–1945* · 60 Betts, *Military Readiness* · 61 Kapstein, *The Political Economy
 of National Security*
 
-**Part V: Insurgency, terrorism, unconventional war** 62* (core-adjacent) Malkasian, *The American War in Afghanistan* ·
+**Part V: Insurgency, terrorism, unconventional war** (done, v1.73: `decks/International relations/2 Reading list/5 Part V Insurgency terrorism and unconventional war.md`; 77 duplicates 62, one section) 62* (core-adjacent) Malkasian, *The American War in Afghanistan* ·
 63 Galula, *Counterinsurgency Warfare* · 64 Porch, *Counterinsurgency* · 65 Gentile, *Wrong Turn* · 66 Hazelton, *Bullets Not
 Ballots* · 67 Long, *On "Other War"* · 68 Long, *The Soul of Armies* · 69 Malkasian, *War Comes to Garmser* · 70 Malkasian,
 *Illusions of Victory* · 71 Krepinevich, *The Army and Vietnam* · 72 Summers, *On Strategy* · 73 Hoffman, *Inside Terrorism* ·

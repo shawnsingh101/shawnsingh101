@@ -77,6 +77,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Rational choice
 - Q6133798 James Fearon
+- Q206460 Thomas Schelling
 
 ## Copenhagen School
 - Q2634998 Barry Buzan
