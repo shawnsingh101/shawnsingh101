@@ -86,7 +86,7 @@ Innovation* · 35 Kier, *Imagining War* · 36 Snyder, *The Ideology of the Offen
 Europe* · 41 Mukhopadhyay, *Warlords, Strongman Governors, and the State in Afghanistan* · 42 Marten, *Warlords* ·
 43 Stouffer et al., *The American Soldier, Vol. II* · 44 Tuunainen, *Finnish Military Effectiveness in the Winter War*
 
-**Part IV: Strategy and operational art** 45* Schelling, *Arms and Influence* · 46* Pape, *Bombing to Win* · 47 Nolan, *The Allure
+**Part IV: Strategy and operational art** (done, v1.72: `decks/International relations/2 Reading list/4 Part IV Strategy and operational art.md`; 58 and 59 share one section) 45* Schelling, *Arms and Influence* · 46* Pape, *Bombing to Win* · 47 Nolan, *The Allure
 of Battle* · 48 Keegan, *The Face of Battle* · 49 Hattaway and Jones, *How the North Won* · 50 Mahan, *The Influence of Sea Power
 upon History* · 51 Corbett, *Some Principles of Maritime Strategy* · 52 Brodie, *A Guide to Naval Strategy* · 53 Spykman,
 *America's Strategy in World Politics* · 54 Kaplan, *The Revenge of Geography* · 55 O'Hanlon, *The Science of War* ·
