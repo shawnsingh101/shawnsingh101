@@ -108,8 +108,18 @@ relations/2 Reading list/5 Part V Insurgency terrorism and unconventional war.md
 share one section). Thin sources, marked on the cards: Porch, Hazelton, Long, Hoffman, Blaufarb, van Creveld, Biddle. Not from
 Wikipedia: Galula and the 2006 Army manual, Summers vs Krepinevich, the "failure of imagination" phrase, Mao's fish and water,
 Hazelton's, Porch's, Long's and Biddle's theses (publishers' descriptions and standard textbook content).
-Next: the owner reviews batches 2–9; then Part VI (Total war, limited war, political decisions: from 84* Fussell, *Wartime*), or
-the first Critical and literary theorists if the owner prefers people. Open: Faces portraits for the new people need the
+Batch 10 (v1.74): reading list Part VI as one deck, `decks/International relations/2 Reading list/6 Part VI Total war limited war
+and political decisions.md` (14 books; core Fussell's *Wartime*, 12 cards with a parts card; Gordon and Trainor's three Iraq books
+share one section, "Three books on Iraq"). Thin sources, marked on the cards: Fussell's two books, Overy, Greenfield, Morison,
+Woodward, Clark, Gelb and Betts, Rich, Paret (no book article; authors' articles and common summaries). Not from Wikipedia:
+Fussell's three stages of a soldier's belief, the chickenshit and euphemism chapters, the Whitman chapter title; Overy's
+empire thesis and 1931 start; Greenfield on Roosevelt and Torch; Morison's Channel vs Mediterranean; the Republican Guard
+escape; the 30,000-troop surge; Gelb and Betts's "not to lose" thesis; Rich's Lebensraum and New Order (standard summaries).
+Wikipedia rate-limits fast fetches: one request every few seconds with a generic User-Agent works. The owner added René Girard
+to the people queue (under Critical and literary theorists).
+Next: the owner reviews batches 2–10; then Part VII (Nuclear weapons, deterrence, existential risk: from 98* Jervis; *The
+Strategy of Conflict* gets a short section with `also in:` to Schelling's Ideas deck), or the first Critical and literary
+theorists (Girard among them) if the owner prefers people. Open: Faces portraits for the new people need the
 nightly collection sync; Marx is alone in folder 9 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history

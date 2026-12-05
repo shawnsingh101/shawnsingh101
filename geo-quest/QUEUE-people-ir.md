@@ -31,7 +31,8 @@ Alexander Wendt (done), John Mearsheimer (done), James Fearon (done), Stephen Wa
 ### 7 Critical and literary theorists
 Ferdinand de Saussure, Jacques Derrida, Mikhail Bakhtin, Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
 Jean-François Lyotard, Jean Baudrillard, Susan Sontag, Theodor Adorno, Max Horkheimer, Herbert Marcuse, Jürgen Habermas,
-Slavoj Žižek, Antonio Gramsci, Frantz Fanon, Simone de Beauvoir, bell hooks
+Slavoj Žižek, Antonio Gramsci, Frantz Fanon, Simone de Beauvoir, bell hooks, René Girard (added by the owner: mimetic desire
+and the scapegoat; Ideas deck in Philosophy or Anthropology, to decide when built)
 
 ### 3 Philosophers (existing: Kant, Nietzsche)
 Analytic: Bertrand Russell, Ludwig Wittgenstein, G. E. Moore, W. V. O. Quine, Rudolf Carnap, Saul Kripke, David Lewis, Daniel Dennett
@@ -102,7 +103,7 @@ Ballots* · 67 Long, *On "Other War"* · 68 Long, *The Soul of Armies* · 69 Mal
 78 T. E. Lawrence, *Revolt in the Desert* · 79 Mao, *On Guerrilla Warfare* · 80 Mao, *On the Protracted War* ·
 81 van Creveld, *The Transformation of War* · 82 Biddle, *Nonstate Warfare* · 83 Orwell, *Homage to Catalonia*
 
-**Part VI: Total war, limited war, political decisions** 84* Fussell, *Wartime* · 85 Fussell, *The Boys' Crusade* · 86 Tuchman,
+**Part VI: Total war, limited war, political decisions** (done, v1.74: `decks/International relations/2 Reading list/6 Part VI Total war limited war and political decisions.md`; 90–92 share one section) 84* Fussell, *Wartime* · 85 Fussell, *The Boys' Crusade* · 86 Tuchman,
 *The Guns of August* · 87 Overy, *Blood and Ruins* · 88 Greenfield, *American Strategy in World War II* · 89 Morison, *Strategy
 and Compromise* · 90 Gordon and Trainor, *The Generals' War* · 91 Gordon and Trainor, *Cobra II* · 92 Gordon and Trainor,
 *The Endgame* · 93 Woodward, *Obama's Wars* · 94 Clark, *Waging Modern War* · 95 Gelb with Betts, *The Irony of Vietnam* ·
