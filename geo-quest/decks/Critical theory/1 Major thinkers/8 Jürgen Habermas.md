@@ -20,10 +20,10 @@ In *The Theory of Communicative Action* (1981) he distinguished **strategic acti
 Society has two levels. The **lifeworld** is the shared background of meanings, norms and identities, renewed through talk. The **system**, the market and the state, coordinates people through money and power, without talk. Modernity needs both, but when money and power take over what only understanding can do (family, school, culture), the system **colonizes the lifeworld**.
 
 ### Discourse ethics
-A moral norm is valid, he argued, only if everyone affected could agree to it in free and equal discussion. The **ideal speech situation**, where only the force of the better argument counts, is the yardstick, never fully reached.
+A moral norm is valid, he argued, only if everyone affected could agree to it in free and equal discussion. The **ideal speech situation**, where only the force of the better argument counts, was his early yardstick, never fully reached; from 1983 he stopped speaking of it and worked out discourse ethics instead.
 
 ### Politics
-He called modernity an **unfinished project**, to be completed, not abandoned, against the postmodernists. For Germany after Hitler he proposed **constitutional patriotism**: loyalty to democratic principles, not to the nation's blood or soil.
+He called modernity an **unfinished project**, to be completed, not abandoned, against the postmodernists. For Germany after Hitler he championed **constitutional patriotism**, an idea of Dolf Sternberger's: loyalty to democratic principles, not to the nation's blood or soil.
 
 ### What to hold loosely
 Critics charge that the public sphere he praised shut out women and workers, that real politics is conflict more than consensus, and that his ideal speech is too far from real speech to judge it.
@@ -63,17 +63,17 @@ native: Lebenswelt (German)
 ## Discourse ethics
 related: Discourse ethics, Ideal speech situation, Karl-Otto Apel
 - Habermas's discourse ethics: a norm is valid only if all {{affected|which people?}} could agree to it in free and equal discussion.
-- Habermas's {{ideal speech situation|what term?}}: free and equal discussion where only the force of the better argument counts, a yardstick never fully reached.
+- Habermas's {{ideal speech situation|what term?}}: free and equal discussion where only the force of the better argument counts, a yardstick never fully reached, which he later dropped for discourse ethics.
 
 ## Politics
 related: Constitutional patriotism, Postmodernism, European Union
 - Against the postmodernists, Habermas called modernity an {{unfinished project|what?}}, its reason to be completed, not abandoned.
-- For postwar Germany, Habermas proposed {{constitutional patriotism|what?}}: loyalty to democratic principles, not to blood or soil.
+- For postwar Germany, Habermas championed {{constitutional patriotism|what?}}, an idea of Dolf Sternberger's: loyalty to democratic principles, not to blood or soil.
 native: Verfassungspatriotismus (German)
 
 ## Criticism and legacy
 related: Nancy Fraser, Chantal Mouffe, Hans-Georg Gadamer, Michel Foucault
 - The feminist Nancy Fraser charged that the bourgeois public sphere Habermas praised shut out {{women|whom?}} and workers, who built counterpublics of their own.
-- The political theorist Chantal Mouffe charged that politics is about conflict, not {{consensus|what?}}, and that Habermas's hope of rational agreement masks domination.
+- Against Habermas's rationalism, the political theorist Chantal Mouffe argued that democratic politics is about conflict between adversaries, not {{consensus|what?}}.
 - Hans-Georg Gadamer answered Habermas's charge about hidden ideology by arguing that no one can step outside {{tradition|what?}} to judge it.
 - Followers of Foucault charge that Habermas's ideal of talk free of domination ignores how {{power|what?}} shapes who may speak and what counts as reason.

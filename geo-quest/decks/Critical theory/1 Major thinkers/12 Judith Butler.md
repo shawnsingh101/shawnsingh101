@@ -11,22 +11,22 @@ How Butler argued that gender is done, not had: performativity, the heterosexual
 Butler asked what makes someone count as a man or a woman, and what happens to people who don't fit.
 
 ### Gender is done
-Feminists had separated **sex**, a matter of the body, from **gender**, the culture built on it. *Gender Trouble* (1990) went further: gender is not something we are or have, but something we **do**, over and over. It is **performative**: the repeated acts, gestures and styles that make it up create the appearance of an inner core that seems to have been there first. "There is no gender identity behind the expressions of gender." And even sex, they argued, is read through gender, not given before it.
+Feminists had separated **sex**, a matter of the body, from **gender**, the culture built on it. *Gender Trouble* (1990) went further: gender is not something we are or have, but something we **do**, over and over. It is **performative**: the repeated acts, gestures and styles that make it up create the appearance of an inner core that seems to have been there first. As Nietzsche said there is no doer behind the deed, there is no performer behind the performance. And even sex, they argued, is read through gender, not given before it.
 
 ### The heterosexual matrix
-Our culture, Butler argued, makes bodies intelligible through a **heterosexual matrix**: a body is male or female, therefore masculine or feminine, therefore desires the opposite sex. Those who break the chain, gay, lesbian, trans or intersex people, are treated as failed copies.
+Our culture, Butler argued, makes bodies intelligible through a **heterosexual matrix**: a body is male or female, therefore masculine or feminine, therefore desires the opposite sex. Bodies and desires that break the chain become hard to make sense of.
 
 ### Drag and subversion
 **Drag** shows the trick: by imitating gender, it reveals that gender is itself an imitation without an original. Because gender must be repeated, it can be repeated differently, and that is where **subversion** happens. Butler later stressed that performativity is not a choice made each morning, like an outfit; the norms come before us.
 
 ### Bodies and speech
-*Bodies That Matter* (1993) answered critics who said Butler had forgotten the body: bodies are real, but which bodies "matter" is set by norms. *Excitable Speech* (1997) argued that hateful words can be turned back against their users, as "queer" was reclaimed, and warned against handing the state the power to define hate speech.
+*Bodies That Matter* (1993) answered readers who took performativity for a daily choice of gender. *Excitable Speech* (1997) argued that hate speech exists only once state authorities declare it so, which gives the state the power to set the limits of acceptable speech.
 
 ### Precarious lives
 After 9/11, in *Precarious Life* (2004) and *Frames of War* (2009), they asked whose lives count as **grievable**: which deaths are mourned, and which pass unseen, and how war depends on that difference.
 
 ### What to hold loosely
-Critics charge that the writing hides more than it shows, that performance turns politics into parody, and that the theory neglects the material body.
+Critics charge that the writing hides more than it shows, that it offers no normative theory of justice (Nussbaum), and that the theory neglects the material body.
 :::
 
 ## Gender is done
@@ -34,7 +34,7 @@ related: Gender Trouble, Gender performativity, Sex and gender distinction
 ![Judith Butler](commons:JudithButler2013.jpg)
 - Butler argued that gender is not something we are or have, but something we {{do|what?}}, over and over.
 - Butler's {{gender performativity|what term?}}: repeated acts and styles create the appearance of an inner gender that seems to have come first.
-- Butler: "There is no gender identity behind the {{expressions|what?}} of gender."
+- Butler's performativity: as there is no doer behind the deed (Nietzsche), there is no {{performer|who?}} behind the performance.
 - Feminists had split the body's biology from gender; Butler argued that even {{sex|what?}} is read through gender, not given before it.
 - Butler stressed that performativity is not a {{choice|what?}} made each morning, like an outfit: the norms come before us.
 
@@ -47,7 +47,6 @@ sex :: the body is read as male or female
 gender :: so it should be masculine or feminine
 desire :: so it should desire the opposite sex
 ```
-- Butler argued that people who break the heterosexual matrix are treated as failed {{copies|what?}} of a supposed original.
 
 ## Imitation
 related: Drag queen, Subversion
@@ -57,7 +56,7 @@ related: Drag queen, Subversion
 ## Bodies and words
 related: Bodies That Matter, Excitable Speech, Hate speech
 - Butler argued in 1993 that bodies are real, but which bodies {{matter|do what?}} is set by norms.
-- In *Excitable Speech*, Butler argued that hateful words can be turned back on their users, as "{{queer|which word?}}" was reclaimed.
+- In *Excitable Speech*, Butler argued that hate speech exists only once the {{state|who?}} declares it so, giving it power over the limits of speech.
 - Butler warned against giving the {{state|whom?}} the power to define hate speech.
 
 ## Grief
@@ -67,6 +66,6 @@ related: Precarious Life, September 11 attacks, Frames of War
 
 ## Criticism and legacy
 related: Martha Nussbaum, Susan Bordo, Nancy Fraser
-- In a famous 1999 review, Martha Nussbaum charged that Butler turns politics into symbolic {{parody|what?}}, with no theory of justice to guide it.
+- Martha Nussbaum charged that Butler offers no normative theory of social {{justice|what?}} and human dignity.
 - The philosopher Susan Bordo charged that Butler reduces gender to language and loses the material {{body|what?}}.
 - Nancy Fraser questioned whether the idiom of performativity, so far from {{everyday speech|what?}}, helps feminist politics.

@@ -87,6 +87,18 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q7197 Simone de Beauvoir
 - Q259507 bell hooks
 
+## Western Marxism
+- Q83003 Antonio Gramsci
+
+## Lacanian theory
+- Q184750 Slavoj Žižek
+
+## Cultural criticism
+- Q152824 Susan Sontag
+
+## Mimetic theory
+- Q129228 René Girard
+
 ## Frankfurt School
 - Q76826 Max Horkheimer
 - Q152388 Theodor W. Adorno

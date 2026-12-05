@@ -198,10 +198,25 @@ reading and *Mansfield Park*, Fanon's "Look, a Negro!" and Arendt's critique, ho
 Beauvoir's Zaza. Also in this batch: the 1977 petitions added to the Life decks of Foucault (signed May only), Deleuze (both),
 Lyotard (January), Derrida (May only) and Beauvoir (January); Foucault's critics rewritten from the article (Habermas, Fraser,
 Wehler, the feminist and race critiques, Chomsky, Baudrillard), dropping the unsourced "great confinement" card.
-Open: the C1–C3 decks still hold the "Not from Wikipedia" items listed above; a pass to source them from the book and concept
-articles, or cut them, follows the new rule (offer it to the owner).
-Next: C5 (Gramsci, Žižek, Sontag, Girard), or the International relations course plan below; the owner picks
-either track in any session. The owner reviews batches 2–17. Open: Faces portraits for the new people need the nightly collection sync;
+Batch 18 (v1.82): C5, Gramsci, Žižek, Sontag, Girard, plus a fact-check of C1–C3. Life decks in `decks/People/7 Critical and
+literary theorists/17–20`; Ideas decks in `decks/Critical theory/1 Major thinkers/17–19` (`school:` Western Marxism, Marxism;
+Lacanian psychoanalysis, Marxism; Cultural criticism) and `decks/Anthropology/1 Major thinkers/3 René Girard` (`school:` Mimetic
+theory; Girard's Life deck also shelved under Anthropology and Religion); Faces under new headings Western Marxism (Q83003),
+Lacanian theory (Q184750), Cultural criticism (Q152824), Mimetic theory (Q129228). Written only from Wikipedia (the four people and
+their book and concept articles: cultural hegemony, organic intellectual, war of position, passive revolution; Žižek's works and
+reception; *Against Interpretation*, *Notes on "Camp"*, *On Photography*, *Illness as Metaphor*, *Regarding the Pain of Others*;
+mimetic theory, scapegoat mechanism; read 2026-12-05). Fact-check (owner, 2026-12-05): every card in the twelve C1–C3 decks was
+compared with the person, book and concept articles; wrong details fixed, and the "Not from Wikipedia" items listed under
+batches 14–16 above were either found in an article or cut (cut, among others: Bakhtin's veiled Stalin and Eagleton's safety
+valve, Derrida's democracy to come, Adorno's "the whole is the false" and "wrong life", Marcuse's surplus repression and
+performance principle and his letter to Heidegger, Habermas's "left fascism", Foucault's "face drawn in sand" and history of the
+present); in C3 also Deleuze's desire as factory and the drifters at Vincennes, Baudrillard's *America* card,
+Montparnasse burial, stucco angel and Disneyland argument, Butler's "no gender identity behind the expressions", failed copies,
+reclaimed "queer" and the witch effigy). Not added yet: the checkers' "missing" lists (e.g. Deleuze's *Logic of Sense* and
+univocity, Baudrillard's symbolic exchange and four stages of the sign, Butler's *Undoing Gender* and 2024 remarks on 7 October);
+offer them to the owner as a later top-up.
+Next: the International relations course plan below, or another people track in QUEUE-people-ir.md; the owner picks either
+in any session. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
 **War, Peace, and Strategy: Betts's course** (planned 2026-12-05, not started; owner: "save the plan, we'll continue later").

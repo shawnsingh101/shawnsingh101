@@ -73,7 +73,7 @@ related: Libido, Karl Marx, Sigmund Freud
 
 ## Criticism and legacy
 related: Manfred Frank, Jürgen Habermas, Jacques Derrida
-- Manfred Frank, of the Frankfurt School tradition, charged that reasoning against consensus is a {{performative contradiction|what?}}, since Lyotard needs shared reason to make his own case.
-- Jürgen Habermas answered the postmodernists that modernity is an {{unfinished project|what?}}, its reason to be completed, not abandoned.
+- Manfred Frank, putting the Frankfurt School's objection, charged that reasoning against consensus is a {{performative contradiction|what?}}, since Lyotard needs shared reason to make his own case.
+- Jürgen Habermas held, against such critics of reason, that the Enlightenment is an {{unfinished project|what?}}, to be corrected and completed, not discarded.
 - Deconstructive critics such as Derrida asked why the groups in a differend should be taken as fixed, since each splits into {{further differences|what?}}.
 - The poet Frederick Turner judged that *The Postmodern Condition* has not {{worn well|what?}}, though it reads more easily than most post-structuralist books.
