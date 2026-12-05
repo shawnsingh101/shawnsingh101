@@ -210,7 +210,11 @@ compared with the person, book and concept articles; wrong details fixed, and th
 batches 14–16 above were either found in an article or cut (cut, among others: Bakhtin's veiled Stalin and Eagleton's safety
 valve, Derrida's democracy to come, Adorno's "the whole is the false" and "wrong life", Marcuse's surplus repression and
 performance principle and his letter to Heidegger, Habermas's "left fascism", Foucault's "face drawn in sand" and history of the
-present).
+present); in C3 also Deleuze's desire as factory and the drifters at Vincennes, Baudrillard's *America* card,
+Montparnasse burial, stucco angel and Disneyland argument, Butler's "no gender identity behind the expressions", failed copies,
+reclaimed "queer" and the witch effigy). Not added yet: the checkers' "missing" lists (e.g. Deleuze's *Logic of Sense* and
+univocity, Baudrillard's symbolic exchange and four stages of the sign, Butler's *Undoing Gender* and 2024 remarks on 7 October);
+offer them to the owner as a later top-up.
 Next: the International relations course plan below, or another people track in QUEUE-people-ir.md; the owner picks either
 in any session. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
