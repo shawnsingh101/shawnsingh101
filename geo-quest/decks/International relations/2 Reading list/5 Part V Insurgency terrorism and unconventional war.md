@@ -72,10 +72,20 @@ related: Gian Gentile, Iraq War troop surge of 2007, Sons of Iraq
 - Gentile warns that the focus on counterinsurgency has hurt the Army's ability to fight {{conventional|what kind of?}} wars.
 
 ## Bullets Not Ballots
-related: Counterinsurgency
-> Thin source: Wikipedia has no article on this book or its author; these cards follow the publisher's description.
+related: Counterinsurgency, Malayan Emergency, Dhofar Rebellion, Salvadoran Civil War
+> These cards follow Hazelton's own summary, "The 'Hearts and Minds' Fallacy" (*International Security*, 2017), reprinted in Betts's *Conflict After the Cold War*.
 - *Bullets Not Ballots: Success in Counterinsurgency Warfare* (2021) is by {{Jacqueline Hazelton|whom?}}.
-- Hazelton argues that governments beat insurgencies through {{coercion|what?}} of the population and bargains with elites, not through good-government reforms.
+- Hazelton's name for the American recipe of liberal reforms to win popular support, while sparing civilians: the {{good governance|what?}} approach, also called "hearts and minds".
+- Hazelton's own theory of how insurgencies are beaten: the {{coercion|what?}} theory.
+- What does defeating an insurgency take, in Jacqueline Hazelton's coercion theory?
+```parts
+# any order
+rival elites :: cheap deals with warlords and local leaders, for fighters and information
+civilians :: brute force to control them and cut the insurgents' supplies
+the insurgents :: coercive force to break them
+```
+- Hazelton's main case, the British victory in {{Malaya|where?}}, came from force against civilians, not from reforms or popular support.
+- Hazelton's warning for liberal great powers: backing a counterinsurgent client means backing its illiberal, even {{brutal|what?}}, methods.
 
 ## Austin Long
 related: RAND Corporation, Military culture
