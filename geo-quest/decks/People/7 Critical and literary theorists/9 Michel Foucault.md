@@ -19,7 +19,14 @@ For most of the 1950s he worked as a French cultural diplomat abroad: at **Uppsa
 ### Fame
 *The Order of Things* (1966) sold out like a novel and made him a star. He taught in **Tunisia** from 1966, where he hid student protesters and lent them his house for a printing press, then headed philosophy at the new experimental university at **Vincennes**. In 1969 he was elected to the **Collège de France**, with a chair he named the "History of Systems of Thought". He co-founded the **Prisons Information Group** (1971) to let prisoners speak for themselves, debated **Noam Chomsky** on Dutch television in 1971 on whether there is a human nature, and in 1978 reported on the **Iranian revolution** for an Italian newspaper with an enthusiasm he was much criticized for.
 
-### Last years
+### The petitions of 1977
+related: French petitions against age-of-consent laws, Guy Hocquenghem, Gabriel Matzneff
+- In May 1977 Foucault signed an open letter asking France's penal code commission to review the {{age of consent|what?}}, and to drop the higher age the law set for sex between men.
+- Foucault refused to sign the January 1977 petition in *Le Monde*, written by Gabriel Matzneff, defending three men held for sex with {{children of 12 and 13|whom?}}.
+- In a 1978 radio discussion with Guy Hocquenghem, Foucault argued that legal {{consent|what?}} is a trap, a notion fit for contracts: "no one makes a contract before making love."
+> The signers' record was reopened in 2020, when Vanessa Springora's memoir of her abuse by Matzneff led the *New York Times* to name Foucault and Sartre among the intellectuals who had defended sex with minors.
+
+## Last years
 He taught often in the United States, above all at **Berkeley**. Working on a history of sexuality that turned toward the ancient Greeks and Romans, he fell ill with AIDS, then barely understood, and died at the Salpêtrière hospital in Paris in 1984. His partner, **Daniel Defert**, founded France's first AIDS charity, AIDES, in his memory.
 
 What he argued is in *Michel Foucault: ideas* (Critical theory).

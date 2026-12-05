@@ -51,6 +51,11 @@ related: Quebec, The Postmodern Condition
 - *The Postmodern Condition* (1979) began as a report on knowledge commissioned by the universities council of {{Quebec|where?}}.
 - Lyotard later called *The Postmodern Condition* "simply the {{worst|what?}} of all my books", admitting he had "made stories up" about science he knew little of.
 
+## The petitions of 1977
+related: French petitions against age-of-consent laws, Gabriel Matzneff
+- In January 1977 Lyotard was among the 69 signers of a petition in *Le Monde*, written by {{Gabriel Matzneff|whom?}}, defending three men held for sex with children of 12 and 13.
+native: Gabriel Matzneff (French)
+
 ## Last years
 related: Atlanta, Emory University, Père Lachaise Cemetery
 - Late in his career, Lyotard taught at the University of California, Irvine, with Derrida, and at {{Emory University|which university?}} in Atlanta.

@@ -79,6 +79,14 @@ Everyone in People: their face, where they were born (with the flag of the time)
 ## Queer theory
 - Q219368 Judith Butler
 
+## Postcolonialism
+- Q201538 Edward Said
+- Q193670 Frantz Fanon
+
+## Feminism
+- Q7197 Simone de Beauvoir
+- Q259507 bell hooks
+
 ## Frankfurt School
 - Q76826 Max Horkheimer
 - Q152388 Theodor W. Adorno
