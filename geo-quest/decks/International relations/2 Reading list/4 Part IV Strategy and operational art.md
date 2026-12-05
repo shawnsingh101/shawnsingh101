@@ -167,7 +167,9 @@ related: Robert D. Kaplan, Geopolitics, Heartland theory
 related: Michael E. O'Hanlon, Brookings Institution, Defense budget
 > Thin source: Wikipedia covers this book only on its author's page; these cards follow it and the book's subtitle.
 - *The Science of War* (2009) is by the Brookings defense analyst {{Michael O'Hanlon|whom?}}.
+also in: Part VIII: Intelligence, threat assessment, grand strategy
 - *The Science of War* teaches the methods of {{defense analysis|what?}}: budgeting, military technology, logistics and estimating combat outcomes.
+also in: Part VIII: Intelligence, threat assessment, grand strategy
 
 ## Supplying War
 related: Martin van Creveld, Military logistics, Erwin Rommel
@@ -206,7 +208,9 @@ related: Richard K. Betts, Military readiness
 related: Ethan Kapstein, Defense industrial base
 > Thin source: Wikipedia has no article on this book or its author; these cards follow the publisher's description.
 - *The Political Economy of National Security: A Global Perspective* (1992) is by {{Ethan Kapstein|whom?}}.
+also in: Part VIII: Intelligence, threat assessment, grand strategy
 - Kapstein studies how states raise the money and industry for defense, and the trade-off between military spending and economic {{growth|what?}}.
+also in: Part VIII: Intelligence, threat assessment, grand strategy
 
 ## Which book?
 - The power to hurt is bargaining power. {{Arms and Influence|which book?}}

@@ -131,8 +131,18 @@ Part VII except Ellsberg, Sagan's *Limits of Safety*, Kahn, Hoffman. Not from Wi
 status quo), Green's and Lieber and Press's theses, Ellsberg's 600 million and China, Narang's three postures and cases,
 Freedman's Light Brigade line, Snyder's punishment/denial, the countervailing strategy, Kroenig's thesis, Schwartz, Betts
 (standard summaries).
-Next: the owner reviews batches 2–11; then Part VIII (Intelligence, threat assessment, grand strategy: from 121* Betts,
-*Enemies of Intelligence*; the anthology's Part IX readings on threat assessment help), then a pass over the thinker decks
+Batch 12 (v1.76): reading list Part VIII as one deck, `decks/International relations/2 Reading list/8 Part VIII Intelligence
+threat assessment and grand strategy.md` (12 books; core Betts's *Enemies of Intelligence*, 9 cards with a parts card; the two
+Oxford handbooks share "The Oxford handbooks"; Kapstein and O'Hanlon, the list's duplicates 131 and 134, are shown from Part IV by
+`also in:`). A closing section, "Threat assessment in Betts's anthology", teaches the anthology's Part IX: Betts's introduction
+(deterrence vs security dilemma, 1914 vs Munich), Crowe and Sanderson 1907, Henderson 1938, Beckley vs Tunsjø, Thomson's Vietnam
+autopsy; Jervis's "War and Misperception" (reading 4.3) supplies four cards in the *Perception and Misperception* section and May's
+conclusions. Code: `filipino` speaker code (`src/notes.ts`). Thin sources, marked: all but Wohlstetter and Pillar. Not from
+Wikipedia: Betts's inevitability, false alarms, politicization dilemma and false negative/positive; *Surprise Attack*'s warning vs
+response; Jervis's spiral model, cognitive consistency, lessons of history, centralization, and his Iran and Iraq verdicts;
+Yarhi-Milo's indicators and cases; Freedman's Air Force estimates; Enthoven and Smith's marginal and mission budgeting (standard
+summaries). Wohlstetter's TIF portrait is served as a Commons thumbnail.
+Next: the owner reviews batches 2–12; then a pass over the thinker decks
 against the anthology (Waltz, Carr, Keohane and Nye, Huntington, Tickner, Mead, Freud), or the Critical and literary
 theorists (Girard among them) if the owner prefers people. Open: Faces portraits for the new people need the
 nightly collection sync; Marx is alone in folder 9 (row or wait?).
