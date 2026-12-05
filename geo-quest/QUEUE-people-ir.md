@@ -119,7 +119,7 @@ American Nuclear Strategy* · 113 Sagan, *Moving Targets* · 114 Schwartz, *NATO
 Blackmail and Nuclear Balance* · 116 Hoffman, *The Dead Hand* · 117 Futter, *Hacking the Bomb* · 118 Krepon, *Winning and
 Losing the Nuclear Peace* · 119 Levi and O'Hanlon, *The Future of Arms Control* · 120 Martin, *Arms and Strategy*
 
-**Part VIII: Intelligence, threat assessment, grand strategy** 121* Betts, *Enemies of Intelligence* · 122 Betts, *Surprise
+**Part VIII: Intelligence, threat assessment, grand strategy** (done, v1.76: `decks/International relations/2 Reading list/8 Part VIII Intelligence threat assessment and grand strategy.md`; 131 and 134 shown from Part IV with `also in:`; 132–133 share a section) 121* Betts, *Enemies of Intelligence* · 122 Betts, *Surprise
 Attack* · 123 Wohlstetter, *Pearl Harbor: Warning and Decision* · 124 May (ed.), *Knowing One's Enemies* · 125 Jervis,
 *Perception and Misperception in International Politics* · 126 Jervis, *Why Intelligence Fails* · 127 Yarhi-Milo, *Knowing the
 Adversary* · 128 Pillar, *Intelligence and U.S. Foreign Policy* · 129 Freedman, *U.S. Intelligence and the Soviet Strategic
