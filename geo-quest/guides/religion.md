@@ -15,8 +15,9 @@ Rules for `decks/Religion/`. Sikhism is the first full topic; Sacred places is a
   Sundar and Mardana`. An author deck: share of lines and raags from `data/sggs.json`'s authors and the database's headings
   (lines include headings, so say "share", not a hymn count), best-known banis as `[granth: …]` cards, one or two shabads,
   readings named; for a Bhagat, where they came from and their tradition "as commonly given", and a portrait only when
-  Commons has it (check with `https://commons.wikimedia.org/wiki/Special:Redirect/file/<name>`: 301 = there, 404 = not;
-  the API is often rate limited from the sandbox). Authorship that is debated (the saloks headed Mardana, the shabad
+  Commons has it (check with `https://commons.wikimedia.org/wiki/Special:Redirect/file/<name>` with spaces written as `_`: 301 = there,
+  404 = not; a name with spaces always answers 301. Surer: the API, `action=query&titles=File:…`, up to 50 names a call, with a
+  User-Agent; it is sometimes rate limited from the sandbox). Authorship that is debated (the saloks headed Mardana, the shabad
   headed "Mahala 5, Surdas", which Farid) is given as each side's view.
 - `decks/Religion/Sikhism/2 Banis of the Dasam Granth/`: Jaap Sahib, Tav Prasad Savaiye, Benti Chaupai and the rest of
   Nitnem's Dasam Granth banis. A separate folder **and** `granth: Dasam Granth` on the deck and on every quoted line, so

@@ -75,8 +75,26 @@ summaries. Tickner is thin on Wikipedia: her Life deck is short, her Ideas deck 
 Not from Wikipedia: Nye's three-level chessboard, Huntington's three marks of professionalism and snowballing, Wendt's
 500 British vs 5 North Korean weapons (standard textbook content). Huntington's Life deck carries his apartheid-era advice
 and the Lang affair; his Ideas deck the critiques of the clash thesis.
-Next: the owner reviews batches 2–6; then Mearsheimer, Fearon, Walt, Buzan, Finnemore with Part III. Open: Faces portraits for the new people need the nightly collection sync; Marx is alone in folder 9
-(row or wait?).
+Batch 7 (v1.71): Mearsheimer, Walt, Fearon, Buzan, Finnemore: Life decks in `decks/People/12 International relations scholars/9–13`,
+Ideas decks in `decks/International relations/1 Major thinkers/9–13` (`school:` Offensive realism, Neorealism; Defensive realism,
+Neorealism; Rational choice, Bargaining theory; Copenhagen School, English School; Constructivism); `pashto`, `dari`, `chechen`,
+`kinyarwanda` speaker codes; Faces Q461830, Q535356, Q6133798, Q2634998, Q6774399 (new Faces headings Offensive realism, Rational
+choice, Copenhagen School). Reading list Part III as one deck, `decks/International relations/2 Reading list/3 Part III Military
+institutions.md` (21 books; core Howard, Biddle, Shaara with 8–13 cards each). Decisions: no duplicate cards for a book taught in a
+thinker's deck: *The Soldier and the State* lives in Huntington's Ideas deck (`also in: Part III: Military institutions`), *The Great
+Delusion* and *The Purpose of Intervention* stay in Parts I and II and are shown in Mearsheimer's and Finnemore's Ideas decks with
+`also in:`. Mearsheimer's Life deck carries his Ukraine record (2014 article, Feb 2022 prediction) with his critics in a note, the
+Atzmon blurb and the Noelle-Neumann affair in the lesson; Walt's the Libya column; the Epstein/Dershowitz claim about Walt's
+deanship was left out as not established. Thin sources, marked on the cards: Fearon and Finnemore Life decks (short articles);
+in Part III, Finer, Cohen, Brooks and Stanley, Rosen, Adamsky, Kier, van Creveld, Talmadge, Mukhopadhyay, Tuunainen (no book
+article; publishers' descriptions and common summaries). Not from Wikipedia: Howard's chapter titles, Biddle's modern system,
+Finer's four levels, Cohen's four statesmen and "unequal dialogue", Brooks's four attributes, Posen's Fighter Command case, Kier's
+1928 conscription argument, van Creveld's mission command and replacement system, Pollack's six armies, Talmadge's four practices
+and cases, Finnemore's three cases in *National Interests* and her *Rules for the World* cases (standard textbook content).
+Wikipedia read through its API with a User-Agent (2026-12-05); Commons pictures checked with the API (`action=query&titles=File:…`).
+Next: the owner reviews batches 2–7; the twelve-scholar list is finished, so next comes Part IV (Strategy and operational art:
+Schelling, Pape core) alone or with the first Critical and literary theorists. Open: Faces portraits for the new people need the
+nightly collection sync; Marx is alone in folder 9 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
 from Wikipedia's History of Sikhism, Nitnem's Dasam Granth banis kept apart. Built for it: the ```` ```gurbani ```` block

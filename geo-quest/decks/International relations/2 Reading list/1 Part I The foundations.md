@@ -132,7 +132,9 @@ related: Stephen Van Evera, Offense–defense theory
 related: John Mearsheimer, Liberal internationalism
 - *The Great Delusion: Liberal Dreams and International Realities* (2018) is by the realist {{John Mearsheimer|whom?}}.
 - Mearsheimer argues that America's post–Cold War policy of {{liberal hegemony|which policy?}}, spreading democracy by force and alliances, was bound to fail.
+also in: John Mearsheimer: ideas
 - In *The Great Delusion*, Mearsheimer argues that liberalism loses when it collides with {{nationalism|what?}} and realism.
+also in: John Mearsheimer: ideas
 
 ## The Invention of Peace
 related: Michael Howard (historian), Enlightenment
