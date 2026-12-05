@@ -176,8 +176,19 @@ regressive listening, "the whole is the false", "wrong life", education after Au
 Kracauer, Thomas Mann, the January 1969 police call; Marcuse's soldiers' council, letter to Heidegger, surplus repression and the
 performance principle, liberating tolerance; Habermas's 1953 Heidegger article, "left fascism", the three validity claims, the
 Ratzinger debate, and the critics Fraser, Mouffe and the Foucauldians.
-Next: C3 (Foucault, Deleuze, Baudrillard, Butler), or the International relations course plan below; the owner picks
-either track in any session. The owner reviews batches 2–15. Open: Faces portraits for the new people need the nightly collection sync;
+Batch 16 (v1.80): C3, Foucault, Deleuze, Baudrillard, Butler. Life decks in `decks/People/7 Critical and literary theorists/9–12`;
+Ideas decks in `decks/Critical theory/1 Major thinkers/9–12` (`school:` Post-structuralism for all; Postmodernism for Baudrillard;
+Queer theory and Feminism for Butler); Faces: Baudrillard under Postmodernism, new headings Post-structuralism (Q44272, Q184226)
+and Queer theory (Q219368). Butler is written with they/them. Deleuze's portrait is hosted on en.wikipedia, not Commons, so his
+decks carry no picture (Faces shows it). Sources: Wikipedia (the four people, *Discipline and Punish*, *Anti-Oedipus*, *Simulacra
+and Simulation*, *Gender Trouble*; read 2026-12-05; criticism sections only partly read). Not from Wikipedia (standard summaries):
+Foucault's Warsaw setup, Tunisia printing press, "face drawn in sand", the great confinement and its historians' critique, the three
+tools of discipline, Fraser's and the feminist critiques; Deleuze's "taking an author from behind", Foucault's "Deleuzian century",
+"daddy-mommy-me", the rhizome's principles, Badiou's One, Žižek; Baudrillard's four values, Borges's map, Disneyland, silent
+majority, Norris and Kellner; Butler's São Paulo effigy, "no gender identity behind the expressions", reclaimed "queer",
+*Frames of War*, Nussbaum's and Bordo's charges. Left out: Foucault's 1977 age-of-consent petition (not in what was read).
+Next: C4 (Said, Fanon, Beauvoir, hooks), or the International relations course plan below; the owner picks
+either track in any session. The owner reviews batches 2–16. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
 **War, Peace, and Strategy: Betts's course** (planned 2026-12-05, not started; owner: "save the plan, we'll continue later").
