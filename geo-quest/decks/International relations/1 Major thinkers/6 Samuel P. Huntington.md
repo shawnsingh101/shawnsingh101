@@ -29,6 +29,7 @@ These are Huntington's claims. Critics call his civilizations arbitrary and mono
 ## The soldier and the state
 related: The Soldier and the State, Civil–military relations
 - Huntington argued that the modern officer corps is a {{profession|what?}}, like law or medicine.
+also in: Part III: Military institutions
 - The three marks of a profession that Huntington found in the officer corps.
 ```parts
 # any order
@@ -36,8 +37,11 @@ the management of violence :: expertise
 a duty to the society it serves :: responsibility
 a body apart, with its own ranks and schools :: corporateness
 ```
+also in: Part III: Military institutions
 - Huntington's preferred way to keep the military under civilian rule, by making it fully professional and politically neutral, is {{objective civilian control|what?}}.
+also in: Part III: Military institutions
 - Huntington's name for controlling the military with legal and institutional limits on its autonomy is {{subjective civilian control|what?}}.
+also in: Part III: Military institutions
 
 ## Political order
 related: Political Order in Changing Societies, Modernization theory

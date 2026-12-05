@@ -117,8 +117,11 @@ native: Россия Rossiya (Russian)
 related: Martha Finnemore, Humanitarian intervention
 - *The Purpose of Intervention* (2003) is by the constructivist scholar {{Martha Finnemore|whom?}}.
 - Finnemore shows that in the 19th century states accepted military intervention to collect {{debts|what?}}, a practice rejected in the 20th.
+also in: Martha Finnemore: ideas
 - Finnemore finds a great rise in {{humanitarian|what kind of?}} interventions since the end of the Cold War.
+also in: Martha Finnemore: ideas
 - Finnemore argues that changing international {{norms|what?}} altered which ends and means of intervention were acceptable, and whose lives deserved protection.
+also in: Martha Finnemore: ideas
 
 ## Does Peacekeeping Work?
 related: Virginia Page Fortna, United Nations

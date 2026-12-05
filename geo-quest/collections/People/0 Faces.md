@@ -70,6 +70,16 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Neorealism
 - Q356069 Kenneth Waltz
+- Q535356 Stephen Walt
+
+## Offensive realism
+- Q461830 John Mearsheimer
+
+## Rational choice
+- Q6133798 James Fearon
+
+## Copenhagen School
+- Q2634998 Barry Buzan
 
 ## Neoliberal institutionalism
 - Q544500 Robert O. Keohane
@@ -83,3 +93,4 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Constructivism
 - Q68578 Alexander Wendt
+- Q6774399 Martha Finnemore

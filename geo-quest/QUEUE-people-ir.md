@@ -26,7 +26,7 @@ Anthropology: Claude Lévi-Strauss (done), Margaret Mead (done); Ideas in `decks
 
 ### 12 International relations scholars (Ideas in a new subject, International relations)
 Kenneth Waltz (done), Hans Morgenthau (done), Robert O. Keohane (done), E. H. Carr (done), Joseph Nye (done), Samuel Huntington (done), J. Ann Tickner (done),
-Alexander Wendt (done), John Mearsheimer, James Fearon, Stephen Walt, Barry Buzan, Martha Finnemore
+Alexander Wendt (done), John Mearsheimer (done), James Fearon (done), Stephen Walt (done), Barry Buzan (done), Martha Finnemore (done)
 
 ### 7 Critical and literary theorists
 Ferdinand de Saussure, Jacques Derrida, Mikhail Bakhtin, Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
@@ -77,7 +77,7 @@ of Our Nature* · 6* Braumoeller, *Only the Dead* · 7 Doyle, *Ways of War and P
 19 Kissinger, *A World Restored* · 20 Finnemore, *The Purpose of Intervention* · 21 Fortna, *Does Peacekeeping Work?* ·
 22 Fieldhouse, *The Colonial Empires* · 23 Barnhart, *Japan Prepares for Total War*
 
-**Part III: Military institutions** 24* Howard, *War in European History* · 25* Biddle, *Military Power* · 26* Shaara, *The Killer
+**Part III: Military institutions** (done, v1.71: `decks/International relations/2 Reading list/3 Part III Military institutions.md`; 27 shown from Huntington's Ideas deck) 24* Howard, *War in European History* · 25* Biddle, *Military Power* · 26* Shaara, *The Killer
 Angels* · 27 Huntington, *The Soldier and the State* · 28 Finer, *The Man on Horseback* · 29 Cohen, *Supreme Command* ·
 30 Brooks and Stanley (eds.), *Creating Military Power* · 31 Millett and Murray (eds.), *Military Effectiveness* ·
 32 Posen, *The Sources of Military Doctrine* · 33 Rosen, *Winning the Next War* · 34 Adamsky, *The Culture of Military
