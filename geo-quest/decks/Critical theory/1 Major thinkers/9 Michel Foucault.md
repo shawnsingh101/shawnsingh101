@@ -8,10 +8,10 @@ How Foucault wrote the history of the present: the epistemes that decide what ca
 :::lesson
 ## The ideas in brief
 
-Foucault called his work a **history of the present**: he went back to the asylum, the clinic, the prison and the confessional to show that things we take as natural (madness, the criminal, sexuality, "man" himself) were made, recently, and could be made otherwise.
+Foucault went back to the asylum, the clinic, the prison and the confessional to show that things we take as natural (madness, the criminal, sexuality, "man" himself) were made, recently, and could be made otherwise.
 
 ### Archaeology
-In his early books he dug for the hidden rules of knowledge. Every age has an **episteme**, the unspoken ground that decides what can count as knowledge. In *Madness and Civilization* (1961) the "great confinement" of the seventeenth century locked the mad away with the poor and idle; later reformers who freed them from chains put them under a gentler, more complete control by doctors. *The Order of Things* (1966) ended with the claim that "man", as an object of the human sciences, is a recent invention that may soon be "erased, like a face drawn in sand at the edge of the sea".
+In his early books he dug for the hidden rules of knowledge. Every age has an **episteme**, the unspoken ground that decides what can count as knowledge. In *Madness and Civilization* (1961) the "great confinement" of the seventeenth century locked the mad away with the poor and idle; the modern asylum, nominally more humane, remained as cruelly controlling under its doctors. *The Order of Things* (1966) argued that "man", as an object of the human sciences, is a recent creature, less than two hundred years old.
 
 ### Genealogy and power
 From the 1970s, following Nietzsche, he wrote **genealogies**: histories of how practices arose from struggles, not from progress. Power, he argued, is not just a thing the state owns and uses to say no. It runs everywhere, through relationships, and it is **productive**: it makes kinds of people and kinds of knowledge. Power and knowledge imply each other (**power/knowledge**).
@@ -23,7 +23,7 @@ From the 1970s, following Nietzsche, he wrote **genealogies**: histories of how 
 *The History of Sexuality* (1976) attacked the **repressive hypothesis**, the idea that the Victorians silenced sex. In fact, he argued, modern society made people talk about sex endlessly, in confession, medicine and psychiatry, and made sexuality the truth of who they are. Modern states exercise **biopower**: power over life itself, births, health and populations. His last books turned to the ancient **care of the self**.
 
 ### What to hold loosely
-Critics charge that if power is everywhere he has no ground to say why it is wrong, that his histories bend the evidence, and that he had nothing to say about women.
+Critics charge that if power is everywhere he has no ground to say why it is wrong, that his histories bend the evidence, and that his ethics is masculine and nearly blind to race.
 :::
 
 ## Ages of knowledge
@@ -31,13 +31,12 @@ related: The Order of Things, Episteme, Archaeology of knowledge
 ![Michel Foucault](commons:Photo of Michel Foucault on 1970 dustjacket of The Order of Things.jpg)
 - Foucault's {{episteme|what term?}}: the unspoken ground in each age that decides what can count as knowledge.
 native: épistémè (French)
-- Foucault called his work a {{history of the present|what?}}: showing that what seems natural now was made, recently, and could be otherwise.
-- At the end of *The Order of Things*, Foucault predicted that "man", as the object of the human sciences, might be erased "like a face drawn in {{sand|what?}} at the edge of the sea".
+- In *The Order of Things*, Foucault argued that "man", as the object of the human sciences, is a recent creature, less than {{two hundred years|how old?}} old.
 
 ## Madness
 related: Madness and Civilization, Great Confinement, Philippe Pinel
 - In *Madness and Civilization*, the "great confinement" of the 1600s locked the mad away together with the {{poor and idle|whom?}}.
-- Foucault argued that the reformers who freed the mad from chains put them under a gentler but more complete control by {{doctors|whom?}}.
+- Foucault argued that the modern asylum, nominally more humane, remained as cruelly {{controlling|what?}} as what came before, under doctors' supervision.
 
 ## Power
 related: Power-knowledge, Genealogy (philosophy), Friedrich Nietzsche
@@ -49,7 +48,7 @@ native: pouvoir-savoir (French)
 
 ## Punishment
 related: Discipline and Punish, Robert-François Damiens, Panopticon, Jeremy Bentham
-- *Discipline and Punish* opens with the public torture of Damiens in 1757, then a prison {{timetable|what?}} eighty years later.
+- *Discipline and Punish* opens with the public torture of Damiens in 1757, then a prison {{timetable|what?}} less than a century later.
 - Foucault argued that modern punishment moved its target from the body to the {{soul|what?}}.
 - Foucault's {{docile bodies|what term?}}: people trained by drills, timetables and exams to be useful and obedient.
 - In the panopticon, prisoners never know whether they are watched, and so they {{watch themselves|do what?}}.
@@ -77,5 +76,5 @@ related: Jürgen Habermas, Nancy Fraser, Noam Chomsky, Hans-Ulrich Wehler, Forge
 - Nancy Fraser charged that because Foucault will not defend freedom and justice openly, his critique can offer no positive {{alternatives|what?}}.
 - The German historian Hans-Ulrich Wehler judged Foucault's idea of power "desperately {{undifferentiated|what?}}", blurring authority, force, violence and legitimacy.
 - Feminist critics found the self and the ethics in Foucault's work {{masculine|what?}}, and later critics noted that race is nearly absent from it.
-- Against Chomsky's appeal to human nature and justice in their 1971 debate, Foucault answered that such ideas are themselves products of {{power|what?}}; Chomsky later called him "completely amoral".
+- Against Chomsky's appeal to human nature and justice in their 1971 debate, Foucault answered that our ideas of human nature are acquired from our own {{society|what?}}, and risk restoring old power relations; Chomsky later called him "completely amoral".
 - Baudrillard's 1977 tract told readers to forget Foucault, charging that "Foucault's discourse is a {{mirror|what?}} of the powers it describes."

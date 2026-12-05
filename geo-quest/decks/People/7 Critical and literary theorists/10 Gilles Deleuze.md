@@ -19,12 +19,7 @@ He met **Michel Foucault** in 1962 and they became close. He taught at **Lyon** 
 ### Guattari
 In 1969 he met the radical psychoanalyst **Félix Guattari**, and on Foucault's suggestion moved to the experimental university at **Vincennes** (later Paris 8), where his open lectures drew students, workers and drifters until he retired in 1987. With Guattari he wrote *Anti-Oedipus* (1972) and *A Thousand Plateaus* (1980), the two volumes of *Capitalism and Schizophrenia*, then on his own two books on cinema and, with Guattari again, *What Is Philosophy?* (1991).
 
-### The petitions of 1977
-related: French petitions against age-of-consent laws, Gabriel Matzneff
-- In January 1977 Deleuze, with Guattari, Sartre, Beauvoir and Barthes, signed Gabriel Matzneff's petition in *Le Monde* defending three men held for sex with children of 12 and 13, arguing the children had {{consented|done what?}}.
-- In May 1977 Deleuze also signed an open letter, with Foucault and Derrida, asking France's penal code commission to review the {{age of consent|what?}}.
-
-## The end
+### The end
 In his last years he could barely breathe and could no longer write. In November 1995 he took his own life, throwing himself from the window of his Paris apartment. He is buried at Saint-Léonard-de-Noblat, in the Limousin.
 
 What he argued is in *Gilles Deleuze: ideas* (Critical theory).
@@ -53,6 +48,11 @@ related: Félix Guattari, Paris 8 University, Anti-Oedipus
 native: Félix Guattari (French)
 - From 1969 until 1987 Deleuze taught at the experimental university at {{Vincennes|where?}}, later Paris 8, where his open lectures drew students, workers and drifters.
 - After writing with Guattari, Deleuze wrote two books on {{cinema|what?}}, on the movement-image and the time-image.
+
+## The petitions of 1977
+related: French petitions against age-of-consent laws, Gabriel Matzneff
+- In January 1977 Deleuze, with Guattari, Sartre, Beauvoir and Barthes, signed Gabriel Matzneff's petition in *Le Monde* defending three men held for sex with children of 12 and 13, arguing the children had {{consented|done what?}}.
+- In May 1977 Deleuze also signed an open letter, with Foucault and Derrida, asking France's penal code commission to review the {{age of consent|what?}}.
 
 ## The end
 related: Saint-Léonard-de-Noblat
