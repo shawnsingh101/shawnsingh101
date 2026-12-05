@@ -8,7 +8,7 @@ How Horkheimer defined critical theory against traditional theory, why he and Ad
 :::lesson
 ## The ideas in brief
 
-Horkheimer was less a writer of big books than the organizer of a school. His program for the **Institute for Social Research** gave the "Frankfurt School" its name for its method: **critical theory**.
+As director, Horkheimer planned and made possible much of the Institute's work. His program for the **Institute for Social Research** gave the "Frankfurt School" its name for its method: **critical theory**.
 
 ### Traditional and critical theory
 In "Traditional and Critical Theory" (1937) he set two kinds of theory side by side. **Traditional theory**, the model of the natural sciences, stands outside its object, describes it and predicts it, and takes the society it works in for granted. **Critical theory** knows that it is itself a product of that society and aims not only to explain it but to **change** it: to free people from the conditions that enslave them. It joins philosophy with the social sciences, from economics to psychoanalysis, in **interdisciplinary** research.
@@ -42,14 +42,14 @@ related: Dialectic of Enlightenment, Theodor W. Adorno, Odyssey
 - Horkheimer and Adorno asked why the most enlightened civilization had sunk into a new kind of {{barbarism|what?}}: fascism.
 - Horkheimer and Adorno: "Myth is already enlightenment, and enlightenment reverts to {{mythology|what?}}."
 - For Horkheimer and Adorno, the reason that freed people from fear of nature was a reason for {{mastering|doing what?}} nature, and it came to master people too.
-- Horkheimer and Adorno read Odysseus, tied to the mast so he can hear the Sirens while his rowers' ears are stopped with wax, as the first image of {{enlightened|what kind of?}} self-mastery: pleasure kept for the master, work for the rest.
-native: Ὀδυσσεύς Odysseús (Ancient Greek)
+- Horkheimer and Adorno used Homer's {{Odyssey|which epic?}} as the model for their analysis of bourgeois consciousness.
+native: Ὀδύσσεια Odýsseia (Ancient Greek)
 
 ## The eclipse of reason
 related: Eclipse of Reason, Instrumental rationality
 - In *Eclipse of Reason*, Horkheimer's {{objective reason|which kind?}} asks which ends are worth pursuing, not only how to reach them.
 - Horkheimer's {{instrumental reason|which kind?}} asks only the best means to a given end, so truth becomes whatever works.
-- Horkheimer argued that once only instrumental reason is left, reason cannot say whether {{freedom or slavery|which ends?}} is better, and so cannot resist tyranny.
+- Horkheimer argued that society moves from objective reason, through subjective reason, to {{instrumental reason|which kind?}}, whose only test is what works.
 
 ## Prejudice
 related: The Authoritarian Personality, Antisemitism, American Jewish Committee
