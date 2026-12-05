@@ -71,6 +71,12 @@ Everyone in People: their face, where they were born (with the flag of the time)
 ## Postmodernism
 - Q193257 Jean-François Lyotard
 
+## Frankfurt School
+- Q76826 Max Horkheimer
+- Q152388 Theodor W. Adorno
+- Q60030 Herbert Marcuse
+- Q76357 Jürgen Habermas
+
 ## Cultural anthropology
 - Q180099 Margaret Mead
 

@@ -165,8 +165,19 @@ Condition; read 2026-12-05). Thin: Saussure's life (short biography). Not from W
 outsidedness, the veiled-Stalin reading of *Rabelais*, Kristeva's intertextuality, Eagleton's safety valve; Derrida's
 différance as differ/defer, pharmakon, Rousseau's supplement, the "center" in "Structure, Sign, and Play", Searle and
 Austin, democracy to come; Habermas's "unfinished project" against Lyotard. The Bakhtin cigarette story is noted as disputed.
-Next: C2 (Horkheimer, Adorno, Marcuse, Habermas), or the International relations course plan below; the owner picks
-either track in any session. The owner reviews batches 2–14. Open: Faces portraits for the new people need the nightly collection sync;
+Batch 15 (v1.79): C2, the Frankfurt School: Horkheimer, Adorno, Marcuse, Habermas. Life decks in `decks/People/7 Critical and
+literary theorists/5–8`; Ideas decks in `decks/Critical theory/1 Major thinkers/5–8` (`school:` Frankfurt School for all four, plus
+Western Marxism for the first three, Freudo-Marxism for Marcuse, Discourse ethics for Habermas); Faces under a new heading,
+Frankfurt School (Q76826, Q152388, Q60030, Q76357); subject blurb updated. No title-answer cards (owner confirmed 2026-12-05:
+older decks may keep theirs, new ones never ask for titles). Sources: Wikipedia (the four people, *Dialectic of Enlightenment*,
+*One-Dimensional Man*, *The Theory of Communicative Action*; read 2026-12-05; Habermas died 14 March 2026). Not from Wikipedia
+(standard summaries): Horkheimer's Odysseus and the Sirens reading, projection theory of antisemitism; Adorno's pseudo-individuality,
+regressive listening, "the whole is the false", "wrong life", education after Auschwitz, the F-scale's acquiescence critique,
+Kracauer, Thomas Mann, the January 1969 police call; Marcuse's soldiers' council, letter to Heidegger, surplus repression and the
+performance principle, liberating tolerance; Habermas's 1953 Heidegger article, "left fascism", the three validity claims, the
+Ratzinger debate, and the critics Fraser, Mouffe and the Foucauldians.
+Next: C3 (Foucault, Deleuze, Baudrillard, Butler), or the International relations course plan below; the owner picks
+either track in any session. The owner reviews batches 2–15. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
 **War, Peace, and Strategy: Betts's course** (planned 2026-12-05, not started; owner: "save the plan, we'll continue later").
