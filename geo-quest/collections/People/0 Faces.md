@@ -70,6 +70,14 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Postmodernism
 - Q193257 Jean-François Lyotard
+- Q182847 Jean Baudrillard
+
+## Post-structuralism
+- Q44272 Michel Foucault
+- Q184226 Gilles Deleuze
+
+## Queer theory
+- Q219368 Judith Butler
 
 ## Frankfurt School
 - Q76826 Max Horkheimer
