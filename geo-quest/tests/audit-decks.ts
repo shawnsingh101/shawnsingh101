@@ -96,7 +96,7 @@ for (const { f, d } of decks) {
     // A card stands alone: cards are shuffled, so one that opens "That book…" or "Its first building…" points at a card you may
     // not have seen. Name the thing instead. (A card with code, a diagram or parts shown with it carries its own context.)
     if (!c.front && !c.code && !c.practice && !c.parts && !c.pictureFirst && !/\[picture\]/.test(c.pre) && /^(That|These|Its|The same|There (he|she|they|it)|Then|Afterward)\b/.test(c.pre.trim())) issues.push(`DANGLING ${f}: "${c.pre.trim().slice(0, 50)}" refers to another card; name the thing`);
-    for (const a of c.also ?? []) if (!titles.has(a.toLowerCase())) issues.push(`ALSO-IN target missing ${f}: ${a}`);
+    if (!(c.also && titles.has(c.also.join(', ').toLowerCase()))) for (const a of c.also ?? []) if (!titles.has(a.toLowerCase())) issues.push(`ALSO-IN target missing ${f}: ${a}`);
     // Code quoted from the app (Under the hood): the file must exist and still contain the code, blank filled in, so a card
     // never teaches a line that has since changed. Spacing is ignored.
     if (c.code && /\{\{/.test(c.code.text)) issues.push(`MARKUP LEFT in code ${f}: ${c.pre.slice(0, 60)}`);

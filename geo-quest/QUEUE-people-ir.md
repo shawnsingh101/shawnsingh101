@@ -109,7 +109,7 @@ and Compromise* · 90 Gordon and Trainor, *The Generals' War* · 91 Gordon and T
 *The Endgame* · 93 Woodward, *Obama's Wars* · 94 Clark, *Waging Modern War* · 95 Gelb with Betts, *The Irony of Vietnam* ·
 96 Rich, *Hitler's War Aims* · 97 Paret (ed.), *Makers of Modern Strategy*
 
-**Part VII: Nuclear weapons, deterrence, existential risk** 98* Jervis, *The Meaning of the Nuclear Revolution* ·
+**Part VII: Nuclear weapons, deterrence, existential risk** (done, v1.75: `decks/International relations/2 Reading list/7 Part VII Nuclear weapons deterrence and existential risk.md`; 109 shown from Schelling's Ideas deck; 119–120 share a section with 118) 98* Jervis, *The Meaning of the Nuclear Revolution* ·
 99* Green, *The Revolution That Failed* · 100* Ellsberg, *The Doomsday Machine* · 101* Narang, *Nuclear Strategy in the Modern
 Era* · 102* Freedman and Michaels, *The Evolution of Nuclear Strategy* · 103 Lieber and Press, *The Myth of the Nuclear
 Revolution* · 104 Sagan, *The Limits of Safety* · 105 Brodie (ed.), *The Absolute Weapon* · 106 Kaplan, *The Wizards of

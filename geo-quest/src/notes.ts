@@ -494,7 +494,9 @@ export function registerNotes(): Place[] {
   const byTitle = new Map(DECKS.map(d => [d.title.toLowerCase(), 'n-' + d.id]));
   for (const p of out) {
     const also = (p as unknown as { card?: NoteCard }).card?.also;
-    if (also?.length) p.alsoIn = also.map(t => byTitle.get(t.toLowerCase())).filter((g): g is string => !!g);
+    // A deck title can hold commas ("Part VII: Nuclear weapons, deterrence, existential risk"): try the whole line first.
+    const whole = also?.join(', ').toLowerCase();
+    if (also?.length) p.alsoIn = (whole && byTitle.has(whole) ? [byTitle.get(whole)!] : also.map(t => byTitle.get(t.toLowerCase()))).filter((g): g is string => !!g);
     const eg = eqGroups.get(p.id); if (eg) p.alsoIn = [...(p.alsoIn ?? []), eg];
   }
   return out;

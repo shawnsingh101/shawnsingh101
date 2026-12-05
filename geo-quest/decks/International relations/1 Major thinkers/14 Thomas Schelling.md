@@ -38,21 +38,30 @@ These are Schelling's claims. Critics say real leaders don't calculate risk as c
 ## Mixed motives
 related: The Strategy of Conflict, Game theory
 - Schelling's 1960 book on bargaining and strategic behavior, named one of the most influential books since 1945, is {{The Strategy of Conflict|which book?}}.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 - Schelling called a conflict in which one side's gain is exactly the other's loss {{pure conflict|what?}}, and argued it is rare.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 - Most conflicts, Schelling argued, are {{mixed-motive|what kind of?}} games: the sides are opponents but share an interest in avoiding disaster.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 - Bargaining by actions rather than words, such as occupying or leaving a piece of territory, is {{tacit|what kind of?}} bargaining.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 
 ## Meeting without talking
 related: Focal point (game theory)
 - A solution people choose without talking because it stands out as prominent or natural is a {{focal point|what?}}, also called a Schelling point.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 - In Schelling's survey, the most common place chosen to meet a stranger in New York without arranging it was {{Grand Central Station|where?}}.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 - Schelling argued that limits in war, like a river or the line between conventional and nuclear weapons, hold because they are {{focal points|what?}} both sides can recognize.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 
 ## Commitment
 related: Credible commitment, Burning bridges
 - Schelling argued that a side can strengthen its bargaining position by giving up options, which makes its threat {{credible|what?}}.
 - Schelling's term for the threat to let a situation slip toward a disaster neither side controls is the threat that leaves something to {{chance|what?}}.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 - Deliberately raising the shared risk of disaster to make the other side yield is {{brinkmanship|what?}}.
+also in: Part VII: Nuclear weapons, deterrence, existential risk
 - Kinsley's picture of Schelling's idea: chained together at a cliff edge, you win by {{dancing closer to the edge|doing what?}}.
 
 ## Arms control

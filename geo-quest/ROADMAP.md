@@ -117,8 +117,23 @@ empire thesis and 1931 start; Greenfield on Roosevelt and Torch; Morison's Chann
 escape; the 30,000-troop surge; Gelb and Betts's "not to lose" thesis; Rich's Lebensraum and New Order (standard summaries).
 Wikipedia rate-limits fast fetches: one request every few seconds with a generic User-Agent works. The owner added René Girard
 to the people queue (under Critical and literary theorists).
-Next: the owner reviews batches 2–10; then Part VII (Nuclear weapons, deterrence, existential risk: from 98* Jervis; *The
-Strategy of Conflict* gets a short section with `also in:` to Schelling's Ideas deck), or the first Critical and literary
+Batch 11 (v1.75): the owner supplied Betts's anthology *Conflict After the Cold War* (6th ed., 2022) as a text file in their
+Google Drive (ask the owner for it; download it with the Drive connector into the scratchpad, never into the repo, which is
+public). Its readings start at lines beginning "Reading N.N"; grep that first and read only the reading needed. It holds
+Fukuyama, Mearsheimer, Huntington, Kagan, Waltz, Carr, Keohane and Nye, Mead, Freud, Tickner, Jervis, Galula, Mao, Lawrence,
+Hazelton, Sagan, Crenshaw and others. Used so far: Part I's Betts section (rewritten, 14 cards: three visions, three phases,
+"Is Strategy an Illusion?") and Part V's *Bullets Not Ballots* (Hazelton's coercion theory). Reading list Part VII as one deck,
+`decks/International relations/2 Reading list/7 Part VII Nuclear weapons deterrence and existential risk.md` (23 books; Krepon,
+Levi and O'Hanlon, Martin share "Treaties and limits"; *The Strategy of Conflict* is shown from Schelling's Ideas deck by
+`also in:` on its Mixed motives, Meeting without talking and two Commitment cards). Code: an `also in:` line naming a deck
+title with commas now matches the whole title first (`src/notes.ts`, `tests/audit-decks.ts`). Thin sources, marked: most of
+Part VII except Ellsberg, Sagan's *Limits of Safety*, Kahn, Hoffman. Not from Wikipedia: Jervis's claims (superiority, risk,
+status quo), Green's and Lieber and Press's theses, Ellsberg's 600 million and China, Narang's three postures and cases,
+Freedman's Light Brigade line, Snyder's punishment/denial, the countervailing strategy, Kroenig's thesis, Schwartz, Betts
+(standard summaries).
+Next: the owner reviews batches 2–11; then Part VIII (Intelligence, threat assessment, grand strategy: from 121* Betts,
+*Enemies of Intelligence*; the anthology's Part IX readings on threat assessment help), then a pass over the thinker decks
+against the anthology (Waltz, Carr, Keohane and Nye, Huntington, Tickner, Mead, Freud), or the Critical and literary
 theorists (Girard among them) if the owner prefers people. Open: Faces portraits for the new people need the
 nightly collection sync; Marx is alone in folder 9 (row or wait?).
 
