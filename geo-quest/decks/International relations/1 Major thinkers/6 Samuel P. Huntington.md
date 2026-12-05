@@ -24,6 +24,8 @@ In "The Clash of Civilizations?" (1993) and the 1996 book he argued that after t
 
 ### What to hold loosely
 These are Huntington's claims. Critics call his civilizations arbitrary and monolithic, point out that the deadliest wars since have been fought *within* his civilizations, say people hold many identities at once, and fault his advice to authoritarian regimes and his later writing on immigration.
+
+Betts's anthology *Conflict After the Cold War* opens with "The Clash of Civilizations?" (1993) and ends with the last chapter of the 1996 book; several cards below come from the article.
 :::
 
 ## The soldier and the state
@@ -77,6 +79,26 @@ India :: Hindu
 - Huntington saw the rise of {{China|which country?}} as the most powerful long-term challenge to the West.
 native: 中国 Zhōngguó (Chinese)
 - Huntington's thesis was the main rival to Francis Fukuyama's {{"End of History"|which thesis?}}.
+- Huntington argued that cultural differences are harder to compromise than political ones: in ideological conflicts the question was "Which side are you on?", in conflicts of civilizations it is "{{What are you?|what question?}}"
+- Huntington's name, borrowed from H. D. S. Greenway, for states at war rallying support from their own civilization is the {{kin-country|what kind of?}} syndrome.
+- Huntington saw the central axis of future world politics, in Kishore Mahbubani's phrase, as "the West and {{the Rest|what?}}".
+- Huntington's three ways for non-Western states to respond to Western power.
+```parts
+# any order
+shut the West out, like North Korea :: isolation
+join the West and accept its values :: bandwagoning
+modernize without westernizing, and ally with others :: balancing
+```
+- Huntington called countries divided over which civilization they belong to "torn" countries; globally the most important, he wrote, is {{Russia|which country?}}.
+native: Россия Rossiya (Russian)
+- What a torn country needs, in Huntington's account, to change its civilization.
+```parts
+# any order
+its leaders :: an elite that supports the move
+its people :: a public willing to go along
+the new family :: a civilization willing to embrace the convert
+```
+- Huntington warned of a "{{Confucian-Islamic|which?}} connection": states such as China and Pakistan trading weapons technology to counter the West's military power.
 
 ## Criticism and legacy
 related: Amartya Sen, Edward Said

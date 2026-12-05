@@ -27,6 +27,8 @@ In later work, above all his 1995 debate with Scott Sagan, he argued that **nucl
 
 ### What to hold loosely
 These are Waltz's claims. Critics say he leaves out domestic politics, ideas and institutions; that the system matters through how leaders perceive it; that his theory missed the end of the Cold War; and constructivists answer that "anarchy is what states make of it".
+
+Betts's anthology *Conflict After the Cold War* reprints two of Waltz's essays, "The Origins of War in Neorealist Theory" (1988) and "Why Nuclear Proliferation May Be Good" (1979); several cards below come from them.
 :::
 
 ## Levels of analysis
@@ -51,6 +53,9 @@ also in: Part I: The foundations
 also in: Part I: The foundations
 - Under anarchy, Waltz argued, states must put their {{security|what?}} above all other goals.
 - Waltz held that anarchy faces {{democracies and dictatorships|which regimes?}} alike: none can count on others' goodwill.
+- Waltz argued that fierce competition needs no lust for power: under anarchy a state of war exists even if all states seek only their own {{safety|what?}}.
+- Waltz wrote that the origins of hot wars lie in {{cold wars|what?}}, and theirs in the anarchic ordering of the international arena.
+- Waltz argued that structure explains why war {{recurs|does what?}}, while any given war is explained by its particular situations, characters and interactions.
 
 ## Structure
 related: Theory of International Politics, Neorealism
@@ -65,12 +70,22 @@ what varies :: the distribution of capabilities
 - Under anarchy, Waltz argued, states worry less about absolute gains than about {{relative gains|which gains?}}: who gains more.
 - *Theory of International Politics* popularized the term {{bandwagoning|what term?}}, for joining the stronger side instead of balancing against it.
 - Waltz insisted that neorealism is a theory of international politics, not of {{foreign policy|what?}}: it explains recurring patterns, not one state's choices.
+- Waltz's analogy: a theory of international politics needs no theory of foreign policy, any more than a theory of markets needs a theory of the {{firm|what?}}.
+- Unlike Morgenthau, who saw power as an end in itself, Waltz treats power as a {{means|what?}}: too little invites attack, too much provokes others to combine against you.
+- Waltz's example of alliances among near-equals: in 1914 the weaker partner set its side's policy, and when Austria-Hungary marched, {{Germany|which country?}} had to follow.
+- Waltz's example of alliances among unequals: in 1956 the United States could disown its allies' adventure at {{Suez|where?}}, because in a bipolar world allies matter less.
+native: السويس as-Suways (Arabic)
+- Waltz weighed the dangers of the two systems: miscalculation in a multipolar world, {{overreaction|what?}} in a bipolar one, the lesser evil.
+- Of the Cold War, Waltz wrote that the proper question is {{what|which word?}}, not who, started it: in a bipolar world each power is bound to fear the other.
 - Waltz held that a social theory should be judged on {{explanation|what?}}, not prediction, since social scientists can't run controlled experiments.
 
 ## Nuclear weapons
 related: Nuclear peace, Scott Sagan, Nuclear proliferation
 - Waltz argued that the gradual spread of nuclear weapons could make war {{less likely|what effect?}}, since nuclear states cannot risk fighting each other.
 - Waltz's case for nuclear proliferation rests on {{deterrence|what?}}: the certainty of unacceptable damage.
+- Waltz's "defensive ideal": defenses so plainly {{strong|what?}} that no one would try to overcome them, as against deterrence, which dissuades by threatening punishment.
+- Waltz argued that miscalculation causes wars, and that nuclear weapons make the outcome of a war easy to {{foresee|do what?}}, so states won't run major risks for minor gains.
+- Between nuclear states, Waltz argued, not escalation but {{de-escalation|what?}} becomes likely, because the side closing in on victory invites its own destruction.
 
 ## Criticism and legacy
 related: Stephen Walt, Alexander Wendt, John Mearsheimer, J. David Singer

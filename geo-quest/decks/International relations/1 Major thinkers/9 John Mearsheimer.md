@@ -27,6 +27,8 @@ In *The Great Delusion* (2018, Part I of the reading list) he argued that Americ
 
 ### What to hold loosely
 These are Mearsheimer's claims. Critics answer that history has lasting peace his theory can't explain (Britain and America after 1900, the European Union), that he ignores domestic politics, that America sought global, not regional, hegemony, and, on Ukraine, that he takes the Kremlin at its word.
+
+Betts's anthology *Conflict After the Cold War* reprints "Why We Will Soon Miss the Cold War" (1990), Mearsheimer's early forecast for Europe; the cards under "Europe after the Cold War" come from it.
 :::
 
 ## Five assumptions
@@ -64,6 +66,25 @@ related: Buck passing, Offshore balancing
 - Mearsheimer argues that great powers prefer buck-passing to balancing, except when a potential {{hegemon|what?}} threatens.
 - A regional hegemon that lets local powers check a rising rival and intervenes only as a last resort is, in Mearsheimer's term, an {{offshore balancer|what?}}.
 - Mearsheimer's example of an offshore balancer, kept out of Europe's wars by the English Channel, is {{Britain|which country?}}.
+
+## Europe after the Cold War
+related: Long Peace, Bipolarity, Democratic peace theory
+- In "Why We Will Soon Miss the Cold War" (1990) Mearsheimer predicted that Europe, returning to {{multipolarity|what?}}, would become more prone to crises and wars.
+- The three causes of Europe's long peace after 1945, in Mearsheimer's 1990 essay.
+```parts
+# any order
+how many great powers :: bipolarity
+how strong they were :: rough military equality between the superpowers
+which weapons :: large nuclear arsenals on both sides
+```
+- Mearsheimer argued that a bipolar system is safer because it has only one {{dyad|what?}}, one pair of great powers, across which war might break out.
+- Mearsheimer called the belief that other nations are both inferior and threatening {{hypernationalism|what?}}, and saw it fed by mass armies.
+- Mearsheimer judged a Europe without nuclear weapons the most {{dangerous|what?}} of the possible orders after the Cold War.
+- Mearsheimer's advice in 1990: let nuclear weapons spread in a managed way, ideally stopping with {{Germany|which country?}}.
+native: Deutschland (German)
+- The three "soft" theories of peace that Mearsheimer rejected in 1990: the obsolescence of war, {{c1::economic liberalism}} and the {{c1::peace-loving democracies}} theory.
+- Against economic liberalism, Mearsheimer argued that states put {{survival|what?}} before prosperity, so they worry about who gains more.
+> Mearsheimer's forecast of great-power rivalry inside Western Europe has not come true; war did return to Europe, in the Balkans in the 1990s and in Ukraine.
 
 ## China and the liberal order
 related: Rise of China, Democratic peace theory, The Great Delusion

@@ -21,6 +21,9 @@ His tools were **free association**, **dream interpretation** and the analysis o
 
 ### What to hold loosely
 These are Freud's claims, not settled facts. Critics argue the theory can't be tested, that his evidence came from a few selectively reported cases, and that many specifics, such as his account of women's development, are wrong. Others note that his core idea, that much mental processing is unconscious, survives in modern psychology in a different form.
+
+### Why war?
+In 1932, at Einstein's invitation, Freud wrote on whether war could be prevented. His answer, reprinted in Betts's anthology *Conflict After the Cold War*: a destructive instinct is part of human nature and can't be abolished, only diverted, and its antidote is Eros, the ties of love and identification that bind people. In the long run he hoped that civilization itself, which turns aggression inward and strengthens the intellect, would make more people pacifists.
 :::
 
 ## The mind's structure
@@ -87,6 +90,17 @@ native: freie Assoziation (German)
 native: Übertragung (German)
 - Freud argued that slips of the tongue and other everyday errors reveal {{unconscious wishes|what?}}.
 native: Fehlleistung (German)
+
+## Einstein's question
+related: Albert Einstein, Why War?, Eros (concept)
+- In 1932 Freud answered a letter on the causes of war from {{Albert Einstein|whom?}}; their exchange was published as *Why War?*
+native: Albert Einstein (German)
+- Freud told Einstein that human instincts are of two kinds: those that conserve and unify, which he called {{erotic|what?}} after Plato's Eros, and those that destroy and kill.
+- Freud wrote that the two kinds of instinct rarely act alone: each is always {{blended|what?}}, "alloyed", with some of its opposite.
+- Freud argued that the death instinct turned outward becomes aggression, and turned inward explains the origin of {{conscience|what?}}.
+- Freud doubted that the Bolsheviks could abolish aggression by meeting material needs and enforcing {{equality|what?}}; meanwhile, he noted, they perfected their armaments.
+- Freud's antidote to war: whatever creates ties of feeling between people, through love and through {{identification|what?}}.
+- Freud ended his letter to Einstein hoping that whatever makes for {{cultural development|what?}} also works against war, since civilization turns aggression inward.
 
 ## Criticism and legacy
 related: Karl Popper, Karen Horney, Jacques Lacan
