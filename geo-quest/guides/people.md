@@ -30,6 +30,9 @@ For someone whose ideas matter as much as their life, two decks, so the owner ca
 - **Deep dives** (one argument in one book) are `depth: deep` decks beside the Ideas deck, written when the owner asks.
 - **No bare facts for their own sake**: a date, a count or a name appears only inside what it explains (GUIDELINES §1).
 - Sources: the thinker's Wikipedia article and the works themselves; claims that are contested get a note saying who disputes them.
+  **Read past the biography** (owner, 2026-12-05): also the articles on the main books, the key concepts, and the episodes and
+  controversies the person was part of (Foucault: *French petitions against age-of-consent laws*), and the biography's criticism
+  section in full. A fact taken from none of these is either sourced elsewhere or left out, not written from memory.
 - Leaders and writers: a Life deck; an Ideas or Works deck only if there is a doctrine or an oeuvre to teach (QUEUE file).
 - **Works decks** (writers, filmmakers) and every card about a book, essay or film: the owner doesn't want to memorize
   who wrote what. The work is named in the card as context and the blank is the **insight**: what the work shows, argues
