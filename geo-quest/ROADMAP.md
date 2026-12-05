@@ -142,9 +142,19 @@ Wikipedia: Betts's inevitability, false alarms, politicization dilemma and false
 response; Jervis's spiral model, cognitive consistency, lessons of history, centralization, and his Iran and Iraq verdicts;
 Yarhi-Milo's indicators and cases; Freedman's Air Force estimates; Enthoven and Smith's marginal and mission budgeting (standard
 summaries). Wohlstetter's TIF portrait is served as a Commons thumbnail.
-Next: the owner reviews batches 2–12; then a pass over the thinker decks
-against the anthology (Waltz, Carr, Keohane and Nye, Huntington, Tickner, Mead, Freud), or the Critical and literary
-theorists (Girard among them) if the owner prefers people. Open: Faces portraits for the new people need the
+Batch 13 (v1.77): the pass over the thinker decks against Betts's anthology (the owner's Drive copy, see batch 11). Each deck's
+lesson now says which reading it draws on, and new cards sit under the deck's own headings: Carr (2.4 "Realism and Idealism":
+three tenets, consistent realism's four gaps, ideals vs institutions, guns and butter, League sanctions, aggressive vs defensive
+war), Waltz (2.5 and 7.3: safety not lust, hot and cold wars, the firm analogy, power as means, 1914 vs Suez, miscalculation vs
+overreaction, the defensive ideal, de-escalation), Keohane (3.5: realist assumptions, ideal types, channels, Canada, linkage,
+agenda; every Interdependence card now also shows in Nye's deck), Huntington (1.3: "What are you?", kin-country, the West and the
+Rest with three responses, torn countries), Mearsheimer (1.2: new section "Europe after the Cold War"), Tickner (4.7: gendered
+levels, arete, fortuna, Pateman, Sacajawea, autonomy; her source note updated), Mead (4.5: new section "War"), Freud (4.1: new
+section "Einstein's question"). Left out on purpose: Tickner's "15 percent fired" figure (S. L. A. Marshall's contested study);
+Freud's call for an elite of independent thinkers. No thinker decks exist for the anthology's other authors (Fukuyama, Jervis,
+Doyle, Gilpin, Blainey, Mueller, Sagan...).
+Next: the owner reviews batches 2–13; then the Critical and literary theorists (Girard among them), or Life/Ideas decks for
+anthology authors without one (Jervis and Fukuyama are the obvious pair) if the owner wants them. Open: Faces portraits for the new people need the
 nightly collection sync; Marx is alone in folder 9 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history

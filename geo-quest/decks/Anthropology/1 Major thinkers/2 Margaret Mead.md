@@ -24,6 +24,9 @@ She lived in communities for months (**participant observation**), wrote about w
 
 ### What to hold loosely
 These are her claims. **Derek Freeman** argued that she was wrong about Samoa; others disputed her portraits of the three New Guinea peoples; and some of her methods (covert notes among the Omaha, nude body-type photos in Manus) would not pass today's ethics.
+
+### War as an invention
+In a 1940 essay, reprinted in Betts's anthology *Conflict After the Cold War*, Mead argued that war is neither in our genes nor a product of the state: it is a social **invention**, like writing or trial by jury, which some peoples have and others lack. Peoples who know the pattern go to war; those who don't, even quarrelsome ones, don't. And a poor invention can be replaced by a better one.
 :::
 
 ## Method
@@ -67,6 +70,30 @@ related: Manus Island, Omaha people, Dawes Act
 postfigurative :: children learn from their elders
 cofigurative :: children and adults learn from their peers
 prefigurative :: the elders learn from the young
+```
+
+## War
+related: Andaman Islands, Trial by ordeal, Lepcha people
+- In a 1940 essay Mead argued that war is neither a biological necessity nor an inevitable product of the state, but a social {{invention|what?}}, like writing, marriage or trial by jury.
+> The essay: "Warfare Is Only an Invention—Not a Biological Necessity", *Asia*, August 1940.
+- The three views of war that Mead argued against in 1940.
+```parts
+# any order
+from human nature :: a biological necessity, from pugnacious instincts
+from history :: a sociological inevitability, from the state and its classes
+from frustration :: every culture frustrates drives, so aggression must find an outlet
+```
+- Mead's evidence against biology: the {{Eskimo|which people?}}, as she called them, had fights, wife theft and murder, but no idea of war.
+- Mead's evidence against social evolution: the hunter-gatherers of the {{Andaman Islands|where?}}, with no classes or property worth fighting for, still knew war.
+- Mead argued that a people can use only the forms it knows: in {{Bali|where?}}, two people who quarreled could register their quarrel at the temple and agree never to speak again.
+native: Bali (Indonesian)
+- Mead noted that the Plains Indians gave their highest honor to the man who {{touched a live enemy|did what?}}, riskier than taking a scalp: war as a game for prestige.
+- Mead's hope for ending war: as trial by ordeal gave way to trial by {{jury|what?}}, a poor social invention is replaced by a better one.
+- What Mead thought was needed before war could be replaced.
+```parts
+# any order
+the old way :: people must see the defects of war
+the new way :: someone must invent a better method, and people must believe invention is possible
 ```
 
 ## Criticism and legacy

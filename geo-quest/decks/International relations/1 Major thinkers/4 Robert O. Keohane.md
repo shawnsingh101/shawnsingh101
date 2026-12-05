@@ -21,11 +21,14 @@ Borrowing from the economics of organization, he argued that institutions lower 
 
 ### What to hold loosely
 These are Keohane's claims. Realists answer that states care about **relative gains**, not just their own (Joseph Grieco), and that institutions only reflect power (Mearsheimer's "false promise"); constructivists say he takes states' interests as given instead of asking where they come from.
+
+Betts's anthology *Conflict After the Cold War* reprints Keohane and Nye's chapter on complex interdependence from *Power and Interdependence*; several cards below come from it.
 :::
 
 ## Interdependence
 related: Power and Interdependence, Joseph Nye
 - Keohane and Joseph Nye named their model of relations among rich democracies {{complex interdependence|what model?}}.
+also in: Joseph Nye: ideas
 - The three marks of complex interdependence, in Keohane and Nye's account.
 ```parts
 # any order
@@ -33,8 +36,31 @@ many links between societies :: multiple channels, not only governments
 security doesn't always come first :: no hierarchy among issues
 the use of force :: of little use among these states
 ```
+also in: Joseph Nye: ideas
 - Keohane and Nye called the cost a country suffers from a change abroad before it can change its own policy {{sensitivity|which kind of dependence?}}.
+also in: Joseph Nye: ideas
 - Keohane and Nye called the cost a country still bears even after it has changed its policy {{vulnerability|which kind of dependence?}}.
+also in: Joseph Nye: ideas
+- Keohane and Nye's three assumptions of the realist picture, which complex interdependence relaxes.
+```parts
+# any order
+who acts :: states, as coherent units, dominate world politics
+the means :: force is usable and effective
+the agenda :: military security, "high politics", comes first
+```
+also in: Joseph Nye: ideas
+- Keohane and Nye present both complex interdependence and the realist picture as {{ideal types|what?}}: most real situations fall somewhere between them.
+also in: Joseph Nye: ideas
+- Keohane and Nye's channels linking societies: interstate, {{c1::transgovernmental}} and {{c1::transnational}} relations.
+also in: Joseph Nye: ideas
+- Keohane and Nye's sign that force had become irrelevant among rich democracies: Canada had dropped its last war plans against the {{United States|which country?}} half a century before.
+also in: Joseph Nye: ideas
+- Keohane and Nye argue that force still works politically among allies: a state that protects another gains {{political influence|what?}}, as when the United States linked its troops in Europe to trade and money talks.
+also in: Joseph Nye: ideas
+- Under complex interdependence, Keohane and Nye argue, strong states find {{linkage|what strategy?}} of issues less effective, while weak states use it to extract concessions from the rich.
+also in: Joseph Nye: ideas
+- With no fixed hierarchy of issues, Keohane and Nye expect the politics of {{agenda|what?}} setting to matter more: which issues get the attention of high officials.
+also in: Joseph Nye: ideas
 
 ## World order
 related: Hegemonic stability theory, Charles P. Kindleberger
