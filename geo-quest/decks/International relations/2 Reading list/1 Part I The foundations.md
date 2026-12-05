@@ -12,7 +12,7 @@ Part I of the international relations reading list: what war is, why it happens,
 | 1 | *On War* (1832; Howard and Paret translation, 1976) | Carl von Clausewitz | War is an instrument of policy, fought in fog and friction |
 | 2 | *The Art of Warfare* (Ames translation, 1993) | Sun Tzu | Win by knowledge, deception and position, ideally without fighting |
 | 3 | *Man, the State, and War* (1959) | Kenneth Waltz | War's causes sit at three levels; anarchy permits them all |
-| 4 | *Conflict After the Cold War* (1994; 5th ed.) | Richard K. Betts (ed.) | Readings for and against the hope that war was ending |
+| 4 | *Conflict After the Cold War* (1994; 6th ed. 2022) | Richard K. Betts (ed.) | Readings for and against the hope that war was ending |
 | 5 | *The Better Angels of Our Nature* (2011) | Steven Pinker | Violence of every kind has declined |
 | 6 | *Only the Dead* (2019) | Bear Braumoeller | War has not declined |
 | 7 | *Ways of War and Peace* (1997) | Michael W. Doyle | Realism, liberalism and socialism compared |
@@ -72,11 +72,32 @@ native: 孫臏 Sūn Bìn (Chinese)
 native: Võ Nguyên Giáp (Vietnamese)
 
 ## Conflict After the Cold War
-related: Richard K. Betts, Cold War
-> Thin source: Wikipedia lists the book but says little about it.
+related: Richard K. Betts, Cold War, Francis Fukuyama, John Mearsheimer, Samuel P. Huntington
+> These cards follow the sixth edition (2022): Betts's preface, his part introductions and his own essay.
 - *Conflict After the Cold War* is an anthology edited by {{Richard K. Betts|whom?}}, long the director of Columbia's Institute of War and Peace Studies.
 - The subtitle of Betts's anthology, *Arguments on Causes of War and {{Peace|what?}}*, names its theme.
-- Betts's anthology gathers essays on the 1990s argument over whether the {{end of the Cold War|what event?}} would bring lasting peace.
+- Betts's anthology grew out of his Columbia course {{War, Peace, and Strategy|which course?}}.
+- Betts chose the readings in *Conflict After the Cold War* to {{argue with each other|what?}}, so that assumptions about war that seem like common sense get challenged.
+- Betts's point in *Conflict After the Cold War*: most of today's ideas about war and peace are variations on {{old themes|what?}}, argued over for centuries.
+- What three visions of the future open Betts's *Conflict After the Cold War*?
+```parts
+the optimist :: Fukuyama: liberal democracy has won, the end of history
+the realist :: Mearsheimer: we will soon miss the Cold War
+the culture :: Huntington: a clash of civilizations
+```
+- Betts reads Mearsheimer's realism in one line: when push comes to shove, ideas give way to {{interests|what?}}.
+- Betts places Huntington between the schools: like liberals he stresses values, like realists he expects conflict, but along lines between {{civilizations|what?}} rather than states.
+- What are the three phases of the post–Cold War era, in Betts's preface to the 2022 edition?
+```parts
+first :: Western triumph and a world with one superpower
+after 9/11 :: pushback against liberal norms, and the war on terror
+since about 2010 :: a return to great-power rivalry
+```
+- In *Conflict After the Cold War* Waltz argues that the spread of nuclear weapons may be good, and {{Scott Sagan|whom?}} answers him with "Why Waltz Is Wrong".
+- Betts's own essay in *Conflict After the Cold War*, "Is Strategy an Illusion?", calls strategy the link between military means and political {{ends|what?}}.
+- Betts's verdict in "Is Strategy an Illusion?": strategy does sometimes work, but it is {{often|how often?}} an illusion.
+- Betts's advice in "Is Strategy an Illusion?": keep strategies {{simple|what?}}, since each extra link from policy to outcome is another place to break.
+- Betts on "credibility" in "Is Strategy an Illusion?": the modern buzzword for the ancient enthusiasm for {{honor|what?}}.
 
 ## The Better Angels of Our Nature
 related: Steven Pinker, Thomas Hobbes, Norbert Elias
