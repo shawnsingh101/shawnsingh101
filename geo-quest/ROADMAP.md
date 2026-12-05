@@ -92,8 +92,16 @@ Finer's four levels, Cohen's four statesmen and "unequal dialogue", Brooks's fou
 1928 conscription argument, van Creveld's mission command and replacement system, Pollack's six armies, Talmadge's four practices
 and cases, Finnemore's three cases in *National Interests* and her *Rules for the World* cases (standard textbook content).
 Wikipedia read through its API with a User-Agent (2026-12-05); Commons pictures checked with the API (`action=query&titles=File:…`).
-Next: the owner reviews batches 2–7; the twelve-scholar list is finished, so next comes Part IV (Strategy and operational art:
-Schelling, Pape core) alone or with the first Critical and literary theorists. Open: Faces portraits for the new people need the
+Batch 8 (v1.72): reading list Part IV as one deck, `decks/International relations/2 Reading list/4 Part IV Strategy and operational
+art.md` (17 books; core Schelling, 12 cards, and Pape, 9; the two *Global Logistics and Strategy* volumes share one section).
+Thin sources, marked on the cards: Pape (author's article), Nolan, Hattaway and Jones, Corbett and Brodie (authors' articles),
+O'Hanlon, van Creveld's *Supplying War*, Leighton and Coakley, Betts, Kapstein. Not from Wikipedia: Schelling's brute force vs the
+power to hurt, commitment and the Berlin garrison, competition in risk-taking; Pape's four strategies, Japan 1945; Mahan's six
+elements; Corbett's "land" point; Spykman's Rimland quote (from *The Geography of the Peace*, 1944); van Creveld on living off the
+land and Rommel; Betts's operational vs structural readiness (standard textbook content). Schelling has no thinker deck; he is
+not on the people list (owner's call whether to add one, with *The Strategy of Conflict* in Part VII).
+Next: the owner reviews batches 2–8; then Part V (Insurgency, terrorism, unconventional war: 21 books, Malkasian core; 77 is a
+duplicate of 62), or the first Critical and literary theorists if the owner prefers people. Open: Faces portraits for the new people need the
 nightly collection sync; Marx is alone in folder 9 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
