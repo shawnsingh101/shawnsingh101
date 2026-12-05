@@ -38,16 +38,27 @@ related: Thomas Schelling, Coercion (international relations), Compellence
 - *Arms and Influence* (1966) is by the American economist {{Thomas Schelling|whom?}}, who shared the 2005 Nobel Prize in economics for his game-theory analysis of conflict.
 ![Thomas Schelling](commons:Thomas C. Schelling (cropped).jpg)
 - Schelling's opening chapter, on how the threat of pain is used to bargain, is titled "The Diplomacy of {{Violence|what?}}".
+also in: Thomas Schelling: ideas
 - Schelling distinguishes taking what you want by {{brute force|what?}} from getting others to give it by the power to hurt.
+also in: Thomas Schelling: ideas
 - Schelling's point about the power to hurt: it is {{bargaining power|what kind of power?}}, and exploiting it is diplomacy, "vicious diplomacy, but diplomacy".
+also in: Thomas Schelling: ideas
 - Schelling's word for a threat meant to make an adversary do something, or undo something, is {{compellence|what?}}.
+also in: Thomas Schelling: ideas
 - Schelling's word for a threat meant to keep an adversary from doing something is {{deterrence|what?}}.
+also in: Thomas Schelling: ideas
 - Schelling argued that compellence is {{harder|harder or easier?}} than deterrence, because the target must visibly give in.
+also in: Thomas Schelling: ideas
 - In deterrence the adversary must move first; in compellence the {{coercer|who?}} moves first, and the punishment goes on until the other side acts.
+also in: Thomas Schelling: ideas
 - Schelling argued that a threat becomes believable through {{commitment|what?}}: leaving yourself no way to back down.
+also in: Thomas Schelling: ideas
 - Schelling's example of commitment: the small Western garrison in {{Berlin|which city?}}, which could not hold the city but whose defeat would bring in America.
+also in: Thomas Schelling: ideas
 - Schelling's phrase for competing in nerve, where each side raises the shared risk of disaster until one yields, is a competition in {{risk-taking|what?}}.
+also in: Thomas Schelling: ideas
 - Schelling's chapter on how fear of the other side striking first can itself start a war is "The Dynamics of Mutual {{Alarm|what?}}".
+also in: Thomas Schelling: ideas
 
 ## Bombing to Win
 related: Robert Pape, Strategic bombing, Coercion (international relations)

@@ -100,8 +100,16 @@ power to hurt, commitment and the Berlin garrison, competition in risk-taking; P
 elements; Corbett's "land" point; Spykman's Rimland quote (from *The Geography of the Peace*, 1944); van Creveld on living off the
 land and Rommel; Betts's operational vs structural readiness (standard textbook content). Schelling has no thinker deck; he is
 not on the people list (owner's call whether to add one, with *The Strategy of Conflict* in Part VII).
-Next: the owner reviews batches 2–8; then Part V (Insurgency, terrorism, unconventional war: 21 books, Malkasian core; 77 is a
-duplicate of 62), or the first Critical and literary theorists if the owner prefers people. Open: Faces portraits for the new people need the
+Batch 9 (v1.73): Thomas Schelling (owner said yes), Life and Ideas decks numbered 14 (school: Rational choice, Bargaining
+theory, Deterrence theory; Faces under Rational choice); the 11 *Arms and Influence* cards in Part IV carry `also in: Thomas
+Schelling: ideas`. *The Strategy of Conflict* (Part VII #109) is taught in his Ideas deck: when Part VII is built, give it a short
+section whose cards carry `also in:` rather than repeating them. Reading list Part V as one deck, `decks/International
+relations/2 Reading list/5 Part V Insurgency terrorism and unconventional war.md` (21 books; 77 duplicates 62; Long's two books
+share one section). Thin sources, marked on the cards: Porch, Hazelton, Long, Hoffman, Blaufarb, van Creveld, Biddle. Not from
+Wikipedia: Galula and the 2006 Army manual, Summers vs Krepinevich, the "failure of imagination" phrase, Mao's fish and water,
+Hazelton's, Porch's, Long's and Biddle's theses (publishers' descriptions and standard textbook content).
+Next: the owner reviews batches 2–9; then Part VI (Total war, limited war, political decisions: from 84* Fussell, *Wartime*), or
+the first Critical and literary theorists if the owner prefers people. Open: Faces portraits for the new people need the
 nightly collection sync; Marx is alone in folder 9 (row or wait?).
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
