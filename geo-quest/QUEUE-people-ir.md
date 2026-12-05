@@ -27,6 +27,11 @@ Anthropology: Claude Lévi-Strauss (done), Margaret Mead (done); Ideas in `decks
 ### 12 International relations scholars (Ideas in a new subject, International relations)
 Kenneth Waltz (done), Hans Morgenthau (done), Robert O. Keohane (done), E. H. Carr (done), Joseph Nye (done), Samuel Huntington (done), J. Ann Tickner (done),
 Alexander Wendt (done), John Mearsheimer (done), James Fearon (done), Stephen Walt (done), Barry Buzan (done), Martha Finnemore (done), Thomas Schelling (done, added by the owner)
+From Betts's course (ROADMAP *War, Peace, and Strategy*, plan B): Richard K. Betts, Robert Jervis, Michael Walzer, Robert Gilpin,
+Michael Doyle, John Mueller, Scott Sagan, Robert Pape, Martha Crenshaw, Stephen Biddle (all todo)
+
+### 13 Strategists (new group, from Betts's course)
+Thucydides, Sun Tzu, Carl von Clausewitz, Alfred Thayer Mahan (all todo)
 
 ### 7 Critical and literary theorists
 Ferdinand de Saussure, Jacques Derrida, Mikhail Bakhtin, Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
