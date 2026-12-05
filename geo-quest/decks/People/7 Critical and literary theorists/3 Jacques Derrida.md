@@ -62,6 +62,10 @@ related: Czechoslovakia, Prague, Apartheid
 native: François Mitterrand (French)
 - Derrida campaigned against apartheid and the death penalty, and to free the American death-row prisoner {{Mumia Abu-Jamal|whom?}}.
 
+## The petitions of 1977
+related: French petitions against age-of-consent laws
+- In May 1977 Derrida signed an open letter asking France's penal code commission to review the {{age of consent|what?}}; he had not signed the January petition defending three men held for sex with young teenagers.
+
 ## Quarrels and death
 related: University of Cambridge, Willard Van Orman Quine
 - In 1992 nineteen philosophers including Quine wrote to Cambridge that Derrida's work did not meet accepted standards of {{clarity and rigour|what?}}; the university gave him the honorary degree anyway, 336 votes to 204.

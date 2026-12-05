@@ -187,8 +187,21 @@ tools of discipline, Fraser's and the feminist critiques; Deleuze's "taking an a
 "daddy-mommy-me", the rhizome's principles, Badiou's One, Žižek; Baudrillard's four values, Borges's map, Disneyland, silent
 majority, Norris and Kellner; Butler's São Paulo effigy, "no gender identity behind the expressions", reclaimed "queer",
 *Frames of War*, Nussbaum's and Bordo's charges. Left out: Foucault's 1977 age-of-consent petition (not in what was read).
-Next: C4 (Said, Fanon, Beauvoir, hooks), or the International relations course plan below; the owner picks
-either track in any session. The owner reviews batches 2–16. Open: Faces portraits for the new people need the nightly collection sync;
+Batch 17 (v1.81): C4, Said, Fanon, Beauvoir, hooks. Life decks in `decks/People/7 Critical and literary theorists/13–16`; Ideas
+decks in `decks/Critical theory/1 Major thinkers/13–16` (`school:` Postcolonialism; Existentialism, Feminism; Feminism, Black
+feminism); Faces under new headings Postcolonialism (Q201538, Q193670) and Feminism (Q7197, Q259507). New rule from the owner
+(guides/people.md): read past the biography (the book, concept and controversy articles), and leave out what none of them says.
+So this batch is written only from Wikipedia: the four people, *Orientalism*, *Culture and Imperialism*, *Black Skin, White Masks*,
+*The Wretched of the Earth*, *The Second Sex*, *The Ethics of Ambiguity*, *Ain't I a Woman?*, *Feminist Theory: From Margin to
+Center*, and *French petitions against age-of-consent laws* (read 2026-12-05). Left out as not in those articles: Said's contrapuntal
+reading and *Mansfield Park*, Fanon's "Look, a Negro!" and Arendt's critique, hooks's oppositional gaze (named, not defined),
+Beauvoir's Zaza. Also in this batch: the 1977 petitions added to the Life decks of Foucault (signed May only), Deleuze (both),
+Lyotard (January), Derrida (May only) and Beauvoir (January); Foucault's critics rewritten from the article (Habermas, Fraser,
+Wehler, the feminist and race critiques, Chomsky, Baudrillard), dropping the unsourced "great confinement" card.
+Open: the C1–C3 decks still hold the "Not from Wikipedia" items listed above; a pass to source them from the book and concept
+articles, or cut them, follows the new rule (offer it to the owner).
+Next: C5 (Gramsci, Žižek, Sontag, Girard), or the International relations course plan below; the owner picks
+either track in any session. The owner reviews batches 2–17. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
 **War, Peace, and Strategy: Betts's course** (planned 2026-12-05, not started; owner: "save the plan, we'll continue later").

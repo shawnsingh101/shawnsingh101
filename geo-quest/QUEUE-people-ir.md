@@ -27,7 +27,7 @@ Spelling is already corrected (Angela Davis, Paul Krugman, Chekhov, Solzhenitsyn
 ## Batches (owner approved 2026-12-05; one pull request each, in this order; either this track or the International
 relations course plan in ROADMAP.md can be picked up in any session)
 - **Critical and literary theorists:** C1 Saussure, Bakhtin, Derrida, Lyotard (done, v1.78) · C2 Horkheimer, Adorno, Marcuse, Habermas (done, v1.79) ·
-  C3 Foucault, Deleuze, Baudrillard, Butler (done, v1.80) · C4 Said, Fanon, Beauvoir, hooks · C5 Gramsci, Žižek, Sontag, Girard
+  C3 Foucault, Deleuze, Baudrillard, Butler (done, v1.80) · C4 Said, Fanon, Beauvoir, hooks (done, v1.81) · C5 Gramsci, Žižek, Sontag, Girard
 - **Political thinkers:** T1 Machiavelli, Hobbes, Locke, Montesquieu, Rousseau · T2 Paine, Burke, Wollstonecraft, Mill,
   Tocqueville · T3 Engels, Proudhon, Bakunin, Kropotkin, Goldman · T4 Schmitt, Arendt, Oakeshott, Rawls · T5 Kirk, Buckley,
   Fukuyama, Chomsky, Goodman
@@ -60,9 +60,9 @@ Michael Doyle, John Mueller, Scott Sagan, Robert Pape, Martha Crenshaw, Stephen 
 Thucydides, Sun Tzu, Carl von Clausewitz, Alfred Thayer Mahan (all todo)
 
 ### 7 Critical and literary theorists
-Ferdinand de Saussure (done), Jacques Derrida (done), Mikhail Bakhtin (done), Edward Said, Judith Butler (done), Michel Foucault (done), Gilles Deleuze (done),
+Ferdinand de Saussure (done), Jacques Derrida (done), Mikhail Bakhtin (done), Edward Said (done), Judith Butler (done), Michel Foucault (done), Gilles Deleuze (done),
 Jean-François Lyotard (done), Jean Baudrillard (done), Susan Sontag, Theodor Adorno (done), Max Horkheimer (done), Herbert Marcuse (done), Jürgen Habermas (done),
-Slavoj Žižek, Antonio Gramsci, Frantz Fanon, Simone de Beauvoir, bell hooks, René Girard (added by the owner: mimetic desire
+Slavoj Žižek, Antonio Gramsci, Frantz Fanon (done), Simone de Beauvoir (done), bell hooks (done), René Girard (added by the owner: mimetic desire
 and the scapegoat; Ideas deck in Philosophy or Anthropology, to decide when built)
 
 ### 3 Philosophers (existing: Kant, Nietzsche)

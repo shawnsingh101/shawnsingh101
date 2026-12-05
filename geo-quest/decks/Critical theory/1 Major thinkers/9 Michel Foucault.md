@@ -72,8 +72,10 @@ native: biopouvoir (French)
 - In his last books Foucault turned to the ancient {{care of the self|what?}}, the practices by which Greeks and Romans shaped their own lives.
 
 ## Criticism and legacy
-related: Jürgen Habermas, Nancy Fraser, Noam Chomsky
-- Habermas and Nancy Fraser charged that if power is everywhere, Foucault has no {{ground|what?}} from which to say why domination is wrong.
-- Historians have charged that Foucault's "great confinement" bends the {{evidence|what?}}: confinement was patchier and later than he claimed.
-- Feminist critics charged that Foucault's bodies are bodies in general, with nothing to say about {{women|whom?}}.
-- Against Chomsky's appeal to human nature and justice, Foucault answered that such ideas are themselves products of {{power|what?}}.
+related: Jürgen Habermas, Nancy Fraser, Noam Chomsky, Hans-Ulrich Wehler, Forget Foucault
+- Habermas called Foucault's thought "{{crypto-normativist|what?}}": it leans on the Enlightenment ideals of freedom and justice that it claims to unmask.
+- Nancy Fraser charged that because Foucault will not defend freedom and justice openly, his critique can offer no positive {{alternatives|what?}}.
+- The German historian Hans-Ulrich Wehler judged Foucault's idea of power "desperately {{undifferentiated|what?}}", blurring authority, force, violence and legitimacy.
+- Feminist critics found the self and the ethics in Foucault's work {{masculine|what?}}, and later critics noted that race is nearly absent from it.
+- Against Chomsky's appeal to human nature and justice in their 1971 debate, Foucault answered that such ideas are themselves products of {{power|what?}}; Chomsky later called him "completely amoral".
+- Baudrillard's 1977 tract told readers to forget Foucault, charging that "Foucault's discourse is a {{mirror|what?}} of the powers it describes."
