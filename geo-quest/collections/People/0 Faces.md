@@ -60,6 +60,16 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Structuralism
 - Q128126 Claude Lévi-Strauss
+- Q13230 Ferdinand de Saussure
+
+## Dialogism
+- Q185375 Mikhail Bakhtin
+
+## Deconstruction
+- Q130631 Jacques Derrida
+
+## Postmodernism
+- Q193257 Jean-François Lyotard
 
 ## Cultural anthropology
 - Q180099 Margaret Mead

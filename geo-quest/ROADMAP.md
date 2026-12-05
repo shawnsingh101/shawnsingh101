@@ -153,9 +153,63 @@ levels, arete, fortuna, Pateman, Sacajawea, autonomy; her source note updated), 
 section "Einstein's question"). Left out on purpose: Tickner's "15 percent fired" figure (S. L. A. Marshall's contested study);
 Freud's call for an elite of independent thinkers. No thinker decks exist for the anthology's other authors (Fukuyama, Jervis,
 Doyle, Gilpin, Blainey, Mueller, Sagan...).
-Next: the owner reviews batches 2–13; then the Critical and literary theorists (Girard among them), or Life/Ideas decks for
-anthology authors without one (Jervis and Fukuyama are the obvious pair) if the owner wants them. Open: Faces portraits for the new people need the
-nightly collection sync; Marx is alone in folder 9 (row or wait?).
+Batch 14 (v1.78, owner's people plan approved 2026-12-05; batches C1–W4 and homes for Ideas decks in QUEUE-people-ir.md):
+C1, Saussure, Bakhtin, Derrida, Lyotard. Life decks in `decks/People/7 Critical and literary theorists/1–4`; Ideas decks in a
+new subject, `decks/Critical theory/1 Major thinkers/1–4` (`school:` Structuralism, Semiotics; Dialogism; Deconstruction,
+Post-structuralism; Postmodernism, Post-structuralism), `pencil` icon, blurb in `src/subjects.ts`; Faces Q13230 (under
+Structuralism), Q185375, Q130631, Q193257 (new headings Dialogism, Deconstruction, Postmodernism). New rule from the owner
+(guides/people.md "Works decks"): a card about a book or film teaches its insight with the title as context, never "which
+book?"; applied to these Life decks too; older decks still have title-answer cards (a rewording pass later, if wanted).
+Sources: Wikipedia (Saussure, Course in General Linguistics, Bakhtin, Derrida, Deconstruction, Lyotard, The Postmodern
+Condition; read 2026-12-05). Thin: Saussure's life (short biography). Not from Wikipedia (standard summaries): Bakhtin's
+outsidedness, the veiled-Stalin reading of *Rabelais*, Kristeva's intertextuality, Eagleton's safety valve; Derrida's
+différance as differ/defer, pharmakon, Rousseau's supplement, the "center" in "Structure, Sign, and Play", Searle and
+Austin, democracy to come; Habermas's "unfinished project" against Lyotard. The Bakhtin cigarette story is noted as disputed.
+Next: C2 (Horkheimer, Adorno, Marcuse, Habermas), or the International relations course plan below; the owner picks
+either track in any session. The owner reviews batches 2–14. Open: Faces portraits for the new people need the nightly collection sync;
+Marx is alone in folder 9 (row or wait?).
+
+**War, Peace, and Strategy: Betts's course** (planned 2026-12-05, not started; owner: "save the plan, we'll continue later").
+The reading list (Parts I–VIII) covers the course's *books*, but Betts's Columbia course (PoliSci GU4895, Fall 2022; the
+syllabus is a PDF in the owner's Google Drive, "Syllabus.pdf": download it into the scratchpad, never into the repo, and
+never copy its wording) is built mostly on the short readings in his anthology and on journal articles, and about 35 of the
+41 anthology readings it assigns have no cards yet. All 41 are in the owner's 6th-edition copy (batch 11), though the
+syllabus cites the 5th. Ten pull requests, about 4 people per people pull request:
+- **A. One deck per syllabus week** in a new folder `decks/International relations/3 War, Peace, and Strategy/` (13 decks).
+  Each lesson restates the week's questions in our own words and lists its readings; cards only for required readings not
+  yet carded; readings already carded get `also in:` (reading list Parts, thinker decks), never duplicates. Supplementary
+  titles are listed in the lesson; only the famous ones get a card or two (Milgram's *Obedience to Authority*, Browning's
+  *Ordinary Men*, *The Kennedy Tapes*, Jünger's *Storm of Steel*, FM 3-24, Gene Sharp, Allison's "Thucydides Trap",
+  Hersey's *Hiroshima*). Five pull requests:
+  1. Weeks 1–2: the three visions plus Kagan and E. O. Wilson; Clausewitz Book I and Sun Tzu's assigned chapters (shown
+     from Part I); Fussell; Walzer's *Just and Unjust Wars* (no cards yet: the week's core) and "Thank God for the Atom Bomb".
+  2. Week 3 alone (the heaviest): Thucydides' Melian Dialogue, Machiavelli, Hobbes, Blainey (two), Lebow, Kant's *Perpetual
+     Peace*, Mueller, Angell, Lenin vs Schumpeter on imperialism, Waltz, Rosecrance, Doyle; Goldstein and McDermott on
+     gender; Pinker vs Braumoeller (shown from Part I). Carr, Mead, Tickner shown from their decks.
+  3. Weeks 4–7: Gilpin, Woodrow Wilson, Ikenberry and Slaughter (Keohane and Nye shown); the humanitarian-intervention debate
+     (Western and Goldstein vs Valentino); Schelling, Pape, Sagan shown; Borghard and Lonergan on cyber coercion; Chenoweth
+     and Stephan, *Why Civil Resistance Works* (no cards yet); Machiavelli on money, Milward, Jervis and Healey; Howard and
+     Mahan shown; Till, Peterson; Clausewitz on friction and attack and defense; Biddle shown; Jervis's "Cooperation Under
+     the Security Dilemma", Levy on the offense-defense balance; *The Killer Angels* shown.
+  4. Weeks 8–10: Clausewitz Books VII–VIII; Gordon and Trainor, Woodward (shown); Biddle on Afghanistan; Crenshaw, bin
+     Laden, Lawrence, Mao, Huntington's "Patterns of Violence", Cohen–Crane–Horvath–Nagl, Hazelton; Post's "Terrorist
+     Psycho-Logic"; Clausewitz on the people in arms; Mansfield and Snyder, Kaufmann vs Kumar on partition; Armstrong,
+     *Fields of Blood* (no cards yet); Shils and Janowitz vs Bartov; Pollack and Talmadge (shown).
+  5. Weeks 11–13: Jervis, Green, Ellsberg, Narang, Freedman (shown from Part VII); Waltz vs Sagan on proliferation;
+     Krepinevich, "The New Nuclear Age"; Gartzke and Lindsay; week 12 shown from Part VIII plus Cohen's "Kind of Thing"
+     crisis and Posen and Ross's four grand strategies; Iklé, Homer-Dixon, Libicki, Huntington's "Peace Among
+     Civilizations?", Betts's "Is Strategy an Illusion?" (shown from Part I).
+- **B. People** (Life and Ideas decks), five pull requests:
+  1. Strategists, a new People group: Thucydides, Sun Tzu, Clausewitz, Mahan.
+  2. Machiavelli, Hobbes, Lenin, Fukuyama: already in the people queue (Political thinkers, Leaders); built once, in
+     whichever plan reaches them first.
+  3. IR scholars: Richard K. Betts, Robert Jervis, Michael Walzer, Robert Gilpin.
+  4. IR scholars: Michael Doyle, John Mueller, Scott Sagan, Robert Pape.
+  5. IR scholars: Martha Crenshaw, Stephen Biddle (room for Schumpeter and Angell, or Woodrow Wilson).
+- **C. Links**, done alongside: `also in:` from the Waltz, Huntington, Tickner, Mead, Kant and Carr decks to the week decks.
+Order: A before B (A fills the readings and ideas the owner studies from). Second-rank anthology authors (Blainey, Lebow,
+Rosecrance, Ikenberry, Slaughter, Kaufmann, Homer-Dixon, Libicki, Iklé, Michael Howard) stay as cards in the week decks, no
+people decks unless the owner asks.
 
 **Sikhism** (v1.58–v1.62, new topic under Religion; guides/religion.md): the Guru Granth Sahib in its own order, Sikh history
 from Wikipedia's History of Sikhism, Nitnem's Dasam Granth banis kept apart. Built for it: the ```` ```gurbani ```` block

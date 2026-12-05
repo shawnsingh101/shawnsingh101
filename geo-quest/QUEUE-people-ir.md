@@ -10,12 +10,38 @@ Spelling is already corrected (Angela Davis, Paul Krugman, Chekhov, Solzhenitsyn
   `school:` so it also shows under **By school of thought**. Pilot: Durkheim (`decks/People/6 Social scientists/` and
   `decks/Sociology/1 Classical theory/`).
 - **Leaders, writers and filmmakers:** Life deck always; an Ideas deck only when they argued a doctrine (Lenin, Trotsky,
-  Mao, Castro, Che, Ho Chi Minh); for writers, a *Works* deck instead.
+  Mao, Castro, Che, Ho Chi Minh); for writers and filmmakers, a *Works* deck instead (see "Works decks" in guides/people.md:
+  each card teaches an insight from a work, never "which book/film?").
+- **Reformers and activists:** Life deck always; an Ideas deck only for those who argued a body of ideas (Brandeis, Debs,
+  Friedan, Angela Davis; decide the rest when built).
+- **Homes for Ideas decks** (owner, 2026-12-05): Philosophers in `decks/Philosophy/` (folders by school: Analytic,
+  Phenomenology and existentialism, Pragmatism); Critical and literary theorists in a new subject `decks/Critical theory/`
+  (Foucault too); Political thinkers and leaders' doctrines in a new subject `decks/Political thought/`; Economists in
+  `decks/Economics/`; writers' and filmmakers' Works decks in new subjects `decks/Literature/` and `decks/Film/`.
 - **Ideas decks** carry the criticism-and-legacy section (theories, arguments, books); Life decks never do.
 - **Add every person** to `collections/People/0 Faces.md` (heading = the movement).
 - **Fair to the record** for Stalin, Schmitt, Heidegger, Mao, Lenin and others: failures and crimes with the same care as achievements.
 - **Comparison comes from tags:** `school:` (and later school-overview decks that say who belongs and how neighbors differ).
 - 4–5 people per session. Each session ends with: pull request, this file's statuses, ROADMAP *In progress*, next prompt.
+
+## Batches (owner approved 2026-12-05; one pull request each, in this order; either this track or the International
+relations course plan in ROADMAP.md can be picked up in any session)
+- **Critical and literary theorists:** C1 Saussure, Bakhtin, Derrida, Lyotard (done, v1.78) · C2 Horkheimer, Adorno, Marcuse, Habermas ·
+  C3 Foucault, Deleuze, Baudrillard, Butler · C4 Said, Fanon, Beauvoir, hooks · C5 Gramsci, Žižek, Sontag, Girard
+- **Political thinkers:** T1 Machiavelli, Hobbes, Locke, Montesquieu, Rousseau · T2 Paine, Burke, Wollstonecraft, Mill,
+  Tocqueville · T3 Engels, Proudhon, Bakunin, Kropotkin, Goldman · T4 Schmitt, Arendt, Oakeshott, Rawls · T5 Kirk, Buckley,
+  Fukuyama, Chomsky, Goodman
+- **Political leaders:** L1 Lenin, Trotsky, Stalin, Luxemburg · L2 Mao (Ideas deck; Life exists), Ho Chi Minh, Castro, Che
+- **Economists:** E1 Adam Smith, Henry George, Keynes, Hayek · E2 Milton Friedman, Galbraith, Sowell, Krugman · E3 Sen,
+  Banerjee, Piketty
+- **Philosophers:** P1 Russell, Moore, Wittgenstein, Carnap · P2 Quine, Kripke, Lewis, Dennett, Popper · P3 Husserl,
+  Heidegger, Sartre, Dewey, plus Kant's Ideas deck (his Life deck exists; Betts's course needs *Perpetual Peace*)
+- **Reformers and activists:** R1 Sojourner Truth, Stanton, Anthony, Ida B. Wells · R2 Addams, Debs, Brandeis, Muir ·
+  R3 Friedan, Steinem, Angela Davis
+- **Writers and filmmakers:** W1 Pushkin, Gogol, Tolstoy, Dostoevsky · W2 Chekhov, Bulgakov, Nabokov, Solzhenitsyn ·
+  W3 Borges, Pynchon, Bukowski, Tarkovsky · W4 Loos, Wilder, Chayefsky, Kaufman
+- Machiavelli, Hobbes, Lenin and Fukuyama are also batch B2 of the course plan: built once, whichever comes first.
+- Optional, not on the owner's list: Nietzsche's Ideas deck (Life exists), Havel's.
 
 ## People (status after each name)
 
@@ -27,10 +53,15 @@ Anthropology: Claude Lévi-Strauss (done), Margaret Mead (done); Ideas in `decks
 ### 12 International relations scholars (Ideas in a new subject, International relations)
 Kenneth Waltz (done), Hans Morgenthau (done), Robert O. Keohane (done), E. H. Carr (done), Joseph Nye (done), Samuel Huntington (done), J. Ann Tickner (done),
 Alexander Wendt (done), John Mearsheimer (done), James Fearon (done), Stephen Walt (done), Barry Buzan (done), Martha Finnemore (done), Thomas Schelling (done, added by the owner)
+From Betts's course (ROADMAP *War, Peace, and Strategy*, plan B): Richard K. Betts, Robert Jervis, Michael Walzer, Robert Gilpin,
+Michael Doyle, John Mueller, Scott Sagan, Robert Pape, Martha Crenshaw, Stephen Biddle (all todo)
+
+### 13 Strategists (new group, from Betts's course)
+Thucydides, Sun Tzu, Carl von Clausewitz, Alfred Thayer Mahan (all todo)
 
 ### 7 Critical and literary theorists
-Ferdinand de Saussure, Jacques Derrida, Mikhail Bakhtin, Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
-Jean-François Lyotard, Jean Baudrillard, Susan Sontag, Theodor Adorno, Max Horkheimer, Herbert Marcuse, Jürgen Habermas,
+Ferdinand de Saussure (done), Jacques Derrida (done), Mikhail Bakhtin (done), Edward Said, Judith Butler, Michel Foucault, Gilles Deleuze,
+Jean-François Lyotard (done), Jean Baudrillard, Susan Sontag, Theodor Adorno, Max Horkheimer, Herbert Marcuse, Jürgen Habermas,
 Slavoj Žižek, Antonio Gramsci, Frantz Fanon, Simone de Beauvoir, bell hooks, René Girard (added by the owner: mimetic desire
 and the scapegoat; Ideas deck in Philosophy or Anthropology, to decide when built)
 
