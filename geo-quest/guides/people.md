@@ -31,4 +31,10 @@ For someone whose ideas matter as much as their life, two decks, so the owner ca
 - **No bare facts for their own sake**: a date, a count or a name appears only inside what it explains (GUIDELINES §1).
 - Sources: the thinker's Wikipedia article and the works themselves; claims that are contested get a note saying who disputes them.
 - Leaders and writers: a Life deck; an Ideas or Works deck only if there is a doctrine or an oeuvre to teach (QUEUE file).
+- **Works decks** (writers, filmmakers) and every card about a book, essay or film: the owner doesn't want to memorize
+  who wrote what. The work is named in the card as context and the blank is the **insight**: what the work shows, argues
+  or does that is worth knowing. Not "Tarkovsky's 1979 film was {{Stalker}}" but "In Tarkovsky's *Stalker* the Zone grants
+  your deepest wish, not the one you say, so the Writer refuses to enter the {{Room}}". A title is an answer only when
+  the card is about the title itself (what a coined phrase means). Life decks follow the same rule (from batch C1, v1.78;
+  older decks still have "which book?" cards, to be reworded in a later pass).
 - **Headings in Ideas decks name the theme, not the term** ("Method", "Modernity", "Inequality", not "Class, status and party"); the audit refuses a heading that contains a card's answer. Look up a person's Wikidata id before adding them to Faces (a guessed id points at someone else).

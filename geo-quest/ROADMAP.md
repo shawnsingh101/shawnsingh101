@@ -153,8 +153,20 @@ levels, arete, fortuna, Pateman, Sacajawea, autonomy; her source note updated), 
 section "Einstein's question"). Left out on purpose: Tickner's "15 percent fired" figure (S. L. A. Marshall's contested study);
 Freud's call for an elite of independent thinkers. No thinker decks exist for the anthology's other authors (Fukuyama, Jervis,
 Doyle, Gilpin, Blainey, Mueller, Sagan...).
-Next: the owner reviews batches 2–13; the people plan (batches by group, owner to approve) comes next; the International
-relations course plan below is saved for later. Open: Faces portraits for the new people need the nightly collection sync;
+Batch 14 (v1.78, owner's people plan approved 2026-12-05; batches C1–W4 and homes for Ideas decks in QUEUE-people-ir.md):
+C1, Saussure, Bakhtin, Derrida, Lyotard. Life decks in `decks/People/7 Critical and literary theorists/1–4`; Ideas decks in a
+new subject, `decks/Critical theory/1 Major thinkers/1–4` (`school:` Structuralism, Semiotics; Dialogism; Deconstruction,
+Post-structuralism; Postmodernism, Post-structuralism), `pencil` icon, blurb in `src/subjects.ts`; Faces Q13230 (under
+Structuralism), Q185375, Q130631, Q193257 (new headings Dialogism, Deconstruction, Postmodernism). New rule from the owner
+(guides/people.md "Works decks"): a card about a book or film teaches its insight with the title as context, never "which
+book?"; applied to these Life decks too; older decks still have title-answer cards (a rewording pass later, if wanted).
+Sources: Wikipedia (Saussure, Course in General Linguistics, Bakhtin, Derrida, Deconstruction, Lyotard, The Postmodern
+Condition; read 2026-12-05). Thin: Saussure's life (short biography). Not from Wikipedia (standard summaries): Bakhtin's
+outsidedness, the veiled-Stalin reading of *Rabelais*, Kristeva's intertextuality, Eagleton's safety valve; Derrida's
+différance as differ/defer, pharmakon, Rousseau's supplement, the "center" in "Structure, Sign, and Play", Searle and
+Austin, democracy to come; Habermas's "unfinished project" against Lyotard. The Bakhtin cigarette story is noted as disputed.
+Next: C2 (Horkheimer, Adorno, Marcuse, Habermas), or the International relations course plan below; the owner picks
+either track in any session. The owner reviews batches 2–14. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
 **War, Peace, and Strategy: Betts's course** (planned 2026-12-05, not started; owner: "save the plan, we'll continue later").
