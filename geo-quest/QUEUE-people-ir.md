@@ -38,7 +38,7 @@ relations course plan in ROADMAP.md can be picked up in any session)
   Heidegger, Sartre, Dewey, plus Kant's Ideas deck (his Life deck exists; Betts's course needs *Perpetual Peace*)
 - **Reformers and activists:** R1 Sojourner Truth, Stanton, Anthony, Ida B. Wells · R2 Addams, Debs, Brandeis, Muir ·
   R3 Friedan, Steinem, Angela Davis
-- **Writers and filmmakers:** W1 Pushkin, Gogol, Tolstoy, Dostoevsky (done v1.85) · W2 Chekhov, Bulgakov, Nabokov, Solzhenitsyn ·
+- **Writers and filmmakers:** W1 Pushkin, Gogol, Tolstoy, Dostoevsky (done v1.85) · W2 Chekhov, Bulgakov, Nabokov, Solzhenitsyn (done v1.86) ·
   W3 Borges, Pynchon, Bukowski, Tarkovsky · W4 Loos, Wilder, Chayefsky, Kaufman
 - Machiavelli, Hobbes, Lenin and Fukuyama are also batch B2 of the course plan: built once, whichever comes first.
 - **Owner's order from 2026-12-06:** L1, L2, then W1–W4, then **N1 Nietzsche by book** (below). The other tracks follow after.
@@ -95,8 +95,8 @@ Sojourner Truth, Betty Friedan, Gloria Steinem
 Vladimir Lenin (done), Leon Trotsky (done), Joseph Stalin (done: Life only), Ho Chi Minh (done), Fidel Castro (done), Che Guevara (done; separate decks), Rosa Luxemburg (done)
 
 ### 8 Writers and filmmakers
-Russian: Alexander Pushkin (done), Leo Tolstoy (done), Fyodor Dostoevsky (done), Anton Chekhov, Nikolai Gogol (done), Mikhail Bulgakov, Vladimir Nabokov,
-Aleksandr Solzhenitsyn
+Russian: Alexander Pushkin (done), Leo Tolstoy (done), Fyodor Dostoevsky (done), Anton Chekhov (done), Nikolai Gogol (done), Mikhail Bulgakov (done), Vladimir Nabokov (done),
+Aleksandr Solzhenitsyn (done)
 Others: Jorge Luis Borges, Thomas Pynchon, Charles Bukowski
 Film: Andrei Tarkovsky, Charlie Kaufman, Billy Wilder, Anita Loos, Paddy Chayefsky
 

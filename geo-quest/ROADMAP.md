@@ -240,7 +240,13 @@ never the answer. Faces: new heading Russian literature (Pushkin Q7200, Gogol Q4
 the four people and the articles on their main works (Onegin, Bronze Horseman, Queen of Spades, Captain's Daughter, Dead Souls,
 Overcoat, Nose, Government Inspector, Taras Bulba, Dikanka, War and Peace, Anna Karenina, Ivan Ilyich, Kreutzer Sonata, Kingdom of
 God, What Is Art?, Crime and Punishment, Notes from Underground, Brothers Karamazov, Grand Inquisitor; read 2026-12-06).
-Next: W2–W4 (writers and filmmakers: Life + Works decks; film in a new subject Film), then Nietzsche N1. The International relations course plan
+Batch 22 (v1.86): W2, Chekhov, Bulgakov, Nabokov, Solzhenitsyn. Life decks `People/8 Writers and filmmakers/5–8`, Works decks
+`Literature/1 Russian literature/5–8`, same rules as batch 21. Faces: added under Russian literature (Chekhov Q5685, Bulgakov Q835,
+Nabokov Q36591, Solzhenitsyn Q34474). Sources: the four people and the articles on their main works (Chekhov's gun, Seagull, Uncle
+Vanya, Three Sisters, Cherry Orchard, Lady with the Dog, Ward No. 6, Master and Margarita, Heart of a Dog, White Guard, Lolita,
+Pale Fire, Speak Memory, One Day, Gulag Archipelago, Cancer Ward,
+First Circle, Red Wheel; read 2026-12-06).
+Next: W3 Borges, Pynchon, Bukowski, Tarkovsky, then W4 (film in a new subject Film), then Nietzsche N1. The International relations course plan
 below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 

@@ -40,6 +40,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q43718 Nikolai Gogol
 - Q7243 Leo Tolstoy
 - Q991 Fyodor Dostoevsky
+- Q5685 Anton Chekhov
+- Q835 Mikhail Bulgakov
+- Q36591 Vladimir Nabokov
+- Q34474 Aleksandr Solzhenitsyn
 
 ## Cuban Revolution
 - Q11256 Fidel Castro
