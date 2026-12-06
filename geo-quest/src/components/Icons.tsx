@@ -45,6 +45,8 @@ const P: Record<string, ReactNode> = {
   people: <><circle cx="9" cy="8" r="3.4" /><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6" /><circle cx="17" cy="9" r="2.6" /><path d="M16.5 14.2c3 .1 5 2.1 5 5.8" /></>,
   brain: <><path d="M12 5v15" /><path d="M12 5.5a3 3 0 0 0-5.6-1.2A3 3 0 0 0 4 9a3.2 3.2 0 0 0 .8 5A3.4 3.4 0 0 0 8 19a3 3 0 0 0 4 .7" /><path d="M12 5.5a3 3 0 0 1 5.6-1.2A3 3 0 0 1 20 9a3.2 3.2 0 0 1-.8 5A3.4 3.4 0 0 1 16 19a3 3 0 0 1-4 .7" /></>,
   sigma: <path d="M18 5H6.5l6 7-6 7H18" />,
+  // A strip of film with sprocket holes (Film).
+  film: <><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M7 4v16M17 4v16M3 8h4M3 12h4M3 16h4M17 8h4M17 12h4M17 16h4" /></>,
   music: <><path d="M9 18V5l11-2v13" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="17.5" cy="16" r="2.5" /></>,
   pencil: <path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4" />,
   save: <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 16v4h16v-4" />,

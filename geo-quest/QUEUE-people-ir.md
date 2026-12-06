@@ -38,13 +38,13 @@ relations course plan in ROADMAP.md can be picked up in any session)
   Heidegger, Sartre, Dewey, plus Kant's Ideas deck (his Life deck exists; Betts's course needs *Perpetual Peace*)
 - **Reformers and activists:** R1 Sojourner Truth, Stanton, Anthony, Ida B. Wells · R2 Addams, Debs, Brandeis, Muir ·
   R3 Friedan, Steinem, Angela Davis
-- **Writers and filmmakers:** W1 Pushkin, Gogol, Tolstoy, Dostoevsky · W2 Chekhov, Bulgakov, Nabokov, Solzhenitsyn ·
-  W3 Borges, Pynchon, Bukowski, Tarkovsky · W4 Loos, Wilder, Chayefsky, Kaufman
+- **Writers and filmmakers:** W1 Pushkin, Gogol, Tolstoy, Dostoevsky (done v1.85) · W2 Chekhov, Bulgakov, Nabokov, Solzhenitsyn (done v1.86) ·
+  W3 Borges, Pynchon, Bukowski, Tarkovsky (done v1.87) · W4 Loos, Wilder, Chayefsky, Kaufman (done v1.88)
 - Machiavelli, Hobbes, Lenin and Fukuyama are also batch B2 of the course plan: built once, whichever comes first.
 - **Owner's order from 2026-12-06:** L1, L2, then W1–W4, then **N1 Nietzsche by book** (below). The other tracks follow after.
 - **Nietzsche by book** (owner, 2026-12-06; his Life deck exists): one deck per book in `decks/Philosophy/1 Friedrich Nietzsche/`,
   in publication order, `school:` Existentialism, Perspectivism; each card teaches what the book argues (never "which book?").
-  N1: *The Birth of Tragedy*, *Untimely Meditations*, *Human, All Too Human* (the owner has read or is reading these).
+  N1: *The Birth of Tragedy*, *Untimely Meditations*, *Human, All Too Human* (the owner has read or is reading these) (done v1.89).
   Later: *Daybreak*, *The Gay Science*, *Thus Spoke Zarathustra*, *Beyond Good and Evil*, *On the Genealogy of Morality*,
   *The Case of Wagner*, *Twilight of the Idols*, *The Antichrist*, *Ecce Homo*, *Nietzsche contra Wagner*; then an overview Ideas deck.
 - Optional, not on the owner's list: Havel's Ideas deck.
@@ -95,10 +95,10 @@ Sojourner Truth, Betty Friedan, Gloria Steinem
 Vladimir Lenin (done), Leon Trotsky (done), Joseph Stalin (done: Life only), Ho Chi Minh (done), Fidel Castro (done), Che Guevara (done; separate decks), Rosa Luxemburg (done)
 
 ### 8 Writers and filmmakers
-Russian: Alexander Pushkin, Leo Tolstoy, Fyodor Dostoevsky, Anton Chekhov, Nikolai Gogol, Mikhail Bulgakov, Vladimir Nabokov,
-Aleksandr Solzhenitsyn
-Others: Jorge Luis Borges, Thomas Pynchon, Charles Bukowski
-Film: Andrei Tarkovsky, Charlie Kaufman, Billy Wilder, Anita Loos, Paddy Chayefsky
+Russian: Alexander Pushkin (done), Leo Tolstoy (done), Fyodor Dostoevsky (done), Anton Chekhov (done), Nikolai Gogol (done), Mikhail Bulgakov (done), Vladimir Nabokov (done),
+Aleksandr Solzhenitsyn (done)
+Others: Jorge Luis Borges (done), Thomas Pynchon (done), Charles Bukowski (done)
+Film: Andrei Tarkovsky (done), Charlie Kaufman (done), Billy Wilder (done), Anita Loos (done), Paddy Chayefsky (done)
 
 ## Reading list: International relations (8 decks, one per Part; subject International relations)
 A reading list, not read: cards in our own words from Wikipedia and publisher descriptions; thin sources are marked thin.

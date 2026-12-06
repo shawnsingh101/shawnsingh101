@@ -233,7 +233,40 @@ Contradiction, On Practice, Mass line, People's war, New Democracy, Continuous R
 Thought, his declaration of independence, Land reform in North Vietnam, History Will Absolve Me, P.M. affair (Words to the
 Intellectuals), Cuban medical internationalism, Foco, Guevarism, Guerrilla Warfare (book). The Castroism article is empty on
 Wikipedia, so Castro's ideas come from the Ideology and Legacy sections of his article.
-Next: W1–W4 (writers and filmmakers: Life + Works decks, new subjects Literature and Film), then Nietzsche N1. The International relations course plan
+Batch 21 (v1.85): W1, Pushkin, Gogol, Tolstoy, Dostoevsky. Life decks `People/8 Writers and filmmakers/1–4` (`shelves:`
+Literature); Works decks in a new subject, `decks/Literature/1 Russian literature/1–4` (title "Name: works", `book` icon, `school:`
+the movement; blurb in `src/subjects.ts`). Works decks teach what happens in each book and what critics said; a work's title is
+never the answer. Faces: new heading Russian literature (Pushkin Q7200, Gogol Q43718, Tolstoy Q7243, Dostoevsky Q991). Sources:
+the four people and the articles on their main works (Onegin, Bronze Horseman, Queen of Spades, Captain's Daughter, Dead Souls,
+Overcoat, Nose, Government Inspector, Taras Bulba, Dikanka, War and Peace, Anna Karenina, Ivan Ilyich, Kreutzer Sonata, Kingdom of
+God, What Is Art?, Crime and Punishment, Notes from Underground, Brothers Karamazov, Grand Inquisitor; read 2026-12-06).
+Batch 22 (v1.86): W2, Chekhov, Bulgakov, Nabokov, Solzhenitsyn. Life decks `People/8 Writers and filmmakers/5–8`, Works decks
+`Literature/1 Russian literature/5–8`, same rules as batch 21. Faces: added under Russian literature (Chekhov Q5685, Bulgakov Q835,
+Nabokov Q36591, Solzhenitsyn Q34474). Sources: the four people and the articles on their main works (Chekhov's gun, Seagull, Uncle
+Vanya, Three Sisters, Cherry Orchard, Lady with the Dog, Ward No. 6, Master and Margarita, Heart of a Dog, White Guard, Lolita,
+Pale Fire, Speak Memory, One Day, Gulag Archipelago, Cancer Ward,
+First Circle, Red Wheel; read 2026-12-06).
+Batch 23 (v1.87): W3, Borges, Pynchon, Bukowski, Tarkovsky. Life decks `People/8 Writers and filmmakers/9–12` (Tarkovsky
+`shelves:` Film). Works decks `Literature/2 Latin American literature/1` (Borges) and `Literature/3 American literature/1–2`
+(Pynchon, Bukowski); Tarkovsky's films open a new subject, `decks/Film/1 Soviet cinema/1` (title "Name: films", new `film`
+icon in `src/components/Icons.tsx`, blurb in `src/subjects.ts`). Faces: new headings Modern literature (Borges Q909, Pynchon
+Q35155, Bukowski Q76409) and Film (Tarkovsky Q853). Sources: the four people and the articles on their works (Ficciones,
+The Aleph, Library of Babel, Tlön, Pierre Menard, Funes, Garden of Forking Paths, V., Lot 49, Gravity's Rainbow, Mason &
+Dixon, Inherent Vice, Post Office, Factotum, Ham on Rye, Women, Ivan's Childhood, Andrei Rublev, Solaris, Mirror, Stalker,
+Nostalghia, The Sacrifice, Sculpting in Time; read 2026-12-06).
+Batch 24 (v1.88): W4, Loos, Wilder, Chayefsky, Kaufman. Life decks `People/8 Writers and filmmakers/13–16` (Loos
+`shelves:` Film, Literature; the others Film). Works decks `Literature/3 American literature/3` (Loos) and
+`Film/2 American cinema/1–3` (Wilder, Chayefsky, Kaufman). Faces under Film: Loos Q272088, Wilder Q51547, Chayefsky
+Q180251, Kaufman Q312751. Sources: the four people and the articles on their works (Gentlemen Prefer Blondes, Double
+Indemnity, Sunset Boulevard, Ace in the Hole, Some Like It Hot, The Apartment, Marty, The Hospital, Network, Being John
+Malkovich, Adaptation, Eternal Sunshine, Synecdoche New York, Anomalisa; read 2026-12-06).
+Batch 25 (v1.89): N1, Nietzsche by book. `decks/Philosophy/1 Friedrich Nietzsche/1–3` (The Birth of Tragedy, Untimely
+Meditations, Human, All Too Human), `school:` Existentialism, Perspectivism, title "Nietzsche: <book>"; Philosophy blurb in
+`src/subjects.ts`. Sources: Wikipedia (the three books, Apollonian and Dionysian, David Strauss, Friedrich Nietzsche,
+Philosophy of Friedrich Nietzsche) and the books on Project Gutenberg (51356, 51710, 38226, 38145; www.gutenberg.org now in
+the environment's allowed hosts). Read 2026-12-06.
+Next: the later Nietzsche books (Daybreak, The Gay Science, Zarathustra, ...) when the owner asks; otherwise the other tracks in
+QUEUE-people-ir.md. The International relations course plan
 below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 

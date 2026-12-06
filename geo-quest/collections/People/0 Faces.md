@@ -35,6 +35,28 @@ Everyone in People: their face, where they were born (with the flag of the time)
 ## Vietnamese communism
 - Q36014 Ho Chi Minh
 
+## Russian literature
+- Q7200 Alexander Pushkin
+- Q43718 Nikolai Gogol
+- Q7243 Leo Tolstoy
+- Q991 Fyodor Dostoevsky
+- Q5685 Anton Chekhov
+- Q835 Mikhail Bulgakov
+- Q36591 Vladimir Nabokov
+- Q34474 Aleksandr Solzhenitsyn
+
+## Modern literature
+- Q909 Jorge Luis Borges
+- Q35155 Thomas Pynchon
+- Q76409 Charles Bukowski
+
+## Film
+- Q853 Andrei Tarkovsky
+- Q272088 Anita Loos
+- Q51547 Billy Wilder
+- Q180251 Paddy Chayefsky
+- Q312751 Charlie Kaufman
+
 ## Cuban Revolution
 - Q11256 Fidel Castro
 - Q5809 Che Guevara
