@@ -31,7 +31,7 @@ relations course plan in ROADMAP.md can be picked up in any session)
 - **Political thinkers:** T1 Machiavelli, Hobbes, Locke, Montesquieu, Rousseau · T2 Paine, Burke, Wollstonecraft, Mill,
   Tocqueville · T3 Engels, Proudhon, Bakunin, Kropotkin, Goldman · T4 Schmitt, Arendt, Oakeshott, Rawls · T5 Kirk, Buckley,
   Fukuyama, Chomsky, Goodman
-- **Political leaders:** L1 Lenin, Trotsky, Stalin, Luxemburg · L2 Mao (Ideas deck; Life exists), Ho Chi Minh, Castro, Che
+- **Political leaders:** L1 Lenin, Trotsky, Stalin, Luxemburg (done, v1.83) · L2 Mao (Ideas deck; Life exists), Ho Chi Minh, Castro, Che (done, v1.84)
 - **Economists:** E1 Adam Smith, Henry George, Keynes, Hayek · E2 Milton Friedman, Galbraith, Sowell, Krugman · E3 Sen,
   Banerjee, Piketty
 - **Philosophers:** P1 Russell, Moore, Wittgenstein, Carnap · P2 Quine, Kripke, Lewis, Dennett, Popper · P3 Husserl,
@@ -41,7 +41,13 @@ relations course plan in ROADMAP.md can be picked up in any session)
 - **Writers and filmmakers:** W1 Pushkin, Gogol, Tolstoy, Dostoevsky · W2 Chekhov, Bulgakov, Nabokov, Solzhenitsyn ·
   W3 Borges, Pynchon, Bukowski, Tarkovsky · W4 Loos, Wilder, Chayefsky, Kaufman
 - Machiavelli, Hobbes, Lenin and Fukuyama are also batch B2 of the course plan: built once, whichever comes first.
-- Optional, not on the owner's list: Nietzsche's Ideas deck (Life exists), Havel's.
+- **Owner's order from 2026-12-06:** L1, L2, then W1–W4, then **N1 Nietzsche by book** (below). The other tracks follow after.
+- **Nietzsche by book** (owner, 2026-12-06; his Life deck exists): one deck per book in `decks/Philosophy/1 Friedrich Nietzsche/`,
+  in publication order, `school:` Existentialism, Perspectivism; each card teaches what the book argues (never "which book?").
+  N1: *The Birth of Tragedy*, *Untimely Meditations*, *Human, All Too Human* (the owner has read or is reading these).
+  Later: *Daybreak*, *The Gay Science*, *Thus Spoke Zarathustra*, *Beyond Good and Evil*, *On the Genealogy of Morality*,
+  *The Case of Wagner*, *Twilight of the Idols*, *The Antichrist*, *Ecce Homo*, *Nietzsche contra Wagner*; then an overview Ideas deck.
+- Optional, not on the owner's list: Havel's Ideas deck.
 
 ## People (status after each name)
 
@@ -86,7 +92,7 @@ Jane Addams, Eugene V. Debs, Louis Brandeis, Ida B. Wells, John Muir, Angela Dav
 Sojourner Truth, Betty Friedan, Gloria Steinem
 
 ### 5 Political leaders (existing: Mao Zedong, Václav Havel)
-Vladimir Lenin, Leon Trotsky, Joseph Stalin, Ho Chi Minh, Fidel Castro, Che Guevara (separate decks), Rosa Luxemburg
+Vladimir Lenin (done), Leon Trotsky (done), Joseph Stalin (done: Life only), Ho Chi Minh (done), Fidel Castro (done), Che Guevara (done; separate decks), Rosa Luxemburg (done)
 
 ### 8 Writers and filmmakers
 Russian: Alexander Pushkin, Leo Tolstoy, Fyodor Dostoevsky, Anton Chekhov, Nikolai Gogol, Mikhail Bulgakov, Vladimir Nabokov,

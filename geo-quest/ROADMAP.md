@@ -215,8 +215,26 @@ Montparnasse burial, stucco angel and Disneyland argument, Butler's "no gender i
 reclaimed "queer" and the witch effigy). Not added yet: the checkers' "missing" lists (e.g. Deleuze's *Logic of Sense* and
 univocity, Baudrillard's symbolic exchange and four stages of the sign, Butler's *Undoing Gender* and 2024 remarks on 7 October);
 offer them to the owner as a later top-up.
-Next: the International relations course plan below, or another people track in QUEUE-people-ir.md; the owner picks either
-in any session. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
+Batch 19 (v1.83): L1, Lenin, Trotsky, Stalin, Luxemburg. Owner's order (2026-12-06): L1, L2, W1–W4, then Nietzsche by book
+(plan in QUEUE-people-ir.md). Life decks in `decks/People/5 Political leaders/3–6`; Ideas decks in a new subject,
+`decks/Political thought/3 Marxism and communism/1–3` (Lenin, Trotsky, Luxemburg; `school:` Leninism, Trotskyism, Luxemburgism, each
+with Marxism; `flag` icon, blurb in `src/subjects.ts`; folder number 3 leaves room for the classical and liberal thinkers of T1–T2).
+Decisions: Stalin gets a Life deck only (the queue lists doctrine decks for Lenin, Trotsky, Mao, Castro, Che, Ho Chi Minh), with
+socialism in one country taught there; Luxemburg gets an Ideas deck (a theorist first). Faces: Luxemburg Q7231 under Marxism,
+new heading Bolshevism (Lenin Q1394, Trotsky Q33391, Stalin Q855), ids read from the Wikipedia articles. Written only from Wikipedia
+(the four people; Leninism, What Is to Be Done?, Imperialism the Highest Stage of Capitalism, The State and Revolution, April Theses,
+Vanguardism, Democratic centralism, Permanent revolution, Uneven and combined development, The Revolution Betrayed; read 2026-12-06).
+Pictures: lead images from Commons, checked to exist. Wikipedia's API rate-limits fast: fetch with pauses and retries.
+Batch 20 (v1.84): L2. Mao Ideas deck (`school:` Maoism, Marxism) at `Political thought/3 Marxism and communism/4`, with a
+pointer line added to his Life deck; Ho Chi Minh, Castro, Che: Life decks `People/5 Political leaders/7–9`, Ideas decks
+`Political thought/3 Marxism and communism/5–7` (`school:` Ho Chi Minh Thought, Castroism, Guevarism, each with Marxism). Faces:
+new headings Vietnamese communism (Ho Q36014) and Cuban Revolution (Castro Q11256, Che Q5809). Sources: the four people, Maoism, On
+Contradiction, On Practice, Mass line, People's war, New Democracy, Continuous Revolution Theory, Three Worlds Theory, Ho Chi Minh
+Thought, his declaration of independence, Land reform in North Vietnam, History Will Absolve Me, P.M. affair (Words to the
+Intellectuals), Cuban medical internationalism, Foco, Guevarism, Guerrilla Warfare (book). The Castroism article is empty on
+Wikipedia, so Castro's ideas come from the Ideology and Legacy sections of his article.
+Next: W1–W4 (writers and filmmakers: Life + Works decks, new subjects Literature and Film), then Nietzsche N1. The International relations course plan
+below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
 **War, Peace, and Strategy: Betts's course** (planned 2026-12-05, not started; owner: "save the plan, we'll continue later").
