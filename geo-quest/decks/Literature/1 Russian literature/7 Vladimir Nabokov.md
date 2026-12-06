@@ -31,7 +31,7 @@ His memoir of a happy childhood in pre-revolutionary Petersburg and the family e
 
 ## A narrator not to trust
 related: Lolita, Unreliable narrator, Olympia Press
-- Nabokov's *Lolita* is narrated by a European teacher who calls himself {{Humbert|what?}} Humbert.
+- Nabokov's *Lolita* is narrated by a European teacher writing under the doubled pseudonym {{Humbert Humbert|what name?}}.
 - In *Lolita*, Humbert marries the widow Charlotte Haze to get close to her 12-year-old {{daughter|whom?}}, Dolores.
 - "Lolita" is the narrator's private name for Dolores, a Spanish {{diminutive|what?}}.
 - In *Lolita*, the narrator is {{unreliable|what kind of?}}: his eloquent prose tries to make his abuse of a child look like love.
