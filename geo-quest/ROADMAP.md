@@ -260,7 +260,13 @@ Batch 24 (v1.88): W4, Loos, Wilder, Chayefsky, Kaufman. Life decks `People/8 Wri
 Q180251, Kaufman Q312751. Sources: the four people and the articles on their works (Gentlemen Prefer Blondes, Double
 Indemnity, Sunset Boulevard, Ace in the Hole, Some Like It Hot, The Apartment, Marty, The Hospital, Network, Being John
 Malkovich, Adaptation, Eternal Sunshine, Synecdoche New York, Anomalisa; read 2026-12-06).
-Next: Nietzsche N1 (Birth of Tragedy, Untimely Meditations, Human All Too Human; rest of the books queued). The International relations course plan
+Batch 25 (v1.89): N1, Nietzsche by book. `decks/Philosophy/1 Friedrich Nietzsche/1–3` (The Birth of Tragedy, Untimely
+Meditations, Human, All Too Human), `school:` Existentialism, Perspectivism, title "Nietzsche: <book>"; Philosophy blurb in
+`src/subjects.ts`. Sources: Wikipedia (the three books, Apollonian and Dionysian, David Strauss, Friedrich Nietzsche,
+Philosophy of Friedrich Nietzsche) and the books on Project Gutenberg (51356, 51710, 38226, 38145; www.gutenberg.org now in
+the environment's allowed hosts). Read 2026-12-06.
+Next: the later Nietzsche books (Daybreak, The Gay Science, Zarathustra, ...) when the owner asks; otherwise the other tracks in
+QUEUE-people-ir.md. The International relations course plan
 below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 

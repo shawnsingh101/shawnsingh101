@@ -44,7 +44,7 @@ relations course plan in ROADMAP.md can be picked up in any session)
 - **Owner's order from 2026-12-06:** L1, L2, then W1–W4, then **N1 Nietzsche by book** (below). The other tracks follow after.
 - **Nietzsche by book** (owner, 2026-12-06; his Life deck exists): one deck per book in `decks/Philosophy/1 Friedrich Nietzsche/`,
   in publication order, `school:` Existentialism, Perspectivism; each card teaches what the book argues (never "which book?").
-  N1: *The Birth of Tragedy*, *Untimely Meditations*, *Human, All Too Human* (the owner has read or is reading these).
+  N1: *The Birth of Tragedy*, *Untimely Meditations*, *Human, All Too Human* (the owner has read or is reading these) (done v1.89).
   Later: *Daybreak*, *The Gay Science*, *Thus Spoke Zarathustra*, *Beyond Good and Evil*, *On the Genealogy of Morality*,
   *The Case of Wagner*, *Twilight of the Idols*, *The Antichrist*, *Ecce Homo*, *Nietzsche contra Wagner*; then an overview Ideas deck.
 - Optional, not on the owner's list: Havel's Ideas deck.
