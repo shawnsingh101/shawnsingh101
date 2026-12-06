@@ -35,7 +35,7 @@ related: D. W. Griffith, Biograph Company, Triangle Film Corporation
 - In 1912 Loos became Hollywood's first female staff {{screenwriter|what?}}.
 - Loos helped Griffith write the {{intertitles|what?}} for his epic *Intolerance*.
 
-## Fairbanks and Emerson
+## Silent-era success
 related: Douglas Fairbanks, John Emerson, Photoplay
 - Loos's five films for Douglas {{Fairbanks|whom?}} helped make him a star.
 - Loos was known for witty title cards, such as a count's name that readers could "only {{think|do what?}}".

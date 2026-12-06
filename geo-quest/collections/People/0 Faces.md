@@ -52,6 +52,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Film
 - Q853 Andrei Tarkovsky
+- Q272088 Anita Loos
+- Q51547 Billy Wilder
+- Q180251 Paddy Chayefsky
+- Q312751 Charlie Kaufman
 
 ## Cuban Revolution
 - Q11256 Fidel Castro

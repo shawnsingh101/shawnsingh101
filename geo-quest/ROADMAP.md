@@ -254,7 +254,13 @@ Q35155, Bukowski Q76409) and Film (Tarkovsky Q853). Sources: the four people and
 The Aleph, Library of Babel, Tlön, Pierre Menard, Funes, Garden of Forking Paths, V., Lot 49, Gravity's Rainbow, Mason &
 Dixon, Inherent Vice, Post Office, Factotum, Ham on Rye, Women, Ivan's Childhood, Andrei Rublev, Solaris, Mirror, Stalker,
 Nostalghia, The Sacrifice, Sculpting in Time; read 2026-12-06).
-Next: W4 Loos, Wilder, Chayefsky, Kaufman (Life decks; Works decks in Film, folder by country), then Nietzsche N1. The International relations course plan
+Batch 24 (v1.88): W4, Loos, Wilder, Chayefsky, Kaufman. Life decks `People/8 Writers and filmmakers/13–16` (Loos
+`shelves:` Film, Literature; the others Film). Works decks `Literature/3 American literature/3` (Loos) and
+`Film/2 American cinema/1–3` (Wilder, Chayefsky, Kaufman). Faces under Film: Loos Q272088, Wilder Q51547, Chayefsky
+Q180251, Kaufman Q312751. Sources: the four people and the articles on their works (Gentlemen Prefer Blondes, Double
+Indemnity, Sunset Boulevard, Ace in the Hole, Some Like It Hot, The Apartment, Marty, The Hospital, Network, Being John
+Malkovich, Adaptation, Eternal Sunshine, Synecdoche New York, Anomalisa; read 2026-12-06).
+Next: Nietzsche N1 (Birth of Tragedy, Untimely Meditations, Human All Too Human; rest of the books queued). The International relations course plan
 below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
