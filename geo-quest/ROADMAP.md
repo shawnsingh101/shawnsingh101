@@ -246,7 +246,15 @@ Nabokov Q36591, Solzhenitsyn Q34474). Sources: the four people and the articles 
 Vanya, Three Sisters, Cherry Orchard, Lady with the Dog, Ward No. 6, Master and Margarita, Heart of a Dog, White Guard, Lolita,
 Pale Fire, Speak Memory, One Day, Gulag Archipelago, Cancer Ward,
 First Circle, Red Wheel; read 2026-12-06).
-Next: W3 Borges, Pynchon, Bukowski, Tarkovsky, then W4 (film in a new subject Film), then Nietzsche N1. The International relations course plan
+Batch 23 (v1.87): W3, Borges, Pynchon, Bukowski, Tarkovsky. Life decks `People/8 Writers and filmmakers/9–12` (Tarkovsky
+`shelves:` Film). Works decks `Literature/2 Latin American literature/1` (Borges) and `Literature/3 American literature/1–2`
+(Pynchon, Bukowski); Tarkovsky's films open a new subject, `decks/Film/1 Soviet cinema/1` (title "Name: films", new `film`
+icon in `src/components/Icons.tsx`, blurb in `src/subjects.ts`). Faces: new headings Modern literature (Borges Q909, Pynchon
+Q35155, Bukowski Q76409) and Film (Tarkovsky Q853). Sources: the four people and the articles on their works (Ficciones,
+The Aleph, Library of Babel, Tlön, Pierre Menard, Funes, Garden of Forking Paths, V., Lot 49, Gravity's Rainbow, Mason &
+Dixon, Inherent Vice, Post Office, Factotum, Ham on Rye, Women, Ivan's Childhood, Andrei Rublev, Solaris, Mirror, Stalker,
+Nostalghia, The Sacrifice, Sculpting in Time; read 2026-12-06).
+Next: W4 Loos, Wilder, Chayefsky, Kaufman (Life decks; Works decks in Film, folder by country), then Nietzsche N1. The International relations course plan
 below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 

@@ -45,6 +45,14 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q36591 Vladimir Nabokov
 - Q34474 Aleksandr Solzhenitsyn
 
+## Modern literature
+- Q909 Jorge Luis Borges
+- Q35155 Thomas Pynchon
+- Q76409 Charles Bukowski
+
+## Film
+- Q853 Andrei Tarkovsky
+
 ## Cuban Revolution
 - Q11256 Fidel Castro
 - Q5809 Che Guevara

@@ -39,7 +39,7 @@ relations course plan in ROADMAP.md can be picked up in any session)
 - **Reformers and activists:** R1 Sojourner Truth, Stanton, Anthony, Ida B. Wells · R2 Addams, Debs, Brandeis, Muir ·
   R3 Friedan, Steinem, Angela Davis
 - **Writers and filmmakers:** W1 Pushkin, Gogol, Tolstoy, Dostoevsky (done v1.85) · W2 Chekhov, Bulgakov, Nabokov, Solzhenitsyn (done v1.86) ·
-  W3 Borges, Pynchon, Bukowski, Tarkovsky · W4 Loos, Wilder, Chayefsky, Kaufman
+  W3 Borges, Pynchon, Bukowski, Tarkovsky (done v1.87) · W4 Loos, Wilder, Chayefsky, Kaufman
 - Machiavelli, Hobbes, Lenin and Fukuyama are also batch B2 of the course plan: built once, whichever comes first.
 - **Owner's order from 2026-12-06:** L1, L2, then W1–W4, then **N1 Nietzsche by book** (below). The other tracks follow after.
 - **Nietzsche by book** (owner, 2026-12-06; his Life deck exists): one deck per book in `decks/Philosophy/1 Friedrich Nietzsche/`,
@@ -97,8 +97,8 @@ Vladimir Lenin (done), Leon Trotsky (done), Joseph Stalin (done: Life only), Ho 
 ### 8 Writers and filmmakers
 Russian: Alexander Pushkin (done), Leo Tolstoy (done), Fyodor Dostoevsky (done), Anton Chekhov (done), Nikolai Gogol (done), Mikhail Bulgakov (done), Vladimir Nabokov (done),
 Aleksandr Solzhenitsyn (done)
-Others: Jorge Luis Borges, Thomas Pynchon, Charles Bukowski
-Film: Andrei Tarkovsky, Charlie Kaufman, Billy Wilder, Anita Loos, Paddy Chayefsky
+Others: Jorge Luis Borges (done), Thomas Pynchon (done), Charles Bukowski (done)
+Film: Andrei Tarkovsky (done), Charlie Kaufman, Billy Wilder, Anita Loos, Paddy Chayefsky
 
 ## Reading list: International relations (8 decks, one per Part; subject International relations)
 A reading list, not read: cards in our own words from Wikipedia and publisher descriptions; thin sources are marked thin.
