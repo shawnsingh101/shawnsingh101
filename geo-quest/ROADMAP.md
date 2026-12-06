@@ -233,7 +233,14 @@ Contradiction, On Practice, Mass line, People's war, New Democracy, Continuous R
 Thought, his declaration of independence, Land reform in North Vietnam, History Will Absolve Me, P.M. affair (Words to the
 Intellectuals), Cuban medical internationalism, Foco, Guevarism, Guerrilla Warfare (book). The Castroism article is empty on
 Wikipedia, so Castro's ideas come from the Ideology and Legacy sections of his article.
-Next: W1–W4 (writers and filmmakers: Life + Works decks, new subjects Literature and Film), then Nietzsche N1. The International relations course plan
+Batch 21 (v1.85): W1, Pushkin, Gogol, Tolstoy, Dostoevsky. Life decks `People/8 Writers and filmmakers/1–4` (`shelves:`
+Literature); Works decks in a new subject, `decks/Literature/1 Russian literature/1–4` (title "Name: works", `book` icon, `school:`
+the movement; blurb in `src/subjects.ts`). Works decks teach what happens in each book and what critics said; a work's title is
+never the answer. Faces: new heading Russian literature (Pushkin Q7200, Gogol Q43718, Tolstoy Q7243, Dostoevsky Q991). Sources:
+the four people and the articles on their main works (Onegin, Bronze Horseman, Queen of Spades, Captain's Daughter, Dead Souls,
+Overcoat, Nose, Government Inspector, Taras Bulba, Dikanka, War and Peace, Anna Karenina, Ivan Ilyich, Kreutzer Sonata, Kingdom of
+God, What Is Art?, Crime and Punishment, Notes from Underground, Brothers Karamazov, Grand Inquisitor; read 2026-12-06).
+Next: W2–W4 (writers and filmmakers: Life + Works decks; film in a new subject Film), then Nietzsche N1. The International relations course plan
 below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 
