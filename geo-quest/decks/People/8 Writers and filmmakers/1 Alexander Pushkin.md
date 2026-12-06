@@ -55,7 +55,7 @@ related: Chișinău, Odessa, Caucasus, Filiki Eteria
 - In 1824 Alexander Pushkin was confined to his mother's estate at {{Mikhailovskoye|where?}}, near Pskov.
 native: Михайловское Mikhailovskoye (Russian)
 
-## The Decembrists and the Tsar
+## Rebels and the Tsar
 related: Decembrist revolt, Nicholas I of Russia
 - Many of the {{Decembrists|whom?}}, who rose against the Tsar in December 1825, were Pushkin's friends.
 - In 1826 {{Nicholas I|which tsar?}} freed Pushkin from exile but made himself his personal censor.
