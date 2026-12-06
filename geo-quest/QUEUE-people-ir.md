@@ -31,7 +31,7 @@ relations course plan in ROADMAP.md can be picked up in any session)
 - **Political thinkers:** T1 Machiavelli, Hobbes, Locke, Montesquieu, Rousseau · T2 Paine, Burke, Wollstonecraft, Mill,
   Tocqueville · T3 Engels, Proudhon, Bakunin, Kropotkin, Goldman · T4 Schmitt, Arendt, Oakeshott, Rawls · T5 Kirk, Buckley,
   Fukuyama, Chomsky, Goodman
-- **Political leaders:** L1 Lenin, Trotsky, Stalin, Luxemburg (done, v1.83) · L2 Mao (Ideas deck; Life exists), Ho Chi Minh, Castro, Che
+- **Political leaders:** L1 Lenin, Trotsky, Stalin, Luxemburg (done, v1.83) · L2 Mao (Ideas deck; Life exists), Ho Chi Minh, Castro, Che (done, v1.84)
 - **Economists:** E1 Adam Smith, Henry George, Keynes, Hayek · E2 Milton Friedman, Galbraith, Sowell, Krugman · E3 Sen,
   Banerjee, Piketty
 - **Philosophers:** P1 Russell, Moore, Wittgenstein, Carnap · P2 Quine, Kripke, Lewis, Dennett, Popper · P3 Husserl,
@@ -92,7 +92,7 @@ Jane Addams, Eugene V. Debs, Louis Brandeis, Ida B. Wells, John Muir, Angela Dav
 Sojourner Truth, Betty Friedan, Gloria Steinem
 
 ### 5 Political leaders (existing: Mao Zedong, Václav Havel)
-Vladimir Lenin (done), Leon Trotsky (done), Joseph Stalin (done: Life only), Ho Chi Minh, Fidel Castro, Che Guevara (separate decks), Rosa Luxemburg (done)
+Vladimir Lenin (done), Leon Trotsky (done), Joseph Stalin (done: Life only), Ho Chi Minh (done), Fidel Castro (done), Che Guevara (done; separate decks), Rosa Luxemburg (done)
 
 ### 8 Writers and filmmakers
 Russian: Alexander Pushkin, Leo Tolstoy, Fyodor Dostoevsky, Anton Chekhov, Nikolai Gogol, Mikhail Bulgakov, Vladimir Nabokov,

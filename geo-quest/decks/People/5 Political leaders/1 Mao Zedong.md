@@ -1,6 +1,6 @@
 ---
 title: Mao Zedong
-shelves: History
+shelves: History, Political thought
 icon: person
 ---
 A Hunan farmer's son who helped found the Chinese Communist Party, led it through the Long March and civil war, ruled China for 27 years, and launched campaigns that cost tens of millions of lives.
@@ -36,6 +36,8 @@ waving the *Quotations from Chairman Mao*, the **Little Red Book**. Millions wer
 received **Richard Nixon** in Beijing. He died in 1976; his wife **Jiang Qing** and the rest of the **Gang of Four**
 were arrested weeks later. In 1981 the Party judged him a great revolutionary whose later years were grave errors; his
 embalmed body lies in a mausoleum on Tiananmen Square.
+
+What he argued is in *Mao Zedong: ideas* (Political thought).
 :::
 
 ## Childhood

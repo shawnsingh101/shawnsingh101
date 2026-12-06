@@ -225,7 +225,15 @@ new heading Bolshevism (Lenin Q1394, Trotsky Q33391, Stalin Q855), ids read from
 (the four people; Leninism, What Is to Be Done?, Imperialism the Highest Stage of Capitalism, The State and Revolution, April Theses,
 Vanguardism, Democratic centralism, Permanent revolution, Uneven and combined development, The Revolution Betrayed; read 2026-12-06).
 Pictures: lead images from Commons, checked to exist. Wikipedia's API rate-limits fast: fetch with pauses and retries.
-Next: L2 (Mao's Ideas deck, Ho Chi Minh, Castro, Che), then W1–W4, then Nietzsche N1. The International relations course plan
+Batch 20 (v1.84): L2. Mao Ideas deck (`school:` Maoism, Marxism) at `Political thought/3 Marxism and communism/4`, with a
+pointer line added to his Life deck; Ho Chi Minh, Castro, Che: Life decks `People/5 Political leaders/7–9`, Ideas decks
+`Political thought/3 Marxism and communism/5–7` (`school:` Ho Chi Minh Thought, Castroism, Guevarism, each with Marxism). Faces:
+new headings Vietnamese communism (Ho Q36014) and Cuban Revolution (Castro Q11256, Che Q5809). Sources: the four people, Maoism, On
+Contradiction, On Practice, Mass line, People's war, New Democracy, Continuous Revolution Theory, Three Worlds Theory, Ho Chi Minh
+Thought, his declaration of independence, Land reform in North Vietnam, History Will Absolve Me, P.M. affair (Words to the
+Intellectuals), Cuban medical internationalism, Foco, Guevarism, Guerrilla Warfare (book). The Castroism article is empty on
+Wikipedia, so Castro's ideas come from the Ideology and Legacy sections of his article.
+Next: W1–W4 (writers and filmmakers: Life + Works decks, new subjects Literature and Film), then Nietzsche N1. The International relations course plan
 below waits until after. The owner reviews batches 2–18. Open: Faces portraits for the new people need the nightly collection sync;
 Marx is alone in folder 9 (row or wait?).
 

@@ -32,6 +32,13 @@ Everyone in People: their face, where they were born (with the flag of the time)
 ## Chinese communism
 - Q5816 Mao Zedong
 
+## Vietnamese communism
+- Q36014 Ho Chi Minh
+
+## Cuban Revolution
+- Q11256 Fidel Castro
+- Q5809 Che Guevara
+
 ## Czech dissent
 - Q36233 Václav Havel
 
