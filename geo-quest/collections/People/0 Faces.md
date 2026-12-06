@@ -44,6 +44,12 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Marxism
 - Q9061 Karl Marx
+- Q7231 Rosa Luxemburg
+
+## Bolshevism
+- Q1394 Vladimir Lenin
+- Q33391 Leon Trotsky
+- Q855 Joseph Stalin
 
 ## African American thought
 - Q158060 W. E. B. Du Bois
