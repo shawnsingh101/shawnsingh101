@@ -29,6 +29,8 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q41980 Democritus
 - Q169243 Protagoras
 - Q868 Aristotle
+- Q913 Socrates
+- Q859 Plato
 
 ## German philosophy
 - Q9312 Immanuel Kant

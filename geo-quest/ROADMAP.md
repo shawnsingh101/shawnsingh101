@@ -45,8 +45,16 @@ long scholarly detail on the syllogistic moods and the modal syllogistic, Aristo
 the Democritus-as-Protagoras's-teacher story (the SEP calls it highly improbable), Protagoras's trial and shipwreck, whether Aristotle taught
 Alexander for two years or eight. Aristotle was built before Socrates and Plato at the owner's request; they come next and link back with
 `also in:` where Aristotle replies to Plato.
+Batch 4 (v1.93, same branch as batch 3): Socrates and Plato. Life decks `People/3 Philosophers/14–15`; Ideas decks `Philosophy/0 Ancient
+philosophy/16–19` (Socrates: ideas, `school:` Socratic philosophy, Virtue ethics; Plato: ideas; Plato: the Republic; Plato: love, the soul and
+the later dialogues, `school:` Platonism). Faces: Socrates Q913, Plato Q859 (SPARQL). Sources: SEP (Socrates, Plato, Plato's Ethics, Plato's
+Middle Period Metaphysics and Epistemology; Plato's Myths fetched but little used) and the IEP Plato article (the biography, the Forms,
+the soul, love, late dialogues); Wikipedia's Plato article was rate-limited, so it was not read. Socrates's Ideas deck is the Socrates of
+Plato's early dialogues (marked). Not on cards: the Socratic fallacies, the Symposium's speeches one by one, the Theaetetus and Sophist in depth
+(the SEP and IEP entries on them were not read), Plato's mathematical-astronomical details in the Timaeus, the Seventh Letter's authenticity
+debate beyond a note. Plato's Ideas decks should link to Aristotle's with `also in:` in a later pass.
 Open for the owner: should
-Tier B thinkers get one short deck (assumed) or the full two? Next: Socrates, Plato (Aristotle's Ideas decks mention them), Epicurus, Zeno of Citium, Pyrrho, Plotinus.
+Tier B thinkers get one short deck (assumed) or the full two? Next: Epicurus, Zeno of Citium, Pyrrho, Plotinus, then Book II (Augustine on).
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
