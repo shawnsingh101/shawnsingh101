@@ -18,12 +18,11 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 
 ## Tier A by Russell's books (done in bold)
 - **Book I, Ancient:** **Thales**, **Pythagoras**, **Heraclitus**, **Parmenides** (done, v1.90) · **Anaximander**, **Anaximenes**,
-  **Empedocles**, **Anaxagoras** (done, v1.91), **Democritus**, **Protagoras** (done, v1.92), Socrates · Plato · **Aristotle** (done, v1.92: one Life deck and five Ideas decks) · Epicurus, Zeno of Citium (Stoicism), Pyrrho ·
-  Plotinus
-- **Book II, Catholic:** Augustine, Boethius, Avicenna, Averroes, Anselm, Aquinas, Duns Scotus, William of Ockham
-- **Book III, Modern:** Machiavelli, Erasmus, More · Bacon · Hobbes · Descartes · Spinoza · Leibniz · Locke · Berkeley · Hume ·
-  Rousseau · Kant (Life exists) · Hegel · Schopenhauer · Nietzsche (Life exists, books in progress) · Bentham, Mill · Marx ·
-  Bergson · William James · Dewey · **Russell himself** (done, v1.93: Frege, Cantor, Peano, Whitehead, Russell; Wittgenstein next)
+  **Empedocles**, **Anaxagoras** (done, v1.91), **Democritus**, **Protagoras** (done, v1.92), **Socrates** · **Plato** (done, v1.93) · **Aristotle** (done, v1.92: one Life deck and five Ideas decks) · **Epicurus**, **Zeno of Citium** (Stoicism), **Pyrrho** · **Plotinus** (all done, v1.94)
+- **Book II, Catholic:** **Augustine**, **Boethius** (done, v1.95), **Avicenna**, **Averroes**, **Anselm** (done, v1.96), **Aquinas**, **Duns Scotus**, **William of Ockham** (done, v1.97)
+- **Book III, Modern:** **Machiavelli**, **Erasmus**, **More** · **Bacon** (all done, v1.98) · **Hobbes**, **Descartes**, **Spinoza**, **Leibniz** (all done, v1.99) · **Locke**, **Berkeley**, **Hume**, **Rousseau** (all done, v1.100)
+  · **Kant** (Ideas decks), **Hegel**, **Schopenhauer** (all done, v1.101) · **Nietzsche** (the later books as three Ideas decks), **Bentham**, **Mill** (all done, v1.102) · **Marx** (Ideas decks; Life exists) · **Bergson**, **William James**, **Dewey** (all done, v1.103)
+  · **Russell himself** (done, v1.104: Frege, Cantor, Peano, Whitehead, Russell; Wittgenstein next)
 - Machiavelli, Hobbes, Locke, Rousseau, Marx, Mill are also in QUEUE-people-ir.md (T1, T2): built once.
 
 ## Tier B (one short deck each, examples)
@@ -40,7 +39,7 @@ Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and crit
 
 ## Order
 1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; batch two (v1.91) Anaximander, Anaximenes, Empedocles, Anaxagoras; batch three (v1.92) Democritus, Protagoras,
-   Aristotle (five Ideas decks, split by area); next Socrates, Plato (each large; split by dialogue or area like Aristotle). Batch four (v1.93, out of order at the owner's request): Frege, Cantor, Peano, Whitehead, Russell.
+   Aristotle (five Ideas decks, split by area); batch four (v1.93) Socrates, Plato (Life plus one and three Ideas decks); batch five (v1.94) Epicurus, Zeno of Citium, Pyrrho, Plotinus; batch six to eight (v1.95-v1.97) Book II complete; batch nine (v1.98) Machiavelli, Erasmus, More, Bacon; next Hobbes, Descartes, Spinoza, Leibniz. Batch (v1.104, out of order at the owner's request): Frege, Cantor, Peano, Whitehead, Russell.
 2. Hellenistic and medieval. 3. Early modern. 4. The 19th century. 5. Russell's own era and the 20th century on.
 6. The topic decks. 7. Women and others Russell left out.
 About four people per session, Life and Ideas decks each, `npm run audit` as the check.
