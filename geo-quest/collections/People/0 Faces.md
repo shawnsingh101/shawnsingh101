@@ -36,6 +36,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q192313 Pyrrho
 - Q134189 Plotinus
 
+## Medieval philosophy
+- Q8018 Augustine of Hippo
+- Q102851 Boethius
+
 ## German philosophy
 - Q9312 Immanuel Kant
 - Q9358 Friedrich Nietzsche

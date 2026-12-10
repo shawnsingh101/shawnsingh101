@@ -62,7 +62,12 @@ Pyrrho (Life plus Ideas, `school: Pyrrhonism`) and Plotinus (Life plus Ideas). F
 (Epicurus, Stoicism, Pyrrho, Plotinus), IEP Stoicism (Zeno's teachers), Wikipedia's Zeno article (the life; the lentil-soup and shipwreck stories are marked as anecdotes).
 Not on cards: Stoic logic (propositions, the paradoxes, modality) and the later Stoics, left for Seneca, Epictetus and Marcus Aurelius; Lucretius; the Cyrenaics;
 later Pyrrhonism beyond what the Pyrrho entry mentions (the Skepticism entry was fetched but not read, so Sextus and Aenesidemus need their own pass).
-Next: Book II (Augustine, Boethius, Avicenna, Averroes, Anselm, Aquinas, Duns Scotus, Ockham).
+
+
+Batch six (v1.95, Book II begins; new folder `decks/Philosophy/2 Medieval philosophy`): Augustine (Life plus three Ideas decks: knowledge and the mind; will, evil and
+grace; the two cities and time) and Boethius (Life plus two: logic and theology; the Consolation). Faces: new heading "Medieval philosophy", Q8018, Q102851 (SPARQL).
+Sources: SEP Augustine and SEP Boethius only. Not on cards: Augustine's Trinity psychology beyond the image of God, sexuality and gender (SEP section 9), the Donatist
+theory of coercion, the Confessions' memory book beyond time; Boethius's Categories commentary in depth, Boethius on music. Next: Avicenna, Averroes, Anselm, then Aquinas, Duns Scotus, Ockham.
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
