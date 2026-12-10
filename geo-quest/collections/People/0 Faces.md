@@ -17,6 +17,12 @@ Everyone in People: their face, where they were born (with the flag of the time)
 ## Abstract Expressionism
 - Q374492 Franz Kline
 
+## Ancient Greek philosophy
+- Q36303 Thales
+- Q10261 Pythagoras
+- Q41155 Heraclitus
+- Q125551 Parmenides
+
 ## German philosophy
 - Q9312 Immanuel Kant
 - Q9358 Friedrich Nietzsche

@@ -15,6 +15,20 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Philosophy, Presocratics to today** (owner request 2026-12-10; plan, tiers and order in [QUEUE-philosophy.md](QUEUE-philosophy.md)):
+everyone in Russell's *History of Western Philosophy*, then everything since, by person (Life + Ideas decks) and later by topic
+(problem decks). Batch 1 (v1.90): Thales, Pythagoras, Heraclitus, Parmenides. Life decks `People/3 Philosophers/3–6`; Ideas decks
+in a new folder, `decks/Philosophy/0 Ancient philosophy/1–4` (`school:` Milesian school, Natural philosophy; Pythagoreanism;
+Process philosophy; Eleatic school, each with Presocratic philosophy); Faces: new heading Ancient Greek philosophy (Thales Q36303,
+Pythagoras Q10261, Heraclitus Q41155, Parmenides Q125551, ids read from the Wikipedia articles; Thales is not Q9312, which is
+Kant). Sources: the four Wikipedia articles and SEP's Presocratics, Heraclitus, Parmenides and Pythagoras entries (iep.utm.edu and
+plato.stanford.edu added to the environment's allowed hosts; read 2026-12-10). Wikipedia rate-limits: one request per minute worked.
+Thin or contested, marked on the cards: everything about Thales and Pythagoras is reported long after (Diogenes Laertius, Porphyry,
+Iamblichus); the eclipse, the Halys, the theorem and the number philosophy carry the historians' doubt. Not on cards: the SEP's
+long discussions of Parmenides's fragment 6 and the modal reading, Heraclitus's fragment numbering. Open for the owner: should
+Tier B thinkers get one short deck (assumed) or the full two? Next: Anaximander, Anaximenes, Empedocles, Anaxagoras, Democritus,
+Protagoras, then Socrates, Plato, Aristotle.
+
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
 Policy decks under `decks/Policy/8 Energy/Permitting and the grid/` (history, the two sides, your take, explain it on the

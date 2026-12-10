@@ -1,0 +1,46 @@
+# Queue: Western philosophy, from the Presocratics to today
+
+The plan (owner request 2026-12-10): everyone in Bertrand Russell's *A History of Western Philosophy* (1945), then everything
+since, then later a separate plan for non-Western traditions (Indian, African, Islamic, Chinese and others; folder numbers
+leave room). Titles and names only: no text from Russell's book (it is in copyright); his table of contents is a checklist.
+Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu) and the Internet Encyclopedia of Philosophy
+(iep.utm.edu), both allowed in the environment since 2026-12-10, and primary texts on Project Gutenberg.
+
+## Shape
+- **By person.** Tier A: a Life deck (`decks/People/3 Philosophers/`, `shelves: Philosophy`) and an Ideas deck
+  (`decks/Philosophy/<era>/`, `school:`). Tier B (discussed in Russell, no chapter): one short combined deck of 10 to 14 cards
+  (owner not yet asked; assumed). Tier C (passing mentions): one "Also in Russell" roster deck per era.
+- **By topic.** Problem decks (free will, mind and body, knowledge and doubt, induction, universals, the good life, justice,
+  God, personal identity) that follow one question across eras, built after the people, borrowing with `also in:`.
+- Eras (folders in `decks/Philosophy/`): `0 Ancient philosophy` (built so far), Medieval, Early modern, 19th century,
+  20th century and now. Nietzsche's folder (`1 Friedrich Nietzsche`) stays where it is.
+- Faces headings under "Ancient Greek philosophy", then by era or school, ids checked on Wikipedia.
+
+## Tier A by Russell's books (done in bold)
+- **Book I, Ancient:** **Thales**, **Pythagoras**, **Heraclitus**, **Parmenides** (done, v1.90) · Anaximander, Anaximenes,
+  Empedocles, Anaxagoras, Democritus, Protagoras, Socrates · Plato · Aristotle · Epicurus, Zeno of Citium (Stoicism), Pyrrho ·
+  Plotinus
+- **Book II, Catholic:** Augustine, Boethius, Avicenna, Averroes, Anselm, Aquinas, Duns Scotus, William of Ockham
+- **Book III, Modern:** Machiavelli, Erasmus, More · Bacon · Hobbes · Descartes · Spinoza · Leibniz · Locke · Berkeley · Hume ·
+  Rousseau · Kant (Life exists) · Hegel · Schopenhauer · Nietzsche (Life exists, books in progress) · Bentham, Mill · Marx ·
+  Bergson · William James · Dewey · Russell himself (logical analysis: Frege, Cantor, Peano, Wittgenstein)
+- Machiavelli, Hobbes, Locke, Rousseau, Marx, Mill are also in QUEUE-people-ir.md (T1, T2): built once.
+
+## Tier B (one short deck each, examples)
+Xenophanes, Zeno of Elea, Diogenes, Hypatia, Pascal, Voltaire, Montesquieu, Fichte, Kierkegaard, Comte, Spencer, Frege, Cantor,
+Peano, Whitehead, Hegel's students and critics.
+
+## Since Russell, and what he left out
+- Analytic: Wittgenstein, Carnap, Popper, Quine, Kripke, Rawls, Nozick, Parfit, Nagel, Searle, Dennett, Chalmers, Singer.
+- Continental: Heidegger, Sartre, Merleau-Ponty, Gadamer, Arendt (Foucault, Habermas, Beauvoir and others already exist; shelve
+  them in Philosophy with `shelves:` or `also in:`).
+- Science: Kuhn, Feyerabend. 21st century: philosophy of mind and AI, effective altruism, philosophy of technology.
+- **Women and others Russell left out:** Hypatia, Hildegard of Bingen, Elisabeth of Bohemia, Anne Conway, Margaret Cavendish,
+  Émilie du Châtelet, Mary Wollstonecraft, Hannah Arendt, G. E. M. Anscombe, Philippa Foot, Iris Murdoch, Martha Nussbaum.
+
+## Order
+1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; next Anaximander, Anaximenes, Empedocles, Anaxagoras,
+   Democritus, Protagoras; then Socrates, Plato, Aristotle (each large; maybe split by dialogue or work).
+2. Hellenistic and medieval. 3. Early modern. 4. The 19th century. 5. Russell's own era and the 20th century on.
+6. The topic decks. 7. Women and others Russell left out.
+About four people per session, Life and Ideas decks each, `npm run audit` as the check.
