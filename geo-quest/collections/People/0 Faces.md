@@ -62,6 +62,8 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## German philosophy
 - Q9312 Immanuel Kant
+- Q9235 Georg Wilhelm Friedrich Hegel
+- Q38193 Arthur Schopenhauer
 - Q9358 Friedrich Nietzsche
 
 ## Mathematics and physics
