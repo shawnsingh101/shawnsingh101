@@ -78,6 +78,9 @@ Batch eight (v1.97): Aquinas (Life plus three Ideas decks), Duns Scotus (Life pl
 Sources: SEP Aquinas, SEP Duns Scotus, SEP Ockham. Not on cards: Aquinas's treatment of the passions, the Eucharist and the Trinity, Scotus's divine-will arguments in the Reportatio beyond a summary,
 Ockham's theory of consequences and obligations, his physics beyond the mathematics point, and Tier B scholastics (Bonaventure, Albert the Great, Abelard, Eriugena, Anselm's successors). Next: Book III (Modern), starting with Machiavelli.
 
+Batch nine (v1.98, Book III begins; folder `Philosophy/3 Early modern philosophy`): Machiavelli (Life plus two Ideas decks), Erasmus (Life plus one), More (Life plus one), Bacon (Life plus two). Faces: Q1399, Q43499, Q42544, Q37388 (SPARQL; Wikidata gives Erasmus 1466, the deck follows SEP's 1469).
+Sources: SEP Machiavelli, Erasmus, Thomas More, Francis Bacon. Not on cards: Machiavelli's Florentine Histories, Art of War detail and the last third of the SEP entry (republican leaders), Erasmus's last political sections, More's Richard III and polemics, Bacon's Salomon's House, his moral and political philosophy and substantial natural philosophy. Next: Hobbes, Descartes, Spinoza, Leibniz.
+
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
 Policy decks under `decks/Policy/8 Energy/Permitting and the grid/` (history, the two sides, your take, explain it on the

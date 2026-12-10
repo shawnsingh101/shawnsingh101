@@ -46,6 +46,12 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q190089 John Duns Scotus
 - Q43936 William of Ockham
 
+## Renaissance and early modern philosophy
+- Q1399 Niccolò Machiavelli
+- Q43499 Erasmus
+- Q42544 Thomas More
+- Q37388 Francis Bacon
+
 ## German philosophy
 - Q9312 Immanuel Kant
 - Q9358 Friedrich Nietzsche
