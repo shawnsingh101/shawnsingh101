@@ -57,3 +57,11 @@
 - **Form cards teach filling in, not memorizing** (the owner's rule): a `[1040: n]` card shows the line as printed and
   asks how to fill it in; the answer is the line's `fill` (where the number comes from, or the arithmetic). Never ask
   for a line number or a line's name from memory.
+- **Debates.** A contested law or issue gets one law deck in Government › Congress › Major laws (what it does, how it
+  passed, title by title, the arguments) and a debate set in Policy under the CAP major topic, in a folder named for the
+  issue: **1 Why the system looks like this** (history, about 15 cards), **2 The two sides** (each pro and con argument
+  as a parts card with attribution, with real examples), **3 Your take**, and **4 Explain it on the street** (a
+  30-second answer, a two-minute answer in five beats, and objection cards with the best reply and the concession).
+  "Your take" is always labeled as the owner's view ("In the owner's view…") and never mixed into the neutral decks.
+  First example: BAAJA, `decks/Policy/8 Energy/Permitting and the grid/`. Check every number against the law's text or a
+  CRS summary, and when two sources differ (CRS and Wikipedia on a figure), use CRS or leave the figure off.

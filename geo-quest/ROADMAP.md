@@ -15,6 +15,19 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
+(`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
+Policy decks under `decks/Policy/8 Energy/Permitting and the grid/` (history, the two sides, your take, explain it on the
+street), plus a "Debates" rule in guides/policy.md. Sources checked: CRS R49506, R49510 (everycrsreport.com), Wikipedia,
+Earthjustice's policy guide, USGS (Stava et al. 2025). Settled from the handoff: three divisions (C is the Survivor Justice
+Tax Prevention Act, Sec. 3001); the 150-day window (Sec. 1110, 1134, 1205, 1305, 2201); NPDES 5→10 years (Sec. 1203); the
+two-year EIS deadline is existing law, kept (the clock start narrowed); Sec. 2114 is EIA data collection, not a FERC
+270-day rule (the 270 days in CRS is ESA state-assumption rules), so that claim is left off. Not on cards: CBO's totals (cbo.gov blocks
+automated access), the $35 billion data-center estimate (Wikipedia, source unchecked), party tallies other than Wikipedia's.
+Open: the owner should read "Your take" (built from the owner's assessment text) and edit it; Pub. L. 119-155 comes from
+Wikipedia, GPO had not yet published it; the separate technical-corrections bill (S. 5848) is not on cards. The weekly
+briefing for 2026-12-09 was not rebuilt here.
+
 **Math rebuild** (v1.67; owner request 2026-12-04): the old single Calculus deck (built from Wikipedia, no structure) is replaced by
 `decks/Math/1 Prelude to calculus/` (Active Calculus: Prelude to Calculus, Boelkins, CC BY-SA 4.0; chapters 1–5 as 14 decks)
 and `decks/Math/2 Calculus/` (CLP-1 Differential Calculus, Feldman, Rechnitzer and Yeager, UBC, CC BY-NC-SA 4.0; limits,
