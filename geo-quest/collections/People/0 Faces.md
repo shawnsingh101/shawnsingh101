@@ -68,6 +68,11 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q38193 Arthur Schopenhauer
 - Q9358 Friedrich Nietzsche
 
+## French and American philosophy
+- Q42156 Henri Bergson
+- Q125249 William James
+- Q131805 John Dewey
+
 ## Mathematics and physics
 - Q17455 John von Neumann
 - Q132537 J. Robert Oppenheimer
