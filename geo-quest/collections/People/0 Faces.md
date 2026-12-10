@@ -26,6 +26,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q80612 Anaximenes
 - Q83375 Empedocles
 - Q83041 Anaxagoras
+- Q41980 Democritus
+- Q169243 Protagoras
+- Q868 Aristotle
 
 ## German philosophy
 - Q9312 Immanuel Kant

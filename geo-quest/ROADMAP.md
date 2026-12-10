@@ -32,8 +32,21 @@ again). Sources: SEP (Presocratics, Empedocles, Anaxagoras) and IEP (Anaximander
 read 2026-12-10, Wikipedia articles not read for these four. Thin, marked: Anaximenes's and Anaximander's lives (a few
 reports); Anaxagoras's dates (scholars disagree). Not on cards: Anaxagoras's five principles beyond mixture and predominance,
 Empedocles's double-cosmogony scholarship in detail. Left out as unsourced here: Empedocles's "immortal god" self-description.
+Batch 3 (v1.92, owner asked to continue with Aristotle): Democritus, Protagoras, Aristotle. Life decks `People/3 Philosophers/11–13`;
+Ideas decks `Philosophy/0 Ancient philosophy/9–15` (Democritus `school:` Atomism; Protagoras Sophism, Relativism; Aristotle five decks:
+ideas, nature and life, logic, ethics, politics and the arts, `school:` Aristotelianism, Peripatetic school, plus Virtue ethics and Logic
+where they fit). Faces: Democritus Q41980, Protagoras Q169243, Aristotle Q868 (read from query.wikidata.org by label plus occupation
+philosopher; Wikipedia's API stayed rate-limited and wikidata.org is blocked here). Sources: SEP (Democritus, Protagoras, Aristotle and
+his logic, ethics, politics, metaphysics, natural philosophy and psychology entries) and the Wikipedia articles on Protagoras and
+Aristotle; Wikipedia's Democritus article was not read (rate limit), so his Life deck is short and follows the SEP. Not on cards: the SEP's
+long scholarly detail on the syllogistic moods and the modal syllogistic, Aristotle's Metaphysics books VII to IX in depth, the
+"agent intellect", Aristotle's lost dialogues, his biology book by book. Left out as unsourced here: the Aristotle-poisoned-Alexander story
+(mentioned once as speculation), anything about Democritus from the doxographers beyond the SEP. Thin or contested, marked on the cards:
+the Democritus-as-Protagoras's-teacher story (the SEP calls it highly improbable), Protagoras's trial and shipwreck, whether Aristotle taught
+Alexander for two years or eight. Aristotle was built before Socrates and Plato at the owner's request; they come next and link back with
+`also in:` where Aristotle replies to Plato.
 Open for the owner: should
-Tier B thinkers get one short deck (assumed) or the full two? Next: Democritus, Protagoras, then Socrates, Plato, Aristotle.
+Tier B thinkers get one short deck (assumed) or the full two? Next: Socrates, Plato (Aristotle's Ideas decks mention them), Epicurus, Zeno of Citium, Pyrrho, Plotinus.
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
