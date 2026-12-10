@@ -32,8 +32,14 @@ again). Sources: SEP (Presocratics, Empedocles, Anaxagoras) and IEP (Anaximander
 read 2026-12-10, Wikipedia articles not read for these four. Thin, marked: Anaximenes's and Anaximander's lives (a few
 reports); Anaxagoras's dates (scholars disagree). Not on cards: Anaxagoras's five principles beyond mixture and predominance,
 Empedocles's double-cosmogony scholarship in detail. Left out as unsourced here: Empedocles's "immortal god" self-description.
-Open for the owner: should
-Tier B thinkers get one short deck (assumed) or the full two? Next: Democritus, Protagoras, then Socrates, Plato, Aristotle.
+Batch 3 (v1.92): Democritus, Protagoras, Socrates. Life decks `People/3 Philosophers/11–13`; Ideas decks
+`Philosophy/0 Ancient philosophy/9–11` (`school:` Atomism; Sophism; Socratic philosophy). Sources: SEP (Democritus, Protagoras,
+Socrates), read 2026-12-10. NOT done: Faces entries, because Wikidata is blocked from this session (403) and Wikipedia's API
+was rate-limited; add Democritus, Protagoras, Socrates under `## Ancient Greek philosophy` once their ids can be verified
+(do not guess). Thin, marked: Democritus's life (reports only), Protagoras's trial and shipwreck (fictitious stories), Socrates's
+sources (Socratic problem). Not on cards: Democritus's cone problem and anthropology, Socrates's chronology of dialogues and
+the Vlastos interpretive debate. Open for the owner: should Tier B thinkers get one short deck (assumed) or the full two?
+Next: Plato, Aristotle (each large; split by dialogue or work).
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
