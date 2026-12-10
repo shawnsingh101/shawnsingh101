@@ -22,6 +22,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q10261 Pythagoras
 - Q41155 Heraclitus
 - Q125551 Parmenides
+- Q42458 Anaximander
+- Q80612 Anaximenes
+- Q83375 Empedocles
+- Q83041 Anaxagoras
 
 ## German philosophy
 - Q9312 Immanuel Kant
