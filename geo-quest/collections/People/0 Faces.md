@@ -39,6 +39,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 ## Medieval philosophy
 - Q8018 Augustine of Hippo
 - Q102851 Boethius
+- Q8011 Avicenna
+- Q39837 Averroes
+- Q43939 Anselm of Canterbury
 
 ## German philosophy
 - Q9312 Immanuel Kant
