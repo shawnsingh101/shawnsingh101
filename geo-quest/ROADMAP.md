@@ -25,9 +25,15 @@ Kant). Sources: the four Wikipedia articles and SEP's Presocratics, Heraclitus, 
 plato.stanford.edu added to the environment's allowed hosts; read 2026-12-10). Wikipedia rate-limits: one request per minute worked.
 Thin or contested, marked on the cards: everything about Thales and Pythagoras is reported long after (Diogenes Laertius, Porphyry,
 Iamblichus); the eclipse, the Halys, the theorem and the number philosophy carry the historians' doubt. Not on cards: the SEP's
-long discussions of Parmenides's fragment 6 and the modal reading, Heraclitus's fragment numbering. Open for the owner: should
-Tier B thinkers get one short deck (assumed) or the full two? Next: Anaximander, Anaximenes, Empedocles, Anaxagoras, Democritus,
-Protagoras, then Socrates, Plato, Aristotle.
+long discussions of Parmenides's fragment 6 and the modal reading, Heraclitus's fragment numbering. Batch 2 (v1.91): Anaximander, Anaximenes, Empedocles, Anaxagoras. Life decks `People/3 Philosophers/7–10`; Ideas decks
+`Philosophy/0 Ancient philosophy/5–8` (`school:` Milesian school, Natural philosophy; Pluralism). Faces: Q42458, Q80612, Q83375,
+Q83041, found by SPARQL on query.wikidata.org (English label plus occupation philosopher; Wikipedia's API was rate-limited
+again). Sources: SEP (Presocratics, Empedocles, Anaxagoras) and IEP (Anaximander, Anaximenes; SEP has no Anaximander entry);
+read 2026-12-10, Wikipedia articles not read for these four. Thin, marked: Anaximenes's and Anaximander's lives (a few
+reports); Anaxagoras's dates (scholars disagree). Not on cards: Anaxagoras's five principles beyond mixture and predominance,
+Empedocles's double-cosmogony scholarship in detail. Left out as unsourced here: Empedocles's "immortal god" self-description.
+Open for the owner: should
+Tier B thinkers get one short deck (assumed) or the full two? Next: Democritus, Protagoras, then Socrates, Plato, Aristotle.
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four

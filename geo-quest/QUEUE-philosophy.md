@@ -17,8 +17,8 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 - Faces headings under "Ancient Greek philosophy", then by era or school, ids checked on Wikipedia.
 
 ## Tier A by Russell's books (done in bold)
-- **Book I, Ancient:** **Thales**, **Pythagoras**, **Heraclitus**, **Parmenides** (done, v1.90) · Anaximander, Anaximenes,
-  Empedocles, Anaxagoras, Democritus, Protagoras, Socrates · Plato · Aristotle · Epicurus, Zeno of Citium (Stoicism), Pyrrho ·
+- **Book I, Ancient:** **Thales**, **Pythagoras**, **Heraclitus**, **Parmenides** (done, v1.90) · **Anaximander**, **Anaximenes**,
+  **Empedocles**, **Anaxagoras** (done, v1.91), Democritus, Protagoras, Socrates · Plato · Aristotle · Epicurus, Zeno of Citium (Stoicism), Pyrrho ·
   Plotinus
 - **Book II, Catholic:** Augustine, Boethius, Avicenna, Averroes, Anselm, Aquinas, Duns Scotus, William of Ockham
 - **Book III, Modern:** Machiavelli, Erasmus, More · Bacon · Hobbes · Descartes · Spinoza · Leibniz · Locke · Berkeley · Hume ·
@@ -39,7 +39,7 @@ Peano, Whitehead, Hegel's students and critics.
   Émilie du Châtelet, Mary Wollstonecraft, Hannah Arendt, G. E. M. Anscombe, Philippa Foot, Iris Murdoch, Martha Nussbaum.
 
 ## Order
-1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; next Anaximander, Anaximenes, Empedocles, Anaxagoras,
+1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; batch two (v1.91) Anaximander, Anaximenes, Empedocles, Anaxagoras; next
    Democritus, Protagoras; then Socrates, Plato, Aristotle (each large; maybe split by dialogue or work).
 2. Hellenistic and medieval. 3. Early modern. 4. The 19th century. 5. Russell's own era and the 20th century on.
 6. The topic decks. 7. Women and others Russell left out.
