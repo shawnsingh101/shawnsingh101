@@ -18,7 +18,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 
 ## Tier A by Russell's books (done in bold)
 - **Book I, Ancient:** **Thales**, **Pythagoras**, **Heraclitus**, **Parmenides** (done, v1.90) · **Anaximander**, **Anaximenes**,
-  **Empedocles**, **Anaxagoras** (done, v1.91), **Democritus**, **Protagoras**, **Socrates** (done, v1.92) · Plato · Aristotle · Epicurus, Zeno of Citium (Stoicism), Pyrrho ·
+  **Empedocles**, **Anaxagoras** (done, v1.91), **Democritus**, **Protagoras**, **Socrates** (done, v1.92) · **Plato** (done, v1.93) · Aristotle · Epicurus, Zeno of Citium (Stoicism), Pyrrho ·
   Plotinus
 - **Book II, Catholic:** Augustine, Boethius, Avicenna, Averroes, Anselm, Aquinas, Duns Scotus, William of Ockham
 - **Book III, Modern:** Machiavelli, Erasmus, More · Bacon · Hobbes · Descartes · Spinoza · Leibniz · Locke · Berkeley · Hume ·

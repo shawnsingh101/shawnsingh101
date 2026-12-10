@@ -39,7 +39,12 @@ was rate-limited; add Democritus, Protagoras, Socrates under `## Ancient Greek p
 (do not guess). Thin, marked: Democritus's life (reports only), Protagoras's trial and shipwreck (fictitious stories), Socrates's
 sources (Socratic problem). Not on cards: Democritus's cone problem and anthropology, Socrates's chronology of dialogues and
 the Vlastos interpretive debate. Open for the owner: should Tier B thinkers get one short deck (assumed) or the full two?
-Next: Plato, Aristotle (each large; split by dialogue or work).
+Batch 4 (v1.93): Plato. Life deck `People/3 Philosophers/14`; Ideas deck `Philosophy/0 Ancient philosophy/12 Plato`; Republic
+deck `13 Plato's Republic` (`school:` Platonism). Sources: IEP (Plato, Republic), SEP Plato entry (read 2026-12-10); SEP has no
+Republic or Forms page at the usual addresses. Faces still pending for Democritus, Protagoras, Socrates, Plato (Wikidata blocked;
+do not guess ids). Thin, marked: Plato's dates, the *Seventh Letter*, slavery story. Not on cards: dialogue-by-dialogue decks
+(Symposium, Phaedo, Meno, Apology...), the unwritten doctrines, Laws and Timaeus detail; add as works decks if the owner wants.
+Next: Aristotle (split Life, Ideas, and works such as the Ethics and Politics), then Hellenistic schools.
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
