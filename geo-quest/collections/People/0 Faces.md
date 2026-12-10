@@ -30,6 +30,11 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q169243 Protagoras
 - Q868 Aristotle
 
+## Analytic philosophy and logic
+- Q60028 Gottlob Frege
+- Q33760 Bertrand Russell
+- Q183372 Alfred North Whitehead
+
 ## German philosophy
 - Q9312 Immanuel Kant
 - Q9358 Friedrich Nietzsche
@@ -38,6 +43,8 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q17455 John von Neumann
 - Q132537 J. Robert Oppenheimer
 - Q41390 Kurt Gödel
+- Q76420 Georg Cantor
+- Q191029 Giuseppe Peano
 
 ## Artificial intelligence
 - Q3022141 Demis Hassabis
