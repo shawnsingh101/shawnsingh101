@@ -72,7 +72,11 @@ theory of coercion, the Confessions' memory book beyond time; Boethius's Categor
 Batch seven (v1.96): Avicenna (Life plus two Ideas decks), Averroes (Life plus one) and Anselm (Life plus two). Faces: Q8011, Q39837, Q43939 (SPARQL).
 Sources: SEP Ibn Sina, SEP Ibn Sina's Metaphysics, SEP Ibn Rushd, SEP Anselm. Not on cards: Avicenna's Floating Man and his medicine (the SEP entries
 read say little), Avicenna's natural philosophy, Averroes's medicine and the Latin condemnations in detail, Anselm's Cur Deus Homo argument beyond a summary,
-the motto's two "misunderstandings" (that section was not read), al-Ghazali and al-Farabi (Tier B). Next: Aquinas, Duns Scotus, Ockham.
+the motto's two "misunderstandings" (that section was not read), al-Ghazali and al-Farabi (Tier B).
+
+Batch eight (v1.97): Aquinas (Life plus three Ideas decks), Duns Scotus (Life plus two) and Ockham (Life plus two). Book II is done. Faces: Q9438, Q190089, Q43936 (SPARQL).
+Sources: SEP Aquinas, SEP Duns Scotus, SEP Ockham. Not on cards: Aquinas's treatment of the passions, the Eucharist and the Trinity, Scotus's divine-will arguments in the Reportatio beyond a summary,
+Ockham's theory of consequences and obligations, his physics beyond the mathematics point, and Tier B scholastics (Bonaventure, Albert the Great, Abelard, Eriugena, Anselm's successors). Next: Book III (Modern), starting with Machiavelli.
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four

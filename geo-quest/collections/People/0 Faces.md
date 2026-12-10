@@ -42,6 +42,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q8011 Avicenna
 - Q39837 Averroes
 - Q43939 Anselm of Canterbury
+- Q9438 Thomas Aquinas
+- Q190089 John Duns Scotus
+- Q43936 William of Ockham
 
 ## German philosophy
 - Q9312 Immanuel Kant
