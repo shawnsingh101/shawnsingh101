@@ -59,6 +59,8 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q82049 George Berkeley
 - Q37160 David Hume
 - Q6527 Jean-Jacques Rousseau
+- Q60887 Jeremy Bentham
+- Q50020 John Stuart Mill
 
 ## German philosophy
 - Q9312 Immanuel Kant
