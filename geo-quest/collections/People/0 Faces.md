@@ -31,6 +31,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q868 Aristotle
 - Q913 Socrates
 - Q859 Plato
+- Q43216 Epicurus
+- Q171303 Zeno of Citium
+- Q192313 Pyrrho
+- Q134189 Plotinus
 
 ## German philosophy
 - Q9312 Immanuel Kant

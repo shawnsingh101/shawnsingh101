@@ -18,8 +18,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 
 ## Tier A by Russell's books (done in bold)
 - **Book I, Ancient:** **Thales**, **Pythagoras**, **Heraclitus**, **Parmenides** (done, v1.90) · **Anaximander**, **Anaximenes**,
-  **Empedocles**, **Anaxagoras** (done, v1.91), **Democritus**, **Protagoras** (done, v1.92), **Socrates** · **Plato** (done, v1.93) · **Aristotle** (done, v1.92: one Life deck and five Ideas decks) · Epicurus, Zeno of Citium (Stoicism), Pyrrho ·
-  Plotinus
+  **Empedocles**, **Anaxagoras** (done, v1.91), **Democritus**, **Protagoras** (done, v1.92), **Socrates** · **Plato** (done, v1.93) · **Aristotle** (done, v1.92: one Life deck and five Ideas decks) · **Epicurus**, **Zeno of Citium** (Stoicism), **Pyrrho** · **Plotinus** (all done, v1.94)
 - **Book II, Catholic:** Augustine, Boethius, Avicenna, Averroes, Anselm, Aquinas, Duns Scotus, William of Ockham
 - **Book III, Modern:** Machiavelli, Erasmus, More · Bacon · Hobbes · Descartes · Spinoza · Leibniz · Locke · Berkeley · Hume ·
   Rousseau · Kant (Life exists) · Hegel · Schopenhauer · Nietzsche (Life exists, books in progress) · Bentham, Mill · Marx ·
@@ -40,7 +39,7 @@ Peano, Whitehead, Hegel's students and critics.
 
 ## Order
 1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; batch two (v1.91) Anaximander, Anaximenes, Empedocles, Anaxagoras; batch three (v1.92) Democritus, Protagoras,
-   Aristotle (five Ideas decks, split by area); batch four (v1.93) Socrates, Plato (Life plus one and three Ideas decks); next Epicurus, Zeno of Citium, Pyrrho, Plotinus.
+   Aristotle (five Ideas decks, split by area); batch four (v1.93) Socrates, Plato (Life plus one and three Ideas decks); batch five (v1.94) Epicurus, Zeno of Citium, Pyrrho, Plotinus; next Book II.
 2. Hellenistic and medieval. 3. Early modern. 4. The 19th century. 5. Russell's own era and the 20th century on.
 6. The topic decks. 7. Women and others Russell left out.
 About four people per session, Life and Ideas decks each, `npm run audit` as the check.

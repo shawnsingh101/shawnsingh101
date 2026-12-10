@@ -54,7 +54,15 @@ Plato's early dialogues (marked). Not on cards: the Socratic fallacies, the Symp
 (the SEP and IEP entries on them were not read), Plato's mathematical-astronomical details in the Timaeus, the Seventh Letter's authenticity
 debate beyond a note. Plato's Ideas decks should link to Aristotle's with `also in:` in a later pass.
 Open for the owner: should
-Tier B thinkers get one short deck (assumed) or the full two? Next: Epicurus, Zeno of Citium, Pyrrho, Plotinus, then Book II (Augustine on).
+Tier B thinkers get one short deck (assumed) or the full two? 
+
+Batch five (v1.94, Ancient era finished): Epicurus (Life plus two Ideas decks: ideas, and pleasure and the good life), Zeno of Citium (Life plus
+two Stoicism Ideas decks: nature and knowledge, and virtue and the good life, which cover the school as a whole, with Chrysippus and Cleanthes on the cards),
+Pyrrho (Life plus Ideas, `school: Pyrrhonism`) and Plotinus (Life plus Ideas). Faces: Q43216, Q171303, Q192313, Q134189 (SPARQL). Sources: SEP
+(Epicurus, Stoicism, Pyrrho, Plotinus), IEP Stoicism (Zeno's teachers), Wikipedia's Zeno article (the life; the lentil-soup and shipwreck stories are marked as anecdotes).
+Not on cards: Stoic logic (propositions, the paradoxes, modality) and the later Stoics, left for Seneca, Epictetus and Marcus Aurelius; Lucretius; the Cyrenaics;
+later Pyrrhonism beyond what the Pyrrho entry mentions (the Skepticism entry was fetched but not read, so Sextus and Aenesidemus need their own pass).
+Next: Book II (Augustine, Boethius, Avicenna, Averroes, Anselm, Aquinas, Duns Scotus, Ockham).
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
