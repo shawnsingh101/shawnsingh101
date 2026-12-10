@@ -55,6 +55,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q9191 René Descartes
 - Q35802 Baruch Spinoza
 - Q9047 Gottfried Wilhelm Leibniz
+- Q9353 John Locke
+- Q82049 George Berkeley
+- Q37160 David Hume
+- Q6527 Jean-Jacques Rousseau
 
 ## German philosophy
 - Q9312 Immanuel Kant
