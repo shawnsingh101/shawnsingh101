@@ -51,6 +51,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q43499 Erasmus
 - Q42544 Thomas More
 - Q37388 Francis Bacon
+- Q37621 Thomas Hobbes
+- Q9191 René Descartes
+- Q35802 Baruch Spinoza
+- Q9047 Gottfried Wilhelm Leibniz
 
 ## German philosophy
 - Q9312 Immanuel Kant

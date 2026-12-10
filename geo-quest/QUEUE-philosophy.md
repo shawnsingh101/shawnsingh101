@@ -20,7 +20,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 - **Book I, Ancient:** **Thales**, **Pythagoras**, **Heraclitus**, **Parmenides** (done, v1.90) · **Anaximander**, **Anaximenes**,
   **Empedocles**, **Anaxagoras** (done, v1.91), **Democritus**, **Protagoras** (done, v1.92), **Socrates** · **Plato** (done, v1.93) · **Aristotle** (done, v1.92: one Life deck and five Ideas decks) · **Epicurus**, **Zeno of Citium** (Stoicism), **Pyrrho** · **Plotinus** (all done, v1.94)
 - **Book II, Catholic:** **Augustine**, **Boethius** (done, v1.95), **Avicenna**, **Averroes**, **Anselm** (done, v1.96), **Aquinas**, **Duns Scotus**, **William of Ockham** (done, v1.97)
-- **Book III, Modern:** **Machiavelli**, **Erasmus**, **More** · **Bacon** (all done, v1.98) · Hobbes · Descartes · Spinoza · Leibniz · Locke · Berkeley · Hume ·
+- **Book III, Modern:** **Machiavelli**, **Erasmus**, **More** · **Bacon** (all done, v1.98) · **Hobbes**, **Descartes**, **Spinoza**, **Leibniz** (all done, v1.99) · Locke · Berkeley · Hume ·
   Rousseau · Kant (Life exists) · Hegel · Schopenhauer · Nietzsche (Life exists, books in progress) · Bentham, Mill · Marx ·
   Bergson · William James · Dewey · Russell himself (logical analysis: Frege, Cantor, Peano, Wittgenstein)
 - Machiavelli, Hobbes, Locke, Rousseau, Marx, Mill are also in QUEUE-people-ir.md (T1, T2): built once.

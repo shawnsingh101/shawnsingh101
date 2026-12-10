@@ -80,6 +80,7 @@ Ockham's theory of consequences and obligations, his physics beyond the mathemat
 
 Batch nine (v1.98, Book III begins; folder `Philosophy/3 Early modern philosophy`): Machiavelli (Life plus two Ideas decks), Erasmus (Life plus one), More (Life plus one), Bacon (Life plus two). Faces: Q1399, Q43499, Q42544, Q37388 (SPARQL; Wikidata gives Erasmus 1466, the deck follows SEP's 1469).
 Sources: SEP Machiavelli, Erasmus, Thomas More, Francis Bacon. Not on cards: Machiavelli's Florentine Histories, Art of War detail and the last third of the SEP entry (republican leaders), Erasmus's last political sections, More's Richard III and polemics, Bacon's Salomon's House, his moral and political philosophy and substantial natural philosophy. Next: Hobbes, Descartes, Spinoza, Leibniz.
+  Batch ten (v1.99, Book III continues): Hobbes (Life plus two Ideas), Descartes (Life plus two), Spinoza (Life plus three), Leibniz (Life plus three). Faces: Q37621, Q9191, Q35802, Q9047 (SPARQL). Gaps: Hobbes's Method and Philosophy of Religion sections, Descartes's science detail, sense perception and the Passions of the Soul, and Spinoza's Part V proofs and Political Treatise are not on cards. Next: Locke, Berkeley, Hume, Rousseau.
 
 **BAAJA debate decks** (owner request 2026-12-10; branch `claude/baaja-debate-decks`): the law as one Major-laws deck
 (`decks/Government/1 United States/4 Congress/2 Major laws/3 Bipartisan American Affordability and Jobs Act.md`) and four
