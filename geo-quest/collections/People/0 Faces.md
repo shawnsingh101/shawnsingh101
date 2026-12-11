@@ -67,6 +67,11 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q33760 Bertrand Russell
 - Q183372 Alfred North Whitehead
 - Q9391 Ludwig Wittgenstein
+- Q215258 Richard Rorty
+- Q310178 Alasdair MacIntyre
+- Q229646 G. E. M. Anscombe
+- Q297493 Philippa Foot
+- Q345641 Bernard Williams
 - Q81244 Karl Popper
 - Q76519 Rudolf Carnap
 - Q214969 W. V. Quine
@@ -88,6 +93,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q48301 Martin Heidegger
 - Q76356 Hans-Georg Gadamer
 - Q60025 Hannah Arendt
+- Q58586 Edmund Husserl
 
 ## French and American philosophy
 - Q42156 Henri Bergson
@@ -95,6 +101,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q131805 John Dewey
 - Q9364 Jean-Paul Sartre
 - Q212639 Maurice Merleau-Ponty
+- Q34670 Albert Camus
+- Q153034 Emmanuel Levinas
+- Q192066 Paul Ricœur
 
 ## Mathematics and physics
 - Q17455 John von Neumann
