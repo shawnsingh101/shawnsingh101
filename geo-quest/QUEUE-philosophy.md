@@ -26,8 +26,9 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 - Machiavelli, Hobbes, Locke, Rousseau, Marx, Mill are also in QUEUE-people-ir.md (T1, T2): built once.
 
 ## Tier B (one short deck each, examples)
-Xenophanes, Zeno of Elea, Diogenes, Hypatia, Pascal, Voltaire, Montesquieu, Fichte, Kierkegaard, Comte, Spencer, Frege, Cantor,
-Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and critics.
+Done: Peano, Whitehead (v1.93), Seneca, Epictetus, Marcus Aurelius (one deck), Pascal, Voltaire, Fichte, G. E. Moore (v1.118).
+Still open: Spencer, Hegel's students and critics (Feuerbach). (Davidson, Putnam, Godel v1.121. Xenophanes, Zeno, Diogenes, Montesquieu, Burke, Schelling built v1.120; Strawson v1.119.)
+(Kierkegaard, Peirce, Adam Smith and Ayer were built as Tier A in v1.118: Life deck plus two Ideas decks, one for Ayer.)
 
 ## Since Russell, and what he left out
 - Analytic: (Wittgenstein, Carnap, Popper done v1.105; Quine v1.106; Rawls, Kripke v1.107; Nozick, Parfit v1.108; Nagel, Searle, Dennett, Chalmers v1.109; Singer v1.110).
@@ -43,3 +44,59 @@ Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and crit
 2. Hellenistic and medieval. 3. Early modern. 4. The 19th century. 5. Russell's own era and the 20th century on.
 6. The topic decks. 7. Women and others Russell left out.
 About four people per session, Life and Ideas decks each, `npm run audit` as the check.
+
+## Movement decks (western) — built v1.121 in `Philosophy/4 Movements`; original notes:
+Phenomenology and existentialism as movements (who held what, across Husserl, Heidegger, Sartre, Kierkegaard, Camus); virtue ethics; feminist philosophy beyond Beauvoir and Wollstonecraft; philosophy of science (Popper, Kuhn, Feyerabend, Peirce side by side); German idealism (Kant, Fichte, Schelling, Hegel); pragmatism (Peirce, James, Dewey, Rorty); logical positivism (Carnap, Ayer, Popper's critique). Built like the Big questions decks: a short lesson, then who held which.
+
+## Proposal: non-Western philosophy (v1.119 onward, not started)
+
+**Home.** The Philosophy subject, as new folders by tradition beside the western ones (`decks/Philosophy/`), people in `People/3 Philosophers/` with
+`shelves: Philosophy` as now. Proposed folders: `7 Indian philosophy`, `8 Chinese philosophy`, `9 Islamic and Jewish philosophy`,
+`10 Japanese, Korean and Tibetan philosophy`, `11 African philosophy`, `12 Philosophy of the Americas`. Open choice: `6 Big questions` sits
+before these; either leave the order or renumber so Big questions comes last.
+
+**Tags and lenses.** `school:` as now (Buddhism, Vedanta, Confucianism, Daoism, Neo-Confucianism, Nyaya, Sufism, Ubuntu and so on), so the
+By school of thought lens lists a Confucian beside a Stoic. `also in:` links Indian and Sikh thought to the existing Religion decks
+(Sikhism, Gurbani) with one set of progress; Avicenna and Averroes (already in Medieval) get an `also in:` into the Islamic folder, not a copy.
+
+**Items.** Written decks, same shape as the western ones: a Life deck (People) and one to three Ideas decks for major thinkers; one short
+combined Ideas deck for Tier B. The Big questions decks get a closing section "In other traditions" (free will and karma, the self and
+no-self, the good life, justice, God) once the people exist.
+
+**Outline (about 100 thinkers, built about four a session).**
+- *Indian* (about 30): Upanishads (Yajnavalkya; Brahman and Atman), Buddha, Mahavira and Jainism (many-sidedness), Charvaka (materialism),
+  Nyaya and Vaisheshika (Gautama, Kanada), Samkhya and Yoga (Kapila, Patanjali), Mimamsa, the Bhagavad Gita, Nagarjuna, Vasubandhu,
+  Dharmakirti, Shankara, Ramanuja, Madhva, **Sikh thought** (Guru Nanak, the Guru Granth Sahib's ideas of Ik Onkar, hukam, haumai and naam; Bhai
+  Gurdas), then modern: Vivekananda, Tagore, Gandhi, Ambedkar, Radhakrishnan, Aurobindo, Krishnamurti, Amartya Sen.
+- *Chinese* (about 20): Confucius, Mozi, Laozi, Zhuangzi, Mencius, Xunzi, Han Fei, the School of Names, Huineng and Chan, Zhu Xi, Wang Yangming,
+  then modern: Feng Youlan, Mou Zongsan.
+- *Islamic and Jewish* (about 15): al-Kindi, al-Farabi, al-Ghazali, Ibn Tufayl, Suhrawardi, Ibn Arabi, Mulla Sadra, Ibn Khaldun, Iqbal; Philo,
+  Saadia, Maimonides, Buber, Rosenzweig.
+- *Japanese, Korean, Tibetan* (about 10): Kukai, Dogen, Nishida Kitaro and the Kyoto School, Watsuji; Yi Hwang, Yi I; Tsongkhapa.
+- *African* (about 12): Maat and Ptahhotep, Zera Yacob, Anton Amo, ubuntu, Mbiti, Wiredu, Gyekye, Hountondji, Senghor, Fanon, Biko.
+- *Americas* (about 8): Nahua philosophy, Las Casas, Sor Juana, Freire, Dussel, Native American thought, treated as a tradition, not a list of persons.
+
+**Card types.** The existing ones: cloze, parts cards, lessons. Names go in their own language and script with a speaker
+(GUIDELINES section 1: Devanagari and IAST for Sanskrit, Gurmukhi for Sikh names and terms, Chinese characters with pinyin tone marks,
+Japanese with Hepburn macrons, Arabic script). A term deck for each tradition (dharma, karma, nirvana, dao, ren, li, haumai) in the
+same style as the western concept decks.
+
+**Sources.** SEP and IEP, Wikipedia, and primary texts in translation. For Sikh thought, the Shabad OS data already in the repo
+(`node scripts/build-sggs.mjs`) and the Religion guide's rules. Hosts for other source libraries (ctext.org for Chinese texts,
+SuttaCentral for the Pali canon, GRETIL for Sanskrit) need to be allowed in the environment first.
+
+**Care.** Say where the label "philosophy" is contested (it is a Western word); keep dates the historians doubt in a note; give caste
+(Brahmanical texts and Ambedkar's critique), gender and empire the same care as the achievements; attribute every claim; never fold a tradition into a Western category without saying it is one (Confucius as "virtue ethics").
+
+**Three sample cards.**
+- Nagarjuna held that things have no {{svabhava|what term?}}, no intrinsic nature of their own, so everything is empty of it.
+- Mencius held that human nature is {{good|which?}}, with moral sprouts like the feeling of compassion at a child about to fall into a well.
+- Al-Ghazali argued in *The Incoherence of the Philosophers* that the apparent link between {{fire and burning|which example?}} is not a necessity but God's habit.
+(Claims to be checked against SEP before they are written; shown as the shape, not as sources.)
+
+**Order.** 1. India including Sikh thought (links straight into what the owner already studies). 2. China. 3. Islamic and Jewish. 4. Japan, Korea,
+Tibet. 5. Africa and the Americas. 6. The "In other traditions" sections of the Big questions decks. About four people per session.
+
+**Decision needed from the owner.** Order of traditions; whether Sikh thought is its own folder or sits inside Indian philosophy; whether to
+renumber so Big questions comes last; and which extra source sites to allow.
+

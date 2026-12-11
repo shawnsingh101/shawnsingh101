@@ -51,6 +51,16 @@ related: Arthur Schopenhauer
 related: Jean-Paul Sartre
 - {{P. F. Strawson|who?}} argued that our reactive attitudes, such as resentment and gratitude, are too deep to give up.
 - {{Harry Frankfurt|who?}} used thought experiments to argue that responsibility does not require being able to do otherwise.
+- {{Carl Ginet|who?}} developed, in 1966, the argument later called the Consequence Argument, that a determined agent lacks control over alternatives.
+- {{Peter van Inwagen|who?}} gave the best-known formal versions of the Consequence Argument in *An Essay on Free Will*.
+- {{David Lewis|who?}} replied that we are able to do things such that, if we did them, a law of nature would be broken, though we cannot break the laws.
+- {{Roderick Chisholm|who?}} defended agent causation: the agent is an uncaused cause of her free decisions.
+- {{Randolph Clarke|who?}} defended a libertarian view on which the agent causes a free decision and events also play a nondeterministic causal role.
+- {{Derk Pereboom|who?}} argued from cases of a manipulated agent named Plum that determinism undermines responsibility.
+- {{Susan Wolf|who?}} held that free will is the ability to act in accord with the True and the Good.
+- {{John Martin Fischer|who?}} argued that responsibility requires guidance control, not the power to do otherwise.
+- {{R. Jay Wallace|who?}} grounded the conditions of responsibility in norms of fairness reflected in our practices of blame.
+- {{Marilyn McCord Adams|who?}} revived Ockham's reply to the argument from God's foreknowledge: God's past beliefs are soft facts about the past.
 
 ## Terms to know
 - Hobbes, Hume and many later thinkers are {{compatibilists|what kind of thinkers?}}, since they hold freedom and causes can coexist.
