@@ -69,6 +69,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q9391 Ludwig Wittgenstein
 - Q81244 Karl Popper
 - Q76519 Rudolf Carnap
+- Q214969 W. V. Quine
 
 ## German philosophy
 - Q9312 Immanuel Kant
