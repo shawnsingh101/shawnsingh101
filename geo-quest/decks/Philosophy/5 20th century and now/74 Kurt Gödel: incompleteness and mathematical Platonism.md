@@ -23,7 +23,7 @@ He defended **mathematical Platonism**: concepts and classes exist objectively, 
 ## Vienna, exile and the Institute
 related: Kurt Gödel, Brno, Vienna Circle, Institute for Advanced Study, Albert Einstein
 - Gödel was born in Brünn, now {{Brno|which city?}} in the Czech Republic.
-- At Vienna, Gödel learned logic from Hans Hahn and {{Carnap|whom?}}.
+- At Vienna, Gödel learned logic from Hans Hahn and {{Rudolf Carnap|whom?}}.
 - Gödel attended the meetings of the {{Vienna Circle|which group?}} but was not a logical positivist.
 - After emigrating in 1940, Gödel worked at the Institute for Advanced Study in {{Princeton|where?}}.
 - Gödel's close friend and daily walking partner at the Institute was {{Einstein|whom?}}.

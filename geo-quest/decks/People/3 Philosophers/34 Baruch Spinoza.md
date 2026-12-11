@@ -34,7 +34,7 @@ related: Rijnsburg, Voorburg, The Hague, Political Treatise
 - From 1661 Spinoza lived at {{Rijnsburg|which town?}}.
 - After Rijnsburg, Spinoza moved to {{Voorburg|which town?}}.
 - Spinoza died in 1677 at {{The Hague|which city?}}.
-- The only book Spinoza published under his own name in his lifetime was an exposition of {{Descartes|whose?}}'s *Principles*.
+- The only book Spinoza published under his own name in his lifetime was an exposition of {{René Descartes|whose?}}'s *Principles*.
 - Spinoza's exposition of Descartes's *Principles* appeared in {{1663|which year?}}.
 - Spinoza published the *Theological-Political Treatise* in {{1670|which year?}}.
 - The *Theological-Political Treatise* was published {{anonymously|how?}}.

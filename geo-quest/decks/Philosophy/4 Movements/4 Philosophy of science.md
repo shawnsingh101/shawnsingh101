@@ -23,23 +23,23 @@ The **Vienna Circle** (Carnap, Schlick) held that a claim is meaningful only if 
 :::
 
 ## Method
-- {{Hume|who?}} showed that induction rests on no logical proof.
+- {{David Hume|who?}} showed that induction rests on no logical proof.
 related: David Hume
-- {{Bacon|who?}} urged careful induction from experiments.
+- {{Francis Bacon|who?}} urged careful induction from experiments.
 related: Francis Bacon
 - The {{Vienna Circle|which group?}} held that a claim is meaningful only if it can be verified.
-- {{Popper|who?}} replaced verification with falsifiability as the mark of science.
+- {{Karl Popper|who?}} replaced verification with falsifiability as the mark of science.
 related: Karl Popper
 - Popper held that a scientific theory must risk {{refutation|what?}} by observation.
 
 ## Change and realism
-- {{Kuhn|who?}} wrote *The Structure of Scientific Revolutions*.
+- {{Thomas Kuhn|who?}} wrote *The Structure of Scientific Revolutions*.
 related: Thomas Kuhn
 - In Kuhn's account, normal science works within a {{paradigm|what?}} until anomalies lead to a revolution.
 - {{Lakatos|who?}} described science in terms of research programmes.
-- {{Feyerabend|who?}} argued in *Against Method* that "anything goes".
+- {{Paul Feyerabend|who?}} argued in *Against Method* that "anything goes".
 related: Paul Feyerabend
-- {{Peirce|who?}} described inquiry as a self-correcting effort of a community.
+- {{Charles Sanders Peirce|who?}} described inquiry as a self-correcting effort of a community.
 related: Charles Sanders Peirce
 - {{Putnam|who?}} defended scientific realism, the view that mature theories are approximately true.
 related: Hilary Putnam

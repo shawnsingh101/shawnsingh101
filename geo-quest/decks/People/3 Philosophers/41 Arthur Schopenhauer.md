@@ -52,7 +52,7 @@ related: Fourfold Root, Rudolstadt, Dresden, Hegel, Frankfurt
 - Schopenhauer completed *The World as Will and Representation* in {{1818|which year?}}.
 - Schopenhauer completed his main book by the age of {{thirty|what age?}}.
 - Schopenhauer's 1816 book *On Vision and Colors* was in sympathy with {{Goethe|whose theory?}}'s theory of color.
-- Schopenhauer scheduled his Berlin lectures at the same time as those of {{Hegel|whom?}}.
+- Schopenhauer scheduled his Berlin lectures at the same time as those of {{G. W. F. Hegel|whom?}}.
 - Schopenhauer settled permanently in {{Frankfurt|which city?}} in 1833.
 - In Frankfurt Schopenhauer lived with a succession of French {{poodles|what pets?}}.
 - Schopenhauer won a prize from a Norwegian society for his essay on the freedom of the {{will|what?}}.

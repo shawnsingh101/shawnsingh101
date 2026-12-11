@@ -35,7 +35,7 @@ His ideas are taught in *Peter Singer: animals and equal consideration* and *Pet
 - Singer studied at the University of {{Melbourne|which university?}}, where his master's thesis was "Why Should I Be Moral?".
 - Singer's B.Phil. thesis at Oxford was on {{civil disobedience|what topic?}}.
 - Singer's Oxford supervisor was R. M. {{Hare|who?}}.
-- J. L. H. Thomas taught Singer how to read {{Hegel|which philosopher?}}.
+- J. L. H. Thomas taught Singer how to read {{G. W. F. Hegel|which philosopher?}}.
 
 ## A lunch
 - At Balliol, Singer's friend Richard Keshen turned down spaghetti sauce because it contained {{meat|what?}}.

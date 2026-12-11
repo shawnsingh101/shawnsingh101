@@ -39,7 +39,7 @@ Her ideas are taught in *Anne Conway: one living substance*.
 - Conway's half-brother {{John Finch|who?}} encouraged her interest in philosophy.
 - Conway was introduced to the Platonist {{Henry More|who?}}, her lifelong correspondent.
 - Henry More taught at {{Christ's College|which college?}}, Cambridge.
-- More first introduced Conway to the ideas of {{Descartes|which philosopher?}}.
+- More first introduced Conway to the ideas of {{René Descartes|which philosopher?}}.
 - More dedicated his book Antidote against {{Atheism|what?}} to Conway.
 
 ## Marriage and child

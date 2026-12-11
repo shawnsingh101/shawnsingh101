@@ -34,7 +34,7 @@ related: Aristotle, Posterior Analytics, al-Farabi
 - Avicenna held that all knowledge is either forming concepts, in Arabic {{tasawwur|what?}}, or acknowledging the truth of a statement.
 - Avicenna held that concepts are formed by means of {{definitions|what?}}, in terms of genus and specific difference.
 - Avicenna held that the truth of a categorical statement is acknowledged by means of {{syllogisms|what?}}.
-- Avicenna's inspiration for this view was the beginning of Aristotle's *{{Posterior Analytics|which work?}}*.
+- Avicenna's inspiration for his view that a categorical statement is acknowledged by syllogisms was the beginning of Aristotle's *{{Posterior Analytics|which work?}}*.
 - Avicenna's two predecessors in Baghdad who made the *Posterior Analytics* the cornerstone of philosophy were Abu-Bishr Matta and {{al-Farabi|whom?}}.
 - To verify that A is C, one has to find a suitable B to construct a syllogism: A is B, B is C, therefore A is C, and B is the {{middle|which?}} term.
 

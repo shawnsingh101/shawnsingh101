@@ -49,8 +49,8 @@ related: substance dualism, Elisabeth of Bohemia, occasionalism, pineal gland
 - The princess who asked how an unextended mind could interact with extended matter was {{Elisabeth|whom?}} of Bohemia.
 - Descartes admitted to her that he had no good {{answer|what?}}.
 - Descartes's followers who made God the mediator between mind and body were {{occasionalists|what?}}.
-- {{Spinoza|whom?}} chose monism in response to the problem of mind-body relation.
-- {{Leibniz|whom?}} proposed a pre-established harmony.
+- {{Baruch Spinoza|whom?}} chose monism in response to the problem of mind-body relation.
+- {{Gottfried Wilhelm Leibniz|whom?}} proposed a pre-established harmony.
 - Descartes held that the senses and the mind-body union serve us well in avoiding {{harms|what?}} and pursuing benefits.
 - The *Discourse* argument for dualism fails, SEP says, because its conclusion rests on conceivability based in {{ignorance|what?}}.
 

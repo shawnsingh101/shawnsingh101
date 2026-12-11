@@ -23,7 +23,7 @@ Schelling studied with Hegel and Hölderlin at Tübingen. **Schopenhauer** and *
 :::
 
 ## The generation
-- {{Kant|who?}} argued that we know things only as they appear to us, not as they are in themselves.
+- {{Immanuel Kant|who?}} argued that we know things only as they appear to us, not as they are in themselves.
 related: Immanuel Kant
 - {{Fichte|who?}} grounded philosophy on the self-positing I.
 related: Johann Gottlieb Fichte
@@ -31,8 +31,8 @@ related: Johann Gottlieb Fichte
 - {{Schelling|who?}} joined a philosophy of nature to a philosophy of the subject.
 related: Friedrich Schelling
 - Schelling's later system posits an absolute {{identity|what?}} of nature and mind.
-- {{Hegel|who?}} wrote *Phenomenology of Spirit* in 1807.
+- {{G. W. F. Hegel|who?}} wrote *Phenomenology of Spirit* in 1807.
 related: Georg Wilhelm Friedrich Hegel
 - Hegel held that reason develops through the overcoming of contradictions in a {{dialectic|what?}}.
 - Schelling studied with Hegel and {{Hölderlin|whom?}} at Tübingen.
-- {{Schopenhauer|who?}} and Kierkegaard reacted against Hegel's system.
+- {{Arthur Schopenhauer|who?}} and Kierkegaard reacted against Hegel's system.

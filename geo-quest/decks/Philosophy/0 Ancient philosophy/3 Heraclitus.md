@@ -85,6 +85,6 @@ native: ἦθος ἀνθρώπῳ δαίμων ēthos anthrōpōi daimōn (Anci
 ## Legacy and criticism
 related: Plato, Aristotle, Stoicism, Hegel, Nietzsche, Heidegger
 - Heraclitus's insistence on change contrasts with {{Parmenides|whom?}}, who argued for a reality of unchanging being.
-- Heraclitus's influence runs through Plato, Aristotle, the Stoics, Hegel, Nietzsche and {{Heidegger|whom?}}.
+- Heraclitus's influence runs through Plato, Aristotle, the Stoics, Hegel, Nietzsche and {{Martin Heidegger|whom?}}.
 - Scholars disagree on how to read Heraclitus: he has been seen as a material monist, a {{process philosopher|what kind?}}, a mystic, and an obscurantist.
 - Scholars including M. M. McCabe argue that Heraclitus can be read as a philosopher capable of sustained {{argument|what?}}, not only aphorisms.

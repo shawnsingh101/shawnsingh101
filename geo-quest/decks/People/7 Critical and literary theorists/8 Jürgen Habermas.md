@@ -36,7 +36,7 @@ native: Hitlerjugend (German)
 
 ## Student and journalist
 related: University of Bonn, Martin Heidegger
-- In 1953 the student Habermas attacked {{Heidegger|which philosopher?}} in print on the publication of his 1935 lectures praising the "inner truth and greatness" of National Socialism.
+- In 1953 the student Habermas attacked {{Martin Heidegger|which philosopher?}} in print on the publication of his 1935 lectures praising the "inner truth and greatness" of National Socialism.
 native: Martin Heidegger (German)
 - Habermas wrote his doctorate at Bonn on the philosopher {{Schelling|whom?}}.
 native: Friedrich Wilhelm Joseph Schelling (German)

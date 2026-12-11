@@ -27,9 +27,9 @@ related: Burlington, Vermont, Oil City, Johns Hopkins, Peirce, Hegel
 - Dewey entered the University of Vermont at the age of {{fifteen|what age?}}.
 - Dewey taught high school in Oil City, {{Pennsylvania|which state?}}.
 - Dewey attended graduate school at {{Johns Hopkins|which university?}} from 1882.
-- At Johns Hopkins Dewey took logic with {{Peirce|which philosopher?}}, whom he found too mathematical.
-- Dewey said {{Hegel|which philosopher?}} brought him "an immense release, a liberation".
-- Dewey's lost dissertation was a critique of {{Kant|which philosopher?}}.
+- At Johns Hopkins Dewey took logic with {{Charles Sanders Peirce|which philosopher?}}, whom he found too mathematical.
+- Dewey said {{G. W. F. Hegel|which philosopher?}} brought him "an immense release, a liberation".
+- Dewey's lost dissertation was a critique of {{Immanuel Kant|which philosopher?}}.
 
 ## Chicago and the school
 related: Michigan, Chicago School, Laboratory School, Hull House, Jane Addams, Mead

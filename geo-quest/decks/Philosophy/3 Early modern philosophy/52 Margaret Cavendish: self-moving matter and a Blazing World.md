@@ -38,7 +38,7 @@ related: Thomas Hobbes
 - Cavendish's doctrine of "complete {{blending|what word?}}" holds that nature comprises three kinds of matter.
 - Cavendish's three kinds are rational animate, sensitive animate and {{inanimate|what?}} matter.
 - Cavendish held that the mind is {{corporeal|what?}} because it resides within the body.
-- Cavendish rejected the dualism of {{Descartes|which philosopher?}}.
+- Cavendish rejected the dualism of {{René Descartes|which philosopher?}}.
 
 ## Knowledge everywhere
 - Cavendish held that all parts of nature, even plants and {{minerals|what?}}, have some knowledge.

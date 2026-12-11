@@ -37,27 +37,27 @@ related: Epicurus
 ## Medieval and early modern answers
 - {{Augustine|who?}} said our hearts are restless until they rest in God.
 related: Augustine of Hippo
-- {{Aquinas|who?}} placed ultimate happiness in seeing God.
+- {{Thomas Aquinas|who?}} placed ultimate happiness in seeing God.
 related: Thomas Aquinas
-- {{Spinoza|who?}} found freedom in understanding.
+- {{Baruch Spinoza|who?}} found freedom in understanding.
 related: Baruch Spinoza
-- {{Bentham|who?}} counted pleasures and pains.
+- {{Jeremy Bentham|who?}} counted pleasures and pains.
 related: Jeremy Bentham
-- {{Mill|who?}} said it is better to be Socrates dissatisfied than a fool satisfied.
+- {{John Stuart Mill|who?}} said it is better to be Socrates dissatisfied than a fool satisfied.
 related: John Stuart Mill
-- {{Kant|who?}} held that duty, not happiness, gives an act its moral worth.
+- {{Immanuel Kant|who?}} held that duty, not happiness, gives an act its moral worth.
 related: Immanuel Kant
 
 ## Modern answers
-- {{Schopenhauer|who?}} saw life as striving and suffering.
+- {{Arthur Schopenhauer|who?}} saw life as striving and suffering.
 related: Arthur Schopenhauer
-- {{Nietzsche|who?}} praised creating values and saying yes to life.
+- {{Friedrich Nietzsche|who?}} praised creating values and saying yes to life.
 related: Friedrich Nietzsche
-- {{Camus|who?}} said we must imagine Sisyphus happy.
+- {{Albert Camus|who?}} said we must imagine Sisyphus happy.
 related: Albert Camus
-- {{Nozick|who?}}'s experience machine asks whether we want more than pleasant experiences.
+- {{Robert Nozick|who?}}'s experience machine asks whether we want more than pleasant experiences.
 related: Robert Nozick
-- {{Murdoch|who?}} put the moral life in attention to others.
+- {{Iris Murdoch|who?}} put the moral life in attention to others.
 related: Iris Murdoch
-- {{Nussbaum|who?}} put the good life in the capabilities to do and to be.
+- {{Martha Nussbaum|who?}} put the good life in the capabilities to do and to be.
 related: Martha Nussbaum

@@ -24,7 +24,7 @@ She moved into aesthetics only once, in her 1970 Hertz Memorial Lecture, "Morali
 ## The revival
 - Foot sought to revive {{Aristotelian|which philosopher's?}} ethics against modern deontology and consequentialism.
 - Foot is credited, with Judith Jarvis Thomson, with inventing the {{trolley problem|what?}}.
-- The term "consequentialism" that Foot used was dubbed by {{Anscombe|who?}}.
+- The term "consequentialism" that Foot used was dubbed by {{Elizabeth Anscombe|who?}}.
 
 ## Against the feelings-only view
 - Foot opposed the view that moral judgments express only emotions or imperatives, known as {{non-cognitivism|what?}}.

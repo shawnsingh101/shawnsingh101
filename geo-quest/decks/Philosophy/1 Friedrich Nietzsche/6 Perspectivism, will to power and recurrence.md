@@ -32,14 +32,14 @@ related: perspectivism, objectivity, Lange, Spir, Mach, Beyond Good and Evil
 - Nietzsche called pure disinterested contemplation a "{{non-concept|what?}}".
 - Nietzsche's revised objectivity means having one's Pro and {{Contra|what?}} in one's power.
 - The neo-Kantian {{Lange|which philosopher?}} influenced Nietzsche's theory of cognition.
-- The positivist {{Mach|which scientist-philosopher?}} also influenced it.
+- The positivist {{Mach|which scientist-philosopher?}} also influenced Nietzsche's theory of cognition.
 - Nietzsche's perspectivism links to his {{genealogical|which?}} program of exposing the needs philosophies satisfy.
 
 ## Force-centers
 related: will to power, power-centers, Heidegger, Clark, Elisabeth
 - Nietzsche proposed to understand psychology as the "morphology and development-theory of the will to {{power|what?}}".
 - The will to power doctrine speaks of "{{power-centers|what?}}" pursuing expansion.
-- {{Heidegger|which philosopher?}} read the will to power as a foundational metaphysics.
+- {{Martin Heidegger|which philosopher?}} read the will to power as a foundational metaphysics.
 - {{Clark|which scholar?}} reads the will to power as an expression of Nietzsche's values rather than a claim about the world.
 - The book *The Will to Power* was assembled from notebooks by Nietzsche's {{sister|which relative?}}.
 - The notebooks are now available in a critical edition known as the {{KGA|which edition?}}.

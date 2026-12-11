@@ -31,26 +31,26 @@ In **Plato**'s *Cratylus* the question is whether names fit their things by natu
 related: Plato
 - {{Augustine|who?}} pictured learning language as being shown things and told their names.
 related: Augustine of Hippo
-- {{Locke|who?}} held that words are signs of ideas in the mind.
+- {{John Locke|who?}} held that words are signs of ideas in the mind.
 related: John Locke
 
 ## Logic and language
-- {{Frege|who?}} distinguished sense from reference.
+- {{Gottlob Frege|who?}} distinguished sense from reference.
 related: Gottlob Frege
-- {{Russell|who?}} gave a theory of descriptions in "On Denoting".
+- {{Bertrand Russell|who?}} gave a theory of descriptions in "On Denoting".
 related: Bertrand Russell
-- The early {{Wittgenstein|who?}} held that a proposition pictures a possible state of affairs.
+- The early {{Ludwig Wittgenstein|who?}} held that a proposition pictures a possible state of affairs.
 related: Ludwig Wittgenstein
 - The later Wittgenstein held that the meaning of a word is its {{use|what?}} in the language.
 
 ## Speech and context
 - {{J. L. Austin|who?}} showed in How to Do Things with Words that saying can be doing.
-- {{Searle|who?}} developed speech act theory.
+- {{John Searle|who?}} developed speech act theory.
 related: John Searle
 - {{Grice|who?}} distinguished what is said from what is implicated.
 
 ## Names and translation
-- {{Kripke|who?}} argued that names are rigid designators.
+- {{Saul Kripke|who?}} argued that names are rigid designators.
 related: Saul Kripke
-- {{Quine|who?}} argued that translation is indeterminate.
+- {{W. V. Quine|who?}} argued that translation is indeterminate.
 related: Willard Van Orman Quine

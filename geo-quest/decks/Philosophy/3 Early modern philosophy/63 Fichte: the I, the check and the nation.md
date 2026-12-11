@@ -23,7 +23,7 @@ Fichte is often named as the originator of thesis-antithesis-synthesis, an idea 
 ## Life and dismissal
 related: Johann Gottlieb Fichte, Immanuel Kant, University of Jena, atheism dispute
 - Fichte's first book, the *Attempt at a Critique of All {{Revelation|what?}}*, was written in five weeks after a disappointing interview with Kant.
-- Fichte's first book was published without his name, so the public believed it was a new work by {{Kant|whom?}}.
+- Fichte's first book was published without his name, so the public believed it was a new work by {{Immanuel Kant|whom?}}.
 - Fichte was dismissed from the University of {{Jena|which?}} in 1799 for atheism.
 - In the essay that sparked the atheism dispute, Fichte wrote that the living moral order "is itself {{God|whom?}}".
 - F. H. Jacobi's open letter in response equated Fichte's transcendental philosophy with {{nihilism|what?}}.
@@ -35,7 +35,7 @@ related: Wissenschaftslehre, Anstoss, intersubjectivity, self-consciousness
 - The "check" that sets experience in motion, which Fichte called the {{Anstoss|which German word?}}, is something the I discovers rather than produces.
 - Fichte held that the I can posit itself as an individual only if it recognizes a call, or summons, from other free {{individuals|what?}}.
 - Fichte held that mutual {{recognition|what?}} among rational individuals is necessary for each I.
-- Fichte is often named as the originator of thesis-antithesis-synthesis, an idea wrongly attributed to {{Hegel|whom?}}.
+- Fichte is often named as the originator of thesis-antithesis-synthesis, an idea wrongly attributed to {{G. W. F. Hegel|whom?}}.
 
 ## Berlin and the country
 related: Addresses to the German Nation, University of Berlin, Napoleon

@@ -22,7 +22,7 @@ Her argument was judged unsuccessful: her criterion, entailment of a future fact
 related: Ockhamism, soft facts, hard facts, William of Ockham, divine foreknowledge
 - Adams's 1967 paper asks whether the existence of God is a "{{hard|which?}}" fact.
 - The step in the foreknowledge argument that Adams attacks rests on the Principle of the {{Necessity of the Past|which principle?}}.
-- Adams revived the solution of the fourteenth-century philosopher William of {{Ockham|whom?}}.
+- Adams revived the solution of the fourteenth-century philosopher William of {{William of Ockham|whom?}}.
 - A "soft" fact about the past is one that is in part about the {{future|what?}}.
 - Adams argued that God's past beliefs about the future entail facts about the future, and so count as {{soft|which?}} facts about the past.
 - Ockham's name for the kind of necessity soft facts have is "{{accidental|which?}} necessity".

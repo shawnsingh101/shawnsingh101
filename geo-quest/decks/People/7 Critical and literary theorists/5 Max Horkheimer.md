@@ -40,7 +40,7 @@ native: Ernst Toller (German)
 native: Hans Cornelius (German)
 - Horkheimer's closest friend for life, met in Stuttgart while Horkheimer worked in his father's firm, was {{Friedrich Pollock|whom?}}, later a co-founder of the Institute.
 native: Friedrich Pollock (German)
-- Both Horkheimer's doctorate and his Habilitation were on {{Kant|which philosopher?}}'s *Critique of Judgment*.
+- Both Horkheimer's doctorate and his Habilitation were on {{Immanuel Kant|which philosopher?}}'s *Critique of Judgment*.
 native: Immanuel Kant (German)
 
 ## The Institute

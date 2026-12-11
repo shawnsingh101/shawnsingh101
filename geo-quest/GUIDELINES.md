@@ -63,7 +63,9 @@ food-and-drink, home-systems, people, games, policy, religion, foreign-service).
     for a mnemonic's letters tests nothing. `npm run audit` checks this.
 16. **A card stands alone.** Cards are shuffled, so never rely on the card before: no "That book…", "There he…", "Its first
     building…", "The same war…". Name the thing ("Von Neumann and Morgenstern's 1944 book…"). A bare *he/she* is fine in a
-    person's own deck, where the deck title is shown; anywhere else name the person. `npm run audit` flags the clear cases.
+    person's own deck, where the deck title is shown; anywhere else name the person. `npm run audit` flags the clear cases. That includes *it*, *this view*, *the argument*, *the goddess*: if the card doesn't say what it points to, name it.
+17. **Give a person's full name** in the answer (René Descartes, Philippa Foot), not the surname alone; a first-name-and-surname
+    answer is what the reader needs when the name is new to them.
 
 ## 2. Pictures
 

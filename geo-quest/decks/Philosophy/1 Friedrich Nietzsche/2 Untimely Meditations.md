@@ -59,7 +59,7 @@ related: Historicism, Jacob Burckhardt, Great man theory
 
 ## A model teacher
 related: Schopenhauer as Educator, Arthur Schopenhauer
-- In *Untimely Meditations*, Nietzsche hopes the philosophic genius of {{Schopenhauer|whom?}} might bring on a rebirth of German culture.
+- In *Untimely Meditations*, Nietzsche hopes the philosophic genius of {{Arthur Schopenhauer|whom?}} might bring on a rebirth of German culture.
 - In *Untimely Meditations*, Nietzsche praises Schopenhauer's honesty, steadfastness and {{cheerfulness|what?}}, despite his pessimism.
 - In "Schopenhauer as Educator", Nietzsche argues that men hide their uniqueness and follow the herd because they are more {{slothful|what?}} than timid.
 - In "Schopenhauer as Educator", conscience cries to each of us: "Be {{thyself|what?}}!", for all we do, think and desire is not truly our own.

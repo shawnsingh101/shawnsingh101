@@ -40,7 +40,7 @@ related: Berlin, Manchester, Technische Universität Berlin
 - Wittgenstein began his studies in mechanical {{engineering|what field?}} in Berlin in 1906.
 - At Manchester in 1908 Wittgenstein pursued an interest in {{aeronautics|what field?}}, including research on kites in the upper atmosphere.
 - Wittgenstein patented a propeller design with small jet {{engines|what?}} at the end of its blades.
-- Wittgenstein's interest in the philosophy of pure mathematics led him to read {{Frege|whom?}}, who advised him to go to Cambridge.
+- Wittgenstein's interest in the philosophy of pure mathematics led him to read {{Gottlob Frege|whom?}}, who advised him to go to Cambridge.
 native: Gottlob Frege (German)
 
 ## A new teacher
@@ -54,7 +54,7 @@ related: Cambridge, Bertrand Russell, G. E. Moore
 related: Skjolden, Norway, Søren Kierkegaard
 - In 1913 Wittgenstein retreated to the village of {{Skjolden|which village?}} in Norway, to think away from other academics.
 native: Skjolden (Norwegian)
-- In Norway, Wittgenstein learned Norwegian to talk with the villagers, and Danish to read the philosopher {{Kierkegaard|whom?}}.
+- In Norway, Wittgenstein learned Norwegian to talk with the villagers, and Danish to read the philosopher {{Søren Kierkegaard|whom?}}.
 native: Søren Kierkegaard (Danish)
 - The notes Wittgenstein wrote in Norway, the predecessor of much of the *Tractatus*, are called {{Notes on Logic|what?}}.
 - With the money he inherited in 1913, Wittgenstein made a generous bequest to artists in need, including the poet {{Georg Trakl|whom?}}, who had killed himself before he could meet his benefactor.

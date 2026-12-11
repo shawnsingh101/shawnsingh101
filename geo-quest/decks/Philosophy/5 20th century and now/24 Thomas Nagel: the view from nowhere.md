@@ -30,7 +30,7 @@ Nagel is a rationalist who thinks radical skepticism is, strictly speaking, irre
 ## A famous question
 - Nagel's 1974 article asks what it is like to be a {{bat|which animal?}}.
 - Nagel held that an organism has conscious states if and only if there is something it is {{like|what?}} to be that organism.
-- The question in the title was first asked by Timothy {{Sprigge|who?}}.
+- The question "What is it like to be a bat?" was first asked by Timothy {{Sprigge|who?}}.
 - Nagel's 1974 article was reprinted in his 1979 book {{Mortal Questions|what title?}}.
 
 ## The bat

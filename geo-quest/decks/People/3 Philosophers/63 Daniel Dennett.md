@@ -30,7 +30,7 @@ His ideas are taught in *Daniel Dennett: stances, drafts and the illusion of min
 
 ## A transfer
 - Dennett took his BA in philosophy at {{Harvard|which university?}}.
-- At Harvard, Dennett studied under {{Quine|which philosopher?}}.
+- At Harvard, Dennett studied under {{W. V. Quine|which philosopher?}}.
 - Dennett transferred to Harvard after reading Quine's book {{From a Logical Point of View|what title?}}.
 related: W. V. Quine
 

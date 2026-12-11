@@ -27,12 +27,12 @@ related: Voltaire, Collège Louis-le-Grand, Henry St John Bolingbroke, Isaac New
 - Voltaire's first play, *Oedipe* (1718), carried the new {{pen name|what?}} he used ever after.
 - In England Voltaire moved in the circle of the exiled Lord {{Bolingbroke|whom?}}, and met Swift, Pope and Gay.
 - Voltaire learned the story of Newton's {{apple|what?}} from Newton's niece and later helped make it famous.
-- Voltaire's introduction to the English Newtonians and to the work of {{Locke|whom?}} came largely through the English period.
+- Voltaire's introduction to the English Newtonians and to the work of {{John Locke|whom?}} came largely through the English period.
 
 ## A burned book and an exile
 related: Lettres philosophiques, Émilie du Châtelet, Cirey, Frederick the Great
 - Voltaire's *Lettres philosophiques* (1734) was publicly burned by the royal {{hangman|whom?}}.
-- To avoid the Bastille Voltaire fled with the Marquise du {{Châtelet|whom?}} to her estate at Cirey.
+- To avoid the Bastille Voltaire fled with the Marquise du {{Émilie du Châtelet|whom?}} to her estate at Cirey.
 - Du Châtelet produced the complete French translation of Newton's {{Principia|which book?}}.
 - After du Châtelet's death in 1749 Voltaire joined the court of {{Frederick the Great|whom?}} in Prussia.
 - Voltaire's *Essai sur les mœurs* (1751) was a pioneering work of {{universal history|what kind?}}.

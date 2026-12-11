@@ -25,24 +25,24 @@ What is truth? The **correspondence** theory says a statement is true when it ma
 ## Old and medieval answers
 - {{Aristotle|who?}} said that to say of what is that it is, is true.
 related: Aristotle
-- {{Aquinas|who?}} gave the formula adequatio rei et intellectus.
+- {{Thomas Aquinas|who?}} gave the formula adequatio rei et intellectus.
 related: Thomas Aquinas
 
 ## Modern answers
-- {{Hegel|who?}} held that "the true is the whole".
+- {{G. W. F. Hegel|who?}} held that "the true is the whole".
 related: Georg Wilhelm Friedrich Hegel
-- {{Peirce|who?}} said truth is what inquiry would reach in the long run.
+- {{Charles Sanders Peirce|who?}} said truth is what inquiry would reach in the long run.
 related: Charles Sanders Peirce
-- {{James|who?}} said the true is what is useful in belief.
+- {{William James|who?}} said the true is what is useful in belief.
 related: William James
-- {{Russell|who?}} defended the correspondence theory.
+- {{Bertrand Russell|who?}} defended the correspondence theory.
 related: Bertrand Russell
-- {{Nietzsche|who?}} called truths illusions we have forgotten are illusions.
+- {{Friedrich Nietzsche|who?}} called truths illusions we have forgotten are illusions.
 related: Friedrich Nietzsche
 - {{Tarski|who?}} gave the condition that "snow is white" is true if and only if snow is white.
 related: Alfred Tarski
 - {{Ramsey|who?}} argued that "is true" is redundant.
 related: Frank P. Ramsey
 - {{Strawson|who?}} held that "is true" performs an act of agreement.
-- {{Rorty|who?}} urged giving up the idea of truth as correspondence.
+- {{Richard Rorty|who?}} urged giving up the idea of truth as correspondence.
 related: Richard Rorty

@@ -20,11 +20,11 @@ In 1964 he and van Inwagen gave examples refuting the classical conditional anal
 
 ## Origins of action
 related: agent causation, Roderick Chisholm, Thomas Reid, uncaused cause
-- Incompatibilists of this kind hold that a free decision must be caused by the {{agent|what?}} herself.
+- Libertarians who say a free decision must be caused by the person herself, and not by prior events, hold that it is caused by the {{agent|what?}}.
 - On agent-causal views, an agent is a persisting {{substance|what?}}, which cannot itself be an effect.
 - On agent-causal views an agent is, in a strict and literal sense, an {{originator|what?}} of her free decisions.
 - Defenders of agent causation hold that it answers the problem of enhanced {{control|what?}}, since the agent herself is a fundamental cause of her decisions.
-- Before Chisholm, views of this type were held by Berkeley and Thomas {{Reid|whom?}}.
+- Before Chisholm, agent causation was defended by Berkeley and Thomas {{Reid|whom?}}.
 - Chisholm's agent causation is a {{non-reductive|which?}} account: an agent's role is irreducible to event causation.
 
 ## Chisholm's cases

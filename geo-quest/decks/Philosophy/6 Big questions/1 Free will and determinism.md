@@ -33,21 +33,21 @@ related: Epicurus
 related: Augustine of Hippo
 
 ## Early modern answers
-- {{Hobbes|who?}} defined liberty as the absence of outside obstacles to doing what you want.
+- {{Thomas Hobbes|who?}} defined liberty as the absence of outside obstacles to doing what you want.
 related: Thomas Hobbes
-- {{Spinoza|who?}} said we think we are free only because we do not know the causes of our wishes.
+- {{Baruch Spinoza|who?}} said we think we are free only because we do not know the causes of our wishes.
 related: Baruch Spinoza
-- {{Leibniz|who?}} held that motives incline the will without necessitating it.
+- {{Gottfried Wilhelm Leibniz|who?}} held that motives incline the will without necessitating it.
 related: Gottfried Wilhelm Leibniz
-- {{Hume|who?}} located liberty in acting according to our own will, not in freedom from causes.
+- {{David Hume|who?}} located liberty in acting according to our own will, not in freedom from causes.
 related: David Hume
-- {{Kant|who?}} placed freedom in a self that gives itself the moral law, outside the world of appearances.
+- {{Immanuel Kant|who?}} placed freedom in a self that gives itself the moral law, outside the world of appearances.
 related: Immanuel Kant
 
 ## Modern answers
-- {{Schopenhauer|who?}} said we can do what we will, but cannot will what we will.
+- {{Arthur Schopenhauer|who?}} said we can do what we will, but cannot will what we will.
 related: Arthur Schopenhauer
-- {{Sartre|who?}} said we are "condemned to be free".
+- {{Jean-Paul Sartre|who?}} said we are "condemned to be free".
 related: Jean-Paul Sartre
 - {{P. F. Strawson|who?}} argued that our reactive attitudes, such as resentment and gratitude, are too deep to give up.
 - {{Harry Frankfurt|who?}} used thought experiments to argue that responsibility does not require being able to do otherwise.

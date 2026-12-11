@@ -25,26 +25,26 @@ You are the same person as the child in your old photographs, though almost ever
 
 ## Early answers
 - Plutarch told of the {{ship of Theseus|what puzzle?}}, whose planks were replaced one by one.
-- {{Descartes|who?}} said the self is a thinking substance.
+- {{René Descartes|who?}} said the self is a thinking substance.
 related: René Descartes
-- {{Locke|who?}} held that personal identity lies in consciousness and memory.
+- {{John Locke|who?}} held that personal identity lies in consciousness and memory.
 related: John Locke
 - Locke's example of a prince's mind entering the body of a {{cobbler|what trade?}} illustrates his view.
 - {{Joseph Butler|who?}} objected that Locke's memory view is circular.
 - {{Thomas Reid|who?}} gave the case of a brave officer who remembers being flogged as a boy.
 
 ## Two eighteenth-century views
-- {{Hume|who?}} found no self beyond a bundle of perceptions.
+- {{David Hume|who?}} found no self beyond a bundle of perceptions.
 related: David Hume
-- {{Kant|who?}} held that a single "I think" must accompany all our experiences.
+- {{Immanuel Kant|who?}} held that a single "I think" must accompany all our experiences.
 related: Immanuel Kant
 
 ## Modern answers
 - {{Bernard Williams|who?}} argued in "The Self and the Future" that bodily continuity matters to identity.
 related: Bernard Williams
-- {{Nozick|who?}} proposed that a person is the closest continuer.
+- {{Robert Nozick|who?}} proposed that a person is the closest continuer.
 related: Robert Nozick
-- {{Parfit|who?}} used the teletransporter to argue that identity is not what matters.
+- {{Derek Parfit|who?}} used the teletransporter to argue that identity is not what matters.
 related: Derek Parfit
-- {{Dennett|who?}} called the self a "center of narrative gravity".
+- {{Daniel Dennett|who?}} called the self a "center of narrative gravity".
 related: Daniel Dennett

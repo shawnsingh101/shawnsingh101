@@ -58,7 +58,7 @@ related: felicific calculus, intensity, duration, fecundity, purity, extent, Mil
 - A pleasure's {{purity|which dimension?}} is the chance of not being followed by sensations of the opposite kind.
 - The dimension that counts the number of people affected is {{extent|which?}}.
 - Bentham admitted that no one could follow the calculus {{strictly|how?}}.
-- {{Mill|which philosopher?}} later introduced the idea of "higher pleasures".
+- {{John Stuart Mill|which philosopher?}} later introduced the idea of "higher pleasures".
 - The law that equal increments of wealth bring ever smaller gains in happiness is diminishing marginal {{utility|what?}}.
 - By that law, giving a sum to the {{poor|poor or rich?}} person brings more happiness than giving it to the rich.
 
@@ -67,6 +67,6 @@ related: disappointment-prevention, greatest happiness principle, universal inte
 - Bentham's 1829 essay is the "Article on {{Utilitarianism|which?}}".
 - Bentham's principle that giving priority to security of expectations is the {{disappointment|which?}}-prevention principle.
 - Bentham saw that "the greatest happiness of the greatest number" could justify sacrifices by a {{minority|which group?}}.
-- Bentham replaced it with the {{greatest|which?}} happiness principle.
+- Bentham replaced his slogan about the largest number with the principle of {{greatest|which?}} happiness for all concerned.
 - In Bentham's egalitarian rule, the interests of each and all must count, and count {{equally|how?}}.
 - {{Green|which philosopher?}} was an early critic of utilitarian aggregation.

@@ -29,7 +29,7 @@ How far illumination is an act of God and how far a capacity God built into us h
 ## Doubt and certainty
 related: Academic skepticism, Cicero, Descartes
 - Augustine's earliest surviving work, *Contra Academicos*, is a dialogue on Academic {{skepticism|what?}}.
-- Augustine wrote it to save himself and his readers from the {{despair|what?}} that would follow if skeptics were right.
+- Augustine wrote *Contra Academicos* to save himself and his readers from the {{despair|what?}} that would follow if skeptics were right.
 - Augustine learned about skepticism not from a contemporary school but from {{Cicero|whom?}}'s Academica and Hortensius.
 - Augustine argued that even a skeptic "{{knows|what verb?}}" the Stoic criterion of truth he attacks, which shows some self-referential knowledge is certain.
 - Augustine argued that I can be certain something appears {{white|what color?}} to me even if I do not know whether it really is.
@@ -39,7 +39,7 @@ related: Academic skepticism, Cicero, Descartes
 - Augustine's *Contra Academicos* ends with a sketch of Platonic epistemology and {{ontology|what?}}.
 
 ## The cogito-like argument
-- Augustine's best-known anti-skeptical argument is similar to the Cogito of {{Descartes|whom?}}.
+- Augustine's best-known anti-skeptical argument is similar to the Cogito of {{René Descartes|whom?}}.
 - Augustine's Latin line in *The City of God* is *si fallor, {{sum|what?}}*, "if I am mistaken, I exist".
 - Augustine's argument says that even if I am in error, it would still be true that I, who am in error, {{exist|what?}}.
 - Augustine's cogito lacks the systematic importance of its Cartesian counterpart, since he does not found a whole {{philosophy|what?}} on it.

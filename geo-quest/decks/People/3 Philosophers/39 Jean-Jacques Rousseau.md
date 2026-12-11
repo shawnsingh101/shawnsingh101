@@ -45,7 +45,7 @@ related: Diderot, Encyclopédie, Dijon, Vincennes, Levasseur
 - Rousseau's five children were all left at the {{foundling|what?}} hospital.
 - {{Voltaire|whom?}} later used Rousseau's abandonment of his children against him.
 - Rousseau was walking to {{Vincennes|where?}} to visit the imprisoned Diderot when he saw the essay-competition notice.
-- The essay competition was organized by the Academy of {{Dijon|which?}}.
+- The essay competition Rousseau saw announced was organized by the Academy of {{Dijon|which?}}.
 - Rousseau's prize-winning essay is conventionally known as the {{First|which?}} Discourse.
 - Rousseau's 1752 opera was *Le Devin du {{Village|what?}}*.
 

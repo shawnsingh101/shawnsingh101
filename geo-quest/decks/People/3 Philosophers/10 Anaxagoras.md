@@ -47,7 +47,7 @@ native: Pericles = Περικλῆς Periklês (Ancient Greek)
 ## Trial and flight
 related: Lampsacus
 - Anaxagoras claimed that the Sun, traditionally considered a god, is a red-hot {{stone|what?}}.
-- Anaxagoras was charged with {{impiety|what offense?}} for this and other dangerous ideas.
+- Anaxagoras was charged with {{impiety|what offense?}} for his claim about the Sun and other dangerous ideas.
 - After the charge, Anaxagoras fled Athens and took up residence in {{Lampsacus|which city?}}.
 native: Lampsacus = Λάμψακος Lámpsakos (Ancient Greek)
 - After Anaxagoras died in 428 BC, the people of Lampsacus buried him with high honors and for many years celebrated his memory with a {{children's festival|what?}}.

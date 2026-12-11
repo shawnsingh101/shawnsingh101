@@ -32,7 +32,7 @@ His student **Zeno** defended him with paradoxes of motion. The pluralists (Empe
 
 ## Routes of inquiry
 related: Being, Ontology, Eleatic school
-- The goddess sets out two routes of inquiry: "it is" and "{{it is not|what?}}".
+- In Parmenides's poem the goddess sets out two routes of inquiry: "it is" and "{{it is not|what?}}".
 - The route "it is not" cannot be followed, because what is not can be neither {{known nor spoken|what?}}.
 - For Parmenides, whatever can be thought or spoken of must {{be|what?}}, since a thought is something rather than nothing.
 - Parmenides is regarded as the founder of {{ontology|what discipline?}}: the study of what exists, taken apart from any account of how things physically began.
@@ -43,14 +43,14 @@ native: τὸ ἐόν to eón (Ancient Greek)
 
 ## Signposts
 related: Zeno of Elea, Melissus of Samos
-- The goddess says what is, is {{ungenerated|what?}} and deathless: it neither comes into being nor passes away.
+- In Parmenides's poem the goddess says what is, is {{ungenerated|what?}} and deathless: it neither comes into being nor passes away.
 - Parmenides argued that what is cannot have come from what is not, because that would be {{nothing|what?}}.
 - Parmenides asked what need could have made what is begin {{later rather than before|when?}}, if it came from nothing.
-- The goddess argues that what is is not {{divided|what?}}, since it is alike everywhere and no part of it is more than any other.
+- In Parmenides's poem the goddess argues that what is is not {{divided|what?}}, since it is alike everywhere and no part of it is more than any other.
 - For Parmenides, what is cannot move, since motion needs a space it does not already occupy, and any empty space would be {{non-being|what?}}.
 - Parmenides rejected the {{void|what?}}, since it would have to be made of non-being.
-- The goddess describes what is as bounded on every side, "like the bulk of a well-rounded {{globe|what?}}."
-- The goddess lists the signposts of what is: ungenerated and deathless, whole and uniform, {{still and perfect|what?}}.
+- In Parmenides's poem the goddess describes what is as bounded on every side, "like the bulk of a well-rounded {{globe|what?}}."
+- In Parmenides's poem the goddess lists the signposts of what is: ungenerated and deathless, whole and uniform, {{still and perfect|what?}}.
 - Which attributes does the goddess prove of what is? (the program announced at the start of her account)
 ```parts
 # any order
@@ -84,7 +84,7 @@ native: reductio ad absurdum (Latin)
 - Parmenides's concepts of being and non-being are defined by the law of {{noncontradiction|what law?}}: since being is it cannot not be, and since non-being is not it cannot be.
 - The pluralist systems of Empedocles, Anaxagoras and the {{atomists|whom?}} have been seen as responses to Parmenides.
 - Plato held that true knowledge must be grounded in something that does not {{change|what?}}, which Plato's own Forms satisfy, and he gave this view to Parmenides in a dialogue.
-- {{Heidegger|whom?}} revisited Parmenides's concept of eternal being, and described Parmenides as the first to create a unified concept of being and non-being.
+- {{Martin Heidegger|whom?}} revisited Parmenides's concept of eternal being, and described Parmenides as the first to create a unified concept of being and non-being.
 
 ## Readings and doubts
 - Melissus built on Parmenides by proposing a {{continuous eternal|what?}} being, not a constant existence of the present; many later readers treated Parmenides as a strict monist like him.

@@ -37,7 +37,7 @@ related: Francis Bacon
 - {{Ernst Kapp|who?}} first used the phrase "philosophy of technology" in 1877.
 - {{Marx|who?}} analyzed labor, industry and machinery.
 related: Karl Marx
-- {{Heidegger|who?}} saw technology's hidden essence as Gestell, or Enframing.
+- {{Martin Heidegger|who?}} saw technology's hidden essence as Gestell, or Enframing.
 related: Martin Heidegger
 - Heidegger held that Enframing is both the greatest {{danger|what?}} and the greatest possibility.
 - {{Jacques Ellul|who?}} held that the modern technological system serves its own efficiency, not human welfare.

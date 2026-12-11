@@ -51,9 +51,9 @@ related: Artemision, Socrates, Euripides
 - Heraclitus is said to have written a single work, later called {{On Nature|what title?}}, and to have dedicated it in the temple of Artemis.
 native: Περὶ φύσεως Perì phýseōs (Ancient Greek)
 - Of Heraclitus's book, about {{a hundred|how many?}} fragments survive, quoted by other authors; the book itself is lost.
-- The opening sentence was so ambiguous that Aristotle noted it was hard to tell whether "forever" belongs to {{being|what?}} or to "prove".
+- The opening sentence of Heraclitus's book was so ambiguous that Aristotle noted it was hard to tell whether "forever" belongs to {{being|what?}} or to "prove".
 - When Euripides gave Socrates a copy of Heraclitus's book, Socrates said the parts he understood were excellent, and added that it needs a {{Delian diver|whom?}} to get to the bottom of it.
-- The book's style imitates {{oracles|what?}}: short, dense sayings in which a single word carries several meanings.
+- The style of Heraclitus's book imitates {{oracles|what?}}: short, dense sayings in which a single word carries several meanings.
 - Heraclitus wrote that "{{nature|what?}} loves to hide" and that a hidden connection is stronger than an obvious one.
 
 ## Nicknames

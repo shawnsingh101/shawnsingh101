@@ -51,5 +51,5 @@ related: Gottlob Frege, Bertrand Russell
 
 ## Against identity materialism
 - Kripke argued that the supposed identity of pain with C-fibers firing could not be {{necessary|which modality?}}, since pain is conceivably separable from the firing.
-- Kripke's views opposed those of {{Quine|which philosopher?}}, who rejected essentialism and modal logic.
+- Kripke's views opposed those of {{W. V. Quine|which philosopher?}}, who rejected essentialism and modal logic.
 related: W. V. Quine

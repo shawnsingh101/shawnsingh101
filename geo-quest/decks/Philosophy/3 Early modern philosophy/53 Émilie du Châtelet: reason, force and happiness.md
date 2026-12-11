@@ -33,7 +33,7 @@ In the preface to her translation of Mandeville's *Fable of the Bees*, her first
 - Du Châtelet treated space and time as representations of relationships between {{coexisting bodies|what?}}, not as substances.
 
 ## Living forces
-- In the vis viva debate she took the side of {{Leibniz|which philosopher?}}.
+- In the vis viva debate she took the side of {{Gottfried Wilhelm Leibniz|which philosopher?}}.
 - She held that a body's force is measured by mass times the square of its {{velocity|what quantity?}}.
 - In 1741 she published a reply to {{Mairan|who?}}, secretary of the Academy of Sciences.
 - Kant's first publication, in {{1747|which year?}}, took up the question of living forces.

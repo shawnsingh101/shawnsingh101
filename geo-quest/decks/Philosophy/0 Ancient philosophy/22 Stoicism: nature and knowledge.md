@@ -82,7 +82,7 @@ related: Plato's Timaeus
 - The Stoics held that the ruling part of the soul is the {{commanding faculty|what?}}, hegemonikon in Greek.
 - According to Aetius, the Stoics held that humans acquire reason at age {{seven|how old?}}.
 - Chrysippus held that the {{heart|which organ?}}, not the brain, is the seat of intelligence, a view Galen scorned.
-- The Stoics rejected the Platonic division of the soul and in this returned to the {{Socratic|whose?}} view that action reflects the mind's single judgment.
+- The Stoics rejected the Platonic division of the soul and in rejecting it returned to the {{Socratic|whose?}} view that action reflects the mind's single judgment.
 related: Galen, Socrates
 
 ## Knowledge

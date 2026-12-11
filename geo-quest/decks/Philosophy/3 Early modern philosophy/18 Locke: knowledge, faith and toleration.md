@@ -31,7 +31,7 @@ related: knowledge, demonstration, intuition, sensitive knowledge
 - Locke held that our knowledge of our own {{existence|what?}} has the highest certainty.
 - Locke held that God's existence can be known by {{demonstration|what?}}.
 - Locke held that we can know {{mathematics|what subject?}} and morality with certainty.
-- Locke held that we know them because we make those ideas as ideal {{models|what?}}.
+- Locke held that we know mathematics and morality because we make those ideas as ideal {{models|what?}}.
 - Locke held that knowledge of external things is limited to what we are presently {{experiencing|what?}}.
 - Locke's problem for his own definition is that we may be trapped in the circle of our own {{ideas|what?}}.
 

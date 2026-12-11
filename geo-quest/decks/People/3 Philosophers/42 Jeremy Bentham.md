@@ -32,7 +32,7 @@ related: Jeremiah Bentham, Westminster School, Queen's College, Blackstone, Becc
 - At Oxford Bentham heard lectures by {{Blackstone|which jurist?}}.
 - Bentham was called to the Bar in {{1769|which year?}}.
 - Bentham found the utility principle in Hume, Helvétius and {{Beccaria|which Italian reformer?}}.
-- Bentham felt as if "scales had fallen from my eyes" on reading {{Hume|which philosopher?}}.
+- Bentham felt as if "scales had fallen from my eyes" on reading {{David Hume|which philosopher?}}.
 
 ## The word and the sect
 related: Fragment on Government, Shelburne, Dumont, utilitarian

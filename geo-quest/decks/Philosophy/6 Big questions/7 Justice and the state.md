@@ -31,19 +31,19 @@ related: Plato
 related: Aristotle
 - {{Augustine|who?}} said a state without justice is like a band of robbers.
 related: Augustine of Hippo
-- {{Aquinas|who?}} held that an unjust law is no true law.
+- {{Thomas Aquinas|who?}} held that an unjust law is no true law.
 related: Thomas Aquinas
 
 ## Early modern answers
-- {{Hobbes|who?}} said that without a sovereign life is "solitary, poor, nasty, brutish, and short".
+- {{Thomas Hobbes|who?}} said that without a sovereign life is "solitary, poor, nasty, brutish, and short".
 related: Thomas Hobbes
-- {{Locke|who?}} grounded rights to life, liberty and property in natural law and consent.
+- {{John Locke|who?}} grounded rights to life, liberty and property in natural law and consent.
 related: John Locke
-- {{Rousseau|who?}} said legitimate authority rests on the general will.
+- {{Jean-Jacques Rousseau|who?}} said legitimate authority rests on the general will.
 related: Jean-Jacques Rousseau
-- {{Hume|who?}} called justice an artificial virtue built on convention.
+- {{David Hume|who?}} called justice an artificial virtue built on convention.
 related: David Hume
-- {{Kant|who?}} founded right on freedom under universal law.
+- {{Immanuel Kant|who?}} founded right on freedom under universal law.
 related: Immanuel Kant
 - {{Mary Wollstonecraft|who?}} demanded rights for women on the same rational basis.
 related: Mary Wollstonecraft
@@ -51,13 +51,13 @@ related: Mary Wollstonecraft
 related: Karl Marx
 
 ## Modern answers
-- {{Rawls|who?}} asked what principles we would choose behind a veil of ignorance.
+- {{John Rawls|who?}} asked what principles we would choose behind a veil of ignorance.
 related: John Rawls
-- {{Nozick|who?}} replied that only a minimal state is justified.
+- {{Robert Nozick|who?}} replied that only a minimal state is justified.
 related: Robert Nozick
-- {{Arendt|who?}} stressed the right to have rights.
+- {{Hannah Arendt|who?}} stressed the right to have rights.
 related: Hannah Arendt
-- {{Nussbaum|who?}} measured justice by what people are able to do and to be.
+- {{Martha Nussbaum|who?}} measured justice by what people are able to do and to be.
 related: Martha Nussbaum
-- {{Singer|who?}} pressed the claims of distant strangers.
+- {{Peter Singer|who?}} pressed the claims of distant strangers.
 related: Peter Singer

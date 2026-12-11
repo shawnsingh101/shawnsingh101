@@ -22,7 +22,7 @@ From 1809 to 1827 he worked on an unfinished history of the world in stages, *Th
 
 ## Friends at Tübingen
 related: Schelling, Tübingen, Hegel, Hölderlin, Jena
-- At the Tübingen seminary Schelling's friends were {{Hegel|whom?}} and Hölderlin.
+- At the Tübingen seminary Schelling's friends were {{G. W. F. Hegel|whom?}} and Hölderlin.
 - Schelling taught at {{Jena|which university?}} from 1798 to 1803, alongside the early romantics.
 - In 1841 Schelling took Hegel's old chair in {{Berlin|which city?}}.
 - Schelling's Berlin audience included Kierkegaard, {{Engels|whom?}} and Bakunin.
@@ -31,6 +31,6 @@ related: Schelling, Tübingen, Hegel, Hölderlin, Jena
 related: Naturphilosophie, identity, evil, Ages of the World
 - Schelling answered Kant's split between the natural world and the thinking subject with a philosophy of {{nature|what?}} alongside a transcendental philosophy of the subject.
 - Schelling's later system posits an absolute {{identity|what?}} of nature and mind.
-- Schelling's 1809 essay on human freedom opposed the fatalism of {{Spinoza|whom?}}.
+- Schelling's 1809 essay on human freedom opposed the fatalism of {{Baruch Spinoza|whom?}}.
 - Schelling argued that evil is a real possibility of {{freedom|what?}}.
 - Schelling worked from 1809 to 1827 on an unfinished work called *The {{Ages|what?}} of the World*.

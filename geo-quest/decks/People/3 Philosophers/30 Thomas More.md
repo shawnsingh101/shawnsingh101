@@ -27,7 +27,7 @@ He was executed in 1535 for failing to recognize the legislation of 1532-34 that
 related: Margaret Roper, Grocyn, Linacre
 - More was first called a "man for all {{seasons|what?}}" by Erasmus.
 - More studied Greek with the Italian-educated scholars William Grocyn, Thomas {{Linacre|whom?}} and William Lily.
-- More encouraged {{Erasmus|whom?}} to learn Greek.
+- More encouraged {{Desiderius Erasmus|whom?}} to learn Greek.
 - More's early morning hours were devoted to study and {{reflection|what?}}.
 - Erasmus said More's home could be called "another {{Platonic|whose?}} academy".
 - More's daughters received the same education as his {{son|whom?}}.

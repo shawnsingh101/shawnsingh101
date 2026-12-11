@@ -39,7 +39,7 @@ Hegel :: dialectics
 Lacan :: psychoanalysis
 Marx :: the critique of ideology
 ```
-- Žižek: "Even Lacan is just a tool for me to read {{Hegel|whom?}}."
+- Žižek: "Even Lacan is just a tool for me to read {{G. W. F. Hegel|whom?}}."
 - The Ljubljana school, of which Žižek was a founder, set out to unite German idealism, Marxism and {{psychoanalysis|what?}}.
 
 ## Ideology

@@ -50,7 +50,7 @@ related: History of England, Advocates Library, Rousseau, Dialogues
 - In 1752 Hume became librarian of the {{Advocates|which?}} Library in Edinburgh.
 - Hume's *History of {{England|which country?}}* appeared in six volumes from 1754 to 1762.
 - In 1763 Hume went to Paris as secretary to the British {{ambassador|whom?}}.
-- Hume hosted the refugee {{Rousseau|whom?}} in 1766.
+- Hume hosted the refugee {{Jean-Jacques Rousseau|whom?}} in 1766.
 - Hume's friendship with Rousseau turned sour because of Rousseau's {{paranoia|what?}}.
 - Hume died in {{1776|which year?}}.
 - Hume's *Dialogues concerning Natural {{Religion|what?}}* appeared posthumously in 1779.

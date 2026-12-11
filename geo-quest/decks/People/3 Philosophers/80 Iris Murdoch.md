@@ -41,9 +41,9 @@ Her ideas are taught in *Iris Murdoch: attention and the Good*.
 
 ## Teaching and first books
 - Murdoch studied philosophy as a postgraduate at Newnham College, {{Cambridge|which university?}}.
-- Murdoch met {{Wittgenstein|who?}} but never heard him lecture.
+- Murdoch met {{Ludwig Wittgenstein|who?}} but never heard him lecture.
 - Murdoch became a fellow of {{St Anne's|which college?}} College, Oxford, in 1948.
-- Murdoch wrote the first English monograph on {{Sartre|which philosopher?}}.
+- Murdoch wrote the first English monograph on {{Jean-Paul Sartre|which philosopher?}}.
 - Murdoch's first novel was Under the {{Net|what word?}}.
 
 ## Marriage and honours

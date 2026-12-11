@@ -34,7 +34,7 @@ related: Cleveland, Holocaust
 ## Studies
 related: Yale University, Heidelberg University, Georg Wilhelm Friedrich Hegel
 - Butler took a doctorate at {{Yale|which university?}} in 1984.
-- Butler's doctorate traced how twentieth-century French thinkers read {{Hegel|which philosopher?}}.
+- Butler's doctorate traced how twentieth-century French thinkers read {{G. W. F. Hegel|which philosopher?}}.
 native: Georg Wilhelm Friedrich Hegel (German)
 - Before finishing their doctorate, Butler spent a Fulbright year at {{Heidelberg|which German university?}}.
 
