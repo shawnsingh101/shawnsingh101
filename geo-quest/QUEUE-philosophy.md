@@ -33,7 +33,7 @@ Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and crit
 - Analytic: (Wittgenstein, Carnap, Popper done v1.105; Quine v1.106; Rawls, Kripke v1.107; Nozick, Parfit v1.108; Nagel, Searle, Dennett, Chalmers v1.109; Singer v1.110).
 - Continental: (Heidegger, Sartre, Merleau-Ponty, Gadamer, Arendt done v1.110; Foucault, Habermas, Beauvoir and others already exist; shelve
   them in Philosophy with `shelves:` or `also in:`).
-- Science: Kuhn, Feyerabend (done v1.112). 21st century: philosophy of mind and AI, effective altruism, philosophy of technology.
+- Science: Kuhn, Feyerabend (done v1.112). 21st century (done v1.116: MacAskill, Ord, Bostrom, Floridi; effective altruism and philosophy of technology topic decks).
 - **Women and others Russell left out:** Hypatia (done v1.114), Hildegard of Bingen (done v1.114), Elisabeth of Bohemia (done v1.113), Anne Conway (done v1.113), Margaret Cavendish (done v1.113),
   Émilie du Châtelet (done v1.113), Mary Wollstonecraft (done v1.114), Hannah Arendt (done), G. E. M. Anscombe (done v1.111), Philippa Foot (done v1.111), Iris Murdoch (done v1.112), Martha Nussbaum (done v1.112).
 

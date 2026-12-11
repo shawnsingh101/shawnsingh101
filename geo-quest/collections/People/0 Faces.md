@@ -95,6 +95,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q215263 Daniel Dennett
 - Q366123 David Chalmers
 - Q211539 Peter Singer
+- Q20684655 William MacAskill
+- Q7811863 Toby Ord
+- Q460475 Nick Bostrom
+- Q214119 Luciano Floridi
 
 ## German philosophy
 - Q9312 Immanuel Kant
