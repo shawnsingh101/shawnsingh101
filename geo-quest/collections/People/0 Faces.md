@@ -78,17 +78,23 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q295012 John Searle
 - Q215263 Daniel Dennett
 - Q366123 David Chalmers
+- Q211539 Peter Singer
 
 ## German philosophy
 - Q9312 Immanuel Kant
 - Q9235 Georg Wilhelm Friedrich Hegel
 - Q38193 Arthur Schopenhauer
 - Q9358 Friedrich Nietzsche
+- Q48301 Martin Heidegger
+- Q76356 Hans-Georg Gadamer
+- Q60025 Hannah Arendt
 
 ## French and American philosophy
 - Q42156 Henri Bergson
 - Q125249 William James
 - Q131805 John Dewey
+- Q9364 Jean-Paul Sartre
+- Q212639 Maurice Merleau-Ponty
 
 ## Mathematics and physics
 - Q17455 John von Neumann
