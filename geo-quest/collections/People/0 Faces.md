@@ -119,6 +119,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q34670 Albert Camus
 - Q153034 Emmanuel Levinas
 - Q192066 Paul Ricœur
+- Q187520 Charles Sanders Peirce
+- Q6512 Søren Kierkegaard
+- Q9381 Adam Smith
+- Q243757 A. J. Ayer
 
 ## Mathematics and physics
 - Q17455 John von Neumann
