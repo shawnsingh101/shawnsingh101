@@ -49,6 +49,6 @@ related: University of Canterbury, New Zealand, London School of Economics
 - Popper published *The Open Society and Its Enemies*, his critique of {{totalitarianism|what?}}, in 1945.
 - In 1946 Popper moved to England to teach at the {{London School of Economics|which institution?}}.
 - Popper became professor of logic and scientific method at the {{University of London|which university?}} in 1949.
-- In postwar Britain, Popper was ill at ease with a philosophical milieu he saw as fixated on trivial linguistic concerns dictated by {{Wittgenstein|whom?}}, whom he considered his nemesis.
+- In postwar Britain, Popper was ill at ease with a philosophical milieu he saw as fixated on trivial linguistic concerns dictated by {{Ludwig Wittgenstein|whom?}}, whom he considered his nemesis.
 native: Ludwig Wittgenstein (German)
 - Later in life, critics said that Popper's account of science was too {{prescriptive|what?}}, and relied too heavily on the logic of falsification.

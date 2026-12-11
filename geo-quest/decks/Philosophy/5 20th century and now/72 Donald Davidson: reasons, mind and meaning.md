@@ -23,7 +23,7 @@ A theory of meaning for a language should be modeled on Tarski's theory of truth
 ## A Harvard classicist turns analytic
 related: Donald Davidson, Quine, Harvard, Berkeley
 - Davidson's dissertation was on Plato's {{Philebus|which dialogue?}}.
-- Davidson's analytic turn came largely under the influence of his teacher {{Quine|whom?}}.
+- Davidson's analytic turn came largely under the influence of his teacher {{W. V. Quine|whom?}}.
 - From 1981 until his death Davidson taught at the University of California, {{Berkeley|where?}}.
 
 ## Mind, action and meaning

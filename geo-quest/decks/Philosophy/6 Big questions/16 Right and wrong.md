@@ -34,34 +34,34 @@ Two questions run together. In **normative ethics**: what should we do? In **met
 related: Plato
 - {{Aristotle|who?}} grounded morality in virtue and the mean.
 related: Aristotle
-- {{Kant|who?}} grounded morality in the categorical imperative.
+- {{Immanuel Kant|who?}} grounded morality in the categorical imperative.
 related: Immanuel Kant
 
 ## Consequences
-- {{Bentham|who?}} judged acts by their effect on happiness.
+- {{Jeremy Bentham|who?}} judged acts by their effect on happiness.
 related: Jeremy Bentham
-- {{Mill|who?}} refined utilitarianism with higher and lower pleasures.
+- {{John Stuart Mill|who?}} refined utilitarianism with higher and lower pleasures.
 related: John Stuart Mill
-- {{Singer|who?}} extended impartial concern to animals and the distant poor.
+- {{Peter Singer|who?}} extended impartial concern to animals and the distant poor.
 related: Peter Singer
 
 ## Metaethics
-- {{Hume|who?}} said you cannot derive an "ought" from an "is".
+- {{David Hume|who?}} said you cannot derive an "ought" from an "is".
 related: David Hume
 - {{G. E. Moore|who?}} argued in Principia Ethica that "good" cannot be defined.
-- {{Ayer|who?}} held that moral talk expresses attitudes.
+- {{A. J. Ayer|who?}} held that moral talk expresses attitudes.
 related: A. J. Ayer
 - {{Hare|who?}} held that moral judgments are prescriptions.
 - {{J. L. Mackie|who?}} held in 1977 that moral values are not part of the world.
 
 ## Recent turns
-- {{Anscombe|who?}} coined "consequentialism" and attacked it.
+- {{Elizabeth Anscombe|who?}} coined "consequentialism" and attacked it.
 related: Elizabeth Anscombe
-- {{Foot|who?}} revived virtue ethics.
+- {{Philippa Foot|who?}} revived virtue ethics.
 related: Philippa Foot
-- {{Rawls|who?}} developed contractualism.
+- {{John Rawls|who?}} developed contractualism.
 related: John Rawls
-- {{Williams|who?}} argued that moral theories flatten moral life.
+- {{Bernard Williams|who?}} argued that moral theories flatten moral life.
 related: Bernard Williams
-- {{Parfit|who?}} defended an objective view of reasons.
+- {{Derek Parfit|who?}} defended an objective view of reasons.
 related: Derek Parfit

@@ -52,4 +52,4 @@ related: Ludwig Wittgenstein
 ## Posts and end
 - Anscombe was a fellow of {{Somerville|which college?}} College, Oxford, from 1946.
 - Anscombe became Professor of Philosophy at {{Cambridge|which university?}} in 1970.
-- Anscombe is buried beside {{Wittgenstein|who?}} in Cambridge.
+- Anscombe is buried beside {{Ludwig Wittgenstein|who?}} in Cambridge.

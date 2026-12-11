@@ -27,7 +27,7 @@ Arguments for God fall into types. The **ontological** argument reasons from the
 ## Medieval answers
 - {{Anselm|who?}} argued that God is that than which nothing greater can be thought.
 related: Anselm of Canterbury
-- {{Aquinas|who?}} gave five ways from the world, such as motion and causation.
+- {{Thomas Aquinas|who?}} gave five ways from the world, such as motion and causation.
 related: Thomas Aquinas
 - {{Augustine|who?}} answered the problem of evil with free will.
 related: Augustine of Hippo
@@ -35,15 +35,15 @@ related: Augustine of Hippo
 related: Boethius
 
 ## Early modern answers
-- {{Descartes|who?}} argued from the idea of a perfect being.
+- {{René Descartes|who?}} argued from the idea of a perfect being.
 related: René Descartes
-- {{Spinoza|who?}} identified God with Nature.
+- {{Baruch Spinoza|who?}} identified God with Nature.
 related: Baruch Spinoza
-- {{Leibniz|who?}} argued that ours is the best of all possible worlds.
+- {{Gottfried Wilhelm Leibniz|who?}} argued that ours is the best of all possible worlds.
 related: Gottfried Wilhelm Leibniz
-- {{Hume|who?}}'s Dialogues attacked the design argument.
+- {{David Hume|who?}}'s Dialogues attacked the design argument.
 related: David Hume
-- {{Kant|who?}} said existence is not a predicate, and rejected the proofs while keeping God as a postulate of morals.
+- {{Immanuel Kant|who?}} said existence is not a predicate, and rejected the proofs while keeping God as a postulate of morals.
 related: Immanuel Kant
 
 ## Modern answers
@@ -51,9 +51,9 @@ related: Immanuel Kant
 related: Blaise Pascal
 - {{William James|who?}} defended a right to believe on insufficient evidence.
 related: William James
-- {{Nietzsche|who?}} wrote that God is dead.
+- {{Friedrich Nietzsche|who?}} wrote that God is dead.
 related: Friedrich Nietzsche
-- {{Russell|who?}} said that if he met God he would say there was not enough evidence.
+- {{Bertrand Russell|who?}} said that if he met God he would say there was not enough evidence.
 related: Bertrand Russell
 
 ## Terms to know

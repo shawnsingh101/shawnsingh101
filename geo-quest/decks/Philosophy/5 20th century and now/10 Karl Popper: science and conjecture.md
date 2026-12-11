@@ -78,7 +78,7 @@ related: Three worlds, Objective knowledge
 - In the essay "Epistemology Without a Knowing Subject", Popper argued that objective knowledge requires neither mental states nor a {{knower|what?}} who possesses it.
 - Popper placed the growth of knowledge in the context of animal and human {{evolution|what?}}, where species fashion their own environment, as beavers do with dams.
 - Popper described our myths, ideas, art works and scientific theories as {{intellectual products|what?}} that shape our environment.
-- Popper's lectures on this theme, given in 1978, were the Tanner Lectures called "{{Three Worlds|what?}}".
+- Popper's 1978 lectures on his theory of objective knowledge were the Tanner Lectures called "{{Three Worlds|what?}}".
 
 ## Objections
 related: Thomas Kuhn, Imre Lakatos, Hilary Putnam

@@ -70,4 +70,4 @@ related: Hume, Rousseau, justice, jurisprudence
 - Some critics, such as Campbell and Raphael, read the *Theory* as descriptive psychology or {{sociology|which?}} rather than normative moral theory.
 - Smith's fine-grained, particularist moral theory may be too particularist to sustain a universally applicable theory of {{justice|what?}}, some scholars suggest.
 - Smith planned a systematic account of justice from his lectures on {{jurisprudence|what?}}, but the manuscript was never finished and he had it burned.
-- Some read Smith as echoing {{Rousseau|whom?}}'s worry about the corruption wrought by commerce, while others read him as a critic of that worry.
+- Some read Smith as echoing {{Jean-Jacques Rousseau|whom?}}'s worry about the corruption wrought by commerce, while others read him as a critic of that worry.

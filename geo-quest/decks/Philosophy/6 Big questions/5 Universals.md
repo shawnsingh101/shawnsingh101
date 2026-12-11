@@ -32,25 +32,25 @@ related: Aristotle
 related: Boethius
 - {{Avicenna|who?}} distinguished a nature considered in itself from the nature in things and in minds.
 related: Avicenna
-- {{Aquinas|who?}} held a moderate realism in which the form is in things and the mind abstracts it.
+- {{Thomas Aquinas|who?}} held a moderate realism in which the form is in things and the mind abstracts it.
 related: Thomas Aquinas
 - {{Duns Scotus|who?}} posited a common nature made individual by a "thisness".
 related: John Duns Scotus
-- {{Ockham|who?}} denied that universals exist outside the mind.
+- {{William of Ockham|who?}} denied that universals exist outside the mind.
 related: William of Ockham
 
 ## Early modern answers
-- {{Locke|who?}} held that general ideas are made by leaving out differences between cases.
+- {{John Locke|who?}} held that general ideas are made by leaving out differences between cases.
 related: John Locke
-- {{Berkeley|who?}} attacked abstract general ideas altogether.
+- {{George Berkeley|who?}} attacked abstract general ideas altogether.
 related: George Berkeley
-- {{Hume|who?}} said a general term is tied to a particular idea that recalls others like it.
+- {{David Hume|who?}} said a general term is tied to a particular idea that recalls others like it.
 related: David Hume
 
 ## Modern answers
-- {{Russell|who?}} argued that relations such as "being north of" force us to admit universals.
+- {{Bertrand Russell|who?}} argued that relations such as "being north of" force us to admit universals.
 related: Bertrand Russell
-- {{Wittgenstein|who?}} replaced a shared essence with the idea of family resemblance.
+- {{Ludwig Wittgenstein|who?}} replaced a shared essence with the idea of family resemblance.
 related: Ludwig Wittgenstein
-- {{Quine|who?}} asked what we are committed to when we quantify, and defended a sparing ontology.
+- {{W. V. Quine|who?}} asked what we are committed to when we quantify, and defended a sparing ontology.
 related: Willard Van Orman Quine

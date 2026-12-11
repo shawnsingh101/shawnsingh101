@@ -30,25 +30,25 @@ related: Plato
 related: Aristotle
 - {{Plotinus|who?}} made beauty a gleam of the One in matter.
 related: Plotinus
-- {{Aquinas|who?}} said the beautiful needs integrity, proportion and clarity.
+- {{Thomas Aquinas|who?}} said the beautiful needs integrity, proportion and clarity.
 related: Thomas Aquinas
 
 ## Early modern and modern answers
-- {{Hume|who?}} argued in "Of the Standard of Taste" for a standard set by ideal critics.
+- {{David Hume|who?}} argued in "Of the Standard of Taste" for a standard set by ideal critics.
 related: David Hume
 - {{Burke|who?}} distinguished the sublime from the beautiful.
 related: Edmund Burke
-- {{Kant|who?}} said a judgment of taste rests on disinterested pleasure.
+- {{Immanuel Kant|who?}} said a judgment of taste rests on disinterested pleasure.
 related: Immanuel Kant
-- {{Hegel|who?}} called art the sensuous appearance of the Idea.
+- {{G. W. F. Hegel|who?}} called art the sensuous appearance of the Idea.
 related: Georg Wilhelm Friedrich Hegel
-- {{Schopenhauer|who?}} held that art, above all music, gives a pause from the will.
+- {{Arthur Schopenhauer|who?}} held that art, above all music, gives a pause from the will.
 related: Arthur Schopenhauer
-- {{Nietzsche|who?}} saw tragedy born of the Apollonian and the Dionysian.
+- {{Friedrich Nietzsche|who?}} saw tragedy born of the Apollonian and the Dionysian.
 related: Friedrich Nietzsche
 
 ## Expression and experience
 - {{Tolstoy|who?}} said art communicates feeling.
-- {{Dewey|who?}} wrote Art as Experience.
+- {{John Dewey|who?}} wrote Art as Experience.
 related: John Dewey
 - {{Arthur Danto|who?}} used Warhol's Brillo Boxes to argue that what makes something art depends on an "artworld".

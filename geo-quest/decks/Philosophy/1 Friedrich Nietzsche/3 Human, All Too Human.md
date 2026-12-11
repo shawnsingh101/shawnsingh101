@@ -43,7 +43,7 @@ related: Free will, Determinism, Paul Rée
 - In Nietzsche's waterfall aphorism in *Human, All Too Human*, each turn of the waves only looks free: an all-knowing mind could {{calculate|do what?}} every one, and every human act too.
 - In *Human, All Too Human*, Nietzsche argues that a man's belief in his own free will is itself part of the calculable {{mechanism|what?}}.
 - Nietzsche named the section on moral feelings in *Human, All Too Human* after a book by his friend Paul {{Rée|whom?}}.
-- In *Human, All Too Human*, Nietzsche challenges the Christian idea of good and evil as {{Schopenhauer|who?}} had philosophized it.
+- In *Human, All Too Human*, Nietzsche challenges the Christian idea of good and evil as {{Arthur Schopenhauer|who?}} had philosophized it.
 
 ## Religion and art
 related: Christianity, Genius, Richard Wagner

@@ -49,7 +49,7 @@ related: Sittlichkeit, family, civil society, state, estates, monarch
 
 ## The market's cost
 related: Adam Smith, poverty, civil society, Marx, welfare
-- On the market, Hegel partly agreed with {{Smith|which economist?}}.
+- On the market, Hegel partly agreed with {{Adam Smith|which economist?}}.
 - Hegel thought the market turns subjective selfishness into a contribution to the needs of {{everyone|whom?}} else.
 - Hegel denied that general plenty would {{trickle|which verb?}} down through society.
 - Hegel held that an unfettered market produces a class caught in a spiral of {{poverty|what?}}.

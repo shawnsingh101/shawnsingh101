@@ -40,7 +40,7 @@ His lectures on internal time-consciousness were edited by his students Edith St
 - Husserl's term for the suspension of our assumption that the world exists independently is the {{epoché|what Greek word?}}.
 - Husserl called our ordinary, unreflective stance toward the world the {{natural attitude|what?}}.
 - Husserl presented the phenomenological reductions in his 1913 work {{Ideas|what title?}}.
-- Husserl's turn to transcendental consciousness was later criticized by {{Sartre|which philosopher?}}.
+- Husserl's turn to transcendental consciousness was later criticized by {{Jean-Paul Sartre|which philosopher?}}.
 
 ## Other minds
 - In the Cartesian Meditations, Husserl wished to show the impossibility of {{solipsism|what?}}.

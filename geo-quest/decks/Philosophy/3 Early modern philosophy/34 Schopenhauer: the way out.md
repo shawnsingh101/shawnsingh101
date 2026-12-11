@@ -42,7 +42,7 @@ related: music, Wagner, Nietzsche, Abbild
 - In his analogy, the melodies correspond to the {{human|which?}} world.
 - Music offers feelings abstracted from their {{circumstances|what?}}.
 - Music does not evoke the {{compassion|what?}} that comes from identifying with another's suffering.
-- Two figures drawn to Schopenhauer's theory of music were Wagner and {{Nietzsche|which philosopher?}}.
+- Two figures drawn to Schopenhauer's theory of music were Wagner and {{Friedrich Nietzsche|which philosopher?}}.
 
 ## One humanity
 related: compassion, Kant, tormentor, intelligible character

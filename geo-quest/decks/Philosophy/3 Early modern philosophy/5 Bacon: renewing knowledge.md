@@ -45,7 +45,7 @@ related: scholasticism, alchemy, ant spider bee, Aristotle
 - Bacon wanted to "purge" knowledge of two sorts of "{{rovers|what?}}".
 - The first sort of rover was the frivolous disputations of {{scholasticism|what?}}.
 - The second sort was the blind experiments of {{alchemists|whom?}}.
-- Bacon laid the blame for this marriage of vain notions and blind experiments at the door of the {{universities|what?}} of Europe.
+- Bacon laid the blame for the marriage of vain notions and blind experiments in the sciences at the door of the {{universities|what?}} of Europe.
 - In the *Advancement of Learning*, Bacon defended learning against divines, politicians and the {{learned|whom?}} themselves.
 - Bacon held that the Fall was caused not by the pursuit of natural knowledge but by "the proud knowledge of good and {{evil|what?}}".
 - Bacon criticized "delicate learning", by which he meant {{humanism|what?}}, for excessive admiration of eloquence.

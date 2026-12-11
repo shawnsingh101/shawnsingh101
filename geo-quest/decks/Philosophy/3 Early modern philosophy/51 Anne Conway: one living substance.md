@@ -43,11 +43,11 @@ related: René Descartes
 - Conway held that divine punishment aims at eventual {{restoration|what?}}.
 
 ## Opponents
-- Conway faulted Spinoza and {{Hobbes|who?}} for conflating God with creation.
+- Conway faulted Spinoza and {{Thomas Hobbes|who?}} for conflating God with creation.
 - Conway argued against Descartes that nature is inherently alive and {{perceptive|what?}}.
 related: Baruch Spinoza
 
 ## Influence
-- In 1697 {{Leibniz|which philosopher?}} wrote that his views came close to those of the late Countess of Conway.
+- In 1697 {{Gottfried Wilhelm Leibniz|which philosopher?}} wrote that his views came close to those of the late Countess of Conway.
 - Leibniz probably obtained his Latin copy from Francis Mercury van {{Helmont|who?}}.
 related: Gottfried Leibniz

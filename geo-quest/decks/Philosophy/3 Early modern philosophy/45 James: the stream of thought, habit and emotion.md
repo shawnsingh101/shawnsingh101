@@ -32,7 +32,7 @@ related: Principles of Psychology, introspection, blooming buzzing confusion, Hu
 - *The Principles of Psychology* appeared in {{1890|which year?}}.
 - James described a baby's impression of the world as "one great blooming, {{buzzing|what?}} confusion".
 - James defined introspection as looking into our own minds and {{reporting|what?}} what we discover.
-- The book influenced Husserl, Russell, Dewey and {{Wittgenstein|which philosopher?}}.
+- The book influenced Husserl, Russell, Dewey and {{Ludwig Wittgenstein|which philosopher?}}.
 
 ## River of thought
 related: stream of thought, sciousness, fringes, flights and perchings, interest, attention

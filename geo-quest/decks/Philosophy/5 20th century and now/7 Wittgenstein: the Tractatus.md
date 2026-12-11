@@ -91,4 +91,4 @@ related: Wittgenstein's ladder
 related: Vienna Circle, Bertrand Russell
 - The {{Vienna Circle|which group?}}'s logical empiricism was indebted to the *Tractatus*'s account of logic as tautologous and of philosophy as concerned with logical syntax.
 - Wittgenstein's later *Philosophical Investigations* is best understood, he said in its preface, against the background of his {{old thoughts|what?}} in the *Tractatus*.
-- Wittgenstein's logical atomism had been strongly influenced by {{Russell|whom?}}'s own logical atomism.
+- Wittgenstein's logical atomism had been strongly influenced by {{Bertrand Russell|whom?}}'s own logical atomism.

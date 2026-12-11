@@ -32,11 +32,11 @@ His *Gesamtausgabe* began in 1975 and runs to 106 volumes, complete as of Octobe
 - Heidegger's 1929 inaugural lecture at Freiburg was titled "What Is {{Metaphysics|what?}}?".
 - In 1935 Heidegger gave the talk "The Origin of the Work of {{Art|what?}}".
 - Heidegger gave his first lecture on the poet {{Hölderlin|who?}} in Rome in 1936.
-- From 1936 to 1940 Heidegger lectured on {{Nietzsche|which philosopher?}}.
+- From 1936 to 1940 Heidegger lectured on {{Friedrich Nietzsche|which philosopher?}}.
 - Heidegger's Contributions to Philosophy was written in 1936–37 but published only in {{1989|which year?}}.
 
 ## A quarrel with French existentialism
-- Heidegger's 1947 "On Humanism" was written to clarify his differences with {{Sartre|which philosopher?}}.
+- Heidegger's 1947 "On Humanism" was written to clarify his differences with {{Jean-Paul Sartre|which philosopher?}}.
 related: Jean-Paul Sartre
 
 ## Influence

@@ -71,7 +71,7 @@ related: asceticism, ascetic priest, Third Treatise, Schopenhauer
 - The ascetic strategy is to interpret suffering as {{punishment|what?}}.
 - The ascetic priest tells the sufferer: "you alone are to {{blame|what?}} for yourself".
 - Nietzsche's basic objection to asceticism is that it is psychologically {{destructive|what?}}.
-- The rational form of asceticism that Nietzsche also criticized is found in {{Schopenhauer|whose ethics?}}.
+- The rational form of asceticism that Nietzsche also criticized is found in {{Arthur Schopenhauer|whose ethics?}}.
 
 ## Against pity
 related: compassion, pity, Gay Science 338, La Rochefoucauld

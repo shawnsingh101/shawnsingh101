@@ -64,7 +64,7 @@ related: Gorgias, Crito, Protagoras
 - Socrates held that only {{virtue|what?}} is good just by itself, and everything else is good only insofar as it serves it.
 - In some sense, Socrates held, all of the virtues are {{the same|how?}}: the unity of the virtues, discussed in the *Protagoras*.
 - Socrates's view of wrongdoing is that all of it is done in {{ignorance|what?}}, since everyone desires only what is good.
-- Because of this intellectualism, Plato's Socrates denied that {{weakness of will|what?}} (*akrasia*) is possible: no one does what they believe, at the time, is wrong.
+- Because he held that wrongdoing is ignorance, Plato's Socrates denied that {{weakness of will|what?}} (*akrasia*) is possible: no one does what they believe, at the time, is wrong.
 - In the *Crito*, Socrates says a citizen who has agreed to live in a state must obey its laws, or persuade it to change them, or {{leave|what?}}.
 
 ## Religion and death

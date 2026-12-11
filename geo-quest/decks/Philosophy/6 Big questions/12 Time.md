@@ -47,20 +47,20 @@ related: Boethius
 ## Early modern answers
 - {{Newton|who?}} held that absolute time flows equably by itself.
 related: Isaac Newton
-- {{Leibniz|who?}} held in his debate with Clarke that time is only the order of successions.
+- {{Gottfried Wilhelm Leibniz|who?}} held in his debate with Clarke that time is only the order of successions.
 related: Gottfried Wilhelm Leibniz
 - {{Du Châtelet|who?}} treated space and time as relations among coexisting bodies.
 related: Émilie du Châtelet
-- {{Kant|who?}} made time a form of our intuition.
+- {{Immanuel Kant|who?}} made time a form of our intuition.
 related: Immanuel Kant
 
 ## Modern answers
-- {{Bergson|who?}} contrasted lived duration with clock time.
+- {{Henri Bergson|who?}} contrasted lived duration with clock time.
 related: Henri Bergson
 - {{McTaggart|who?}} argued in 1908 that time is unreal.
 - McTaggart's series of past, present and future is called the {{A-series|which series?}}.
 - McTaggart's series of earlier and later is called the {{B-series|which series?}}.
-- {{Husserl|who?}} analyzed the inner consciousness of time.
+- {{Edmund Husserl|who?}} analyzed the inner consciousness of time.
 related: Edmund Husserl
-- {{Heidegger|who?}} tied being to temporality.
+- {{Martin Heidegger|who?}} tied being to temporality.
 related: Martin Heidegger

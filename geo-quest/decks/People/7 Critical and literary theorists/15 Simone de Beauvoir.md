@@ -35,7 +35,7 @@ related: Montparnasse, Paris
 ## The agrégation
 related: Jean-Paul Sartre, Agrégation, Gottfried Wilhelm Leibniz
 - In the 1929 agrégation in philosophy, Beauvoir came second only to {{Jean-Paul Sartre|whom?}}, and at 21 was the youngest ever to pass.
-- Beauvoir's diploma thesis was on the philosopher {{Leibniz|whom?}}.
+- Beauvoir's diploma thesis was on the philosopher {{Gottfried Wilhelm Leibniz|whom?}}.
 native: Gottfried Wilhelm Leibniz (German)
 - Beauvoir and Sartre were a couple from 1929 until his death, but never {{married|did what?}} or lived together.
 

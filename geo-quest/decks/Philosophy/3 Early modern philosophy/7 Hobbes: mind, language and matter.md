@@ -52,7 +52,7 @@ related: nominalism, signification, computation, Leibniz
 - Hobbes held that to reason is the same as to add or to {{subtract|what?}}.
 - Hobbes described a proposition as formed by adding the name of the {{predicate|what?}} to the name of the subject.
 - Hobbes described a syllogism as an addition of {{three|how many?}} names.
-- Hobbes's examples of computation were later endorsed by {{Leibniz|whom?}} in an early work.
+- Hobbes's examples of computation were later endorsed by {{Gottfried Wilhelm Leibniz|whom?}} in an early work.
 - SEP says it is over-dramatic to say Hobbes was "prophetically launching Artificial {{Intelligence|what?}}".
 
 ## A world of bodies only

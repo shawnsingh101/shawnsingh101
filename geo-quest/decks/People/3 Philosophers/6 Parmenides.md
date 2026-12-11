@@ -54,7 +54,7 @@ related: Helios, Justice
 - The chariot is led by the maiden daughters of the sun god {{Helios|which god?}}.
 native: Helios = Ἥλιος Hḗlios (Ancient Greek)
 - At the gates of Night, the maidens persuade {{Justice|whom?}}, their guardian, to open them.
-- The goddess promises to teach "the unshaken heart of well-rounded {{truth|what?}}" and the notions of mortals.
+- In Parmenides's poem the goddess promises to teach "the unshaken heart of well-rounded {{truth|what?}}" and the notions of mortals.
 - The poem is divided into two parts: the Way of {{Truth|what?}} (*Aletheia*) and the Way of {{Opinion|what?}} (*Doxa*).
 native: ἀλήθεια alḗtheia (Ancient Greek); δόξα dóxa (Ancient Greek)
 - Our knowledge of the Way of Truth is unusually complete because large excerpts were preserved by {{Sextus Empiricus and Simplicius|whom?}}.

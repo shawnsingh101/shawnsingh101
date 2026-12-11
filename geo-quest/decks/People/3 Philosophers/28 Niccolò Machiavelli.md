@@ -36,7 +36,7 @@ related: Florence, Piero Soderini, Savonarola
 ## Disgrace and retirement
 related: Medici, The Prince, Discourses on Livy
 - In 1512 Spanish and papal troops helped the {{Medici|which family?}} defeat Florence's civic militia.
-- The civic militia had been organized by {{Machiavelli|whom?}}.
+- The civic militia had been organized by {{Niccolò Machiavelli|whom?}}.
 - In early 1513 Machiavelli was wrongly suspected of conspiring against the Medici and was imprisoned and {{tortured|what?}}.
 - After his dismissal Machiavelli retired to his family {{farm|what?}}.
 - *The Prince* was written at the end of {{1513|which year?}}.

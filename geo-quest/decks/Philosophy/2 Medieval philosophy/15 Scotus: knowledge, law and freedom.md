@@ -64,9 +64,9 @@ related: Decalogue, per se nota, voluntarism
 
 ## Two rival accounts of liberty
 related: synchronic contingency, two affections of the will, Anselm
-- Scotus offered his account of freedom as an alternative to {{Aquinas|whose?}}'s.
+- Scotus offered his account of freedom as an alternative to {{Thomas Aquinas|whose?}}'s.
 - Scotus held that for a volition to be free, the agent must at the very moment of willing be able to will {{otherwise|how?}}.
-- This view is called {{synchronic|what kind?}} contingency.
+- Scotus's view that the agent can will otherwise at the very moment of willing is called {{synchronic|what kind?}} contingency.
 - Aquinas had held that freedom is in the will as subject but in {{reason|what?}} as cause.
 - Scotus held that freedom is rooted in the {{will|what?}}, not the intellect.
 - Scotus held that at any moment of free choice the will can accept or {{disregard|what verb?}} the intellect's judgment.

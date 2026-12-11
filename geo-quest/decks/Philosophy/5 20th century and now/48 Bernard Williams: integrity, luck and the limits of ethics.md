@@ -28,7 +28,7 @@ Kant gave the "purest, deepest and most thorough representation of morality", bu
 :::
 
 ## The two pillars
-- Williams attacked utilitarianism and the moral philosophy of {{Kant|which philosopher?}}.
+- Williams attacked utilitarianism and the moral philosophy of {{Immanuel Kant|which philosopher?}}.
 - Williams said both theories simplified the moral life, neglecting emotions, personal attachments and {{luck|what?}}.
 - Williams hoped to reorient moral philosophy towards psychology, history and the {{Greeks|which ancient people?}}.
 - Williams's 1985 book is Ethics and the {{Limits of Philosophy|what title?}}.

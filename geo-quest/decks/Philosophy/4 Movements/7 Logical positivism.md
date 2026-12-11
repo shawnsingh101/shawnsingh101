@@ -20,17 +20,17 @@ The Vienna Circle's attempt to rid philosophy of metaphysics by tying meaning to
 - The {{Vienna Circle|which group?}} was a group around Moritz Schlick in the 1920s and 30s.
 - The central positivist doctrine is that a statement is meaningful only if it is true by logic or definition or can be {{verified|how?}} by experience.
 - Positivists held that metaphysical claims are neither true nor false but {{meaningless|what?}}.
-- {{Carnap|who?}} tried to rebuild knowledge from experience with logic.
+- {{Rudolf Carnap|who?}} tried to rebuild knowledge from experience with logic.
 related: Rudolf Carnap
-- {{Ayer|who?}} brought the view to Britain in *Language, Truth and Logic*.
+- {{A. J. Ayer|who?}} brought the view to Britain in *Language, Truth and Logic*.
 related: A. J. Ayer
 - {{Gödel|who?}} attended the Circle's meetings but was not a positivist.
 related: Kurt Gödel
 
 ## Critics
-- {{Popper|who?}} replaced verifiability with falsifiability.
+- {{Karl Popper|who?}} replaced verifiability with falsifiability.
 related: Karl Popper
-- {{Quine|who?}}, in "Two Dogmas of Empiricism", attacked the analytic-synthetic distinction.
+- {{W. V. Quine|who?}}, in "Two Dogmas of Empiricism", attacked the analytic-synthetic distinction.
 related: Willard Van Orman Quine
-- {{Kuhn|who?}} and Putnam later criticized the positivist picture of science.
+- {{Thomas Kuhn|who?}} and Putnam later criticized the positivist picture of science.
 related: Thomas Kuhn

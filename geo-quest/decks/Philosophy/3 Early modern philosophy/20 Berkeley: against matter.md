@@ -34,8 +34,8 @@ related: materialism, skepticism, atheism, mind-independent
 - Berkeley said the slogan means that to be is to be {{perceived|what?}}.
 - Berkeley charged that materialism leads to {{skepticism|what?}} and atheism.
 - Berkeley held that a material world could be expected to run without the assistance of {{God|whom?}}.
-- Berkeley attacked the dualism of Descartes and {{Locke|whom?}}.
-- Berkeley's critique of the view that only material things exist was aimed at {{Hobbes|whom?}}.
+- Berkeley attacked the dualism of Descartes and {{John Locke|whom?}}.
+- Berkeley's critique of the view that only material things exist was aimed at {{Thomas Hobbes|whom?}}.
 
 ## What we perceive and what resembles it
 related: representationalism, mediate perception, likeness principle

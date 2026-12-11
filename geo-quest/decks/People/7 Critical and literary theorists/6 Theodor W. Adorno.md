@@ -39,7 +39,7 @@ native: Siegfried Kracauer (German)
 related: Vienna, Alban Berg, Arnold Schoenberg, Second Viennese School
 - In 1925 Adorno went to Vienna to study composition with {{Alban Berg|whom?}}, of Schoenberg's circle.
 native: Alban Berg (German)
-- Adorno's Habilitation, which gave him the right to teach in 1931, was on the aesthetics of {{Kierkegaard|which philosopher?}}.
+- Adorno's Habilitation, which gave him the right to teach in 1931, was on the aesthetics of {{Søren Kierkegaard|which philosopher?}}.
 native: Søren Kierkegaard (Danish)
 
 ## Exile

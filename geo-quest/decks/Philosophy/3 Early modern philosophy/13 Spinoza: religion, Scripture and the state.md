@@ -53,4 +53,4 @@ related: state of nature, social contract, democracy, sovereign
 - Spinoza held that inner belief belongs to the {{individual|whom?}}.
 - Spinoza held that everyone is by natural right master of his own {{thoughts|what?}}.
 - Spinoza argued that freedom of thought fosters the sciences and the {{arts|what?}}.
-- The SEP says Spinoza's defense of liberty foreshadows {{Mill|whom?}}.
+- The SEP says Spinoza's defense of liberty foreshadows {{John Stuart Mill|whom?}}.

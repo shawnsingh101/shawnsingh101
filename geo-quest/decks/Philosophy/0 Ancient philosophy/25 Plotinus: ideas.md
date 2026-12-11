@@ -44,7 +44,7 @@ related: Plato, Parmenides
 
 ## The One
 - Plotinus held that every cause must be {{simpler|how?}} than its effect, or it would fail to explain it.
-- Plotinus concluded from this that the first principle must be utterly {{uncompounded|what?}}, the absolute One.
+- Plotinus concluded from the claim that every cause is simpler than its effect that the first principle must be utterly {{uncompounded|what?}}, the absolute One.
 - Plotinus held that the One is identified with the {{Good|what?}}.
 - Plotinus linked the One with the Form of the Good in Plato's {{Republic|which work?}}, described as "beyond being".
 - Plotinus linked the One with the First Hypothesis of Plato's {{Parmenides|which dialogue?}}.

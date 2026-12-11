@@ -65,7 +65,7 @@ related: primary qualities, secondary qualities, Boyle, atoms, solidity
 - Jonathan Bennett's name for the picture-original reading of Locke is the "{{veil|what?}} of perception".
 - Locke's word for the support of qualities is "{{substance|what?}} in general".
 - Locke called substance in general an "I know not {{what|which word?}}".
-- {{Berkeley|whom?}} attacked Locke's idea of substance and his account of abstraction.
+- {{George Berkeley|whom?}} attacked Locke's idea of substance and his account of abstraction.
 
 ## Words and essences
 related: words, general terms, real essence, nominal essence

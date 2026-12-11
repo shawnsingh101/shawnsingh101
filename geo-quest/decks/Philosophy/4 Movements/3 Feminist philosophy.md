@@ -20,11 +20,11 @@ Feminist philosophy is not one theory but a set of projects that examine how gen
 :::
 
 ## Early voices
-- {{Wollstonecraft|who?}} argued in *A Vindication of the Rights of Woman* that women's apparent inferiority comes from a poor education.
+- {{Mary Wollstonecraft|who?}} argued in *A Vindication of the Rights of Woman* that women's apparent inferiority comes from a poor education.
 related: Mary Wollstonecraft
 - {{Beauvoir|who?}} wrote that "one is not born, but rather becomes, a woman".
 related: Simone de Beauvoir
-- {{Mill|who?}} and his collaborator Harriet Taylor argued for equality in *The Subjection of Women*.
+- {{John Stuart Mill|who?}} and his collaborator Harriet Taylor argued for equality in *The Subjection of Women*.
 related: John Stuart Mill
 
 ## Identity, relationships and the knower

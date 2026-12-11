@@ -79,7 +79,7 @@ related: civil religion, toleration, supreme being
 - Rousseau excluded from citizenship those who insist there is no {{salvation|what?}} outside their church.
 - Rousseau held that those who cannot accept the dogmas may be {{banished|what?}}.
 - Rousseau's reason for distrusting {{atheists|whom?}} is that they have no fear of divine punishment.
-- Rousseau, following {{Locke|whom?}}, held that the sovereign cannot examine private beliefs.
+- Rousseau, following {{John Locke|whom?}}, held that the sovereign cannot examine private beliefs.
 
 ## The tutor's program
 related: negative education, tutor, pitié, child-centered

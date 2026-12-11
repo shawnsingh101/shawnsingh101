@@ -29,7 +29,7 @@ The SEP notes that Schopenhauer sometimes says the thing in itself is Will only 
 
 ## Explaining everything
 related: principle of sufficient reason, Leibniz, subject-object, Fourfold Root
-- The principle that nothing is without a sufficient reason is associated with {{Leibniz|which philosopher?}}.
+- The principle that nothing is without a sufficient reason is associated with {{Gottfried Wilhelm Leibniz|which philosopher?}}.
 - The general root of the principle is the distinction between {{subject|what?}} and object.
 - Schopenhauer's dissertation separates {{four|how many?}} roots of the principle.
 - For material things, the necessary connection is cause and {{effect|what?}}.
@@ -58,8 +58,8 @@ related: Will, representation, Vorstellung, Wille, body
 - Schopenhauer generalized from the body and said that the inner side of every object is {{Will|what?}}.
 - Schopenhauer's Will is a blind, {{aimless|what kind of?}} striving.
 - Schopenhauer held that there is no {{God|what?}} in his picture of the world as Will.
-- Schopenhauer's double-aspect view was inspired by {{Spinoza|which philosopher?}}.
-- Schopenhauer took inert ideas from {{Berkeley|which philosopher?}}.
+- Schopenhauer's double-aspect view was inspired by {{Baruch Spinoza|which philosopher?}}.
+- Schopenhauer took inert ideas from {{George Berkeley|which philosopher?}}.
 - Schopenhauer saw a parallel with the Hindu pair Brahman and {{Atman|which word?}}.
 - Schopenhauer began reading the Upanishads in {{1814|which year?}}.
 
@@ -68,7 +68,7 @@ related: Platonic Ideas, objectification, bulldog ant, Hobbes, Tantalus
 - Schopenhauer's direct objectifications of Will are the {{Platonic|whose?}} Ideas.
 - The Ideas stand outside space and {{time|what?}}.
 - Individual things in space and time are the {{indirect|direct or indirect?}} objectifications of Will.
-- Schopenhauer said the individuated world turns into a "war of all against all", a phrase made famous by {{Hobbes|which philosopher?}}.
+- Schopenhauer said the individuated world turns into a "war of all against all", a phrase made famous by {{Thomas Hobbes|which philosopher?}}.
 - Schopenhauer's image of self-conflict is the Australian bulldog {{ant|what animal?}}.
 - Schopenhauer said that daily life "is {{suffering|what?}}".
 - Schopenhauer compared life's frustration to the myths of Tantalus and the {{Danaids|which?}}.

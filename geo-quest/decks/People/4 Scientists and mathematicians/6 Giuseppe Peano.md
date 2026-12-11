@@ -43,7 +43,7 @@ native: Richard Dedekind (German)
 ## Symbols
 related: Gottlob Frege
 - The modern sign ∈ for set membership comes from Peano's Greek letter {{epsilon|which letter?}}.
-- Peano did not know of {{Frege|whom?}}'s work, and he independently recreated a logical apparatus based on that of Boole and Schröder.
+- Peano did not know of {{Gottlob Frege|whom?}}'s work, and he independently recreated a logical apparatus based on that of Boole and Schröder.
 native: Gottlob Frege (German)
 
 ## The Formulario

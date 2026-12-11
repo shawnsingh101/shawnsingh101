@@ -22,24 +22,24 @@ One question across the centuries: what entitles us to expect that the future wi
 ## Old and early modern answers
 - {{Aristotle|who?}} described epagoge, the move from particulars to general principles.
 related: Aristotle
-- {{Bacon|who?}} proposed a new method built on gathering and sifting observations.
+- {{Francis Bacon|who?}} proposed a new method built on gathering and sifting observations.
 related: Francis Bacon
-- {{Hume|who?}} argued that we never observe necessary connection between cause and effect, only constant conjunction.
+- {{David Hume|who?}} argued that we never observe necessary connection between cause and effect, only constant conjunction.
 related: David Hume
 - Hume held that our expectation that the future will resemble the past rests on {{custom|what?}}.
-- {{Kant|who?}} replied that cause is a category the mind brings to experience.
+- {{Immanuel Kant|who?}} replied that cause is a category the mind brings to experience.
 related: Immanuel Kant
 
 ## Modern answers
-- {{Mill|who?}} gave rules for finding causes by comparing cases.
+- {{John Stuart Mill|who?}} gave rules for finding causes by comparing cases.
 related: John Stuart Mill
-- {{Russell|who?}} told of a chicken fed every day that is surprised when the farmer wrings its neck.
+- {{Bertrand Russell|who?}} told of a chicken fed every day that is surprised when the farmer wrings its neck.
 related: Bertrand Russell
-- {{Popper|who?}} denied that science uses induction, holding that theories are bold conjectures tested by trying to refute them.
+- {{Karl Popper|who?}} denied that science uses induction, holding that theories are bold conjectures tested by trying to refute them.
 related: Karl Popper
 - {{Carl Hempel|who?}} showed that a white shoe confirms "all ravens are black" in his raven paradox.
 - {{Nelson Goodman|who?}} showed with "grue" that evidence fits unwanted predictions as well as wanted ones.
-- {{Kuhn|who?}} stressed that scientists usually work inside shared paradigms.
+- {{Thomas Kuhn|who?}} stressed that scientists usually work inside shared paradigms.
 related: Thomas Kuhn
 
 ## Terms to know

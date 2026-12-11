@@ -25,7 +25,7 @@ His ideas are taught in *Luciano Floridi: information, the infosphere and digita
 - Floridi took his PhD at the University of {{Warwick|which university?}}.
 - Floridi's PhD was supervised by Susan {{Haack|who?}}.
 - Floridi appears as "Luciano" in the book The Lost {{Painting|what?}}.
-- During graduate study Floridi worked on pragmatism, especially {{Peirce|who?}}.
+- During graduate study Floridi worked on pragmatism, especially {{Charles Sanders Peirce|who?}}.
 
 ## Career
 - Floridi joined Oxford's philosophy faculty in {{1990|which year?}}.

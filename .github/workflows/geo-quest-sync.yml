@@ -33,7 +33,7 @@ jobs:
         env:
           EIA_KEY: ${{ secrets.EIA_KEY }}
           FRED_KEY: ${{ secrets.FRED_KEY }}
-      - name: Refresh the federal budget (Treasury Fiscal Data: the latest full fiscal year, the debt, the debt limit)
+      - name: "Refresh the federal budget (Treasury Fiscal Data, the latest full fiscal year, the debt, the debt limit)"
         run: node scripts/sync-budget.mjs
         continue-on-error: true
         timeout-minutes: 5

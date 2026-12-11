@@ -30,7 +30,7 @@ In *Achieving Our Country* (1998) he defended a progressive, pragmatic left, dra
 ## The mirror
 - Rorty's term for the idea that the mind accurately represents an objective reality is {{representationalism|what?}}.
 - Rorty's metaphor for that idea gives his 1979 book its title: Philosophy and the {{Mirror of Nature|what title?}}.
-- Rorty named Wittgenstein, Heidegger and {{Dewey|who?}} the three most important philosophers of the 20th century.
+- Rorty named Wittgenstein, Heidegger and {{John Dewey|who?}} the three most important philosophers of the 20th century.
 related: John Dewey, Ludwig Wittgenstein
 
 ## Knowledge and truth

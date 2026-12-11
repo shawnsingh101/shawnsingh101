@@ -47,10 +47,10 @@ related: ontological argument, Psalm 14
 - On the neutral reading, the fool understands the definition of God, so that than which a greater cannot be thought exists in the {{understanding|what?}}.
 - On the neutral reading, it is greater to exist in {{reality|what?}} than merely in the understanding.
 - Anselm's comparison for something existing only in the understanding is the plan of a painting the painter has yet to {{execute|what verb?}}.
-- The argument concludes that if God existed only in the understanding, a greater could be thought, which is a {{contradiction|what?}}.
-- The argument is commonly said to appear in chapter {{2|which?}} of the *Proslogion*.
+- Anselm's ontological argument concludes that if God existed only in the understanding, a greater could be thought, which is a {{contradiction|what?}}.
+- Anselm's ontological argument is commonly said to appear in chapter {{2|which?}} of the *Proslogion*.
 - Gaunilo's reply is titled the "Reply on Behalf of the {{Fool|who?}}".
-- Gaunilo parodied the argument with "that {{island|what?}} than which a greater cannot be thought".
+- Gaunilo parodied Anselm's argument with "that {{island|what?}} than which a greater cannot be thought".
 - Anselm replied that his argument did not rely on a general principle that existing in reality is {{greater|how?}} than existing only in the understanding.
 - Anselm's tighter form is: that than which a greater cannot be thought can be thought; if it can be thought, it exists in {{reality|what?}}.
 - Anselm argued that a being capable of {{non-existence|what?}} is less great than a being that exists necessarily.

@@ -53,5 +53,5 @@ related: Jean-Paul Sartre
 
 ## Death
 - Merleau-Ponty died suddenly of a {{stroke|what?}} in 1961, aged 53.
-- Merleau-Ponty was apparently preparing a class on {{Descartes|which philosopher?}} when he died.
+- Merleau-Ponty was apparently preparing a class on {{René Descartes|which philosopher?}} when he died.
 - Merleau-Ponty's unfinished posthumous work is {{The Visible and the Invisible|what title?}}.

@@ -23,17 +23,17 @@ The American movement that judges ideas by their practical consequences.
 :::
 
 ## Classical pragmatists
-- {{Peirce|who?}} formulated the pragmatic maxim.
+- {{Charles Sanders Peirce|who?}} formulated the pragmatic maxim.
 related: Charles Sanders Peirce
-- {{James|who?}} wrote *Pragmatism* in 1907 and said a true idea is one that works.
+- {{William James|who?}} wrote *Pragmatism* in 1907 and said a true idea is one that works.
 related: William James
 - James's essay {{The Will to Believe|which essay?}} defended believing without proof in some live, forced options.
-- {{Dewey|who?}} called ideas tools for solving problems and linked philosophy to democracy and education.
+- {{John Dewey|who?}} called ideas tools for solving problems and linked philosophy to democracy and education.
 related: John Dewey
 - Dewey's view of ideas as tools is called {{instrumentalism|what?}}.
 
 ## Revival
-- {{Rorty|who?}} wrote *Philosophy and the Mirror of Nature*.
+- {{Richard Rorty|who?}} wrote *Philosophy and the Mirror of Nature*.
 related: Richard Rorty
 - Rorty argued that the mind does not {{mirror|what?}} reality.
 - Pragmatism grew from the Metaphysical {{Club|what?}} in Cambridge, Massachusetts, in the 1870s.

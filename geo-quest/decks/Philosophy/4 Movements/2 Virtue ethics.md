@@ -25,14 +25,14 @@ related: Aristotle
 - Aristotle held that a virtue is often a {{mean|what?}} between excess and deficiency.
 - The aim of Aristotle's ethics is {{eudaimonia|what?}}, usually translated "flourishing".
 - The {{Stoics|which school?}} said that virtue alone is good.
-- {{Aquinas|who?}} joined Aristotle's virtues to the theological virtues of faith, hope and charity.
+- {{Thomas Aquinas|who?}} joined Aristotle's virtues to the theological virtues of faith, hope and charity.
 related: Thomas Aquinas
 
 ## The revival
-- {{Anscombe|who?}}, in her 1958 essay "Modern Moral Philosophy", said duty-based moral language had lost its footing.
+- {{Elizabeth Anscombe|who?}}, in her 1958 essay "Modern Moral Philosophy", said duty-based moral language had lost its footing.
 related: Elizabeth Anscombe
-- {{MacIntyre|who?}} wrote *After Virtue*, placing the virtues within practices and traditions.
+- {{Alasdair MacIntyre|who?}} wrote *After Virtue*, placing the virtues within practices and traditions.
 related: Alasdair MacIntyre
-- {{Nussbaum|who?}} developed a modern Aristotelian account, later joined to the capabilities approach.
+- {{Martha Nussbaum|who?}} developed a modern Aristotelian account, later joined to the capabilities approach.
 related: Martha Nussbaum
 - Virtue ethics makes {{character|what?}} rather than duties or consequences the center of morality.

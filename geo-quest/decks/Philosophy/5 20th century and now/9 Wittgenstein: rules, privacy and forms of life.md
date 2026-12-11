@@ -35,7 +35,7 @@ related: Rule-following
 related: Saul Kripke, Kripkenstein
 - Wittgenstein's paradox, in PI 201, is that no course of action could be determined by a rule, because every course of action can be made out to {{accord|what?}} with the rule.
 - If everything can be made out to accord with a rule, then it can also be made out to clash with it, so there would be neither agreement nor {{conflict|what?}}.
-- The influential reading of the rule-following paradox as a skeptical paradox with a {{skeptical solution|what?}} comes from Fogelin and {{Kripke|whom?}}.
+- The influential reading of the rule-following paradox as a skeptical paradox with a {{skeptical solution|what?}} comes from Fogelin and {{Saul Kripke|whom?}}.
 - On the skeptical reading, there are no {{facts|what?}} that determine what counts as following a rule.
 - Baker and Hacker, McGinn and Cavell are among those who {{challenged|what did they do?}} the skeptical reading.
 

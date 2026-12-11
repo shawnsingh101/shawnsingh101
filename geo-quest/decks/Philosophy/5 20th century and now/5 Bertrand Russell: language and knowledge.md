@@ -50,7 +50,7 @@ related: Logical atomism, Ludwig Wittgenstein
 - Atomic facts combine to form {{molecular|what kind of?}} facts, in a language using connectives such as "and" and "or".
 - Besides atomic and molecular facts, Russell thought {{general|what kind of?}} facts, facts about "all" of something, are needed to complete the picture.
 - Russell wavered on whether {{negative|what kind of?}} facts are also required.
-- Russell's logical atomism strongly influenced the theory of the same name held by {{Wittgenstein|whom?}}.
+- Russell's logical atomism strongly influenced the theory of the same name held by {{Ludwig Wittgenstein|whom?}}.
 native: Ludwig Wittgenstein (German)
 
 ## What we can know

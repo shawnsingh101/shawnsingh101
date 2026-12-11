@@ -31,17 +31,17 @@ related: Plato
 related: Aristotle
 
 ## Early modern answers
-- {{Descartes|who?}} argued that thinking mind and extended body are two substances joined in human beings.
+- {{René Descartes|who?}} argued that thinking mind and extended body are two substances joined in human beings.
 related: René Descartes
 - {{Elisabeth of Bohemia|who?}} asked how an unextended mind could move an extended body.
 related: Elisabeth of Bohemia
-- {{Spinoza|who?}} held that mind and body are one substance seen under two attributes.
+- {{Baruch Spinoza|who?}} held that mind and body are one substance seen under two attributes.
 related: Baruch Spinoza
-- {{Leibniz|who?}} held that mind and body run in a pre-established harmony and never interact.
+- {{Gottfried Wilhelm Leibniz|who?}} held that mind and body run in a pre-established harmony and never interact.
 related: Gottfried Wilhelm Leibniz
-- {{Berkeley|who?}} denied the existence of matter altogether.
+- {{George Berkeley|who?}} denied the existence of matter altogether.
 related: George Berkeley
-- {{Hume|who?}} found no self beyond a bundle of perceptions.
+- {{David Hume|who?}} found no self beyond a bundle of perceptions.
 related: David Hume
 - {{Margaret Cavendish|who?}} held that the mind is bodily because it resides within the body.
 related: Margaret Cavendish

@@ -55,7 +55,7 @@ native: Giuseppe Peano (Italian)
 native: Gottlob Frege (German)
 - Russell and Whitehead's *Principia Mathematica* took ten years to complete, and was published in {{three volumes|how many?}} between 1910 and 1913.
 - Russell's 1905 article "On {{Denoting|what?}}" introduced his theory of descriptions.
-- In 1911 Russell met {{Wittgenstein|whom?}}, who was influenced by his logic and metaphysics.
+- In 1911 Russell met {{Ludwig Wittgenstein|whom?}}, who was influenced by his logic and metaphysics.
 native: Ludwig Wittgenstein (German)
 
 ## War and prison

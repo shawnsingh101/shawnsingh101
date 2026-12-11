@@ -61,4 +61,4 @@ related: closed morality, static religion, open morality, dynamic religion, fabu
 - Bergson's universal morality aiming at peace is {{open|which?}} morality.
 - Bergson called the source of open morality "{{creative|what kind of?}} emotions".
 - In a creative emotion, the feeling comes first and then creates {{representations|what?}}.
-- {{Russell|which philosopher?}} objected that Bergson's intuition would turn us into bees.
+- {{Bertrand Russell|which philosopher?}} objected that Bergson's intuition would turn us into bees.

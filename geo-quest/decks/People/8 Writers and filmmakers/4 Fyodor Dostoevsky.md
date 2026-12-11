@@ -81,7 +81,7 @@ related: Pochvennichestvo, Pushkin Speech, Pan-Slavism
 - Dostoevsky called a constitution a mere "gentleman's rule" that would {{enslave|do what to?}} the people.
 - Dostoevsky's 1880 speech at the {{Pushkin|whose?}} memorial in Moscow was met with thunderous applause.
 - On his deathbed Dostoevsky had the parable of the {{Prodigal Son|what?}} read to his children.
-- {{Nietzsche|who?}} called Dostoevsky "the only psychologist from whom I had something to learn".
+- {{Friedrich Nietzsche|who?}} called Dostoevsky "the only psychologist from whom I had something to learn".
 - {{Freud|who?}} ranked Dostoevsky second only to Shakespeare as a creative writer.
 - {{Nabokov|which writer?}} judged Dostoevsky "not a great writer, but rather a mediocre one".
 - Bakhtin praised Dostoevsky's {{polyphony|what?}}: many voices and views, none with the final word.

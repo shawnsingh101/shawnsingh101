@@ -75,7 +75,7 @@ related: Mahatma Gandhi, A Letter to a Hindu, Tolstoy Farm
 - Tolstoy's "A Letter to a Hindu" (1908) urged {{non-violence|what?}} as India's way to independence.
 - {{Gandhi|who?}} called Tolstoy "the greatest apostle of non-violence that the present age has produced".
 - Gandhi named his second ashram in {{South Africa|where?}} the Tolstoy Colony.
-- Tolstoy's ideas on non-violence also influenced Martin Luther King Jr. and the philosopher {{Wittgenstein|whom?}}.
+- Tolstoy's ideas on non-violence also influenced Martin Luther King Jr. and the philosopher {{Ludwig Wittgenstein|whom?}}.
 
 ## Last years and fame
 related: Astapovo, Vladimir Chertkov, Nobel Prize controversies

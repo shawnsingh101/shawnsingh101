@@ -45,7 +45,7 @@ related: postulates, immortality, God, practical reason
 - Kant held that virtue and happiness must be combined as cause and {{effect|what?}}.
 - Kant held that this requires a cause of the natural world that is distinct from {{nature|what?}} itself.
 - Kant concluded that such a cause must be {{God|whom?}}.
-- Kant held that these arguments are {{subjective|which?}}, showing how we must conceive the highest good.
+- Kant held that his moral arguments for God and the highest good are {{subjective|which?}}, showing how we must conceive the highest good.
 - Kant held that in the Dialectic reason falls into an {{illusion|what?}} of knowledge about the soul, the world-whole and God.
 - The three topics of Leibniz-Wolffian special metaphysics are rational psychology, rational cosmology and rational {{theology|what?}}.
 
@@ -55,6 +55,6 @@ related: Critique of the Power of Judgment, reflecting judgment, purposiveness, 
 - Kant said a "great {{chasm|what?}}" separates the domain of nature from that of freedom.
 - Kant's third faculty to bridge the chasm is the {{reflecting|which?}} power of judgment.
 - Kant held that reflecting judgment regards nature as {{purposive|what?}}.
-- Kant held that this principle is only {{regulative|which?}}, not constitutive of nature itself.
+- Kant held that the principle of nature's purposiveness is only {{regulative|which?}}, not constitutive of nature itself.
 - Kant held that scientists regard nature as if its empirical laws were designed to be {{understood|what?}} by us.
 - Kant's four kinds of purposiveness include empirical laws, aesthetic judgments, organisms and the final {{end|what?}} of nature.

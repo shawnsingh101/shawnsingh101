@@ -37,7 +37,7 @@ He called it "not a principle I hold... but the terrified exclamation of a ratio
 - Feyerabend's repeated example was {{Brownian motion|what phenomenon?}}.
 - Feyerabend said Brownian motion only became a test once Einstein's kinetic theory of {{gases|what?}} explained it.
 - Feyerabend's principle of {{tenacity|what?}} lets scientists keep pursuing a theory despite problems.
-- Feyerabend learned the idea behind tenacity from {{Kuhn|who?}}.
+- Feyerabend learned the idea behind tenacity from {{Thomas Kuhn|who?}}.
 related: Thomas Kuhn
 
 ## Incommensurability

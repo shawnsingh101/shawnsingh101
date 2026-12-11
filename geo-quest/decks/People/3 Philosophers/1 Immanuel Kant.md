@@ -60,7 +60,7 @@ native: kategorischer Imperativ (German)
 ## The man
 - Kant never {{married|what?}} and hardly ever left his city and its region.
 - He kept so exact a routine that neighbors were said to set their clocks by his afternoon {{walk|what?}}.
-- Legend says he missed his walk only once, while absorbed in {{Rousseau|whose?}}'s *Emile*.
+- Legend says he missed his walk only once, while absorbed in {{Jean-Jacques Rousseau|whose?}}'s *Emile*.
 native: Jean-Jacques Rousseau (French)
 
 ## Late writings and death
