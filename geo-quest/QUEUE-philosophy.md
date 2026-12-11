@@ -10,7 +10,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 - **By person.** Tier A: a Life deck (`decks/People/3 Philosophers/`, `shelves: Philosophy`) and an Ideas deck
   (`decks/Philosophy/<era>/`, `school:`). Tier B (discussed in Russell, no chapter): one short combined deck of 10 to 14 cards
   (owner not yet asked; assumed). Tier C (passing mentions): one "Also in Russell" roster deck per era.
-- **By topic.** Problem decks (free will, mind and body, knowledge and doubt, induction, universals, the good life, justice,
+- **By topic.** Problem decks (done v1.115: free will, mind and body, knowledge and doubt, induction, universals, the good life, justice,
   God, personal identity) that follow one question across eras, built after the people, borrowing with `also in:`.
 - Eras (folders in `decks/Philosophy/`): `0 Ancient philosophy` (built so far), Medieval, Early modern, 19th century,
   20th century and now. Nietzsche's folder (`1 Friedrich Nietzsche`) stays where it is.
@@ -33,9 +33,9 @@ Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and crit
 - Analytic: (Wittgenstein, Carnap, Popper done v1.105; Quine v1.106; Rawls, Kripke v1.107; Nozick, Parfit v1.108; Nagel, Searle, Dennett, Chalmers v1.109; Singer v1.110).
 - Continental: (Heidegger, Sartre, Merleau-Ponty, Gadamer, Arendt done v1.110; Foucault, Habermas, Beauvoir and others already exist; shelve
   them in Philosophy with `shelves:` or `also in:`).
-- Science: Kuhn, Feyerabend (done v1.112). 21st century: philosophy of mind and AI, effective altruism, philosophy of technology.
-- **Women and others Russell left out:** Hypatia, Hildegard of Bingen, Elisabeth of Bohemia (done v1.113), Anne Conway (done v1.113), Margaret Cavendish (done v1.113),
-  Émilie du Châtelet (done v1.113), Mary Wollstonecraft, Hannah Arendt (done), G. E. M. Anscombe (done v1.111), Philippa Foot (done v1.111), Iris Murdoch (done v1.112), Martha Nussbaum (done v1.112).
+- Science: Kuhn, Feyerabend (done v1.112). 21st century (done v1.116: MacAskill, Ord, Bostrom, Floridi; effective altruism and philosophy of technology topic decks).
+- **Women and others Russell left out:** Hypatia (done v1.114), Hildegard of Bingen (done v1.114), Elisabeth of Bohemia (done v1.113), Anne Conway (done v1.113), Margaret Cavendish (done v1.113),
+  Émilie du Châtelet (done v1.113), Mary Wollstonecraft (done v1.114), Hannah Arendt (done), G. E. M. Anscombe (done v1.111), Philippa Foot (done v1.111), Iris Murdoch (done v1.112), Martha Nussbaum (done v1.112).
 
 ## Order
 1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; batch two (v1.91) Anaximander, Anaximenes, Empedocles, Anaxagoras; batch three (v1.92) Democritus, Protagoras,

@@ -35,6 +35,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q171303 Zeno of Citium
 - Q192313 Pyrrho
 - Q134189 Plotinus
+- Q11903 Hypatia
 
 ## Medieval philosophy
 - Q8018 Augustine of Hippo
@@ -45,6 +46,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q9438 Thomas Aquinas
 - Q190089 John Duns Scotus
 - Q43936 William of Ockham
+- Q70991 Hildegard of Bingen
 
 ## Renaissance and early modern philosophy
 - Q1399 Niccolò Machiavelli
@@ -63,6 +65,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q82049 George Berkeley
 - Q37160 David Hume
 - Q6527 Jean-Jacques Rousseau
+- Q101638 Mary Wollstonecraft
 - Q60887 Jeremy Bentham
 - Q50020 John Stuart Mill
 
@@ -92,6 +95,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q215263 Daniel Dennett
 - Q366123 David Chalmers
 - Q211539 Peter Singer
+- Q20684655 William MacAskill
+- Q7811863 Toby Ord
+- Q460475 Nick Bostrom
+- Q214119 Luciano Floridi
 
 ## German philosophy
 - Q9312 Immanuel Kant
