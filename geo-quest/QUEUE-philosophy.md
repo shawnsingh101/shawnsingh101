@@ -22,7 +22,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 - **Book II, Catholic:** **Augustine**, **Boethius** (done, v1.95), **Avicenna**, **Averroes**, **Anselm** (done, v1.96), **Aquinas**, **Duns Scotus**, **William of Ockham** (done, v1.97)
 - **Book III, Modern:** **Machiavelli**, **Erasmus**, **More** · **Bacon** (all done, v1.98) · **Hobbes**, **Descartes**, **Spinoza**, **Leibniz** (all done, v1.99) · **Locke**, **Berkeley**, **Hume**, **Rousseau** (all done, v1.100)
   · **Kant** (Ideas decks), **Hegel**, **Schopenhauer** (all done, v1.101) · **Nietzsche** (the later books as three Ideas decks), **Bentham**, **Mill** (all done, v1.102) · **Marx** (Ideas decks; Life exists) · **Bergson**, **William James**, **Dewey** (all done, v1.103)
-  · **Russell himself** (done, v1.104: Frege, Cantor, Peano, Whitehead, Russell; Wittgenstein next) · **Wittgenstein, Popper, Carnap** (done, v1.105) · **Quine** (done, v1.106) · **Rawls**, **Kripke** (done, v1.107) · **Nozick**, **Parfit** (done, v1.108) · **Nagel**, **Searle**, **Dennett**, **Chalmers** (done, v1.109) · **Singer** and the continental list (done, v1.110: Heidegger, Sartre, Merleau-Ponty, Gadamer, Arendt)
+  · **Russell himself** (done, v1.104: Frege, Cantor, Peano, Whitehead, Russell; Wittgenstein next) · **Wittgenstein, Popper, Carnap** (done, v1.105) · **Quine** (done, v1.106) · **Rawls**, **Kripke** (done, v1.107) · **Nozick**, **Parfit** (done, v1.108) · **Nagel**, **Searle**, **Dennett**, **Chalmers** (done, v1.109) · **Singer** and the continental list (done, v1.110: Heidegger, Sartre, Merleau-Ponty, Gadamer, Arendt) · **Husserl, Camus, Levinas, Ricœur, Rorty, MacIntyre, Anscombe, Foot, Williams** (done, v1.111)
 - Machiavelli, Hobbes, Locke, Rousseau, Marx, Mill are also in QUEUE-people-ir.md (T1, T2): built once.
 
 ## Tier B (one short deck each, examples)
@@ -35,7 +35,7 @@ Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and crit
   them in Philosophy with `shelves:` or `also in:`).
 - Science: Kuhn, Feyerabend. 21st century: philosophy of mind and AI, effective altruism, philosophy of technology.
 - **Women and others Russell left out:** Hypatia, Hildegard of Bingen, Elisabeth of Bohemia, Anne Conway, Margaret Cavendish,
-  Émilie du Châtelet, Mary Wollstonecraft, Hannah Arendt, G. E. M. Anscombe, Philippa Foot, Iris Murdoch, Martha Nussbaum.
+  Émilie du Châtelet, Mary Wollstonecraft, Hannah Arendt (done), G. E. M. Anscombe (done v1.111), Philippa Foot (done v1.111), Iris Murdoch, Martha Nussbaum.
 
 ## Order
 1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; batch two (v1.91) Anaximander, Anaximenes, Empedocles, Anaxagoras; batch three (v1.92) Democritus, Protagoras,
