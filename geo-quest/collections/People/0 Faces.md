@@ -73,6 +73,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q297493 Philippa Foot
 - Q345641 Bernard Williams
 - Q81244 Karl Popper
+- Q184980 Thomas Kuhn
+- Q78497 Paul Feyerabend
+- Q217495 Iris Murdoch
+- Q235470 Martha Nussbaum
 - Q76519 Rudolf Carnap
 - Q214969 W. V. Quine
 - Q172544 John Rawls
