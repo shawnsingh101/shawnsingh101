@@ -22,7 +22,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 - **Book II, Catholic:** **Augustine**, **Boethius** (done, v1.95), **Avicenna**, **Averroes**, **Anselm** (done, v1.96), **Aquinas**, **Duns Scotus**, **William of Ockham** (done, v1.97)
 - **Book III, Modern:** **Machiavelli**, **Erasmus**, **More** · **Bacon** (all done, v1.98) · **Hobbes**, **Descartes**, **Spinoza**, **Leibniz** (all done, v1.99) · **Locke**, **Berkeley**, **Hume**, **Rousseau** (all done, v1.100)
   · **Kant** (Ideas decks), **Hegel**, **Schopenhauer** (all done, v1.101) · **Nietzsche** (the later books as three Ideas decks), **Bentham**, **Mill** (all done, v1.102) · **Marx** (Ideas decks; Life exists) · **Bergson**, **William James**, **Dewey** (all done, v1.103)
-  · **Russell himself** (done, v1.104: Frege, Cantor, Peano, Whitehead, Russell; Wittgenstein next)
+  · **Russell himself** (done, v1.104: Frege, Cantor, Peano, Whitehead, Russell; Wittgenstein next) · **Wittgenstein, Popper, Carnap** (done, v1.105; Quine next)
 - Machiavelli, Hobbes, Locke, Rousseau, Marx, Mill are also in QUEUE-people-ir.md (T1, T2): built once.
 
 ## Tier B (one short deck each, examples)
@@ -30,7 +30,7 @@ Xenophanes, Zeno of Elea, Diogenes, Hypatia, Pascal, Voltaire, Montesquieu, Fich
 Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and critics.
 
 ## Since Russell, and what he left out
-- Analytic: Wittgenstein, Carnap, Popper, Quine, Kripke, Rawls, Nozick, Parfit, Nagel, Searle, Dennett, Chalmers, Singer.
+- Analytic: (Wittgenstein, Carnap, Popper done v1.105) Quine, Kripke, Rawls, Nozick, Parfit, Nagel, Searle, Dennett, Chalmers, Singer.
 - Continental: Heidegger, Sartre, Merleau-Ponty, Gadamer, Arendt (Foucault, Habermas, Beauvoir and others already exist; shelve
   them in Philosophy with `shelves:` or `also in:`).
 - Science: Kuhn, Feyerabend. 21st century: philosophy of mind and AI, effective altruism, philosophy of technology.

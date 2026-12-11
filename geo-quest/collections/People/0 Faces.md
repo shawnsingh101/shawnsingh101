@@ -66,6 +66,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q60028 Gottlob Frege
 - Q33760 Bertrand Russell
 - Q183372 Alfred North Whitehead
+- Q9391 Ludwig Wittgenstein
+- Q81244 Karl Popper
+- Q76519 Rudolf Carnap
 
 ## German philosophy
 - Q9312 Immanuel Kant
