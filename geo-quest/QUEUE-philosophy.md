@@ -10,7 +10,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 - **By person.** Tier A: a Life deck (`decks/People/3 Philosophers/`, `shelves: Philosophy`) and an Ideas deck
   (`decks/Philosophy/<era>/`, `school:`). Tier B (discussed in Russell, no chapter): one short combined deck of 10 to 14 cards
   (owner not yet asked; assumed). Tier C (passing mentions): one "Also in Russell" roster deck per era.
-- **By topic.** Problem decks (free will, mind and body, knowledge and doubt, induction, universals, the good life, justice,
+- **By topic.** Problem decks (done v1.115: free will, mind and body, knowledge and doubt, induction, universals, the good life, justice,
   God, personal identity) that follow one question across eras, built after the people, borrowing with `also in:`.
 - Eras (folders in `decks/Philosophy/`): `0 Ancient philosophy` (built so far), Medieval, Early modern, 19th century,
   20th century and now. Nietzsche's folder (`1 Friedrich Nietzsche`) stays where it is.
