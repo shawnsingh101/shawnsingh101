@@ -3,7 +3,7 @@
 Interview practice for the Foreign Service Officer Assessment's last stage (`decks/Foreign Service/`). Not general Government knowledge (that stays in Government).
 
 - **Folder 1 Interview hypotheticals**: `1 The playbook` (BLUF shape, priority order, consular facts), `2 Consular officer scenarios`,
-  then one scenario deck per track (Economic, Management, Political, Public Diplomacy) so every track has about the same number;
+  scenario decks 4 to 7 for the other tracks (Economic, Political, Management, Public Diplomacy; about 12 to 15 situations each, the ones not in the owner file are marked);
   `3 The eleven competencies`. Later folders: situational judgment, negotiation exercise.
 - **Scenario cards**: a cloze whose blank is the **bottom line** (BLUF); the `>` note holds the next steps and "Likely shows:" the
   competencies (Critical Thinking, Cultural Proficiency, Mission & Motivation, Information Integration & Analysis, Leadership,
