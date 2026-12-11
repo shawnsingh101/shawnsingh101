@@ -29,6 +29,38 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q41980 Democritus
 - Q169243 Protagoras
 - Q868 Aristotle
+- Q913 Socrates
+- Q859 Plato
+- Q43216 Epicurus
+- Q171303 Zeno of Citium
+- Q192313 Pyrrho
+- Q134189 Plotinus
+
+## Medieval philosophy
+- Q8018 Augustine of Hippo
+- Q102851 Boethius
+- Q8011 Avicenna
+- Q39837 Averroes
+- Q43939 Anselm of Canterbury
+- Q9438 Thomas Aquinas
+- Q190089 John Duns Scotus
+- Q43936 William of Ockham
+
+## Renaissance and early modern philosophy
+- Q1399 Niccolò Machiavelli
+- Q43499 Erasmus
+- Q42544 Thomas More
+- Q37388 Francis Bacon
+- Q37621 Thomas Hobbes
+- Q9191 René Descartes
+- Q35802 Baruch Spinoza
+- Q9047 Gottfried Wilhelm Leibniz
+- Q9353 John Locke
+- Q82049 George Berkeley
+- Q37160 David Hume
+- Q6527 Jean-Jacques Rousseau
+- Q60887 Jeremy Bentham
+- Q50020 John Stuart Mill
 
 ## Analytic philosophy and logic
 - Q60028 Gottlob Frege
@@ -37,7 +69,14 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## German philosophy
 - Q9312 Immanuel Kant
+- Q9235 Georg Wilhelm Friedrich Hegel
+- Q38193 Arthur Schopenhauer
 - Q9358 Friedrich Nietzsche
+
+## French and American philosophy
+- Q42156 Henri Bergson
+- Q125249 William James
+- Q131805 John Dewey
 
 ## Mathematics and physics
 - Q17455 John von Neumann
