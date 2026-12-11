@@ -34,8 +34,8 @@ Peano (done v1.93), Whitehead (done v1.93, two decks), Hegel's students and crit
 - Continental: (Heidegger, Sartre, Merleau-Ponty, Gadamer, Arendt done v1.110; Foucault, Habermas, Beauvoir and others already exist; shelve
   them in Philosophy with `shelves:` or `also in:`).
 - Science: Kuhn, Feyerabend (done v1.112). 21st century: philosophy of mind and AI, effective altruism, philosophy of technology.
-- **Women and others Russell left out:** Hypatia, Hildegard of Bingen, Elisabeth of Bohemia (done v1.113), Anne Conway (done v1.113), Margaret Cavendish (done v1.113),
-  Émilie du Châtelet (done v1.113), Mary Wollstonecraft, Hannah Arendt (done), G. E. M. Anscombe (done v1.111), Philippa Foot (done v1.111), Iris Murdoch (done v1.112), Martha Nussbaum (done v1.112).
+- **Women and others Russell left out:** Hypatia (done v1.114), Hildegard of Bingen (done v1.114), Elisabeth of Bohemia (done v1.113), Anne Conway (done v1.113), Margaret Cavendish (done v1.113),
+  Émilie du Châtelet (done v1.113), Mary Wollstonecraft (done v1.114), Hannah Arendt (done), G. E. M. Anscombe (done v1.111), Philippa Foot (done v1.111), Iris Murdoch (done v1.112), Martha Nussbaum (done v1.112).
 
 ## Order
 1. Presocratics and the Socratic line: **Thales to Parmenides (v1.90)**; batch two (v1.91) Anaximander, Anaximenes, Empedocles, Anaxagoras; batch three (v1.92) Democritus, Protagoras,
