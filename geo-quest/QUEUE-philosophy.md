@@ -27,7 +27,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 
 ## Tier B (one short deck each, examples)
 Done: Peano, Whitehead (v1.93), Seneca, Epictetus, Marcus Aurelius (one deck), Pascal, Voltaire, Fichte, G. E. Moore (v1.118).
-Still open: Xenophanes, Zeno of Elea, Diogenes, Montesquieu, Burke, Schelling, Spencer, Hegel's students and critics (Feuerbach), Strawson, Davidson, Putnam, Godel.
+Still open: Spencer, Hegel's students and critics (Feuerbach), Davidson, Putnam, Godel. (Xenophanes, Zeno, Diogenes, Montesquieu, Burke, Schelling built v1.120; Strawson v1.119.)
 (Kierkegaard, Peirce, Adam Smith and Ayer were built as Tier A in v1.118: Life deck plus two Ideas decks, one for Ayer.)
 
 ## Since Russell, and what he left out
