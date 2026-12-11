@@ -52,6 +52,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q42544 Thomas More
 - Q37388 Francis Bacon
 - Q37621 Thomas Hobbes
+- Q61389 Elisabeth of Bohemia
+- Q260404 Anne Conway
+- Q242640 Margaret Cavendish
+- Q7286 Émilie du Châtelet
 - Q9191 René Descartes
 - Q35802 Baruch Spinoza
 - Q9047 Gottfried Wilhelm Leibniz
