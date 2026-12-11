@@ -27,7 +27,7 @@ Sources: Wikipedia, the Stanford Encyclopedia of Philosophy (plato.stanford.edu)
 
 ## Tier B (one short deck each, examples)
 Done: Peano, Whitehead (v1.93), Seneca, Epictetus, Marcus Aurelius (one deck), Pascal, Voltaire, Fichte, G. E. Moore (v1.118).
-Still open: Spencer, Hegel's students and critics (Feuerbach), Davidson, Putnam, Godel. (Xenophanes, Zeno, Diogenes, Montesquieu, Burke, Schelling built v1.120; Strawson v1.119.)
+Still open: Spencer, Hegel's students and critics (Feuerbach). (Davidson, Putnam, Godel v1.121. Xenophanes, Zeno, Diogenes, Montesquieu, Burke, Schelling built v1.120; Strawson v1.119.)
 (Kierkegaard, Peirce, Adam Smith and Ayer were built as Tier A in v1.118: Life deck plus two Ideas decks, one for Ayer.)
 
 ## Since Russell, and what he left out
@@ -45,7 +45,7 @@ Still open: Spencer, Hegel's students and critics (Feuerbach), Davidson, Putnam,
 6. The topic decks. 7. Women and others Russell left out.
 About four people per session, Life and Ideas decks each, `npm run audit` as the check.
 
-## Movement decks still to do (western)
+## Movement decks (western) — built v1.121 in `Philosophy/4 Movements`; original notes:
 Phenomenology and existentialism as movements (who held what, across Husserl, Heidegger, Sartre, Kierkegaard, Camus); virtue ethics; feminist philosophy beyond Beauvoir and Wollstonecraft; philosophy of science (Popper, Kuhn, Feyerabend, Peirce side by side); German idealism (Kant, Fichte, Schelling, Hegel); pragmatism (Peirce, James, Dewey, Rorty); logical positivism (Carnap, Ayer, Popper's critique). Built like the Big questions decks: a short lesson, then who held which.
 
 ## Proposal: non-Western philosophy (v1.119 onward, not started)
