@@ -74,6 +74,10 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q298521 Saul Kripke
 - Q205927 Robert Nozick
 - Q962160 Derek Parfit
+- Q350239 Thomas Nagel
+- Q295012 John Searle
+- Q215263 Daniel Dennett
+- Q366123 David Chalmers
 
 ## German philosophy
 - Q9312 Immanuel Kant
