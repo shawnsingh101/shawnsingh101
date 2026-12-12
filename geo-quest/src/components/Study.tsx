@@ -235,12 +235,15 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
   }, [auto, item, durs, stepKey, halted, step, s.autoSpeed, reveal, skip]);
   // Read the answer aloud when it comes up (Settings → Autoplay). Pausing, a new card or leaving stops the voice.
   useEffect(() => {
-    if (!auto || !s.autoRead || !item || !f || halted || step < 1) return;
+    if (!auto || !item || !f || halted || !(s.autoRead || s.autoReadQ)) return;
     const clean = (t: string) => t.replace(/\{\{|\}\}|[*_`]/g, '').replace(/\s+/g, ' ').trim();
-    const text = f.recall ? (f.recall.steps[step - 1]?.answer ?? '') : step === 1 && !f.answerFlag ? f.answer : '';
+    // The question is the sentence with "blank" where the answer goes; each answer is read as it comes up.
+    const ask = f.recall || f.practice || f.frontBack || !f.blank ? f.pre : `${f.pre} blank ${f.hidePostUntilReveal ? '' : f.post}`;
+    const text = step === 0 ? (s.autoReadQ ? ask : '')
+      : !s.autoRead ? '' : f.recall ? (f.recall.steps[step - 1]?.answer ?? '') : step === 1 && !f.answerFlag ? f.answer : '';
     speaking.current = !!text && speakAnswer(clean(text), s.autoSpeed, () => { speaking.current = false; });
     return () => { speaking.current = false; stopSpeaking(); };
-  }, [auto, s.autoRead, stepKey, halted]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [auto, s.autoRead, s.autoReadQ, stepKey, halted]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => () => { stopSpeaking(); }, []);
   // Any touch, click or key means you're there.
   useEffect(() => {

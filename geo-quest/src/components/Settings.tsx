@@ -154,6 +154,7 @@ export function Settings() {
           <p className="muted small">Question and Answer are the base seconds for a card. Longer text, pictures, maps and timelines add more on top, and you have the whole answer time to press a button.</p>
           <Switch k="autoShuffle" icon="sliders" label="Mix the order" hint="Off keeps each deck's own order, which tells a story" />
           <Switch k="autoRead" icon="sound" label="Read answers aloud" hint="The device's voice says each answer, and the next card waits until it finishes" />
+          <Switch k="autoReadQ" icon="sound" label="Read the question too" hint="Says the front of the card first (the blank is read as “blank”), then flips and reads the answer" />
           <label className="pop-range"><span>Still there?</span>
             <input type="range" min={0} max={60} step={5} value={s.autoAway} onChange={e => set('autoAway', +e.target.value)} />
             <b>{s.autoAway ? `${s.autoAway} cards` : 'Off'}</b>
