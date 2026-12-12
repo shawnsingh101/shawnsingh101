@@ -17,3 +17,4 @@ Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, t
   (OpenRussian.org, Wiktionary; neither is reachable from the build sandbox) before a tier is called done.
 - **Music**: Settings → Music, then "Russian tune in Russian lessons" (default on): while the card on screen is in
   Languages › Russian, the music is Korobeiniki (public domain, synthesized in `src/sound.ts`), otherwise the usual calm music.
+- **Speaks on flip**: in Languages decks the first `native:` word is said when the card flips (Settings `speakLang`, default on; device voice only, silent without one; Autoplay's own reading takes over there).

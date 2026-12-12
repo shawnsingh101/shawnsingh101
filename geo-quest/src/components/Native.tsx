@@ -53,6 +53,9 @@ function speak(text: string, code?: string): boolean {
 
 /** Autoplay reads an answer aloud in the device's English voice. `onEnd` fires when it finishes (or can't speak),
  *  so the next card waits for the voice. Returns false when the device can't speak. */
+/** Says a name in its own language (the device voice only), for cards that speak on flipping. Silent if the device has no voice for it. */
+export const speakNative = (text: string, code?: string) => speak(text, code);
+
 export function speakAnswer(text: string, rate: number, onEnd: () => void): boolean {
   if (!('speechSynthesis' in window) || !text.trim()) return false;
   const v = bestVoice('en-US') ?? bestVoice('en');
