@@ -238,7 +238,8 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
     if (!auto || !item || !f || halted || !(s.autoRead || s.autoReadQ)) return;
     const clean = (t: string) => t.replace(/\{\{|\}\}|[*_`]/g, '').replace(/\s+/g, ' ').trim();
     // The question is the sentence with "blank" where the answer goes; each answer is read as it comes up.
-    const ask = f.recall || f.practice || f.frontBack || !f.blank ? f.pre : `${f.pre} blank ${f.hidePostUntilReveal ? '' : f.post}`;
+    const ask = f.parts ? f.parts.map(x => typeof x === 'string' ? x : x.hint ?? 'what?').join('') // grouped blanks: the hidden ones say their hint ("what?"), the rest are read as written
+      : f.recall || f.practice || f.frontBack || !f.blank ? f.pre : `${f.pre} ${f.blank} ${f.hidePostUntilReveal ? '' : f.post}`;
     const text = step === 0 ? (s.autoReadQ ? ask : '')
       : !s.autoRead ? '' : f.recall ? (f.recall.steps[step - 1]?.answer ?? '') : step === 1 && !f.answerFlag ? f.answer : '';
     speaking.current = !!text && speakAnswer(clean(text), s.autoSpeed, () => { speaking.current = false; });
