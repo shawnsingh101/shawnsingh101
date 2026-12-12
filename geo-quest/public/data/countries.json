@@ -252,7 +252,7 @@
    "highest": {
     "id": "Q822326",
     "name": "Mount Tahat",
-    "elevation": 2918,
+    "elevation": 3003,
     "lon": 5.534,
     "lat": 23.289,
     "image": "Tahat matin.jpg",
@@ -945,7 +945,7 @@
      "symbol": "B$",
      "wiki": "Bahamian_dollar",
      "shared": 1,
-     "image": null
+     "image": "2 dollar Bahamas - 1970.png"
     }
    ],
    "largestCity": {
@@ -2467,7 +2467,7 @@
    "highest": {
     "id": "Q190562",
     "name": "Mount Cameroon",
-    "elevation": 4095,
+    "elevation": 4040,
     "lon": 9.172,
     "lat": 4.217,
     "image": "Le Char des Dieux - Fako Mountain - Mount Cameroon National Park - Région du Sud-ouest.jpg",
@@ -6185,7 +6185,7 @@
    "capitalAnswer": "Tehran",
    "highest": {
     "id": "Q40758",
-    "name": "Damavand",
+    "name": "Mount Damavand",
     "elevation": 5628,
     "lon": 52.109,
     "lat": 35.955,
@@ -8916,7 +8916,7 @@
    "capitalAnswer": "Mexico City",
    "highest": {
     "id": "Q238147",
-    "name": "Citlaltepetl",
+    "name": "Pico de Orizaba",
     "elevation": 5636,
     "lon": -97.27,
     "lat": 19.03,
@@ -10207,7 +10207,7 @@
    "capitalAnswer": "Pyongyang",
    "highest": {
     "id": "Q107635",
-    "name": "Baekdu Mountain",
+    "name": "Mount Paektu",
     "elevation": 2744,
     "lon": 128.077,
     "lat": 41.993,
@@ -10628,8 +10628,8 @@
      }
     ]
    },
-   "population": 223773700,
-   "populationYear": 2021
+   "population": 255219554,
+   "populationYear": 2025
   },
   {
    "id": "Q695",
@@ -12009,7 +12009,7 @@
    "highest": {
     "id": "Q26544",
     "name": "La Soufrière",
-    "elevation": 1220,
+    "elevation": 1235,
     "lon": -61.183,
     "lat": 13.333,
     "image": "Soufriere.jpg",
@@ -12443,7 +12443,7 @@
      "wiki": "Belgrade",
      "native": [
       {
-       "name": "Beograd",
+       "name": "Београд",
        "lang": "Serbian",
        "code": "sr"
       }

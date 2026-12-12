@@ -793,6 +793,23 @@
    }
   },
   {
+   "id": "Q845876",
+   "layer": "lake",
+   "name": "Lake of the Woods",
+   "image": "Lake of the Woods by Sentinel-2.jpg",
+   "lon": -94.75,
+   "lat": 49.25,
+   "wiki": "Lake_of_the_Woods",
+   "countries": [
+    "Q30",
+    "Q16"
+   ],
+   "group": "l-am",
+   "nameThe": "Lake of the Woods",
+   "facts": "4,350 km² · United States, Canada",
+   "size": 4350
+  },
+  {
    "id": "Q965973",
    "layer": "lake",
    "name": "Lake Gairdner",
@@ -806,23 +823,6 @@
    "group": "l-as",
    "nameThe": "Lake Gairdner",
    "facts": "4,350 km² · Australia",
-   "size": 4350
-  },
-  {
-   "id": "Q845876",
-   "layer": "lake",
-   "name": "Lake of the Woods",
-   "image": "Lake of the Woods by Sentinel-2.jpg",
-   "lon": -94.75,
-   "lat": 49.25,
-   "wiki": "Lake_of_the_Woods",
-   "countries": [
-    "Q16",
-    "Q30"
-   ],
-   "group": "l-am",
-   "nameThe": "Lake of the Woods",
-   "facts": "4,350 km² · Canada, United States",
    "size": 4350
   },
   {

@@ -866,27 +866,6 @@
    ]
   },
   {
-   "id": "Q584279",
-   "layer": "range",
-   "name": "High Atlas",
-   "image": "Haut Atlas vu du ciel.jpg",
-   "lon": -7.916,
-   "lat": 31.062,
-   "wiki": "High_Atlas",
-   "group": "m-ranges2",
-   "nameThe": "the High Atlas",
-   "facts": "Morocco",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "الأطلس الكبير",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ]
-  },
-  {
    "id": "Q660304",
    "layer": "range",
    "name": "Pacific Coast Ranges",
@@ -904,6 +883,27 @@
      "name": "Cadena costera del Pacífico",
      "lang": "Spanish",
      "code": "es"
+    }
+   ]
+  },
+  {
+   "id": "Q584279",
+   "layer": "range",
+   "name": "High Atlas",
+   "image": "Haut Atlas vu du ciel.jpg",
+   "lon": -7.916,
+   "lat": 31.062,
+   "wiki": "High_Atlas",
+   "group": "m-ranges2",
+   "nameThe": "the High Atlas",
+   "facts": "Morocco",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "الأطلس الكبير",
+     "lang": "Arabic",
+     "code": "ar"
     }
    ]
   },
@@ -954,20 +954,6 @@
    }
   },
   {
-   "id": "Q1124584",
-   "layer": "range",
-   "name": "Sierra Madre Occidental",
-   "image": "Sierra Madre Occidental.jpg",
-   "lon": -108.058,
-   "lat": 26.746,
-   "wiki": "Sierra_Madre_Occidental",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Madre Occidental",
-   "facts": "Mexico",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q1898305",
    "layer": "range",
    "name": "Saharan Atlas",
@@ -987,6 +973,20 @@
      "code": "ar"
     }
    ]
+  },
+  {
+   "id": "Q1124584",
+   "layer": "range",
+   "name": "Sierra Madre Occidental",
+   "image": "Sierra Madre Occidental.jpg",
+   "lon": -108.058,
+   "lat": 26.746,
+   "wiki": "Sierra_Madre_Occidental",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Madre Occidental",
+   "facts": "Mexico",
+   "capitals": [],
+   "capitalAnswer": null
   },
   {
    "id": "Q804330",

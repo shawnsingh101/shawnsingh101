@@ -1922,7 +1922,7 @@
    "id": "Q35581",
    "layer": "sub",
    "name": "Hokkaidō",
-   "image": "140829 Ichiko of Shiretoko Goko Lakes Hokkaido Japan04s3.jpg",
+   "image": "Hokkaido in Japan (claimed hatched).svg",
    "lon": 142.792,
    "lat": 43.461,
    "wiki": "Hokkaido",
@@ -4861,7 +4861,7 @@
    "capitals": [
     {
      "id": "Q202907",
-     "name": "Otsu",
+     "name": "Ōtsu-shi",
      "preferred": false,
      "role": null,
      "image": "Otsu at the south end of Lake Biwa in Shiga prefecture.jpg",
@@ -4878,7 +4878,7 @@
      ]
     }
    ],
-   "capitalAnswer": "Otsu",
+   "capitalAnswer": "Ōtsu-shi",
    "parentName": "Japan",
    "facts": "Prefecture of Japan · Kansai",
    "native": [

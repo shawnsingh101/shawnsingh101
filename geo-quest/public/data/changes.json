@@ -1,5 +1,229 @@
 [
  {
+  "date": "2026-12-12",
+  "id": "Q794",
+  "name": "Iran",
+  "field": "highestName",
+  "from": "Damavand",
+  "to": "Mount Damavand"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q96",
+  "name": "Mexico",
+  "field": "highestName",
+  "from": "Citlaltepetl",
+  "to": "Pico de Orizaba"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q423",
+  "name": "North Korea",
+  "field": "highestName",
+  "from": "Baekdu Mountain",
+  "to": "Mount Paektu"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "S-OK-junior",
+  "name": "Junior senator from Oklahoma",
+  "field": "name",
+  "from": "Alan S. Armstrong",
+  "to": "Kevin Hern"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "G-AK",
+  "name": "Governor of Alaska",
+  "field": "name",
+  "from": "Mike Dunleavy",
+  "to": "Jonathan Kreiss-Tomkins"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "G-AK",
+  "name": "Governor of Alaska",
+  "field": "party",
+  "from": "Republican",
+  "to": "Democrat"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "L-Q801-prime-minister",
+  "name": "Prime Minister of Israel",
+  "field": "name",
+  "from": "Benjamin Netanyahu",
+  "to": "Gadi Eisenkot"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q23513",
+  "name": "Phong Nha–Kẻ Bàng National Park",
+  "field": "name",
+  "from": "Phong Nha – Ke Bang National Park",
+  "to": "Phong Nha–Kẻ Bàng National Park"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q190128",
+  "name": "Hạ Long Bay",
+  "field": "name",
+  "from": "Ha Long Bay",
+  "to": "Hạ Long Bay"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q180274",
+  "name": "Chartres Cathedral",
+  "field": "name",
+  "from": "Notre-Dame de Chartres",
+  "to": "Chartres Cathedral"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q47721",
+  "name": "Prambanan",
+  "field": "name",
+  "from": "Prambanan Temple",
+  "to": "Prambanan"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q216243",
+  "name": "Nalanda mahavihara",
+  "field": "name",
+  "from": "Nalanda Mahavihara",
+  "to": "Nalanda mahavihara"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q189648",
+  "name": "Humayun's tomb",
+  "field": "name",
+  "from": "Humayun's Tomb",
+  "to": "Humayun's tomb"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q48472",
+  "name": "Köneürgenç",
+  "field": "added",
+  "from": null,
+  "to": "Köneürgenç"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q106934",
+  "name": "Amiens Cathedral",
+  "field": "name",
+  "from": "Notre-Dame d'Amiens",
+  "to": "Amiens Cathedral"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q189358",
+  "name": "Kronborg",
+  "field": "name",
+  "from": "Kronborg Castle",
+  "to": "Kronborg"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q208181",
+  "name": "Blenheim Palace",
+  "field": "added",
+  "from": null,
+  "to": "Blenheim Palace"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q330095",
+  "name": "Vredefort impact structure",
+  "field": "name",
+  "from": "Vredefort crater",
+  "to": "Vredefort impact structure"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q61757",
+  "name": "Hortobágy National Park",
+  "field": "removed",
+  "from": "Hortobágy National Park",
+  "to": null
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q19053",
+  "name": "Mystras",
+  "field": "removed",
+  "from": "Mystras",
+  "to": null
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q40758",
+  "name": "Mount Damavand",
+  "field": "name",
+  "from": "Damavand",
+  "to": "Mount Damavand"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q107635",
+  "name": "Mount Paektu",
+  "field": "name",
+  "from": "Baekdu Mountain",
+  "to": "Mount Paektu"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q168714",
+  "name": "Mount Tambora",
+  "field": "name",
+  "from": "Tambora",
+  "to": "Mount Tambora"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q1451",
+  "name": "Mount Pinatubo",
+  "field": "name",
+  "from": "Pinatubo",
+  "to": "Mount Pinatubo"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q238147",
+  "name": "Pico de Orizaba",
+  "field": "name",
+  "from": "Citlaltepetl",
+  "to": "Pico de Orizaba"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q181476",
+  "name": "Cotopaxi",
+  "field": "name",
+  "from": "Cotopaxi volcano",
+  "to": "Cotopaxi"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q1048225",
+  "name": "Villarrica",
+  "field": "name",
+  "from": "Villarrica Volcano",
+  "to": "Villarrica"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "Q131358",
+  "name": "Shiga Prefecture",
+  "field": "capitalAnswer",
+  "from": "Otsu",
+  "to": "Ōtsu-shi"
+ },
+ {
   "date": "2026-11-26",
   "id": "Q4516",
   "name": "Lorentz National Park",
