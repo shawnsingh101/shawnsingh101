@@ -27,6 +27,7 @@ const P: Record<string, ReactNode> = {
   x: <path d="M6 6l12 12M18 6 6 18" />,
   plus: <path d="M12 5v14M5 12h14" />,
   play: <path d="M7 4v16l13-8z" />,
+  pause: <path d="M8 5v14M16 5v14" />,
   pin: <><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></>,
   river: <path d="M7 3c3 3-2 5 1 8s7 3 6 7-4 3-3 3M14 3c2 2 1 4 3 6s3 3 2 6" />,
   drop: <path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" />,

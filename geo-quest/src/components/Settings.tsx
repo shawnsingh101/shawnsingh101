@@ -67,7 +67,7 @@ function Choice<T extends string>({ value, options, onPick }: { value: T; option
 
 const THEMES = [['auto', 'Auto (follow the device)'], ['light', 'Light'], ['dark', 'Dark']] as const;
 const MAP_MODES = [['tap', 'Tap the map'], ['flip', 'Flip like flashcards'], ['skip', 'Skip them']] as const;
-type Pop = 'theme' | 'new' | 'map' | 'types' | 'lab' | 'github';
+type Pop = 'theme' | 'new' | 'map' | 'types' | 'lab' | 'github' | 'auto';
 
 export function Settings() {
   const s = useProgress().settings;
@@ -100,6 +100,7 @@ export function Settings() {
         <Opener icon="theme" label="Theme" value={label(THEMES, s.theme)} onClick={() => setPop('theme')} />
         <Opener icon="plus" label="New cards per day" value={String(s.newPerDay)} onClick={() => setPop('new')} />
         <Opener icon="map" label="“Find it on the map” questions" value={label(MAP_MODES, s.mapMode)} onClick={() => setPop('map')} />
+        <Opener icon="play" label="Autoplay" value={`${s.autoSpeed.toFixed(2).replace(/0$/, '')}×`} onClick={() => setPop('auto')} />
         <Opener icon="sliders" label="Question types" value={s.kindsOff.length ? `${s.kindsOff.length} off` : 'All on'} onClick={() => setPop('types')} />
         <Opener icon="music" label="Sound lab" value={labCount ? `${labCount} changed` : 'Defaults'} onClick={() => setPop('lab')} />
         <Opener icon="pencil" label="Editing on GitHub" value={getToken() ? 'Set up' : 'Not set up'} onClick={() => setPop('github')} />
@@ -135,6 +136,25 @@ export function Settings() {
         </Popup>
       )}
       {pop === 'map' && <Popup title="“Find it on the map” questions" onClose={close}><Choice value={s.mapMode} options={MAP_MODES} onPick={v => { set('mapMode', v); close(); }} /></Popup>}
+      {pop === 'auto' && (
+        <Popup title="Autoplay" onClose={close}>
+          <p className="muted small">Autoplay runs the cards on its own: the question, a flip, the answer, the next card. Nothing is graded unless you press a button (that counts as in Study). Tune it until it feels right; the − and + on the player change the speed too.</p>
+          <label className="pop-range"><span>Speed</span>
+            <input type="range" min={0.5} max={2.5} step={0.05} value={s.autoSpeed} onChange={e => set('autoSpeed', +e.target.value)} />
+            <b>{s.autoSpeed.toFixed(2).replace(/0$/, '')}×</b>
+          </label>
+          <label className="pop-range"><span>Question</span>
+            <input type="range" min={1} max={12} step={0.5} value={s.autoFront} onChange={e => set('autoFront', +e.target.value)} />
+            <b>{s.autoFront} s</b>
+          </label>
+          <label className="pop-range"><span>Answer</span>
+            <input type="range" min={1} max={15} step={0.5} value={s.autoBack} onChange={e => set('autoBack', +e.target.value)} />
+            <b>{s.autoBack} s</b>
+          </label>
+          <p className="muted small">Question and Answer are the base seconds for a card. Longer text, pictures, maps and timelines add more on top, and you have the whole answer time to press a button.</p>
+          <Switch k="autoShuffle" icon="sliders" label="Mix the order" hint="Off keeps each deck's own order, which tells a story" />
+        </Popup>
+      )}
       {pop === 'types' && <Popup title="Question types" onClose={close}><QuestionTypes /></Popup>}
       {pop === 'github' && (
         <Popup title="Editing on GitHub" onClose={close}>

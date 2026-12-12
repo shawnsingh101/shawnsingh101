@@ -23,6 +23,31 @@ export function ounces(answer: string): number {
 }
 const blockHeight = (answer: string) => `${(2.3 + Math.min(ounces(answer), 4) * 1.1).toFixed(2)}rem`;
 
+/** Autoplay's parts card: the parts show one after another as the clock reaches them (shown = how many), nothing to press. */
+export function AutoRecall({ r, prompt, shown }: { r: Recall; prompt: string; shown: number }) {
+  const n = r.steps.length;
+  return (
+    <div className="recall" onClick={e => e.stopPropagation()}>
+      <p className="cloze front"><Rich before={prompt} /></p>
+      <p className="recall-how muted small">{r.recipe === 'pour' ? `${n} ingredients, with how much of each` : r.recipe === 'serve' ? `${n} parts` : `${n} parts${r.anyOrder ? ', in any order' : ', in order'}`}</p>
+      <ol className={'recall-steps' + (r.anyOrder ? ' any' : '') + (r.recipe ? ' recipe-' + r.recipe : '')}>
+        {r.steps.map((s, i) => {
+          const state = i < shown ? 'got' : i === shown ? 'current' : 'later';
+          return (
+            <li key={i} className={'recall-step ' + state + (s.role ? ' role-' + s.role : '')} style={r.recipe === 'pour' ? { minHeight: blockHeight(s.answer) } : undefined}>
+              <span className="recall-num">{i + 1}</span>
+              <span className="recall-body">
+                {s.cue && <span className="recall-cue"><Rich before={s.cue} /></span>}
+                {i < shown ? <span className="recall-answer"><Rich before={s.answer} /></span> : <span className="recall-later">…</span>}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
+
 export function RecallCard({ r, prompt, done, onDone }: { r: Recall; prompt: string; done: boolean; onDone: (got: number, total: number) => void }) {
   const n = r.steps.length;
   const [marks, setMarks] = useState<boolean[]>([]); // one per part already graded

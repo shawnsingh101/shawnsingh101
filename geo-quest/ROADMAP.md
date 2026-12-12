@@ -15,6 +15,13 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Autoplay** (owner request 2026-12-12; v1.127): `src/autoplay.ts` (the timing rule, the estimate, which cards play), `components/AutoButton.tsx`
+(button with the estimate, on deck sheets and sections), Quiz page button, Settings → Autoplay, player in `Study` (`auto` prop: step clock, drain bar,
+pause, speed −/+, skip, `AutoRecall` for parts cards). Rules: passive = nothing recorded; a pressed grade counts as in Study (or as a quiz answer
+from the Quiz page); never writes a quiz score; practice cards are left out; map-tap cards flip. Plays every card in the selection in deck order
+(setting to mix), not just what's due. Ideas not built: read answers aloud (the speaker buttons exist), "still there?" auto-stop after many
+untouched cards, a time budget ("play 10 minutes"), starting from Today.
+
 **AI models** (owner request 2026-12-12; v1.126): decks `Artificial intelligence/6 AI models/1–3` for OpenAI (15 cards), Anthropic (13) and
 Google DeepMind (10). New `lineup: Lab | Model` line after a card; its back draws `src/aimodels.ts`'s lineup for that lab (component
 `ModelLineup`), the model lit, newest tagged *frontier*; the audit checks the names. Next: xAI (Grok), Meta (Llama), Mistral, Alibaba

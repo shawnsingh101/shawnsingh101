@@ -27,7 +27,7 @@ export function App() {
   const [leaving, setLeaving] = useState(false); // the title screen fading out after Start
   const [menu, setMenu] = useState(false);
   const [treeKey, setTreeKey] = useState(0); // bumped when you tap Library: back to the Library's front page
-  const [session, setSession] = useState<null | { quiz?: QuizSpec; nodes?: string[]; cards?: CardRef[] }>(null);
+  const [session, setSession] = useState<null | { quiz?: QuizSpec; nodes?: string[]; cards?: CardRef[]; auto?: boolean }>(null);
   const p = useProgress();
 
   useEffect(() => { loadDataset().then(d => { reconcile(d); removeDeviceDecks(PUBLISHED_DEVICE); setDs(d); }).catch(e => setErr(String(e))); }, []);
@@ -73,10 +73,11 @@ export function App() {
   if (landing) return <Landing ds={ds} leaving={leaving}
     onStart={() => { if (p.settings.sound) sounds.startup(); leave(() => { setMenu(false); if (!p.active.length) setTab('tree'); }); }}
     onSettings={() => leave(() => setMenu(true))} />;
-  if (session) return <Study key={session.quiz?.key ?? 'srs'} ds={ds} quiz={session.quiz} nodes={session.nodes} cards={session.cards} onExit={() => setSession(null)} goQuiz={() => { setSession(null); setTab('quiz'); }} />;
+  if (session) return <Study key={(session.auto ? 'auto:' : '') + (session.quiz?.key ?? 'srs')} auto={session.auto} ds={ds} quiz={session.quiz} nodes={session.nodes} cards={session.cards} onExit={() => setSession(null)} goQuiz={() => { setSession(null); setTab('quiz'); }} />;
   const startQuiz = (quiz: QuizSpec) => setSession({ quiz });
   const startStudy = (nodes?: string[]) => setSession({ nodes });
   const startCards = (cards: CardRef[]) => setSession({ cards });
+  const startAuto = (spec: { nodes?: string[]; cards?: CardRef[]; quiz?: QuizSpec }) => setSession({ ...spec, auto: true });
   // Map and Atlas are one tab: the same places, drawn or listed.
   const switcher = <div className="seg view-switch">{([['map', 'Map'], ['atlas', 'List']] as const).map(([t, l]) => <button key={t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{l}</button>)}</div>;
 
@@ -85,8 +86,8 @@ export function App() {
       <Ribbon tab={tab} setTab={t => { if (t === 'tree') { try { localStorage.removeItem('geoquest:subject'); } catch { /* ignore */ } setTreeKey(k => k + 1); window.scrollTo({ top: 0 }); } setTab(t); }} menu={menu} setMenu={setMenu} goHome={() => setLanding(true)} />
       <main className={'tab-' + tab}>
         {tab === 'home' && <Home ds={ds} onStudy={() => startStudy()} goTree={() => setTab('tree')} goQuiz={() => setTab('quiz')} />}
-        {tab === 'tree' && <Tree key={treeKey} ds={ds} startQuiz={startQuiz} startStudy={startStudy} startCards={startCards} goDashboard={() => setTab('dash')} goBrowse={() => setTab('browse')} />}
-        {tab === 'quiz' && <Quiz ds={ds} start={startQuiz} />}
+        {tab === 'tree' && <Tree key={treeKey} ds={ds} startQuiz={startQuiz} startStudy={startStudy} startAuto={startAuto} startCards={startCards} goDashboard={() => setTab('dash')} goBrowse={() => setTab('browse')} />}
+        {tab === 'quiz' && <Quiz ds={ds} start={startQuiz} startAuto={startAuto} />}
         {tab === 'map' && <MapView ds={ds} switcher={switcher} />}
         {tab === 'atlas' && <div className="atlas-page">{switcher}<Atlas ds={ds} /></div>}
         {tab === 'dash' && <Dashboard />}

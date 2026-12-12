@@ -1529,3 +1529,22 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .lineup li.me .lu-text b { color: var(--lab); }
 .lu-now { margin-left: .4rem; padding: 0 .4rem; border-radius: 999px; font-size: .62rem; font-style: normal; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: var(--lab); }
 .lineup-asof { margin: .45rem 0 0; font-size: .68rem; color: var(--muted); }
+
+/* Autoplay: the timer bar that drains along the top of the card, and the pace buttons */
+.study-top { position: relative; }
+.auto-bar { position: absolute; left: 1rem; right: 1rem; bottom: -2px; height: 4px; border-radius: 3px; background: color-mix(in srgb, var(--muted) 18%, transparent); overflow: hidden; }
+.auto-bar i { display: block; height: 100%; width: 100%; transform-origin: left; background: var(--accent, #c96442); animation: auto-drain linear forwards; }
+.auto-bar i.back { background: #2f9e7a; }
+@keyframes auto-drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@media (prefers-reduced-motion: reduce) { .auto-bar i { animation-name: none; } }
+.auto-speed { display: inline-flex; align-items: center; gap: .1rem; font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.auto-speed .btn { padding: .15rem .5rem; font-size: .95rem; line-height: 1; }
+.auto-eta { margin-left: .3rem; padding: 0 .4rem; border-radius: 999px; font-size: .7rem; font-weight: 600; background: color-mix(in srgb, var(--muted) 16%, transparent); color: var(--muted); }
+.pop-range > span:first-child { min-width: 5.2rem; font-size: .85rem; color: var(--muted); }
+.pop-range b { white-space: nowrap; }
+
+.study-top .count { white-space: nowrap; }
+.study-top .bar { min-width: 24px; }
+@media (max-width: 520px) { .study-top { gap: .35rem; padding-left: .6rem; padding-right: .6rem; } .study-top .lbl { display: none; } .study-top .count { font-size: .78rem; } }
+@media (max-width: 520px) { .study-top .auto-bar-host, .study.auto-on .study-top .bar { display: none; } .study-top { flex-wrap: nowrap; } .study-top > * { flex-shrink: 0; } .study-top .count { flex: 1; flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; } }
+.study.no-map { grid-template-columns: minmax(0, 1fr); } .study-top { min-width: 0; }
