@@ -24,6 +24,7 @@ export interface NoteCard {
   also?: string[];                             // an "also in: Philadelphia" line after it: the card is also in that deck
   species?: string;                            // a "species: Juniperus communis" line: the scientific name of the plant or animal
   eq?: { name: string; tex: string | null };   // an "eq: IS curve | Y = C + I + G" line: the card is about that equation (the Equations lens)
+  lineup?: { lab: string; model: string };     // a "lineup: Anthropic | Claude 3" line after a card: its back shows that lab's milestone models with this one lit (src/aimodels.ts)
   asOf?: string;                               // an "as of: November 2026" line: true for now, not for good (a live topic's current state)
   code?: { lang: string; text: string };       // a fenced code block: shown with the question. A \u0000 in it marks the card's blank
   bureau?: string;                             // "[bureau: EGY] Which bureau covers Egypt?": a map card (src/bureaus.ts), the country's ISO code
@@ -208,6 +209,9 @@ export function parseDeck(file: string, text: string): Deck {
     // all such cards, from any deck or course, are gathered under Equations. The formula after | is TeX.
     const eqLine = /^eq:\s*([^|]+?)\s*(?:\|\s*(.+))?$/i.exec(line);
     if (eqLine) { for (const c of lastCards()) c.card.eq = { name: eqLine[1], tex: eqLine[2]?.trim() ?? null }; lastWasCard = wasCard; continue; }
+    // "lineup: Anthropic | Claude 3": the back of the card above shows where that model sits among its lab's milestone models.
+    const lu = /^lineup:\s*([^|]+?)\s*\|\s*(.+)$/i.exec(line);
+    if (lu) { for (const c of lastCards()) { c.card.lineup = { lab: lu[1], model: lu[2].trim() }; c.card.fp += '|lineup:' + lu[2].trim(); } lastWasCard = wasCard; continue; }
     const asOf = /^as of:\s*(.+)$/i.exec(line);
     if (asOf) { for (const c of lastCards()) { c.card.asOf = asOf[1].trim(); c.card.fp += '|' + asOf[1].trim(); } lastWasCard = wasCard; continue; }
     const srcLine = /^source:\s*(\S+)$/i.exec(line);

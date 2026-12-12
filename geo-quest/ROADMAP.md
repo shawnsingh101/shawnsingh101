@@ -15,6 +15,15 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**AI models** (owner request 2026-12-12; v1.126): decks `Artificial intelligence/6 AI models/1–3` for OpenAI (15 cards), Anthropic (13) and
+Google DeepMind (10). New `lineup: Lab | Model` line after a card; its back draws `src/aimodels.ts`'s lineup for that lab (component
+`ModelLineup`), the model lit, newest tagged *frontier*; the audit checks the names. Next: xAI (Grok), Meta (Llama), Mistral, Alibaba
+(Qwen), DeepSeek, one deck and one lab entry each (not yet built); an "AI frontier now" overview (one card per lab, as of) on The AI race.
+Sources: my knowledge through 2025; for 2026, WebSearch (Wikipedia's API was rate-limited), mostly press and the labs' own blog pages.
+**Check before trusting** the 2026 entries marked `reported: true` (GPT-6 Astra, GPT-6.3 Astra, Gemini 4 Argon, Claude Fable 5.2) and the
+dates of GPT-5.5, Mythos Preview, Gemini 3 against the labs' own posts; search results disagreed on several (which Gemini 4 model is newest,
+whether GPT-5.6 belongs in the lineup).
+
 **Philosophy, Presocratics to today** (owner request 2026-12-10; plan, tiers and order in [QUEUE-philosophy.md](QUEUE-philosophy.md)):
 everyone in Russell's *History of Western Philosophy*, then everything since, by person (Life + Ideas decks) and later by topic
 (problem decks). Batch 1 (v1.90): Thales, Pythagoras, Heraclitus, Parmenides. Life decks `People/3 Philosophers/3–6`; Ideas decks

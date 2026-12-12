@@ -10,6 +10,7 @@ import katex from 'katex';
 import { parseEquations } from '../src/equations';
 import { geotimeDeck, epochDeck } from '../src/geotime';
 import { budgetDeck } from '../src/budget';
+import { aiLab, aiModel } from '../src/aimodels';
 import { FORM, RETURNS, cardLine, lineOf, tableTax, type FormId } from '../src/form1040';
 import { boxes } from './blackjack-check';
 import { capSub, CRS } from '../src/policy';
@@ -78,6 +79,7 @@ for (const { f, d } of decks) {
     if (c.hand && !c.answer) issues.push(`HAND ${f}: "${c.hand}" isn't a hand the chart covers (write it as 10S 6H | 10C)`);
     if (c.bureau && !c.answer) issues.push(`BUREAU ${f}: no regional bureau covers ${c.bureau} (src/bureaus.ts)`);
     if (c.members && !c.answer) issues.push(`MEMBERS ${f}: no group ${c.members.code} in src/memberships.ts`);
+    if (c.lineup) { const lab = aiLab(c.lineup.lab); if (!lab) issues.push(`LINEUP ${f}: no lab "${c.lineup.lab}" in src/aimodels.ts`); else if (!aiModel(lab, c.lineup.model)) issues.push(`LINEUP ${f}: ${lab.name} has no model "${c.lineup.model}" in src/aimodels.ts`); }
     if (c.form1040 && !c.answer) issues.push(`1040 ${f}: line ${c.form1040} has no "fill" (how to fill it in) in src/form1040.ts`);
     if (c.budget && !c.answer) issues.push(`BUDGET ${f}: no budget picture "${c.budget}" (src/budget.ts BUDGET_CARDS)`);
     if (c.front && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand && !c.granth) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);

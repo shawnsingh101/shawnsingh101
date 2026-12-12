@@ -9,6 +9,7 @@ import { Flow } from './Flow';
 import { Stack } from './Stack';
 import { Org } from './Org';
 import { MemberMap } from './MemberMap';
+import { ModelLineup } from './ModelLineup';
 import { Graph } from './Graph';
 import { Derive } from './Derive';
 import { LessonReader } from './Lesson';
@@ -429,6 +430,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
           {revealed && f.source && <a className="code-source" href={REPO_FILE(f.source)} target="_blank" rel="noreferrer" onClick={e => e.stopPropagation()}>See it in the code: <code>{f.source}</code> ↗</a>}
           {revealed && f.link && <a className="code-source" href={f.link} target="_blank" rel="noreferrer" onClick={e => e.stopPropagation()}>Source: {f.link.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]} ↗</a>}
           {revealed && c.music && <MusicReveal ds={ds} place={c} />}
+          {revealed && f.lineup && <ModelLineup lab={f.lineup.lab} model={f.lineup.model} />}
           {revealed && f.lineage && <Lineage steps={f.lineage.steps} label={f.lineage.label} />}
           {!sidePic && revealed && f.picture2 && !f.picture2.prompt && s.pictures && <Picture file={f.picture2.file} caption={f.picture2.caption} single />}
           {revealed && <Related ds={ds} place={c} onOpen={setSheet} />}

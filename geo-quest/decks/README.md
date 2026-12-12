@@ -134,6 +134,7 @@ related: Italy, Florence
   (`src/secplus.ts`), for the By exam objective and By book chapter lenses.
 - **`follows: Russo-Ukrainian war (2022–present); …`** and **`checked: 2026-11-24`** (front matter): a live topic. The
   weekly briefing reads those Wikipedia articles and suggests cards; the deck is also listed under Live topics.
+- **`lineup: Anthropic | Claude 3`** (after a card): the back of the card draws that lab's milestone models, oldest to newest, with that model lit and the newest marked *frontier*. Labs and models live in `src/aimodels.ts`; the audit refuses a lab or model name it doesn't know.
 - **`as of: November 2026`** (after a card): true for now, not for good. Shown on the card; the weekly briefing
   suggests an update when it changes.
 - **`source: https://…`** (after a card): where the fact comes from; shown as a link on the back. Cards made in the app's
