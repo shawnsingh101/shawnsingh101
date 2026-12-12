@@ -510,9 +510,10 @@ step per session, each ending with a pull request and the text to paste into the
 3. ~~Big bills, broken down~~ (v1.55): `decks/Government/1 United States/4 Congress/`: Funding the government now
    (live; FY2027: no bill law, the CR to Dec 11, 2026; FY2026's shutdowns), Major laws › One Big Beautiful Bill Act and
    NDAA for fiscal year 2026 (with FY2027's status). The format is in guides/government.md. The CRS lens now always
-   files under Policy. Budget cards shown in these decks with `also in:`. Next bills when the owner names them; check
-   Funding the government now right after December 11, 2026 (new CR, bills enacted, or a lapse); on 2026-11-29 the
-   deadline hadn't passed (the White House had asked for a CR to March 31; nothing enacted).
+   files under Policy. Budget cards shown in these decks with `also in:`. Next bills when the owner names them; Funding the
+   government now updated 2026-12-12 (v1.129.1): Congress passed H.R. 1520 on December 11 (CR to March 19, 2027;
+   full-year Military Construction–VA and Legislative Branch); the president's signature wasn't reported yet, so
+   confirm it and check again right after March 19, 2027.
 4. ~~Taxes~~ (v1.56): `decks/Policy/1 Macroeconomics/Taxes/` (How America taxes, Tax history and major laws, A South
    Jersey township, The 1040 line by line) and `decks/Government/1 United States/5 Department of the Treasury/The IRS`
    (`shown in: Taxes`, a new front-matter key). New: `src/form1040.ts` + `components/Form1040.tsx`, the 2025 Form 1040
