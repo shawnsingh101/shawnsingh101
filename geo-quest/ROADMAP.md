@@ -19,8 +19,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 (button with the estimate, on deck sheets and sections), Quiz page button, Settings → Autoplay, player in `Study` (`auto` prop: step clock, drain bar,
 pause, speed −/+, skip, `AutoRecall` for parts cards). Rules: passive = nothing recorded; a pressed grade counts as in Study (or as a quiz answer
 from the Quiz page); never writes a quiz score; practice cards are left out; map-tap cards flip. Plays every card in the selection in deck order
-(setting to mix), not just what's due. Ideas not built: read answers aloud (the speaker buttons exist), "still there?" auto-stop after many
-untouched cards, a time budget ("play 10 minutes"), starting from Today.
+(setting to mix), not just what's due. v1.128: speed cap 4.5; Settings → Autoplay "Read answers aloud" (`autoRead`, device English voice via `speakAnswer` in Native.tsx, the step timer waits for the voice) and "Still there?" (`autoAway`, 20 untouched cards, overlay in Study). Ideas not built: reading the question too / names in their own language, a time budget ("play 10 minutes"), starting from Today.
 
 **AI models** (owner request 2026-12-12; v1.126): decks `Artificial intelligence/6 AI models/1–3` for OpenAI (15 cards), Anthropic (13) and
 Google DeepMind (10). New `lineup: Lab | Model` line after a card; its back draws `src/aimodels.ts`'s lineup for that lab (component

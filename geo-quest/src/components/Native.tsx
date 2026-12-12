@@ -51,6 +51,21 @@ function speak(text: string, code?: string): boolean {
   return true;
 }
 
+/** Autoplay reads an answer aloud in the device's English voice. `onEnd` fires when it finishes (or can't speak),
+ *  so the next card waits for the voice. Returns false when the device can't speak. */
+export function speakAnswer(text: string, rate: number, onEnd: () => void): boolean {
+  if (!('speechSynthesis' in window) || !text.trim()) return false;
+  const v = bestVoice('en-US') ?? bestVoice('en');
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = v?.lang ?? 'en-US'; if (v) u.voice = v;
+  u.rate = Math.min(2, Math.max(0.8, 0.9 + (rate - 1) * 0.25));
+  u.onend = onEnd; u.onerror = onEnd;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+  return true;
+}
+export const stopSpeaking = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); };
+
 function play(urls: string[], fallback: () => void) {
   if (!urls.length) return fallback();
   const a = new window.Audio(urls[0]);

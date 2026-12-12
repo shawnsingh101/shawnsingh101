@@ -140,7 +140,7 @@ export function Settings() {
         <Popup title="Autoplay" onClose={close}>
           <p className="muted small">Autoplay runs the cards on its own: the question, a flip, the answer, the next card. Nothing is graded unless you press a button (that counts as in Study). Tune it until it feels right; the − and + on the player change the speed too.</p>
           <label className="pop-range"><span>Speed</span>
-            <input type="range" min={0.5} max={2.5} step={0.05} value={s.autoSpeed} onChange={e => set('autoSpeed', +e.target.value)} />
+            <input type="range" min={0.5} max={4.5} step={0.05} value={s.autoSpeed} onChange={e => set('autoSpeed', +e.target.value)} />
             <b>{s.autoSpeed.toFixed(2).replace(/0$/, '')}×</b>
           </label>
           <label className="pop-range"><span>Question</span>
@@ -153,6 +153,12 @@ export function Settings() {
           </label>
           <p className="muted small">Question and Answer are the base seconds for a card. Longer text, pictures, maps and timelines add more on top, and you have the whole answer time to press a button.</p>
           <Switch k="autoShuffle" icon="sliders" label="Mix the order" hint="Off keeps each deck's own order, which tells a story" />
+          <Switch k="autoRead" icon="sound" label="Read answers aloud" hint="The device's voice says each answer, and the next card waits until it finishes" />
+          <label className="pop-range"><span>Still there?</span>
+            <input type="range" min={0} max={60} step={5} value={s.autoAway} onChange={e => set('autoAway', +e.target.value)} />
+            <b>{s.autoAway ? `${s.autoAway} cards` : 'Off'}</b>
+          </label>
+          <p className="muted small">If you don't touch the screen for this many cards, Autoplay pauses and asks "Are you still there?", with one big button to keep going.</p>
         </Popup>
       )}
       {pop === 'types' && <Popup title="Question types" onClose={close}><QuestionTypes /></Popup>}
