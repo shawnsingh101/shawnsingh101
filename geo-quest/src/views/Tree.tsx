@@ -9,6 +9,7 @@ import { buildQueue, isUnlocked, learnMore, nodeStats, reloadApp, removeDeviceDe
 import { makeQuiz, scopeGroups, type Scope } from '../quiz';
 import { sounds } from '../sound';
 import { Icon, type IconName } from '../components/Icons';
+import { AutoButton } from '../components/AutoButton';
 import type { QuizSpec } from '../components/Study';
 import type { Dataset } from '../types';
 import { COLLECTION_SUBJECTS } from '../collections';
@@ -24,7 +25,8 @@ import { EquationPanel } from '../components/EquationDef';
 import { equationDef } from '../equations';
 import type { CardRef } from '../cards';
 
-function NodeSheet({ ds, node, onClose, startQuiz, startStudy }: { ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void }) {
+type StartAuto = (spec: { nodes?: string[]; cards?: CardRef[]; quiz?: QuizSpec }) => void;
+function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto }: { ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto }) {
   const p = useProgress();
   const { groupId, topic } = parseNode(node);
   const g = groupById(groupId);
@@ -61,6 +63,7 @@ function NodeSheet({ ds, node, onClose, startQuiz, startStudy }: { ds: Dataset; 
         {g.lesson && <button className={'btn' + (s.started ? '' : ' primary')} onClick={() => setReading(true)}><Icon name="book" /> Read the lesson</button>}
         {unlocked && <button className={'btn' + (g.lesson && !s.started ? '' : ' primary')} onClick={study}><Icon name="play" /> Study</button>}
         <button className="btn" onClick={() => startQuiz(makeQuiz(ds, `grp:${groupId}`, [topic], 'all'))}><Icon name="target" /> Quiz</button>
+        {unlocked && <AutoButton ds={ds} nodes={[node]} className="btn" onStart={() => startAuto({ nodes: [node] })} />}
         {unlocked && active && <button className="btn ghost" onClick={toggle}>Stop learning</button>}
       </div>
       {deck && deckText(deck) !== null && <div className="sheet-actions">
@@ -121,7 +124,7 @@ const secKey = (sec: string) => 'sec-' + sec.replace(/\W/g, '');
 
 const SUBJECT_KEY = 'geoquest:subject';
 
-export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard, goBrowse }: { ds: Dataset; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startCards: (cards: CardRef[]) => void; goDashboard?: () => void; goBrowse?: () => void }) {
+export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashboard, goBrowse }: { ds: Dataset; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto; startCards: (cards: CardRef[]) => void; goDashboard?: () => void; goBrowse?: () => void }) {
   const p = useProgress();
   const [builder, setBuilder] = useState(false);
   const [sel, setSel] = useState<string | null>(null);
@@ -241,6 +244,7 @@ export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard, goBro
             <button className="btn small" onClick={() => startQuiz(makeQuiz(ds, (all.length === 1 ? `grp:${groups[0].id}` : `sec:${sec}`) as Scope, [(groups[0] ?? all[0]).topics[0].id], 25))}>
               <Icon name="target" size={15} /> Quiz
             </button>
+            <AutoButton ds={ds} nodes={branch} onStart={() => startAuto({ nodes: branch })} />
             {branchOn.length > 0 && <button className="btn small ghost" onClick={() => update(x => { x.active = x.active.filter(a => !branch.includes(a)); })}>Stop{branchOn.length > 1 ? ' all' : ''}</button>}
           </div>}
           {ERAS.some(e => sec.startsWith(e.section)) ? <p className="muted small">Every deck from this era ({ERAS.find(e => sec.startsWith(e.section))!.span}), wherever it happened. Each is also in its own country's history; progress is shared.</p>
@@ -300,7 +304,7 @@ export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard, goBro
         </button>}
       </div>
       <p className="muted small">New subjects come from note decks (plain files in <code>geo-quest/decks/</code>) and collections (lists in <code>geo-quest/collections/</code>); each folder has a README.</p>
-      {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} />}
+      {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
     </div>
   );
 
@@ -321,7 +325,7 @@ export function Tree({ ds, startQuiz, startStudy, startCards, goDashboard, goBro
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}
       {top.map(sec => section(sec, 0))}
-      {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} />}
+      {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
     </div>
   );
 }

@@ -3,7 +3,7 @@ import { Lineage } from './Lineage';
 import { CodeBlock, REPO_FILE, Rich, blankTex } from './Code';
 import { BureauMap } from './BureauMap';
 import { HandView } from './Blackjack';
-import { RecallCard, recallGrade, RECALL_LABEL, type RecallGrade } from './Recall';
+import { AutoRecall, RecallCard, recallGrade, RECALL_LABEL, type RecallGrade } from './Recall';
 import { PracticeCard } from './Practice';
 import { Flow } from './Flow';
 import { Stack } from './Stack';
@@ -26,6 +26,7 @@ import { face, groupOf, placesIn, GROUPS, KIND_LABEL, LAYER_NOUN, layerFor, sect
 const m0Layer = (c: { layer: string }) => c.layer;
 import { answer, buildQueue, queueForCards, getProgress, update, learnMore, previews, Rating, recordQuiz, logQuizAnswer, restoreProgress, State, unseenCount, useProgress, type Grade, type Progress } from '../srs';
 import { sounds } from '../sound';
+import { autoCards, isNewCard, playable, shortDuration, stepsFor, totalSeconds, SPEED_MAX, SPEED_MIN } from '../autoplay';
 import type { Dataset } from '../types';
 import { WorldMap, type MapHit, type Tone } from './WorldMap';
 import { Flag, Picture } from './Picture';
@@ -59,11 +60,22 @@ function srsQueue(ds: Dataset, nodes?: string[], cards?: CardRef[]): Item[] {
   return out;
 }
 
-export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Dataset; onExit: () => void; quiz?: QuizSpec; goQuiz?: () => void; nodes?: string[]; cards?: CardRef[] }) {
+/** Autoplay's cards: every one that can play on its own, in the deck's order (or mixed, as set). Not your due list: this is watching, not reviewing. */
+function autoItems(ds: Dataset, nodes?: string[], cards?: CardRef[], quiz?: QuizSpec): Item[] {
+  const pr = getProgress(), mix = pr.settings.autoShuffle;
+  const refs = quiz ? playable(pr, quiz.draw(), mix) : cards ? playable(pr, cards, mix) : autoCards(ds, pr, nodes, mix);
+  return refs.map(ref => ({ ref, isNew: isNewCard(pr, ref) }));
+}
+
+export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = false }: { ds: Dataset; onExit: () => void; quiz?: QuizSpec; goQuiz?: () => void; nodes?: string[]; cards?: CardRef[]; auto?: boolean }) {
   const p = useProgress();
   const s = p.settings;
   const onExit = () => { if (s.sound) sounds.back(); exit(); };
-  const [queue, setQueue] = useState<Item[]>(() => (quiz ? quiz.draw().map(ref => ({ ref, isNew: false })) : srsQueue(ds, nodes, cards)));
+  const [queue, setQueue] = useState<Item[]>(() => (auto ? autoItems(ds, nodes, cards, quiz) : quiz ? quiz.draw().map(ref => ({ ref, isNew: false })) : srsQueue(ds, nodes, cards)));
+  // Autoplay: which step of the card is showing (0 the question, 1 the answer; a parts card has one step per part), whether it's paused, how many cards you pressed a button on.
+  const [step, setStep] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [engaged, setEngaged] = useState(0);
   const [total, setTotal] = useState(queue.length);
   const [done, setDone] = useState(0);
   const [revealed, setRevealed] = useState(false);
@@ -87,14 +99,14 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
   useEffect(() => { if (s.sound && queue.length) sounds.shuffle(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // "Find it on the map" cards can be flipped like flashcards instead of tapped (Settings → map questions).
   const rawFace = item ? face(item.ref) : null;
-  const flipped = !!rawFace && rawFace.mode === 'tap' && s.mapMode !== 'tap';
+  const flipped = !!rawFace && rawFace.mode === 'tap' && (auto || s.mapMode !== 'tap');
   const f = rawFace && flipped ? { ...rawFace, mode: 'reveal' as const, blank: rawFace.blank.startsWith('where?') ? 'where?' : rawFace.blank.replace(/^tap the /, 'which ') + '?', answer: rawFace.answer === 'right here' ? 'here' : rawFace.answer } : rawFace;
   const c = item?.ref.country;
 
   const restart = (items: Item[]) => {
     quizStartXp.current = getProgress().xp;
     history.current = []; setCanUndo(false);
-    setQueue(items); setTotal(items.length); setDone(0); setResults([]); setSaved(false); setRevealed(false); setTapResult(null);
+    setQueue(items); setTotal(items.length); setDone(0); setResults([]); setSaved(false); setRevealed(false); setTapResult(null); setStep(0); setEngaged(0);
   };
 
   const next = useCallback((grade: Grade) => {
@@ -102,7 +114,8 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
     history.current.push({ queue, done, results, sessionXp, progress: getProgress() });
     if (history.current.length > 30) history.current.shift();
     setCanUndo(true);
-    setRevealed(false); setTapResult(null); setRecallG(null); setDone(d => d + 1);
+    setRevealed(false); setTapResult(null); setRecallG(null); setDone(d => d + 1); setStep(0);
+    if (auto) setEngaged(e => e + 1);
     if (s.sound && queue.length > 1) sounds.deal(); // the next card lands
     if (quiz) {
       setResults(r => [...r, { ref: item.ref, ok: grade >= Rating.Hard }]);
@@ -124,7 +137,18 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
       }
       return rest;
     });
-  }, [item, quiz, queue, done, results, sessionXp, s.sound]);
+  }, [item, quiz, auto, queue, done, results, sessionXp, s.sound]);
+
+  /** Autoplay: on to the next card without a grade. Nothing is recorded; undo still brings it back. */
+  const skip = useCallback(() => {
+    if (!item) return;
+    history.current.push({ queue, done, results, sessionXp, progress: getProgress() });
+    if (history.current.length > 30) history.current.shift();
+    setCanUndo(true);
+    setRevealed(false); setTapResult(null); setRecallG(null); setDone(d => d + 1); setStep(0);
+    if (s.sound && queue.length > 1) sounds.deal();
+    setQueue(q => q.slice(1));
+  }, [item, queue, done, results, sessionXp, s.sound]);
 
   const undo = useCallback(() => {
     // First undo a map tap that hasn't been graded yet; otherwise go back one answer.
@@ -133,7 +157,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
     if (!h) return;
     restoreProgress(h.progress);
     setQueue(h.queue); setDone(h.done); setResults(h.results); setSessionXp(h.sessionXp); setSaved(false);
-    setRevealed(false); setTapResult(null);
+    setRevealed(false); setTapResult(null); setStep(0);
     setCanUndo(history.current.length > 0);
   }, [tapResult]);
 
@@ -167,18 +191,51 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
       if (editing) return;
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); return; }
       if (!f) return;
+      if (auto && !(e.target as HTMLElement | null)?.closest?.('textarea, input')) {
+        if (e.key === 'p' || e.key === 'P') { setPaused(x => !x); return; }
+        if (e.key === 'ArrowRight') { e.preventDefault(); skip(); return; }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); undo(); return; }
+      }
       // Typing in a practice card's editor is typing, not a shortcut; and a practice card flips by passing (or giving up).
       if ((e.target as HTMLElement | null)?.closest?.('textarea, input')) return;
-      if (!revealed && (f.practice || f.recall)) return; // a parts card handles its own keys until every part is checked
+      if (!revealed && (f.practice || (f.recall && !auto))) return; // a parts card handles its own keys until every part is checked
       if (!revealed && (e.key === ' ' || e.key === 'Enter') && f.mode === 'reveal') { e.preventDefault(); reveal(); }
       else if (!revealed && (e.key === ' ' || e.key === 'Enter') && f.mode === 'tap') { e.preventDefault(); dontKnow(); }
       // 1 Again · 2 Hard · 3 Good · 4 Easy (space = Good), like Anki. A missed map tap can only be "Again".
       else if (revealed && ['1', '2', '3', '4'].includes(e.key)) next((tapResult && !tapResult.ok ? Rating.Again : +e.key) as Grade);
+      else if (auto && revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); if (durs && step < durs.length - 1) setStep(step + 1); else skip(); } // autoplay: space moves on, it grades nothing
       else if (revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); next(tapResult ? (tapResult.ok ? Rating.Good : Rating.Again) : recallG ?? Rating.Good); }
     };
     window.addEventListener('keydown', h);
     return () => window.removeEventListener('keydown', h);
-  }, [f, revealed, reveal, next, tapResult, quiz, undo, peek, editing]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [f, revealed, reveal, next, skip, auto, step, tapResult, quiz, undo, peek, editing]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Autoplay's clock. The steps of this card in seconds, a timer that runs while nothing is open or paused, and a bar that
+  // drains with it (CSS, so it costs nothing to redraw). Pausing keeps what is left of the step.
+  const durs = auto && item ? stepsFor(item.ref, s) : null;
+  const halted = paused || peek || editing || !!sheet || lesson;
+  const stepKey = item ? `${item.ref.id}:${done}:${step}:${s.autoSpeed}` : '';
+  const clock = useRef({ key: '', left: 0 });
+  useEffect(() => {
+    if (!auto || !item || !durs) return;
+    const c = clock.current;
+    if (c.key !== stepKey) { c.key = stepKey; c.left = (durs[Math.min(step, durs.length - 1)] / s.autoSpeed) * 1000; }
+    if (halted) return;
+    const t0 = Date.now();
+    const id = setTimeout(() => { if (step + 1 < durs.length) { setStep(step + 1); if (step === 0) reveal(); } else skip(); }, Math.max(0, c.left));
+    return () => { clearTimeout(id); c.left -= Date.now() - t0; };
+  }, [auto, item, durs, stepKey, halted, step, s.autoSpeed, reveal, skip]);
+  // Flipping by hand (a tap on the card) moves the clock to the answer.
+  useEffect(() => { if (auto && revealed && step < 1) setStep(1); }, [auto, revealed, step]);
+  // A hidden tab pauses it: it shouldn't run through your cards while you're away.
+  useEffect(() => {
+    if (!auto) return;
+    const h = () => { if (document.hidden) setPaused(true); };
+    document.addEventListener('visibilitychange', h);
+    return () => document.removeEventListener('visibilitychange', h);
+  }, [auto]);
+  const left = useMemo(() => (auto ? totalSeconds(queue.map(i => i.ref), s) : 0), [auto, queue, s.autoSpeed, s.autoFront, s.autoBack]); // eslint-disable-line react-hooks/exhaustive-deps
+  const speed = (by: number) => update(x => { x.settings.autoSpeed = Math.round(Math.min(SPEED_MAX, Math.max(SPEED_MIN, x.settings.autoSpeed + by)) * 100) / 100; });
 
   // The place shown on the map: itself, or for a senator, their state.
   const mp = c ? (c.layer === 'senate' ? ds.byId.get(c.place ?? c.state!) ?? c : item.ref.kind === 'siteCountry' || item.ref.kind === 'artWhere' || item.ref.kind === 'personBorn' ? ds.byId.get(c.country!) ?? c : c) : null;
@@ -204,14 +261,27 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
 
   // Save the quiz score once, when the last card is answered.
   useEffect(() => {
-    if (quiz && !item && results.length && !saved) {
+    if (quiz && !auto && !item && results.length && !saved) {
       recordQuiz(quiz.key, results.filter(r => r.ok).length, results.length);
       setSaved(true);
       if (s.sound) (results.filter(r => r.ok).length / results.length >= 0.9 ? sounds.medal : sounds.level)();
     }
-  }, [quiz, item, results, saved, s.sound]);
+  }, [quiz, auto, item, results, saved, s.sound]);
 
   if (!item || !f || !c) {
+    if (auto) return (
+      <div className="study-done">
+        <div className="medal-big"><Icon name={total ? 'check' : 'globe'} size={44} /></div>
+        <h2>{total ? 'Autoplay finished' : 'Nothing to play'}</h2>
+        <p>{total ? `${total} cards played${engaged ? `, ${engaged} you pressed a button on` : ''}.` : 'No cards here can play on their own.'}</p>
+        {s.gamify && sessionXp > 0 && <LevelProgress gained={sessionXp} />}
+        <div className="row">
+          {total > 0 && <button className="btn primary" onClick={() => restart(autoItems(ds, nodes, cards, quiz))}><Icon name="play" /> Play again</button>}
+          <button className="btn" onClick={onExit}>Back</button>
+        </div>
+        <p className="muted small">Cards you didn't press a button on weren't counted as right or wrong.</p>
+      </div>
+    );
     if (quiz) {
       const score = results.filter(r => r.ok).length;
       const pct = results.length ? Math.round((100 * score) / results.length) : 0;
@@ -293,20 +363,29 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
     : revealed && item.ref.kind.startsWith('highest') && c.highest ? [{ lon: c.highest.lon, lat: c.highest.lat, label: c.highest.name }] : [];
 
   return (
-    <div className={'study' + (showMap ? ' with-map' : ' no-map') + (sidePic ? ' side-pic' : '')}>
+    <div className={'study' + (showMap ? ' with-map' : ' no-map') + (sidePic ? ' side-pic' : '') + (auto ? ' auto-on' : '')}>
       <div className="study-top">
         <button className="btn ghost icon-btn" onClick={onExit} aria-label="End session"><Icon name="x" /></button>
         <div className="bar"><div style={{ width: `${(done / Math.max(1, done + queue.length)) * 100}%` }} /></div>
-        <span className="count">{quiz ? `${done + 1} / ${total}` : `${queue.length} left`}</span>
-        {rawFace?.mode === 'tap' && (
+        <span className="count">{auto ? `${queue.length} left · ≈ ${shortDuration(left)}` : quiz ? `${done + 1} / ${total}` : `${queue.length} left`}</span>
+        {auto && <>
+          <button className="btn ghost small" onClick={() => setPaused(x => !x)} title="Pause or resume (P)" aria-pressed={paused}><Icon name={paused ? 'play' : 'pause'} size={15} /><span className="lbl"> {paused ? 'Resume' : 'Pause'}</span></button>
+          <span className="auto-speed" title="How fast the cards run; your choice is kept">
+            <button className="btn ghost small" onClick={() => speed(-0.15)} disabled={s.autoSpeed <= SPEED_MIN} aria-label="Slower">−</button>
+            <span>{s.autoSpeed.toFixed(2).replace(/0$/, '')}×</span>
+            <button className="btn ghost small" onClick={() => speed(0.15)} disabled={s.autoSpeed >= SPEED_MAX} aria-label="Faster">+</button>
+          </span>
+        </>}
+        {rawFace?.mode === 'tap' && !auto && (
           <button className="btn ghost small mode-toggle" title="How map questions work (also in Settings)"
             onClick={() => { update(x => { x.settings.mapMode = x.settings.mapMode === 'tap' ? 'flip' : 'tap'; }); setTapResult(null); setRevealed(false); }}>
             <Icon name={s.mapMode === 'tap' ? 'pin' : 'book'} size={15} /> {s.mapMode === 'tap' ? 'Tap mode' : 'Flip mode'}
           </button>
         )}
         {f.map !== 'none' && <button className="btn ghost small" onClick={() => setPeek(true)} title="See every answer in this deck on the map (pauses the session)"><Icon name="eye" size={15} /> Peek</button>}
-        {(canUndo || tapResult) && <button className="btn ghost small undo" onClick={undo} title="Undo (⌘Z / Ctrl+Z)"><Icon name="undo" size={15} /> Undo</button>}
-        {revealed && <button className="btn ghost small" onClick={() => setEditing(true)} title="Fix this card: it goes into My changes, sent to GitHub for you to approve"><Icon name="pencil" size={15} /> Edit</button>}
+        {(canUndo || tapResult) && <button className="btn ghost small undo" onClick={undo} title="Undo (⌘Z / Ctrl+Z)"><Icon name="undo" size={15} /><span className="lbl"> Undo</span></button>}
+        {revealed && <button className="btn ghost small" onClick={() => setEditing(true)} title="Fix this card: it goes into My changes, sent to GitHub for you to approve"><Icon name="pencil" size={15} /><span className="lbl"> Edit</span></button>}
+  {auto && durs && <div className="auto-bar" aria-hidden="true"><i key={stepKey} className={revealed ? 'back' : ''} style={{ animationDuration: `${durs[Math.min(step, durs.length - 1)] / s.autoSpeed}s`, animationPlayState: halted ? 'paused' : 'running' }} /></div>}
       </div>
       {editing && <EditCard cardRef={item.ref} onClose={() => setEditing(false)} />}
       {nudge && <div className="nudge">{nudge}</div>}
@@ -371,7 +450,8 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
           {f.hand && <HandView hand={f.hand} revealed={revealed} />}
           {f.bureau && <BureauMap ds={ds} iso3={f.bureau} revealed={revealed} />}
           {f.members && <MemberMap ds={ds} code={f.members.code} whose={f.members.whose} revealed={revealed} />}
-          {f.recall ? <RecallCard key={item.ref.id + ':' + done} r={f.recall} prompt={f.pre} done={revealed} onDone={(got, n) => { setRecallG(recallGrade(got, n)); reveal(); }} />
+          {f.recall && auto ? <AutoRecall r={f.recall} prompt={f.pre} shown={Math.max(0, step)} />
+          : f.recall ? <RecallCard key={item.ref.id + ':' + done} r={f.recall} prompt={f.pre} done={revealed} onDone={(got, n) => { setRecallG(recallGrade(got, n)); reveal(); }} />
           : f.practice ? <PracticeCard key={item.ref.id} p={f.practice} prompt={f.pre} revealed={revealed} onDone={reveal} />
           : f.code?.text.includes('\u0000') ? <>
             <p className="cloze front"><Rich before={f.pre} /></p>
@@ -448,7 +528,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards }: { ds: Da
             <button className={'grade full g' + recallG} onClick={() => next(recallG)}><b>Next · {RECALL_LABEL[recallG]}</b>{showIntervals && <small>see it again in {pv[recallG]}</small>}<kbd>space</kbd></button>
           </div>
         )}
-        {revealed && !(f.recall && recallG !== null) && f.mode === 'reveal' && (!quiz || pv) && pv && (
+        {revealed && !(f.recall && recallG !== null) && f.mode === 'reveal' && (!quiz || pv) && pv && (!auto || !f.recall || !durs || step >= durs.length - 1) && (
           <div className="grades">
             {([[Rating.Again, 'Again'], [Rating.Hard, 'Hard'], [Rating.Good, 'Good'], [Rating.Easy, 'Easy']] as [Grade, string][]).map(([g, label]) => (
               <button key={g} className={'grade g' + g} onClick={() => next(g)}><b>{label}</b>{showIntervals && <small>{pv[g]}</small>}<kbd>{g === Rating.Good ? '3 · space' : g}</kbd></button>

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { CONTINENTS, GROUPS, groupsShownIn, placesIn, childSections, sectionChain, type Topic } from '../cards';
 import { COUNTRY_FILTER_LAYERS, makeQuiz, placeCountries, quizKey, quizPool, quizTitle, scopeGroups, scopeTopics, type Scope } from '../quiz';
 import { skipped, useProgress } from '../srs';
+import { playable, shortDuration, totalSeconds } from '../autoplay';
 import { Icon, type IconName } from '../components/Icons';
 import type { QuizSpec } from '../components/Study';
 import type { Dataset } from '../types';
@@ -23,7 +24,7 @@ const allScope = (sub: Subject): Scope => (sub.id === 'countries' ? 'world' : al
 const shortName = (name: string) => name.replace(/^(Rivers|Lakes) of /, '').replace(/ territories$/, '').replace(/^the /, '').replace(/^./, c => c.toUpperCase());
 const SAVED = 'geoquest:quiz-setup';
 
-export function Quiz({ ds, start }: { ds: Dataset; start: (q: QuizSpec) => void }) {
+export function Quiz({ ds, start, startAuto }: { ds: Dataset; start: (q: QuizSpec) => void; startAuto: (spec: { quiz: QuizSpec }) => void }) {
   const p = useProgress();
   // Remember the last setup on this device, so "the same again" is one tap.
   const saved = (() => { try { return JSON.parse(localStorage.getItem(SAVED) ?? 'null'); } catch { return null; } })();
@@ -53,6 +54,7 @@ export function Quiz({ ds, start }: { ds: Dataset; start: (q: QuizSpec) => void 
   const countryOptions = [...countryCounts].map(([id, n]) => ({ id, n, name: ds.byId.get(id)?.name ?? id })).sort((a, b) => a.name.localeCompare(b.name));
 
   const pool = quizPool(ds, scope, topics, country).filter(c => !skipped(p, c.kind)).length; // same filter the quiz itself uses
+  const autoEta = (() => { if (!pool) return ''; const refs = playable(p, quizPool(ds, scope, topics, country).slice(0, len === 'all' ? undefined : len + 40), false).slice(0, len === 'all' ? undefined : len); return refs.length ? shortDuration(totalSeconds(refs, p.settings)) : ''; })();
   const best = p.quizBest[quizKey(scope, topics, country)];
   const pct = (b: { best: number; total: number }) => Math.round((100 * b.best) / b.total);
   const toggle = (t: Topic) => setTopics(topics.includes(t) ? (topics.length > 1 ? topics.filter(x => x !== t) : topics) : [...topics, t]);
@@ -146,6 +148,7 @@ export function Quiz({ ds, start }: { ds: Dataset; start: (q: QuizSpec) => void 
           <span className="muted small">{n} card{n === 1 ? '' : 's'}{best ? ` · your best ${pct(best)}%` : ''}</span>
         </div>
         <button className="btn primary" disabled={!pool} onClick={go}><Icon name="play" /> Start</button>
+        <button className="btn" disabled={!pool} onClick={() => startAuto({ quiz: makeQuiz(ds, scope, topics, len, country) })} title="The same cards, running on their own: a timer, then the answer. Nothing is graded unless you press a button."><Icon name="play" size={16} /> Autoplay{autoEta ? <span className="auto-eta">{autoEta}</span> : null}</button>
       </div>
 
       {records.length > 0 && (
