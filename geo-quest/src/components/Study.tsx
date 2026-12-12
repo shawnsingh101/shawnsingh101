@@ -188,6 +188,18 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
     if (s.sound) (ok ? sounds.right : sounds.wrong)();
   };
 
+  // Phone shortcut: once the answer is showing, a tap on empty space grades it, left half Again, right half Good. Anything that is
+  // already a button, link, picture, map or text box keeps its own job, so this only catches taps that would otherwise do nothing.
+  const halfTap = (e: import('react').MouseEvent<HTMLDivElement>) => {
+    if (!revealed || !f || f.mode !== 'reveal' || !pv || auto || peek || away || editing || sheet || lesson) return;
+    if (f.recall && recallG !== null) return; // a parts card has one "Next" button instead
+    if (f.practice || tapResult) return;
+    if (!window.matchMedia('(pointer: coarse)').matches) return; // phones and tablets only; a mouse user has the buttons and keys
+    if ((e.target as HTMLElement).closest('button, a, input, textarea, select, summary, label, img, svg, canvas, [role="button"], [role="dialog"], .gallery, .lightbox, .study-top, .study-map, .grades, kbd')) return;
+    if (window.getSelection()?.toString()) return; // selecting text is not a grade
+    next((e.clientX < window.innerWidth / 2 ? Rating.Again : Rating.Good) as Grade);
+  };
+
   // Keyboard: space/enter to reveal, 1-4 to grade.
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
@@ -391,7 +403,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
     : revealed && item.ref.kind.startsWith('highest') && c.highest ? [{ lon: c.highest.lon, lat: c.highest.lat, label: c.highest.name }] : [];
 
   return (
-    <div className={'study' + (showMap ? ' with-map' : ' no-map') + (sidePic ? ' side-pic' : '') + (auto ? ' auto-on' : '')}>
+    <div className={'study' + (showMap ? ' with-map' : ' no-map') + (sidePic ? ' side-pic' : '') + (auto ? ' auto-on' : '')} onClick={halfTap}>
       <div className="study-top">
         <button className="btn ghost icon-btn" onClick={onExit} aria-label="End session"><Icon name="x" /></button>
         <div className="bar"><div style={{ width: `${(done / Math.max(1, done + queue.length)) * 100}%` }} /></div>
