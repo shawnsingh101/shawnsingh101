@@ -34,7 +34,7 @@ import { LevelProgress } from './Level';
 import { EditCard } from './EditCard';
 import { cardSource } from '../notes';
 import { Icon } from './Icons';
-import { LocalName, speakAnswer, stopSpeaking } from './Native';
+import { LocalName, speakAnswer, speakNative, stopSpeaking } from './Native';
 import { Portrait, Incoming } from './Portrait';
 import { Lookalikes } from './Lookalikes';
 import { Inset } from './Inset';
@@ -109,6 +109,12 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
   const inRussian = c?.deckPath?.[0] === 'Languages' && c.deckPath[1] === 'Russian';
   useEffect(() => { setMusicStyle(inRussian && s.musicRu ? 'russian' : 'calm'); }, [inRussian, s.musicRu]);
   useEffect(() => () => setMusicStyle('calm'), []);
+  // Language cards say the word when they flip (Settings → "Say language words…"). Autoplay has its own reading, so it keeps quiet here.
+  const inLanguages = c?.deckPath?.[0] === 'Languages';
+  useEffect(() => {
+    const w = c?.card?.native?.[0];
+    if (revealed && inLanguages && s.speakLang && !(auto && (s.autoRead || s.autoReadQ)) && w) speakNative(w.name, w.code);
+  }, [revealed, item?.ref.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const restart = (items: Item[]) => {
     quizStartXp.current = getProgress().xp;
