@@ -5,7 +5,7 @@ import { face, cardsForNode, kindApplies, type CardRef, type CardFace } from './
 import { isUnlocked, skipped, State, type Progress, type Settings } from './srs';
 import type { Dataset } from './types';
 
-export const SPEED_MIN = 0.5, SPEED_MAX = 2.5;
+export const SPEED_MIN = 0.5, SPEED_MAX = 4.5;
 const WORD = 0.22;                       // extra seconds per word read on each side of the card
 const words = (s: string | null | undefined) => (s ? s.replace(/\{\{|\}\}/g, ' ').split(/\s+/).filter(Boolean).length : 0);
 

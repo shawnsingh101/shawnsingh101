@@ -34,7 +34,7 @@ import { LevelProgress } from './Level';
 import { EditCard } from './EditCard';
 import { cardSource } from '../notes';
 import { Icon } from './Icons';
-import { LocalName } from './Native';
+import { LocalName, speakAnswer, stopSpeaking } from './Native';
 import { Portrait, Incoming } from './Portrait';
 import { Lookalikes } from './Lookalikes';
 import { Inset } from './Inset';
@@ -75,6 +75,9 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
   // Autoplay: which step of the card is showing (0 the question, 1 the answer; a parts card has one step per part), whether it's paused, how many cards you pressed a button on.
   const [step, setStep] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [away, setAway] = useState(false);   // "Are you still there?": shown after several cards with no touch
+  const idle = useRef(0);                     // cards that have gone by since you last touched the screen
+  const speaking = useRef(false);             // the voice is still reading an answer: the next card waits
   const [engaged, setEngaged] = useState(0);
   const [total, setTotal] = useState(queue.length);
   const [done, setDone] = useState(0);
@@ -148,7 +151,8 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
     setRevealed(false); setTapResult(null); setRecallG(null); setDone(d => d + 1); setStep(0);
     if (s.sound && queue.length > 1) sounds.deal();
     setQueue(q => q.slice(1));
-  }, [item, queue, done, results, sessionXp, s.sound]);
+    if (auto && s.autoAway > 0 && ++idle.current >= s.autoAway) setAway(true);
+  }, [item, queue, done, results, sessionXp, s.sound, auto, s.autoAway]);
 
   const undo = useCallback(() => {
     // First undo a map tap that hasn't been graded yet; otherwise go back one answer.
@@ -188,6 +192,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
       if (peek) { if (e.key === 'Escape') setPeek(false); return; } // paused while the answer map is open
+      if (away) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); stillHere(); } return; }
       if (editing) return;
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); return; }
       if (!f) return;
@@ -208,12 +213,13 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
     };
     window.addEventListener('keydown', h);
     return () => window.removeEventListener('keydown', h);
-  }, [f, revealed, reveal, next, skip, auto, step, tapResult, quiz, undo, peek, editing]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [f, revealed, reveal, next, skip, auto, step, tapResult, quiz, undo, peek, editing, away]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Autoplay's clock. The steps of this card in seconds, a timer that runs while nothing is open or paused, and a bar that
   // drains with it (CSS, so it costs nothing to redraw). Pausing keeps what is left of the step.
   const durs = auto && item ? stepsFor(item.ref, s) : null;
-  const halted = paused || peek || editing || !!sheet || lesson;
+  const halted = paused || away || peek || editing || !!sheet || lesson;
+  const stillHere = () => { idle.current = 0; setAway(false); };
   const stepKey = item ? `${item.ref.id}:${done}:${step}:${s.autoSpeed}` : '';
   const clock = useRef({ key: '', left: 0 });
   useEffect(() => {
@@ -222,9 +228,27 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
     if (c.key !== stepKey) { c.key = stepKey; c.left = (durs[Math.min(step, durs.length - 1)] / s.autoSpeed) * 1000; }
     if (halted) return;
     const t0 = Date.now();
-    const id = setTimeout(() => { if (step + 1 < durs.length) { setStep(step + 1); if (step === 0) reveal(); } else skip(); }, Math.max(0, c.left));
+    let id: ReturnType<typeof setTimeout>;
+    const go = () => { if (speaking.current) { id = setTimeout(go, 250); return; } if (step + 1 < durs.length) { setStep(step + 1); if (step === 0) reveal(); } else skip(); }; // the voice finishes before the card moves on
+    id = setTimeout(go, Math.max(0, c.left));
     return () => { clearTimeout(id); c.left -= Date.now() - t0; };
   }, [auto, item, durs, stepKey, halted, step, s.autoSpeed, reveal, skip]);
+  // Read the answer aloud when it comes up (Settings → Autoplay). Pausing, a new card or leaving stops the voice.
+  useEffect(() => {
+    if (!auto || !s.autoRead || !item || !f || halted || step < 1) return;
+    const clean = (t: string) => t.replace(/\{\{|\}\}|[*_`]/g, '').replace(/\s+/g, ' ').trim();
+    const text = f.recall ? (f.recall.steps[step - 1]?.answer ?? '') : step === 1 && !f.answerFlag ? f.answer : '';
+    speaking.current = !!text && speakAnswer(clean(text), s.autoSpeed, () => { speaking.current = false; });
+    return () => { speaking.current = false; stopSpeaking(); };
+  }, [auto, s.autoRead, stepKey, halted]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => () => { stopSpeaking(); }, []);
+  // Any touch, click or key means you're there.
+  useEffect(() => {
+    if (!auto) return;
+    const h = () => { idle.current = 0; };
+    window.addEventListener('pointerdown', h); window.addEventListener('keydown', h);
+    return () => { window.removeEventListener('pointerdown', h); window.removeEventListener('keydown', h); };
+  }, [auto]);
   // Flipping by hand (a tap on the card) moves the clock to the answer.
   useEffect(() => { if (auto && revealed && step < 1) setStep(1); }, [auto, revealed, step]);
   // A hidden tab pauses it: it shouldn't run through your cards while you're away.
@@ -387,6 +411,16 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
         {revealed && <button className="btn ghost small" onClick={() => setEditing(true)} title="Fix this card: it goes into My changes, sent to GitHub for you to approve"><Icon name="pencil" size={15} /><span className="lbl"> Edit</span></button>}
   {auto && durs && <div className="auto-bar" aria-hidden="true"><i key={stepKey} className={revealed ? 'back' : ''} style={{ animationDuration: `${durs[Math.min(step, durs.length - 1)] / s.autoSpeed}s`, animationPlayState: halted ? 'paused' : 'running' }} /></div>}
       </div>
+      {away && (
+        <div className="still-there" role="alertdialog" aria-labelledby="still-t">
+          <div>
+            <h2 id="still-t">Are you still there?</h2>
+            <p className="muted">Autoplay paused after {s.autoAway} cards with no touch. {queue.length} left.</p>
+            <button className="btn primary big" autoFocus onClick={stillHere}><Icon name="play" /> I'm still here, keep going</button>
+            <button className="btn ghost" onClick={onExit}>Stop</button>
+          </div>
+        </div>
+      )}
       {editing && <EditCard cardRef={item.ref} onClose={() => setEditing(false)} />}
       {nudge && <div className="nudge">{nudge}</div>}
       {peek && (() => {
