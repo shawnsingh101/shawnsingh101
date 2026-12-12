@@ -139,11 +139,57 @@ function startup() {
 let music: { stop: () => void } | null = null;
 const CHORDS = [[146.8, 220, 277.2, 329.6, 440], [123.5, 185, 246.9, 293.7, 370], [98, 146.8, 196, 246.9, 370], [110, 164.8, 220, 277.2, 329.6]]; // Dmaj9 · Bm9 · Gmaj9 · A
 const BELLS = [587.3, 659.3, 740, 880, 987.8, 1174.7, 1318.5];
+// Russian lessons: "Korobeiniki" (a public-domain folk song from 1861, the tune Tetris made famous), played softly like a
+// plucked string over a low drone, with a rest between rounds. Same quiet level as the calm music.
+type Style = 'calm' | 'russian';
+let style: Style = 'calm';
+/** Switch the music's character (the Russian tune while studying Russian); restarts it only if it is playing. */
+export function setMusicStyle(s: Style) { if (s === style) return; style = s; if (music) { stopMusic(); startMusic(); } }
+const N: Record<string, number> = { A4: 440, B4: 493.9, C5: 523.3, D5: 587.3, E5: 659.3, F5: 698.5, G5: 784, A5: 880 };
+// [note, beats]: the two halves of the tune, each played twice
+const KOROBEINIKI: [string, number][] = [
+  ['E5', 1], ['B4', .5], ['C5', .5], ['D5', 1], ['C5', .5], ['B4', .5], ['A4', 1], ['A4', .5], ['C5', .5], ['E5', 1], ['D5', .5], ['C5', .5], ['B4', 1.5], ['C5', .5], ['D5', 1], ['E5', 1], ['C5', 1], ['A4', 1], ['A4', 2],
+  ['D5', 1.5], ['F5', .5], ['A5', 1], ['G5', .5], ['F5', .5], ['E5', 1.5], ['C5', .5], ['E5', 1], ['D5', .5], ['C5', .5], ['B4', 1], ['B4', .5], ['C5', .5], ['D5', 1], ['E5', 1], ['C5', 1], ['A4', 1], ['A4', 2],
+];
+function startRussian(c: AudioContext, bus: GainNode, lp: BiquadFilterNode) {
+  const beat = 0.5; // seconds
+  let alive = true, timer: ReturnType<typeof setTimeout>;
+  const pluck = (f: number, at: number, len: number) => {
+    const o = c.createOscillator(), g = c.createGain(); o.type = 'triangle'; o.frequency.value = f; o.detune.value = (Math.random() - 0.5) * 6;
+    g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.05, at + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, at + Math.max(len, 0.5));
+    o.connect(g).connect(lp); o.start(at); o.stop(at + Math.max(len, 0.5) + 0.05);
+  };
+  const drone = (f: number, at: number, len: number) => {
+    const o = c.createOscillator(), g = c.createGain(); o.type = 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.02, at + 1.5); g.gain.setValueAtTime(0.02, at + len - 1.5); g.gain.exponentialRampToValueAtTime(0.0001, at + len);
+    o.connect(g).connect(lp); o.start(at); o.stop(at + len + 0.1);
+  };
+  const round = () => {
+    if (!alive) return;
+    let t = c.currentTime + 0.1; const start = t;
+    for (const [n, b] of KOROBEINIKI) { pluck(N[n], t, b * beat * 1.3); t += b * beat; }
+    drone(110, start, t - start + 0.5); drone(164.8, start, t - start + 0.5);
+    timer = setTimeout(round, (t - c.currentTime + 6) * 1000); // a few seconds of quiet between rounds
+  };
+  round();
+  return () => { alive = false; clearTimeout(timer); };
+}
 export function startMusic() {
   const c = ac(); if (!c || music) return;
   const bus = c.createGain(); bus.gain.setValueAtTime(0.0001, c.currentTime); bus.gain.exponentialRampToValueAtTime(0.5, c.currentTime + 3);
   const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1100;
   lp.connect(bus); bus.connect(c.destination); bus.connect(reverb(c));
+  const vis0 = () => { if (document.hidden) void c.suspend(); else void c.resume(); };
+  if (style === 'russian') {
+    const stopTune = startRussian(c, bus, lp);
+    document.addEventListener('visibilitychange', vis0);
+    music = { stop: () => {
+      stopTune(); document.removeEventListener('visibilitychange', vis0);
+      bus.gain.cancelScheduledValues(c.currentTime); bus.gain.setValueAtTime(bus.gain.value, c.currentTime); bus.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + 1.2);
+      setTimeout(() => bus.disconnect(), 1500);
+    } };
+    return;
+  }
   let i = 0, alive = true;
   const chord = () => {
     if (!alive) return;

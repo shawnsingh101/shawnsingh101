@@ -34,7 +34,7 @@ function bestVoice(lang: string): SpeechSynthesisVoice | undefined {
  *  Devanagari (src/gurmukhi.ts) and read by the Hindi voice, which says Punjabi words closely. */
 function speak(text: string, code?: string): boolean {
   if (!('speechSynthesis' in window)) return false;
-  let lang = bcp47(code), say = text;
+  let lang = bcp47(code), say = text.replace(/\u0301/g, ''); // a stress mark (кни́га) is for the reader; voices read it badly
   let v = lang ? bestVoice(lang) : undefined;
   if (!v && (lang?.startsWith('pa') || GURMUKHI.test(text))) {
     const hi = bestVoice('hi');

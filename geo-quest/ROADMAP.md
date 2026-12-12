@@ -15,6 +15,8 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Languages › Russian** (owner request 2026-12-12; v1.131): `decks/Languages/Russian/`, `1 Alphabet` (3 decks, 38 letter and rule cards) and `2 Starter vocabulary` (7 decks, ~140 words, two cloze cards each, native line with stress + respelling + speaker). Rules in [guides/languages.md](guides/languages.md). Music: `setMusicStyle` in `src/sound.ts` plays Korobeiniki (synthesized) while the card on screen is in Languages › Russian (Settings → `musicRu`, default on); not listened to on a real device yet. Next: **check every stress mark, plural and verb form against OpenRussian/Wiktionary** (not reachable from the sandbox; ask to allow `en.wiktionary.org` or paste a list); tier 2 (about 300 more words by frequency, `depth: deep`), then example sentences, noun cases, a second tune (Kalinka), then other languages (siblings of Russian under `decks/Languages/`).
+
 **Autoplay** (owner request 2026-12-12; v1.127): `src/autoplay.ts` (the timing rule, the estimate, which cards play), `components/AutoButton.tsx`
 (button with the estimate, on deck sheets and sections), Quiz page button, Settings → Autoplay, player in `Study` (`auto` prop: step clock, drain bar,
 pause, speed −/+, skip, `AutoRecall` for parts cards). Rules: passive = nothing recorded; a pressed grade counts as in Study (or as a quiz answer
