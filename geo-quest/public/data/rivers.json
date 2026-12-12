@@ -214,8 +214,8 @@
    ],
    "group": "r-great",
    "nameThe": "the Mekong River",
-   "facts": "4,350 km long · from Tibetan Plateau to the South China Sea · China, Cambodia, Laos, Myanmar, Thailand, Vietnam",
-   "size": 4350,
+   "facts": "4,500 km long · from Tibetan Plateau to the South China Sea · China, Cambodia, Laos, Myanmar, Thailand, Vietnam",
+   "size": 4500,
    "mouthName": "South China Sea",
    "native": [
     {
@@ -484,6 +484,38 @@
    "source": "Tuva"
   },
   {
+   "id": "Q26422",
+   "layer": "river",
+   "name": "Salween River",
+   "image": "怒江福贡段 - 航拍 - 2024-06-01 05.jpg",
+   "lon": 91.535,
+   "lat": 31.845,
+   "wiki": "Salween_River",
+   "countries": [
+    "Q148",
+    "Q836",
+    "Q869"
+   ],
+   "group": "r-great",
+   "nameThe": "the Salween River",
+   "facts": "3,200 km long · from Cona Lake to the Andaman Sea · China, Myanmar, Thailand",
+   "size": 3200,
+   "mouthName": "Andaman Sea",
+   "native": [
+    {
+     "name": "သံလွင်မြစ်",
+     "lang": "Burmese",
+     "code": "my"
+    },
+    {
+     "name": "แม่น้ำสาละวิน",
+     "lang": "Thai",
+     "code": "th"
+    }
+   ],
+   "source": "Cona Lake"
+  },
+  {
    "id": "Q104437",
    "layer": "river",
    "name": "Yukon River",
@@ -622,7 +654,7 @@
     "Q837",
     "Q902"
    ],
-   "group": "r-great",
+   "group": "r-as",
    "nameThe": "the Brahmaputra River",
    "facts": "2,900 km long · flows into Ganges · China, India, Nepal, Bangladesh",
    "size": 2900,
@@ -721,38 +753,6 @@
     }
    ],
    "source": "Onon River"
-  },
-  {
-   "id": "Q26422",
-   "layer": "river",
-   "name": "Salween River",
-   "image": "怒江福贡段 - 航拍 - 2024-06-01 05.jpg",
-   "lon": 91.535,
-   "lat": 31.845,
-   "wiki": "Salween_River",
-   "countries": [
-    "Q148",
-    "Q836",
-    "Q869"
-   ],
-   "group": "r-as",
-   "nameThe": "the Salween River",
-   "facts": "2,815 km long · from Cona Lake to the Andaman Sea · China, Myanmar, Thailand",
-   "size": 2815,
-   "mouthName": "Andaman Sea",
-   "native": [
-    {
-     "name": "သံလွင်မြစ်",
-     "lang": "Burmese",
-     "code": "my"
-    },
-    {
-     "name": "แม่น้ำสาละวิน",
-     "lang": "Thai",
-     "code": "th"
-    }
-   ],
-   "source": "Cona Lake"
   },
   {
    "id": "Q142148",
@@ -1854,31 +1854,6 @@
    "source": "Mamoré River"
   },
   {
-   "id": "Q193499",
-   "layer": "river",
-   "name": "Krishna River",
-   "image": "Soutěska řeky Kršny u Šríšajlamu.jpg",
-   "lon": 73.66,
-   "lat": 17.924,
-   "wiki": "Krishna_River",
-   "countries": [
-    "Q668"
-   ],
-   "group": "r-as",
-   "nameThe": "the Krishna River",
-   "facts": "1,400 km long · from Mahabaleshwar to the Bay of Bengal · India",
-   "size": 1400,
-   "mouthName": "Bay of Bengal",
-   "native": [
-    {
-     "name": "कृष्णा नदी",
-     "lang": "Hindi",
-     "code": "hi"
-    }
-   ],
-   "source": "Mahabaleshwar"
-  },
-  {
    "id": "Q132726",
    "layer": "river",
    "name": "Yamuna",
@@ -2009,6 +1984,31 @@
     }
    ],
    "source": "Amarkantak"
+  },
+  {
+   "id": "Q193499",
+   "layer": "river",
+   "name": "Krishna River",
+   "image": "Soutěska řeky Kršny u Šríšajlamu.jpg",
+   "lon": 73.66,
+   "lat": 17.924,
+   "wiki": "Krishna_River",
+   "countries": [
+    "Q668"
+   ],
+   "group": "r-as",
+   "nameThe": "the Krishna River",
+   "facts": "1,280 km long · from Mahabaleshwar to the Bay of Bengal · India",
+   "size": 1280,
+   "mouthName": "Bay of Bengal",
+   "native": [
+    {
+     "name": "कृष्णा नदी",
+     "lang": "Hindi",
+     "code": "hi"
+    }
+   ],
+   "source": "Mahabaleshwar"
   },
   {
    "id": "Q584",

@@ -1373,6 +1373,27 @@
    "admin1": "Hyōgo Prefecture"
   },
   {
+   "id": "Q11812902",
+   "layer": "site",
+   "name": "Serengeti National Park",
+   "group": "u-af",
+   "lon": 34.6,
+   "lat": -2.4,
+   "image": "Serengeti-Landscape-2012.JPG",
+   "wiki": "Serengeti_National_Park",
+   "whsId": "156",
+   "country": "Q924",
+   "countryName": "Tanzania",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #156 · Mara Region, Simiyu Region, Tanzania",
+   "admin1Ids": [
+    "Q458406",
+    "Q2787568"
+   ],
+   "admin1": "Mara Region, Simiyu Region"
+  },
+  {
    "id": "Q171857",
    "layer": "site",
    "name": "Agra Fort",
@@ -1398,27 +1419,6 @@
     "Q1498"
    ],
    "admin1": "Uttar Pradesh"
-  },
-  {
-   "id": "Q11812902",
-   "layer": "site",
-   "name": "Serengeti National Park",
-   "group": "u-af",
-   "lon": 34.6,
-   "lat": -2.4,
-   "image": "Serengeti-Landscape-2012.JPG",
-   "wiki": "Serengeti_National_Park",
-   "whsId": "156",
-   "country": "Q924",
-   "countryName": "Tanzania",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #156 · Mara Region, Simiyu Region, Tanzania",
-   "admin1Ids": [
-    "Q458406",
-    "Q2787568"
-   ],
-   "admin1": "Mara Region, Simiyu Region"
   },
   {
    "id": "Q192764",
@@ -5054,6 +5054,22 @@
    "admin1": "Gracias a Dios Department"
   },
   {
+   "id": "Q839603",
+   "layer": "site",
+   "name": "Sangay National Park",
+   "group": "u-am",
+   "lon": -78.333,
+   "lat": -1.833,
+   "image": "Ecuador SanguayNationalPark.JPG",
+   "wiki": "Sangay_National_Park",
+   "whsId": "260",
+   "country": "Q736",
+   "countryName": "Ecuador",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #260 · Ecuador"
+  },
+  {
    "id": "Q251999",
    "layer": "site",
    "name": "Uluṟu-Kata Tjuṯa National Park",
@@ -5162,22 +5178,6 @@
     "Q34366"
    ],
    "admin1": "Tasmania"
-  },
-  {
-   "id": "Q839603",
-   "layer": "site",
-   "name": "Sangay National Park",
-   "group": "u-am",
-   "lon": -78.333,
-   "lat": -1.833,
-   "image": "Ecuador SanguayNationalPark.JPG",
-   "wiki": "Sangay_National_Park",
-   "whsId": "260",
-   "country": "Q736",
-   "countryName": "Ecuador",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #260 · Ecuador"
   },
   {
    "id": "Q257598",
