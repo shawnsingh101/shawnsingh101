@@ -90,6 +90,7 @@ export function Settings() {
       <div className="set-list">
         <Switch k="sound" icon="sound" label="Sound effects" />
         <Switch k="music" icon="music" label="Music" />
+        {s.music && <Switch k="musicRu" icon="music" label="Russian tune in Russian lessons" hint="While you study Languages › Russian, the music is the folk song Korobeiniki (the Tetris tune), played softly" />}
         <Switch k="gamify" icon="star" label="XP, levels & streaks" />
         <Switch k="pictures" icon="image" label="Pictures" />
         <Switch k="locks" icon="lock" label="Skill locks" hint="Deeper decks open once you know half the basics" />

@@ -25,7 +25,7 @@ const latin = (x: string) => /^[\p{Script=Latin}\p{N}\p{P}\p{Zs}]+$/u.test(x);
 import { face, groupOf, placesIn, GROUPS, KIND_LABEL, LAYER_NOUN, layerFor, sectionChain, type CardRef } from '../cards';
 const m0Layer = (c: { layer: string }) => c.layer;
 import { answer, buildQueue, queueForCards, getProgress, update, learnMore, previews, Rating, recordQuiz, logQuizAnswer, restoreProgress, State, unseenCount, useProgress, type Grade, type Progress } from '../srs';
-import { sounds } from '../sound';
+import { setMusicStyle, sounds } from '../sound';
 import { autoCards, isNewCard, playable, shortDuration, stepsFor, totalSeconds, SPEED_MAX, SPEED_MIN } from '../autoplay';
 import type { Dataset } from '../types';
 import { WorldMap, type MapHit, type Tone } from './WorldMap';
@@ -105,6 +105,10 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
   const flipped = !!rawFace && rawFace.mode === 'tap' && (auto || s.mapMode !== 'tap');
   const f = rawFace && flipped ? { ...rawFace, mode: 'reveal' as const, blank: rawFace.blank.startsWith('where?') ? 'where?' : rawFace.blank.replace(/^tap the /, 'which ') + '?', answer: rawFace.answer === 'right here' ? 'here' : rawFace.answer } : rawFace;
   const c = item?.ref.country;
+  // Music: the Russian folk tune while the card in front of you is in Languages › Russian, the usual music otherwise.
+  const inRussian = c?.deckPath?.[0] === 'Languages' && c.deckPath[1] === 'Russian';
+  useEffect(() => { setMusicStyle(inRussian && s.musicRu ? 'russian' : 'calm'); }, [inRussian, s.musicRu]);
+  useEffect(() => () => setMusicStyle('calm'), []);
 
   const restart = (items: Item[]) => {
     quizStartXp.current = getProgress().xp;
