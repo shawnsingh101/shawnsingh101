@@ -278,41 +278,6 @@
    "capitalAnswer": null
   },
   {
-   "id": "Q161750",
-   "layer": "range",
-   "name": "Pamir Mountains",
-   "image": "Gutman Karakul lake.jpg",
-   "lon": 72,
-   "lat": 39.002,
-   "wiki": "Pamir_Mountains",
-   "group": "m-ranges",
-   "nameThe": "the Pamir Mountains",
-   "facts": "China, India, Kyrgyzstan, Pakistan, Tajikistan…",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "帕米尔高原",
-     "lang": "Chinese",
-     "code": "zh-hans"
-    },
-    {
-     "name": "पामीर पर्वतमाला",
-     "lang": "Hindi",
-     "code": "hi"
-    },
-    {
-     "name": "Памир тоолору",
-     "lang": "Kyrgyz",
-     "code": "ky"
-    }
-   ],
-   "zh": {
-    "han": "帕米尔高原",
-    "pinyin": "Pàmǐ'ěr Gāoyuán"
-   }
-  },
-  {
    "id": "Q5955",
    "layer": "range",
    "name": "Altai Mountains",
@@ -345,6 +310,41 @@
    "zh": {
     "han": "阿尔泰山脉",
     "pinyin": "Ā'ěrtài Shānmài"
+   }
+  },
+  {
+   "id": "Q161750",
+   "layer": "range",
+   "name": "Pamir Mountains",
+   "image": "Gutman Karakul lake.jpg",
+   "lon": 72,
+   "lat": 39.002,
+   "wiki": "Pamir_Mountains",
+   "group": "m-ranges",
+   "nameThe": "the Pamir Mountains",
+   "facts": "China, India, Kyrgyzstan, Pakistan, Tajikistan…",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "帕米尔高原",
+     "lang": "Chinese",
+     "code": "zh-hans"
+    },
+    {
+     "name": "पामीर पर्वतमाला",
+     "lang": "Hindi",
+     "code": "hi"
+    },
+    {
+     "name": "Памир тоолору",
+     "lang": "Kyrgyz",
+     "code": "ky"
+    }
+   ],
+   "zh": {
+    "han": "帕米尔高原",
+    "pinyin": "Pàmǐ'ěr Gāoyuán"
    }
   },
   {
@@ -427,6 +427,20 @@
    "capitalAnswer": null
   },
   {
+   "id": "Q156684",
+   "layer": "range",
+   "name": "Alaska Range",
+   "image": "Alaska Range Mountain Peaks.jpg",
+   "lon": -151.007,
+   "lat": 63.069,
+   "wiki": "Alaska_Range",
+   "group": "m-ranges",
+   "nameThe": "the Alaska Range",
+   "facts": "United States",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
    "id": "Q214284",
    "layer": "range",
    "name": "Stanovoy Range",
@@ -446,20 +460,6 @@
      "code": "ru"
     }
    ]
-  },
-  {
-   "id": "Q156684",
-   "layer": "range",
-   "name": "Alaska Range",
-   "image": "Alaska Range Mountain Peaks.jpg",
-   "lon": -151.007,
-   "lat": 63.069,
-   "wiki": "Alaska_Range",
-   "group": "m-ranges",
-   "nameThe": "the Alaska Range",
-   "facts": "United States",
-   "capitals": [],
-   "capitalAnswer": null
   },
   {
    "id": "Q293713",
@@ -1370,27 +1370,6 @@
    ]
   },
   {
-   "id": "Q26955",
-   "layer": "range",
-   "name": "Sierra Nevada (Spain)",
-   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
-   "lon": -3.311,
-   "lat": 37.053,
-   "wiki": "Sierra_Nevada_(Spain)",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Nevada (Spain)",
-   "facts": "Spain",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "Sierra Nevada",
-     "lang": "Spanish",
-     "code": "es"
-    }
-   ]
-  },
-  {
    "id": "Q189915",
    "layer": "range",
    "name": "Dinaric Alps",
@@ -1418,6 +1397,27 @@
      "name": "Dinaridi",
      "lang": "Croatian",
      "code": "hr"
+    }
+   ]
+  },
+  {
+   "id": "Q26955",
+   "layer": "range",
+   "name": "Sierra Nevada (Spain)",
+   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
+   "lon": -3.311,
+   "lat": 37.053,
+   "wiki": "Sierra_Nevada_(Spain)",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Nevada (Spain)",
+   "facts": "Spain",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "Sierra Nevada",
+     "lang": "Spanish",
+     "code": "es"
     }
    ]
   },

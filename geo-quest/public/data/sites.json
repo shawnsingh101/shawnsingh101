@@ -1421,6 +1421,33 @@
    "admin1": "Uttar Pradesh"
   },
   {
+   "id": "Q189616",
+   "layer": "site",
+   "name": "Ellora Caves",
+   "group": "u-as",
+   "lon": 75.179,
+   "lat": 20.026,
+   "image": "Ellora Caves, India, Kailasanatha Temple 2.jpg",
+   "wiki": "Ellora_Caves",
+   "whsId": "243",
+   "country": "Q668",
+   "countryName": "India",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #243 · Maharashtra, India",
+   "native": [
+    {
+     "name": "एलोरा गुफाएं",
+     "lang": "Hindi",
+     "code": "hi"
+    }
+   ],
+   "admin1Ids": [
+    "Q1191"
+   ],
+   "admin1": "Maharashtra"
+  },
+  {
    "id": "Q192764",
    "layer": "site",
    "name": "Kaziranga National Park",
@@ -1506,33 +1533,6 @@
     "Q9357528"
    ],
    "admin1": "National Capital Territory of Delhi"
-  },
-  {
-   "id": "Q189616",
-   "layer": "site",
-   "name": "Ellora Caves",
-   "group": "u-as",
-   "lon": 75.179,
-   "lat": 20.026,
-   "image": "Ellora Caves, India, Kailasanatha Temple 2.jpg",
-   "wiki": "Ellora_Caves",
-   "whsId": "243",
-   "country": "Q668",
-   "countryName": "India",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #243 · Maharashtra, India",
-   "native": [
-    {
-     "name": "एलोरा गुफाएं",
-     "lang": "Hindi",
-     "code": "hi"
-    }
-   ],
-   "admin1Ids": [
-    "Q1191"
-   ],
-   "admin1": "Maharashtra"
   },
   {
    "id": "Q156093",
@@ -1656,26 +1656,6 @@
    "admin1": "Sicily"
   },
   {
-   "id": "Q180274",
-   "layer": "site",
-   "name": "Chartres Cathedral",
-   "group": "u-eu",
-   "lon": 1.488,
-   "lat": 48.448,
-   "image": "Westfassade Chartres.jpg",
-   "wiki": "Chartres_Cathedral",
-   "whsId": "81",
-   "country": "Q142",
-   "countryName": "France",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #81 · Centre-Val de Loire, France",
-   "admin1Ids": [
-    "Q13947"
-   ],
-   "admin1": "Centre-Val de Loire"
-  },
-  {
    "id": "Q47721",
    "layer": "site",
    "name": "Prambanan",
@@ -1695,6 +1675,26 @@
     "Q3741"
    ],
    "admin1": "Central Java, Yogyakarta"
+  },
+  {
+   "id": "Q180274",
+   "layer": "site",
+   "name": "Chartres Cathedral",
+   "group": "u-eu",
+   "lon": 1.488,
+   "lat": 48.448,
+   "image": "Westfassade Chartres.jpg",
+   "wiki": "Chartres_Cathedral",
+   "whsId": "81",
+   "country": "Q142",
+   "countryName": "France",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #81 · Centre-Val de Loire, France",
+   "admin1Ids": [
+    "Q13947"
+   ],
+   "admin1": "Centre-Val de Loire"
   },
   {
    "id": "Q216243",
