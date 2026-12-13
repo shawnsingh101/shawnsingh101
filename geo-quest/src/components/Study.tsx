@@ -105,9 +105,9 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
   const flipped = !!rawFace && rawFace.mode === 'tap' && (auto || s.mapMode !== 'tap');
   const f = rawFace && flipped ? { ...rawFace, mode: 'reveal' as const, blank: rawFace.blank.startsWith('where?') ? 'where?' : rawFace.blank.replace(/^tap the /, 'which ') + '?', answer: rawFace.answer === 'right here' ? 'here' : rawFace.answer } : rawFace;
   const c = item?.ref.country;
-  // Music: the Russian folk tune while the card in front of you is in Languages › Russian, the usual music otherwise.
-  const inRussian = c?.deckPath?.[0] === 'Languages' && c.deckPath[1] === 'Russian';
-  useEffect(() => { setMusicStyle(inRussian && s.musicRu ? 'russian' : 'calm'); }, [inRussian, s.musicRu]);
+  // Music: folk-style while the card in front of you is Russian or Chinese (Languages › Russian, Poetry › Chinese…), the usual music otherwise.
+  const folk = c?.deckPath && ['Languages', 'Poetry'].includes(c.deckPath[0]) ? (/^Russian/.test(c.deckPath[1] ?? '') ? 'russian' : /^Chinese/.test(c.deckPath[1] ?? '') ? 'chinese' : 'calm') : 'calm';
+  useEffect(() => { setMusicStyle(s.musicFolk ? folk : 'calm'); }, [folk, s.musicFolk]);
   useEffect(() => () => setMusicStyle('calm'), []);
   // Language cards say the word when they flip (Settings → "Say language words…"). Autoplay has its own reading, so it keeps quiet here.
   const inLanguages = c?.deckPath?.[0] === 'Languages';

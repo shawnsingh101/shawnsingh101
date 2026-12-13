@@ -1552,3 +1552,8 @@ button.link:disabled { color: var(--ink); cursor: default; }
 @media (max-width: 520px) { .study-top { gap: .35rem; padding-left: .6rem; padding-right: .6rem; } .study-top .lbl { display: none; } .study-top .count { font-size: .78rem; } }
 @media (max-width: 520px) { .study-top .auto-bar-host, .study.auto-on .study-top .bar { display: none; } .study-top { flex-wrap: nowrap; } .study-top > * { flex-shrink: 0; } .study-top .count { flex: 1; flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; } }
 .study.no-map { grid-template-columns: minmax(0, 1fr); } .study-top { min-width: 0; }
+
+/* A poem's parts card: a speaker by each line, its respelling under it, and one speaker for the whole poem */
+.recall-answer .say-wrap { margin-left: .4rem; vertical-align: middle; }
+.recall-roman { display: block; font-size: .85rem; font-style: italic; color: var(--accent); margin-top: .1rem; }
+.recall-whole { display: flex; align-items: center; gap: .5rem; justify-content: center; margin: .5rem 0 0; color: var(--muted); font-size: .9rem; }

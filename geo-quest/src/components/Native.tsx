@@ -25,7 +25,9 @@ function bestVoice(lang: string): SpeechSynthesisVoice | undefined {
   const match = all.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(lang.toLowerCase()));
   const pool = match.length ? match : all.filter(v => v.lang.toLowerCase().startsWith(lang.split('-')[0].toLowerCase()));
   // Prefer the device's best voices (Apple "Premium/Enhanced", Google, Microsoft "Natural"/neural) over the basic default.
-  const score = (v: SpeechSynthesisVoice) => (/premium/i.test(v.name) ? 5 : /enhanced|natural|neural/i.test(v.name) ? 4 : /google/i.test(v.name) ? 3 : /siri/i.test(v.name) ? 2 : 0) + (v.localService ? 0 : 0.5);
+  // Among voices of the same quality, a woman's voice (the owner's preference): by the usual device voice names.
+  const woman = (v: SpeechSynthesisVoice) => (/female|woman|tingting|ting-ting|meijia|mei-jia|sinji|sin-ji|huihui|yaoyao|xiaoxiao|milena|katya|irina|svetlana|ekaterina|samantha|karen|allison|ava\b|susan|zira|hazel|jenny|aria|victoria|google (us english|uk english female|русский|普通话|粤語)/i.test(v.name) ? 2.5 : 0);
+  const score = (v: SpeechSynthesisVoice) => woman(v) + (/premium/i.test(v.name) ? 5 : /enhanced|natural|neural/i.test(v.name) ? 4 : /google/i.test(v.name) ? 3 : /siri/i.test(v.name) ? 2 : 0) + (v.localService ? 0 : 0.5);
   return [...pool].sort((a, b) => score(b) - score(a))[0];
 }
 
