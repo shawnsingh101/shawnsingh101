@@ -46,7 +46,9 @@ export interface NoteCard {
 /** A practice problem: the code you start from, the cases it's tested on (the lines it reads with input(), and what it
  *  should print), asserts run after it, and a model solution (shown on request, and checked by the audit). */
 /** A parts card: 2 to 5 parts recalled one at a time (each with an optional cue), graded by how many you got. */
-export interface Recall { steps: { cue: string | null; answer: string; role?: string }[]; anyOrder: boolean;
+export interface Recall { steps: { cue: string | null; answer: string; role?: string; roman?: string }[]; anyOrder: boolean;
+  lang?: string; code?: string; // a poem: `lang: Chinese` first in the block; each line gets a speaker, and the whole poem one more
+ 
   recipe?: 'pour' | 'serve' } // a ```recipe block: what goes in (drawn as a glass filling up), then how it's served
 /** Recipe roles: the cue each block shows, and its color (styles.css .role-*). Method, glass, garnish and rim are "serve". */
 export const RECIPE_ROLES: Record<string, string> = { spirit: 'Spirit', liqueur: 'Liqueur', vermouth: 'Vermouth', wine: 'Wine',
@@ -66,14 +68,17 @@ export function parseRecipe(text: string): { pour: Recall; serve: Recall } {
 /** At most this many parts on a card: about what working memory holds. Longer processes are split into stages. */
 export const RECALL_MAX = 5;
 export function parseRecall(text: string): Recall {
-  let anyOrder = false; const steps: Recall['steps'] = [];
+  let anyOrder = false, lang: string | undefined; const steps: Recall['steps'] = [];
   for (const raw of text.split('\n')) {
     const l = raw.trim(); if (!l) continue;
     if (/^#\s*any order$/i.test(l)) { anyOrder = true; continue; }
-    const m = /^(.*?)\s+::\s+(.+)$/.exec(l);
-    steps.push(m ? { cue: m[1].trim(), answer: m[2].trim() } : { cue: null, answer: l });
+    const lg = /^lang:\s*(.+)$/i.exec(l); if (lg) { lang = lg[1].trim(); continue; }
+    const m = /^(.*?)\s+::\s+(.+)$/.exec(l), body = (m ? m[2] : l).trim();
+    // "床前明月光 | Chuáng qián míng yuè guāng": the line, then how it is said (shown under it once recalled)
+    const bar = body.split(/\s+\|\s+/), answer = bar[0].trim(), roman = bar[1]?.trim();
+    steps.push({ cue: m ? m[1].trim() : null, answer, ...(roman ? { roman } : {}) });
   }
-  return { steps, anyOrder };
+  return { steps, anyOrder, ...(lang ? { lang, code: LANG_CODE[lang.toLowerCase()] } : {}) };
 }
 export interface Practice { starter: string; cases: { input: string; output: string | null }[]; check: string; solution: string }
 export interface Deck { file: string; id: string; title: string; subject: string; path: string[]; intro: string | null; eras: string[]; schools: string[]; deep: boolean;
@@ -89,7 +94,7 @@ export interface Deck { file: string; id: string; title: string; subject: string
   cards: { id: string; card: NoteCard }[] }
 
 // Language names a deck can use → codes for the device voice.
-const LANG_CODE: Record<string, string> = { maori: 'mi', bengali: 'bn', pashto: 'ps', dari: 'fa', chechen: 'ce', kinyarwanda: 'rw', latvian: 'lv', samoan: 'sm', filipino: 'fil', 'māori': 'mi', catalan: 'ca', croatian: 'hr', czech: 'cs', danish: 'da', swedish: 'sv', arabic: 'ar', punjabi: 'pa', hebrew: 'he', italian: 'it', hindi: 'hi', greek: 'el', latin: 'it', sanskrit: 'hi', marathi: 'mr', rajasthani: 'hi', braj: 'hi', japanese: 'ja', chinese: 'zh', mandarin: 'zh', spanish: 'es', french: 'fr', german: 'de', persian: 'fa', portuguese: 'pt', russian: 'ru', korean: 'ko', turkish: 'tr', urdu: 'ur', polish: 'pl', hungarian: 'hu', vietnamese: 'vi', swahili: 'sw', amharic: 'am', armenian: 'hy', georgian: 'ka', tibetan: 'bo', thai: 'th', dutch: 'nl', bulgarian: 'bg', finnish: 'fi', norwegian: 'nb', icelandic: 'is', ukrainian: 'uk', romanian: 'ro', indonesian: 'id', malay: 'ms' };
+const LANG_CODE: Record<string, string> = { english: 'en', maori: 'mi', bengali: 'bn', pashto: 'ps', dari: 'fa', chechen: 'ce', kinyarwanda: 'rw', latvian: 'lv', samoan: 'sm', filipino: 'fil', 'māori': 'mi', catalan: 'ca', croatian: 'hr', czech: 'cs', danish: 'da', swedish: 'sv', arabic: 'ar', punjabi: 'pa', hebrew: 'he', italian: 'it', hindi: 'hi', greek: 'el', latin: 'it', sanskrit: 'hi', marathi: 'mr', rajasthani: 'hi', braj: 'hi', japanese: 'ja', chinese: 'zh', mandarin: 'zh', spanish: 'es', french: 'fr', german: 'de', persian: 'fa', portuguese: 'pt', russian: 'ru', korean: 'ko', turkish: 'tr', urdu: 'ur', polish: 'pl', hungarian: 'hu', vietnamese: 'vi', swahili: 'sw', amharic: 'am', armenian: 'hy', georgian: 'ka', tibetan: 'bo', thai: 'th', dutch: 'nl', bulgarian: 'bg', finnish: 'fi', norwegian: 'nb', icelandic: 'is', ukrainian: 'uk', romanian: 'ro', indonesian: 'id', malay: 'ms' };
 
 /** A Gurbani deck's anchors (front matter), in the order the lesson shows them. */
 export const ANCHORS = ['granth', 'angs', 'raag', 'author', 'form', 'ghar'];

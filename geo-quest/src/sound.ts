@@ -139,39 +139,62 @@ function startup() {
 let music: { stop: () => void } | null = null;
 const CHORDS = [[146.8, 220, 277.2, 329.6, 440], [123.5, 185, 246.9, 293.7, 370], [98, 146.8, 196, 246.9, 370], [110, 164.8, 220, 277.2, 329.6]]; // Dmaj9 · Bm9 · Gmaj9 · A
 const BELLS = [587.3, 659.3, 740, 880, 987.8, 1174.7, 1318.5];
-// Russian lessons: "Korobeiniki" (a public-domain folk song from 1861, the tune Tetris made famous), played softly like a
-// plucked string over a low drone, with a rest between rounds. Same quiet level as the calm music.
-type Style = 'calm' | 'russian';
+// Folk-style music for the language and poetry lessons: not a recording and not one song, but a plucked-string piece
+// composed as it plays from the scales those traditions use, so it never repeats exactly and loops forever without a
+// seam or a file. Russian: balalaika-like tremolo over a guitar-like bass, in A minor. Chinese: a guzheng-like pluck
+// with ringing runs, on the pentatonic scale. Anything else keeps the calm music.
+type Style = 'calm' | 'russian' | 'chinese';
 let style: Style = 'calm';
-/** Switch the music's character (the Russian tune while studying Russian); restarts it only if it is playing. */
+/** Switch the music's character (while studying Russian or Chinese); restarts it only if it is playing. */
 export function setMusicStyle(s: Style) { if (s === style) return; style = s; if (music) { stopMusic(); startMusic(); } }
-const N: Record<string, number> = { A4: 440, B4: 493.9, C5: 523.3, D5: 587.3, E5: 659.3, F5: 698.5, G5: 784, A5: 880 };
-// [note, beats]: the two halves of the tune, each played twice
-const KOROBEINIKI: [string, number][] = [
-  ['E5', 1], ['B4', .5], ['C5', .5], ['D5', 1], ['C5', .5], ['B4', .5], ['A4', 1], ['A4', .5], ['C5', .5], ['E5', 1], ['D5', .5], ['C5', .5], ['B4', 1.5], ['C5', .5], ['D5', 1], ['E5', 1], ['C5', 1], ['A4', 1], ['A4', 2],
-  ['D5', 1.5], ['F5', .5], ['A5', 1], ['G5', .5], ['F5', .5], ['E5', 1.5], ['C5', .5], ['E5', 1], ['D5', .5], ['C5', .5], ['B4', 1], ['B4', .5], ['C5', .5], ['D5', 1], ['E5', 1], ['C5', 1], ['A4', 1], ['A4', 2],
-];
-function startRussian(c: AudioContext, bus: GainNode, lp: BiquadFilterNode) {
-  const beat = 0.5; // seconds
-  let alive = true, timer: ReturnType<typeof setTimeout>;
-  const pluck = (f: number, at: number, len: number) => {
-    const o = c.createOscillator(), g = c.createGain(); o.type = 'triangle'; o.frequency.value = f; o.detune.value = (Math.random() - 0.5) * 6;
-    g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.05, at + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, at + Math.max(len, 0.5));
-    o.connect(g).connect(lp); o.start(at); o.stop(at + Math.max(len, 0.5) + 0.05);
+const FOLK = {
+  russian: { // A minor, with the raised seventh (G#) that leads back home
+    scale: [220, 246.9, 261.6, 293.7, 329.6, 349.2, 392, 415.3, 440, 493.9, 523.3, 587.3, 659.3],
+    beat: 0.6, home: [0, 4, 8],
+    bass: [[110, 164.8], [146.8, 220], [164.8, 207.7], [110, 164.8]], // Am · Dm · E · Am
+  },
+  chinese: { // D pentatonic (D E F# A B), two and a half octaves
+    scale: [146.8, 164.8, 185, 220, 246.9, 293.7, 329.6, 370, 440, 493.9, 587.3, 659.3, 740, 880],
+    beat: 0.75, home: [0, 5, 8],
+    bass: [[73.4, 110], [73.4, 110], [110, 146.8], [73.4, 110]],
+  },
+} as const;
+function startFolk(c: AudioContext, bus: GainNode, lp: BiquadFilterNode, kind: 'russian' | 'chinese') {
+  const F = FOLK[kind], rus = kind === 'russian';
+  let alive = true, timer: ReturnType<typeof setTimeout>, pos: number = F.home[1], bar = 0;
+  const pluck = (f: number, at: number, level: number, ring: number, bend = false, rich = true) => {
+    for (const [mult, lvl, type] of ([[1, 1, 'triangle'], [2.003, 0.25, 'sine'], [3.01, 0.08, 'sine']] as const).slice(0, rich ? 3 : 2)) {
+      const o = c.createOscillator(), g = c.createGain(); o.type = type; o.frequency.setValueAtTime(f * mult * (bend ? 0.985 : 1), at);
+      if (bend) o.frequency.exponentialRampToValueAtTime(f * mult, at + 0.08);
+      g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(level * lvl, at + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, at + ring);
+      o.connect(g).connect(lp); o.start(at); o.stop(at + ring + 0.05);
+    }
   };
-  const drone = (f: number, at: number, len: number) => {
-    const o = c.createOscillator(), g = c.createGain(); o.type = 'sine'; o.frequency.value = f;
-    g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.02, at + 1.5); g.gain.setValueAtTime(0.02, at + len - 1.5); g.gain.exponentialRampToValueAtTime(0.0001, at + len);
-    o.connect(g).connect(lp); o.start(at); o.stop(at + len + 0.1);
+  // A held note: the balalaika repeats it quickly (a tremolo); the guzheng lets it ring.
+  const note = (f: number, at: number, len: number) => {
+    if (rus && len > 0.45) { for (let t = 0, v = 0.045; t < len; t += 0.11, v *= 0.94) pluck(f, at + t, v, 0.4, false, false); }
+    else pluck(f, at, rus ? 0.05 : 0.06, rus ? 0.5 : 2.6, !rus && Math.random() < 0.3);
   };
-  const round = () => {
+  const phrase = () => {
     if (!alive) return;
-    let t = c.currentTime + 0.1; const start = t;
-    for (const [n, b] of KOROBEINIKI) { pluck(N[n], t, b * beat * 1.3); t += b * beat; }
-    drone(110, start, t - start + 0.5); drone(164.8, start, t - start + 0.5);
-    timer = setTimeout(round, (t - c.currentTime + 6) * 1000); // a few seconds of quiet between rounds
+    const sc = F.scale, beat = F.beat; let t = c.currentTime + 0.1; const start = t;
+    const bass = F.bass[bar++ % 4];
+    // melody: a walk along the scale that favors steps, ends long on a home note
+    const n = 7 + Math.floor(Math.random() * 3);
+    if (!rus && Math.random() < 0.5) { for (let k = 0; k < 6; k++) pluck(sc[Math.max(0, pos - 5 + k)], t + k * 0.11, 0.035, 2.2); t += 0.9; } // a run up the strings
+    for (let k = 0; k < n; k++) {
+      const last = k === n - 1;
+      if (last) pos = F.home[Math.floor(Math.random() * 3)];
+      else { const r = Math.random(), step = r < 0.5 ? (Math.random() < 0.5 ? 1 : -1) : r < 0.8 ? (Math.random() < 0.5 ? 2 : -2) : (Math.random() < 0.5 ? 3 : -3); pos = Math.min(sc.length - 1, Math.max(1, pos + step)); }
+      const len = last ? beat * 3 : beat * [0.5, 0.5, 1, 1, 1, 1.5][Math.floor(Math.random() * 6)];
+      note(sc[pos], t, len); t += len;
+    }
+    // accompaniment: Russian guitar-like bass on the beat, Chinese a soft low note per phrase
+    if (rus) for (let at = start; at < t; at += beat * 2) { pluck(bass[0], at, 0.05, 1.2); pluck(bass[1], at + beat, 0.035, 0.9); }
+    else { pluck(bass[0], start, 0.05, 4); pluck(bass[1], start + beat * 2, 0.03, 4); }
+    timer = setTimeout(phrase, Math.max(500, (t - c.currentTime + 1.2 + Math.random() * 1.5) * 1000));
   };
-  round();
+  phrase();
   return () => { alive = false; clearTimeout(timer); };
 }
 export function startMusic() {
@@ -180,8 +203,8 @@ export function startMusic() {
   const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1100;
   lp.connect(bus); bus.connect(c.destination); bus.connect(reverb(c));
   const vis0 = () => { if (document.hidden) void c.suspend(); else void c.resume(); };
-  if (style === 'russian') {
-    const stopTune = startRussian(c, bus, lp);
+  if (style !== 'calm') {
+    const stopTune = startFolk(c, bus, lp, style);
     document.addEventListener('visibilitychange', vis0);
     music = { stop: () => {
       stopTune(); document.removeEventListener('visibilitychange', vis0);

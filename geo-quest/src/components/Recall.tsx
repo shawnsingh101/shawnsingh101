@@ -6,6 +6,7 @@ import { Rating } from 'ts-fsrs';
 import type { Recall } from '../notes';
 import { Rich } from './Code';
 import { Icon } from './Icons';
+import { Say } from './Native';
 
 export type RecallGrade = Rating.Again | Rating.Hard | Rating.Good;
 export const recallGrade = (got: number, total: number): RecallGrade => (got === total ? Rating.Good : got * 2 >= total ? Rating.Hard : Rating.Again);
@@ -38,7 +39,7 @@ export function AutoRecall({ r, prompt, shown }: { r: Recall; prompt: string; sh
               <span className="recall-num">{i + 1}</span>
               <span className="recall-body">
                 {s.cue && <span className="recall-cue"><Rich before={s.cue} /></span>}
-                {i < shown ? <span className="recall-answer"><Rich before={s.answer} /></span> : <span className="recall-later">…</span>}
+                {i < shown ? <span className="recall-answer"><Rich before={s.answer} />{s.roman && <span className="recall-roman">{s.roman}</span>}</span> : <span className="recall-later">…</span>}
               </span>
             </li>
           );
@@ -84,7 +85,7 @@ export function RecallCard({ r, prompt, done, onDone }: { r: Recall; prompt: str
               <span className="recall-num">{i < at ? <Icon name={marks[i] ? 'check' : 'x'} size={14} /> : i + 1}</span>
               <span className="recall-body">
                 {s.cue && <span className="recall-cue"><Rich before={s.cue} /></span>}
-                {i < at || state === 'open' ? <span className="recall-answer"><Rich before={s.answer} /></span>
+                {i < at || state === 'open' ? <span className="recall-answer"><Rich before={s.answer} />{r.lang && <Say text={s.answer} code={r.code} />}{s.roman && <span className="recall-roman">{s.roman}</span>}</span>
                   : state === 'current' ? <button className="btn small recall-show" onClick={show}>Show part {i + 1}<kbd className="kbd-only">space</kbd></button>
                   : <span className="recall-later">…</span>}
               </span>
@@ -99,6 +100,7 @@ export function RecallCard({ r, prompt, done, onDone }: { r: Recall; prompt: str
         </div>
       )}
       {done && <p className="recall-score"><b>{got} of {n}</b> · {RECALL_LABEL[recallGrade(got, n)]}</p>}
+      {done && r.lang && <p className="recall-whole"><Say text={r.steps.map(s => s.answer).join(' ')} code={r.code} label="Hear the whole poem" /> Hear it all, start to finish</p>}
     </div>
   );
 }

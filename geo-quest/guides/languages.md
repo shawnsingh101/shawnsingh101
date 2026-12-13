@@ -12,9 +12,7 @@ Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, t
 - **Verbs come as pairs**, imperfective first, with the “I” form in the note. Adjectives are given masculine.
 - **Respelling** shows how it is said, not a strict transliteration (`shto` for что, `malakó` for молоко́).
 - **Headings never contain an English answer** (the audit's spoiler check): "Relatives", not "Family", over a card whose answer is "family".
-- **Tiers**: Tier 1 (starter) is about 140 words. Later tiers by frequency, each `depth: deep` so it unlocks after the one before.
+- **Tiers**: Tier 1 (starter) is about 140 words; tier 2 (`3 Everyday vocabulary`, about 120) is `depth: deep`. Later tiers by frequency, each `depth: deep` so it unlocks after the one before.
 - **Sources**: written from the author's knowledge; stress, plurals and verb forms should be checked against a dictionary
   (OpenRussian.org, Wiktionary; neither is reachable from the build sandbox) before a tier is called done.
-- **Music**: Settings → Music, then "Russian tune in Russian lessons" (default on): while the card on screen is in
-  Languages › Russian, the music is Korobeiniki (public domain, synthesized in `src/sound.ts`), otherwise the usual calm music.
-- **Speaks on flip**: in Languages decks the first `native:` word is said when the card flips (Settings `speakLang`, default on; device voice only, silent without one; Autoplay's own reading takes over there).
+- **Music**: Settings → Music, then "Folk music for Russian and Chinese" (default on): while the card on screen is in Languages or Poetry and the folder starts with Russian or Chinese, the music is folk-style plucked strings made in the browser (`startFolk` in `src/sound.ts`), otherwise the usual calm music. Not recordings and not one named song: it is composed as it plays from A minor (Russian) or the D pentatonic scale (Chinese), so it loops with no seam. To use a real recording later, it must be CC0 or public domain, credited in `public/sfx/LICENSE.txt`.

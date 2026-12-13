@@ -17,7 +17,7 @@ export interface Settings {
   mapMode: 'tap' | 'flip' | 'skip';
   kindsOff: string[];                 // question types switched off (they wait until switched back on)
   sessionNodes: string[] | null;      // decks picked for the next session on the Today screen (null = all)
-  autoSpeed: number; autoFront: number; autoBack: number; autoShuffle: boolean; autoRead: boolean; autoReadQ: boolean; musicRu: boolean; speakLang: boolean; /* language cards say the word when flipped */ autoAway: number; /* read answers aloud; ask "still there?" after this many untouched cards (0 = never) */ // Autoplay: speed multiplier, base seconds on the question and on the answer, mix the order
+  autoSpeed: number; autoFront: number; autoBack: number; autoShuffle: boolean; autoRead: boolean; autoReadQ: boolean; musicFolk: boolean; speakLang: boolean; /* language cards say the word when flipped */ autoAway: number; /* read answers aloud; ask "still there?" after this many untouched cards (0 = never) */ // Autoplay: speed multiplier, base seconds on the question and on the answer, mix the order
   targetBox: boolean;                 // lock-on brackets around the place in question   // how "find it on the map" cards work
 }
 interface CardRec { c: Card; fp: string }
@@ -44,7 +44,7 @@ export interface Progress {
 const KEY = 'geoquest:v1';
 const DEFAULT: Progress = {
   v: 1, cards: {}, active: [], xp: 0, days: {}, updates: [], quizBest: {}, log: [],
-  settings: { sound: true, music: false, sfx: {}, gamify: true, pictures: true, locks: true, theme: 'auto', newPerDay: 15, mapNames: true, mapCapitals: false, mapWater: false, mapCn: false, mapRivers: true, mapLakes: true, mapUs: false, mapTerr: false, mapSub: false, mapSites: false, mapMountains: false, mapRoads: false, mapDeserts: false, mapContext: false, nativeNames: true, mapMode: 'tap', targetBox: true, autoSpeed: 1, autoFront: 4, autoBack: 5, autoShuffle: false, autoRead: false, autoReadQ: false, musicRu: true, speakLang: true, autoAway: 20, kindsOff: [], sessionNodes: null },
+  settings: { sound: true, music: false, sfx: {}, gamify: true, pictures: true, locks: true, theme: 'auto', newPerDay: 15, mapNames: true, mapCapitals: false, mapWater: false, mapCn: false, mapRivers: true, mapLakes: true, mapUs: false, mapTerr: false, mapSub: false, mapSites: false, mapMountains: false, mapRoads: false, mapDeserts: false, mapContext: false, nativeNames: true, mapMode: 'tap', targetBox: true, autoSpeed: 1, autoFront: 4, autoBack: 5, autoShuffle: false, autoRead: false, autoReadQ: false, musicFolk: true, speakLang: true, autoAway: 20, kindsOff: [], sessionNodes: null },
 };
 
 function revive(p: Progress): Progress {

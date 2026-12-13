@@ -90,7 +90,7 @@ export function Settings() {
       <div className="set-list">
         <Switch k="sound" icon="sound" label="Sound effects" />
         <Switch k="music" icon="music" label="Music" />
-        {s.music && <Switch k="musicRu" icon="music" label="Russian tune in Russian lessons" hint="While you study Languages › Russian, the music is the folk song Korobeiniki (the Tetris tune), played softly" />}
+        {s.music && <Switch k="musicFolk" icon="music" label="Folk music for Russian and Chinese" hint="While you study Russian or Chinese (words or poems), the music is a soft folk-style piece in plucked strings, made as it plays and never the same twice" />}
         <Switch k="speakLang" icon="sound" label="Say language words when a card flips" hint="In Languages decks, the device's voice says the word as soon as you flip the card (if it has a voice for that language)" />
         <Switch k="gamify" icon="star" label="XP, levels & streaks" />
         <Switch k="pictures" icon="image" label="Pictures" />
