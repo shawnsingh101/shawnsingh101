@@ -1,0 +1,37 @@
+---
+title: The Great War and the mandates (1914–1939)
+era: Modern
+---
+Chapters follow Wikipedia's History of the Middle East article. Written from Wikipedia, December 2026.
+
+## War and promises
+related: Turkey, Saudi Arabia, United Kingdom
+- Enver Pasha's alliance with {{Germany|which country?}} led the Ottomans into the First World War.
+- When a direct assault at {{Gallipoli|where?}} failed in 1915, Britain turned to fomenting revolution within Ottoman lands.
+- The British found an ally in Sharif {{Hussein|who?}}, the hereditary ruler of Mecca.
+- The secret treaty in which Britain and France divided the Middle East was the {{Sykes–Picot|which?}} Agreement.
+- In 1917 Britain issued the {{Balfour Declaration|which?}}, promising support for a Jewish homeland.
+- Arab factions that had fought alongside the Entente did not get what they had {{expected|what?}}.
+- The 1920 treaty that divided the Ottoman Empire was the Treaty of {{Sèvres|which?}}.
+
+## Mandates
+related: Syria, Lebanon, Iraq, Jordan
+- Syria and Lebanon became {{French|whose?}} mandates under the League of Nations.
+- Iraq became a {{British|whose?}} mandate.
+- One of Sharif Hussein's sons, {{Faisal|which son?}}, was installed as king of Iraq.
+- Iraq included large populations of Kurds, Assyrians and {{Turkmens|which people?}}, many promised states of their own.
+- Britain received the Mandate for Palestine at the San Remo Conference in April {{1920|which year?}}.
+- In 1918 the Jewish population of Palestine was less than {{8 percent|how much?}}, according to Wikipedia.
+- The British-written Transjordan Memorandum of September 1922 set up a mandate east of the {{Jordan River|which river?}}.
+- {{Ibn Saud|who?}} founded the Kingdom of Saudi Arabia in 1932.
+- The French defeated Syrian forces at the Battle of {{Maysalun|which battle?}} in 1920.
+- In 1919 the Egyptian activist {{Saad Zaghloul|whom?}} orchestrated mass demonstrations.
+- The nominally independent Kingdom of Egypt was created in {{1922|which year?}}.
+
+## Oil and Turkey
+related: Turkey, Iran
+- Oil was first discovered in {{Persia|which country?}} in 1908.
+- Oil was discovered in Saudi Arabia in {{1938|which year?}}.
+- Indigenous movements for nationalizing oil assets and the advent of {{OPEC|which?}} shifted the balance of power toward the Arab oil states.
+- The modern Republic of Turkey was founded in {{1923|which year?}}.
+- Atatürk's program of modernization pushed Turkey closer to Europe and away from the {{Arab|which?}} world.
