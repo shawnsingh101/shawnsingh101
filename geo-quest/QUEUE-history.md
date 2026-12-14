@@ -18,7 +18,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 7 | African civilizations | built v1.142 (11 decks) |
 | 8 | Christianity | built v1.143 (8 decks) |
 | 9 | Islam | built v1.144 (11 decks) |
-| 10 | Judaism | queued |
+| 10 | Judaism | built v1.145 (10 decks) |
 | 11 | Buddhism | queued |
 | 12 | Hinduism | queued |
 | 13 | Nelson Mandela (deeper) | Life deck exists (People › Political leaders); needs an Ideas/Works or "apartheid" deck |
