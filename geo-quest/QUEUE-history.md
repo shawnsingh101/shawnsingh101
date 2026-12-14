@@ -13,7 +13,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 2 | Ancient Persia | built v1.137: 5 decks (Achaemenids from Cyrus to Alexander, how the empire worked, Seleucids/Parthians/Sasanians) from Wikipedia's Achaemenid Empire and History of Iran; not yet: Elam and the Medes in depth, Sasanian society, Zoroastrianism as a religion |
 | 3 | French history | built v1.138: 11 decks from Wikipedia's History of France (whole article); not yet: French culture and cuisine, Revolution in depth (Robespierre, the Terror's phases), the Paris Commune, Dreyfus, May 1968 |
 | 4 | Napoleonic Wars (deeper dive) | built v1.139 (9 decks) |
-| 5 | Crimean War (deeper dive) | queued |
+| 5 | Crimean War (deeper dive) | built v1.140 (8 decks) |
 | 6 | History of Japan | queued |
 | 7 | African civilizations | queued |
 | 8 | Christianity | queued |
