@@ -57,6 +57,7 @@ related: Linux Foundation, Mojang, LinkedIn, GitHub
 ## AI and Microsoft
 related: OpenAI, Sam Altman
 - During OpenAI's November 2023 crisis Nadella announced that the fired CEO {{Sam Altman|whom?}} would lead a new advanced AI research team at Microsoft; Altman instead returned to OpenAI days later.
+also in: Sam Altman, OpenAI's models
 
 ## Beyond work
 related: Hit Refresh, Seattle Sounders FC, Seattle Orcas

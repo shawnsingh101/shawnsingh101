@@ -43,17 +43,24 @@ related: Baidu, Google Brain, OpenAI
 - From 2014 to 2015 Amodei worked on machine learning at the Chinese technology company {{Baidu|which company?}}.
 native: 百度 Bǎidù (Chinese)
 - In 2015 Amodei joined {{Google Brain|which lab?}}, where in 2016 he co-published "Concrete Problems in AI Safety".
+also in: Google
 - "Concrete Problems in {{AI Safety|which topic?}}" (2016), co-published by Amodei at Google, laid out practical research problems for making AI systems behave as intended.
 - At OpenAI Amodei led a team studying {{scaling laws|what?}}, the rules for how model quality improves with more data, compute and parameters.
+also in: Pretraining and scaling
 - At OpenAI, Amodei rose to {{vice president of research|which role?}} and worked on GPT-2, GPT-3 and reinforcement learning from human feedback.
+also in: Making models useful, OpenAI's models
 - In 2020 Amodei and his sister left OpenAI with nine other employees after conflicts with its president {{Greg Brockman|whom?}} and its CEO Sam Altman.
+also in: OpenAI's models, Sam Altman
 
 ## Founding Anthropic
 related: Anthropic, Claude, Sam Altman
 - In {{2021|which year?}} Amodei co-founded Anthropic with his sister Daniela and five other former senior members of OpenAI.
+also in: Anthropic's models
 - Among Anthropic's co-founders are the physicist {{Jared Kaplan|whom?}} and the interpretability researcher Chris Olah.
 - Anthropic is the company behind the {{Claude|which model series?}} family of language models.
+also in: Anthropic's models
 - In November 2023, after OpenAI's board fired Sam Altman, it asked Amodei to replace Altman and to {{merge|what?}} the two companies; he declined both offers.
+also in: Sam Altman
 - At Anthropic, Amodei is described as the company's "ideological leader" with one direct report, while his sister, as president, {{oversees day-to-day operations|what role?}}.
 - Anthropic launched its initial public offering on {{November 19, 2026|which date?}}.
 as of: December 2026
@@ -68,3 +75,4 @@ related: Anthropic–United States Department of Defense dispute, Pete Hegseth
 - In March 2026 a federal judge granted Anthropic a temporary injunction against the Defense Department, saying its actions looked like "classic First Amendment {{retaliation|what?}}".
 - In September 2026 Amodei called for the industry to slow AI development, and said independent {{evaluators|who?}} would get permanent access to Anthropic's models to check whether it followed its safety commitments.
 - Since 2026 Amodei has urged slowing {{recursive self-improvement|what process?}}, where AI systems improve themselves, and engaging China in diplomacy like Cold War arms control.
+also in: Reasoning, agents and self-improvement

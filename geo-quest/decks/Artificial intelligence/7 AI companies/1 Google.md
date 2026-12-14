@@ -68,17 +68,25 @@ related: Geoffrey Hinton, TensorFlow
 - Google Brain began in 2011 as a collaboration among Jeff Dean, Greg Corrado and Stanford professor {{Andrew Ng|who?}}.
 - In 2012 a Google Brain network trained on 10 million YouTube images learned to recognize {{cats|what animal?}} without being told to look for them.
 - In 2013 Google hired {{Geoffrey Hinton|who?}} and bought DNNResearch, the company he had set up with Alex Krizhevsky and Ilya Sutskever.
+also in: Geoffrey Hinton
 - In 2013, Tomáš Mikolov and colleagues at Google developed {{word2vec|what method?}}, which turns words into lists of numbers that capture meaning.
+also in: Language models and tokens
 - Google released the machine-learning framework {{TensorFlow|which framework?}} as open source in 2015.
 - In 2016 Google switched its translation service to {{Google Neural Machine Translation|which system?}}, which looks at whole phrases instead of word-by-word matches.
+also in: Language models and tokens
 - In January 2014, Google agreed to buy the London AI company {{DeepMind|which company?}}; a news report said the price was $400 million, but Google would not confirm it.
+also in: Demis Hassabis, Mustafa Suleyman, Google DeepMind's models
 - In 2016 DeepMind's AlphaGo became the first program to beat a top human professional at {{Go|which game?}}.
+also in: Demis Hassabis, Google DeepMind's models, History of AI
 - In April 2023, Google Brain was merged with DeepMind to form {{Google DeepMind|which lab?}}.
+also in: Google DeepMind's models
 
 ## A new design and a new chip
 related: Transformer (deep learning)
 - In 2017, Google researchers published the paper that introduced the {{Transformer|which architecture?}}, first built for machine translation.
+also in: The transformer, History of AI
 - The chip Google designed for neural networks is the {{Tensor Processing Unit|what?}} (TPU).
+also in: Pretraining and scaling
 - Google had been using TPUs inside its data centers for over a year before announcing them in May {{2016|which year?}}.
 - Google started to rent out TPU access to other companies through its cloud service in {{2018|which year?}}.
 - TPUs are designed for lots of calculations at {{low precision|what kind of precision?}}, with as little as 8 bits, and no hardware for drawing graphics.
@@ -90,8 +98,11 @@ related: Transformer (deep learning)
 ## The ChatGPT shock
 related: ChatGPT
 - After ChatGPT's success, Google's senior management issued a {{code red|what kind of alert?}} and ordered every product with more than a billion users to add generative AI within months.
+also in: History of AI
 - In March 2023 Google released its chatbot {{Bard|which chatbot?}}.
+also in: Google DeepMind's models
 - In March 2024 Bard was replaced by {{Gemini|which chatbot?}}.
+also in: Google DeepMind's models
 - Google's text-to-image model is {{Imagen|which model?}}, and its text-to-video model is Veo.
 - Since 2024, Google Search has shown summaries written by AI, called {{AI Overviews|what?}}.
 - The Google tool for working with your own documents, famous for turning them into podcast-like summaries, is {{NotebookLM|which tool?}}.

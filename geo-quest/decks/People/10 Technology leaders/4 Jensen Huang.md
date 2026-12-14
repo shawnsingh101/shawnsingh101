@@ -64,6 +64,7 @@ related: RIVA 128, Sega
 related: Nvidia, graphics processing unit, Computex
 - Nvidia went public in {{1999|which year?}}, and Huang has been its CEO since it began.
 - Nvidia expanded from graphics processing units, or {{GPUs|which chips?}}, into high-performance computing and artificial intelligence.
+also in: Neural networks and deep learning
 - Huang does not keep a fixed office, and has said he does not wear a watch because "now is the most important {{time|what?}}".
 - Huang keeps a flat management structure of around {{60|how many?}} direct reports, because he wants the people reporting to him to be "at the top of their game".
 - In 2005 Nvidia fired a human-resources vice president, Michael Winston, who objected to {{Huang's behavior|what?}} toward subordinates, and later settled with him for over a million dollars while denying wrongdoing.

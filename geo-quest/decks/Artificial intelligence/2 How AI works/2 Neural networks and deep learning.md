@@ -50,6 +50,7 @@ related: Frank Rosenblatt, Yann LeCun, AlexNet, ImageNet
 - Interest in neural networks revived in the 1980s because of the {{backpropagation|which algorithm?}} algorithm, which allowed multi-layer networks to be trained efficiently.
 - In 1989 Yann LeCun's convolutional network {{LeNet|which network?}} learned to read handwritten ZIP codes on mail, with training taking three days.
 - In October 2012 {{AlexNet|which network?}}, by Krizhevsky, Sutskever and Hinton, won the ImageNet competition by a significant margin over shallow methods.
+also in: Geoffrey Hinton, History of AI
 - Training deep networks was sped up by {{GPUs|which hardware?}}, graphics chips, and by very large datasets.
 - Generative adversarial networks, introduced by Ian Goodfellow's team in 2014, train two networks in a contest, a generator and a {{discriminator|what?}}, in a game where one's gain is the other's loss.
 - In 2015 the residual network, or {{ResNet|which network?}}, made it possible to train much deeper networks, after stacking too many layers had caused training accuracy to fall.

@@ -30,11 +30,14 @@ related: Facebook, Harvard University
 - Meta's initial public offering in May 2012 raised $16 billion at {{$38|how much?}} a share, valuing the company at $104 billion.
 - Facebook's first day of public trading was a {{disappointment|what?}}: the stock closed just 23 cents above the offer price, after problems at the exchange.
 - In 2014 Zuckerberg changed Facebook's internal motto from "Move fast and {{break things|what?}}" to "Move fast with stable infrastructure."
+also in: Mark Zuckerberg
 
 ## Buying rivals
 related: Instagram, WhatsApp, Oculus VR
 - Facebook bought {{Instagram|which company?}} in April 2012 for about $1 billion in cash and stock.
+also in: Mark Zuckerberg
 - Facebook bought {{WhatsApp|which company?}} in 2014 for $19 billion.
+also in: Mark Zuckerberg
 - Facebook bought the virtual reality company {{Oculus VR|which company?}} in 2014 for $2.3 billion; its headsets were later renamed Meta Quest.
 - Facebook's 2019 purchase of {{Beat Games|which company?}} brought in the popular VR game Beat Saber.
 - A British regulator forced Meta to sell the animated-image site {{Giphy|which company?}}, which Facebook bought in 2020 for $400 million and sold for $53 million in 2023.
@@ -45,6 +48,7 @@ related: Metaverse
 - In 2018, Oculus lead Jason Rubin sent Facebook's leaders a 50-page document called "{{The Metaverse|what title?}}".
 - In May 2019 Facebook founded a company to develop its own {{stablecoin|what kind of cryptocurrency?}}, which was to be named Libra.
 - Facebook renamed itself Meta Platforms in {{2021|which year?}}, saying it would build the metaverse.
+also in: Mark Zuckerberg
 - The name "Meta" was already a trademark owned by a company bought by the {{Chan Zuckerberg Initiative|which foundation?}}, which said it would transfer the trademark.
 - The rename followed weeks of {{whistleblower|who?}} leaks that had brought intense scrutiny on Facebook.
 
@@ -53,6 +57,7 @@ related: Metaverse
 - In July 2022 Meta had its first year-on-year {{revenue decline|what?}}, partly blamed on Apple's app tracking privacy feature and on competition from TikTok.
 - In November 2022 Meta laid off {{11,000|how many?}} employees, 13% of its workforce.
 - Zuckerberg said the company had wrongly predicted that the surge in {{e-commerce|what?}} during the pandemic would last.
+also in: Mark Zuckerberg
 - Meta started a short-video app called Lasso in 2018, aimed at teenagers, and shut it down in {{2020|which year?}}.
 - Meta started a rival to Twitter in July 2023 called {{Threads|which app?}}.
 - In 2023, Ireland's Data Protection Commissioner imposed a record fine of {{€1.2 billion|how much?}} on Meta for transferring data from Europe to the United States.
@@ -66,6 +71,7 @@ as of: December 2026
 ## Open weights
 related: Llama (language model), Yann LeCun
 - Meta's family of language models, announced in February 2023, is called {{Llama|which family?}}, short for "Large Language Model Meta AI".
+also in: Language models and tokens, History of AI
 - The first Llama's weights were available only to {{academic researchers|which group?}} on request, under a non-commercial license.
 - On March 3, 2023, a torrent of the first Llama's weights appeared online, and Meta filed {{takedown requests|what?}} against copies.
 - The first Llama's 13-billion-parameter model beat the much larger {{GPT-3|which model?}}, with 175 billion, on most language benchmarks, according to Meta.
@@ -73,10 +79,13 @@ related: Llama (language model), Yann LeCun
 - The Open Source Initiative disputed Meta's description of Llama as "open source" since its license bans some uses, so the models are better called {{source-available|what term?}}.
 - Meta's code-specialized version of Llama 2 is called {{Code Llama|which model?}}.
 - Llama 3, released in April 2024, was pre-trained on about {{15 trillion|how many?}} tokens.
+also in: Pretraining and scaling
 - Zuckerberg said the team was surprised that Llama 3's 70-billion model was {{still learning|doing what?}} when training on the 15 trillion tokens ended.
+also in: Mark Zuckerberg, Pretraining and scaling
 - Llama 3.1, in July 2024, came in three sizes, the largest with {{405 billion|how many?}} parameters.
 - Alongside Llama 3 Meta launched {{Meta AI|which assistant?}}, a chatbot built on Llama and available on Facebook and WhatsApp.
 - Llama 4, released on April 5, 2025, switched to a {{mixture-of-experts|what design?}} architecture, where only some of the model's expert sub-networks run for each token.
+also in: Pretraining and scaling
 - Meta's biggest Llama 4 model, {{Behemoth|which model?}}, was announced with about 2 trillion total parameters but was never released.
 - When Llama 4 launched, Meta said it had beaten GPT-4o on a leaderboard, but it used an unreleased "experimental chat version" optimized for {{conversation|what?}}; the leaderboard, LMArena, said Meta should have made that clearer.
 - In May 2026, publishers including Macmillan, Hachette and Elsevier sued Meta, alleging it used their books and articles without permission to train {{Llama|which models?}}.

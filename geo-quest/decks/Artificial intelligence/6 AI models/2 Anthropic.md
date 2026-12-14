@@ -7,6 +7,7 @@ The milestone models of Anthropic, from the first Claude to the Claude 5 family:
 
 ## The first generations
 - Anthropic trained its first {{Claude|which model family?}} in 2023 with "Constitutional AI", a written set of principles that guides its behavior.
+also in: Making models useful
 lineup: Anthropic | Claude 1
 - Anthropic's {{Claude 2|which model?}}, from July 2023, had a 100,000-token context window, enough to read a whole book in one go.
 lineup: Anthropic | Claude 2
@@ -21,10 +22,12 @@ lineup: Anthropic | Claude 3
 - Anthropic's June 2024 {{Claude 3.5 Sonnet|which model?}} beat the larger Claude 3 Opus at lower cost, and introduced Artifacts, a window beside the chat for what it builds.
 lineup: Anthropic | Claude 3.5 Sonnet
 - In October 2024 an upgraded Claude 3.5 Sonnet became the first frontier model that could {{use a computer|do what?}}, by looking at the screen, moving the cursor and typing.
+also in: Reasoning, agents and self-improvement
 lineup: Anthropic | Claude 3.5 Sonnet
 
 ## Reasoning and agents
 - Anthropic's February 2025 {{Claude 3.7 Sonnet|which model?}} was its first "hybrid reasoning" model, either answering at once or thinking step by step, and launched alongside the coding tool Claude Code.
+also in: Reasoning, agents and self-improvement
 lineup: Anthropic | Claude 3.7 Sonnet
 - Anthropic's May 2025 {{Claude 4|which model family?}} (Opus 4 and Sonnet 4) could work on coding and agent tasks for hours, and was released under Anthropic's stricter ASL-3 safeguards.
 lineup: Anthropic | Claude 4

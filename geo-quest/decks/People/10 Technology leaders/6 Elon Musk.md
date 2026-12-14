@@ -74,11 +74,14 @@ related: Tesla, Inc., Neuralink, The Boring Company
 ## An AI rivalry
 related: OpenAI, xAI, Grok
 - In December 2015 Musk co-founded the not-for-profit AI company {{OpenAI|which company?}}, pledging $1 billion but, according to Wikipedia, donating $50 million.
+also in: Sam Altman, OpenAI's models
 - Musk left OpenAI's board in {{2018|which year?}}, citing a potential conflict with Tesla's self-driving work.
+also in: Sam Altman
 - In 2023 Musk launched his own AI company, {{xAI|which company?}}, aiming to compete with OpenAI's ChatGPT.
 - In 2026 xAI became a subsidiary of {{SpaceX|which company?}}.
 as of: December 2026
 - In February 2024 Musk sued OpenAI for breaking its founding agreement by putting profit ahead of AI safety; in May 2026 a jury found his claims were barred because he filed {{too late|what?}} (the statute of limitations).
+also in: Sam Altman, OpenAI's models
 
 ## A social network
 related: Twitter, X Corp., Parag Agrawal

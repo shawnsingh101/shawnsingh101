@@ -61,10 +61,13 @@ related: London, Seoul, South Korea
 - In 2010 he co-founded {{DeepMind|which company?}} with Shane Legg and Mustafa Suleyman.
 ![Mustafa, Demis, and Shane](uploads/mustafa-demis-and-shane-20261130201014.jpg)
 - In 2014 DeepMind was bought by {{Google|which company?}}.
+also in: Google, Mustafa Suleyman, Google DeepMind's models
 - In March 2016 DeepMind's program AlphaGo beat {{Lee Sedol|whom?}}, one of the world's best Go players, 4–1 in Seoul.
+also in: History of AI, Google DeepMind's models
 native: 이세돌 I Sedol (Korean)
 ![Lee Sedol](uploads/lee-sedol-20261130201052.jpg)
 - DeepMind's program {{AlphaFold|which program?}} predicts the 3D shape of a protein from its sequence of amino acids.
+also in: Google DeepMind's models
 ![AlphaFold 2](commons:AlphaFold 2.png)
 
 ## The Nobel

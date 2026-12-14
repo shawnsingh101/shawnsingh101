@@ -31,10 +31,13 @@ related: recurrent neural network, long short-term memory
 ## The 2017 paper
 related: Attention Is All You Need, Google Brain
 - The transformer was introduced in the 2017 paper "{{Attention Is All You Need|which paper?}}" by researchers at Google.
+also in: Google, History of AI
 - Compared with recurrent networks, transformers can process all tokens in {{parallel|how?}} during training, which suits GPUs.
 - The cost of standard self-attention grows with the {{square|what power?}} of the text length, which makes very long inputs expensive.
 - Google began using the encoder-only transformer {{BERT|which model?}} to process search queries in October 2019.
+also in: Google DeepMind's models
 - Starting in 2018 OpenAI's GPT series of {{decoder-only|which kind of?}} transformers became the state of the art in text generation.
+also in: OpenAI's models
 - Vision transformers adapt the architecture to images by treating image {{patches|what?}} as a sequence of tokens.
 
 ## Inside a transformer

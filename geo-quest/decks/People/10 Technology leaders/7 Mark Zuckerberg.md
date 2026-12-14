@@ -38,12 +38,15 @@ related: Harvard University
 ## Starting Facebook
 related: Facebook, Palo Alto, Peter Thiel
 - Zuckerberg launched "Thefacebook" on February {{4|which day?}}, 2004, with his roommates Eduardo Saverin, Andrew McCollum, Dustin Moskovitz and Chris Hughes.
+also in: Meta
 - An earlier inspiration for Facebook may have been Phillips Exeter's student directory, "The Photo {{Address Book|which publication?}}", which students called "The Facebook".
 - Facebook's founders moved to {{Palo Alto|which city?}}, California, in summer 2004, where Zuckerberg met the investor Peter Thiel.
 - Zuckerberg dropped out of Harvard in his {{second|which year?}} year to work on Facebook.
 - Facebook reached {{500 million|how many?}} users on July 21, 2010.
+also in: Meta
 - Zuckerberg became the world's youngest self-made {{billionaire|what?}} in 2008, at age 23.
 - Facebook went public in {{May 2012|which date?}}, and Zuckerberg kept majority control of its shares.
+also in: Meta
 
 ## Disputes over the founding
 related: ConnectU, Eduardo Saverin, The Social Network
@@ -57,6 +60,7 @@ related: ConnectU, Eduardo Saverin, The Social Network
 related: Meta Platforms, Internet.org, Instagram, WhatsApp
 - In 2013 Zuckerberg launched {{Internet.org|which initiative?}}, which aimed to get Internet access to the five billion people without it; Indian activists opposed it as a violation of net neutrality.
 - In January 2019 Zuckerberg laid plans for an {{end-to-end encrypted|what kind of?}} system across Facebook, Instagram and WhatsApp.
+also in: Meta
 - On January 1, 2013 Zuckerberg's salary at Facebook became {{one dollar|how much?}}.
 - In 2016 Zuckerberg co-founded the solar sail project {{Breakthrough Starshot|which project?}} with Yuri Milner and Stephen Hawking.
 - In 2014 Zuckerberg took questions at Tsinghua University in Beijing in {{Mandarin|which language?}}.
@@ -68,6 +72,7 @@ related: Facebook–Cambridge Analytica data scandal, Section 230
 - In January 2024 Zuckerberg stood and {{apologized|what?}} to families of children harmed online at a Senate hearing on child safety.
 - Court documents in a Massachusetts lawsuit allege Zuckerberg overrode executives such as Instagram head {{Adam Mosseri|whom?}} and rejected proposals to improve teenagers' mental health.
 - A New Mexico lawsuit alleges Meta failed to protect children, and that evidence shows Zuckerberg approved minors' access to {{AI chatbot companions|what?}} that safety staff had warned could have sexual interactions.
+also in: Meta
 - In 2017 Zuckerberg filed "quiet title and partition" lawsuits against hundreds of native {{Hawaiians|which people?}} who owned small tracts inside his Kauai land; he dropped them after criticism, saying he regretted not understanding the history.
 
 ## Giving

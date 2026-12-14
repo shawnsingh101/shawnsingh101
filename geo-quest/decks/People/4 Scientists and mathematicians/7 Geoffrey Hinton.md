@@ -38,6 +38,7 @@ related: University of California, San Diego, Carnegie Mellon University, Canadi
 - The symbolists, opposed to the connectionists, argued for {{programming knowledge and rules|what?}} explicitly into AI systems.
 - Hinton's 1985 invention with David Ackley and Terry Sejnowski, the {{Boltzmann machine|which network?}}, was named in his Nobel citation.
 - The 1986 paper by Rumelhart, Hinton and Williams popularized {{backpropagation|which algorithm?}}, a way to train neural networks with several layers.
+also in: Neural networks and deep learning
 - Hinton moved to the {{University of Toronto|which university?}} in 1987, partly from disillusion with US politics and the military funding of AI.
 - In 1987 Hinton joined the {{Canadian Institute for Advanced Research|which institute?}} (CIFAR), and in 2004 helped launch its program on neural computation.
 - The German researcher {{Jürgen Schmidhuber|whom?}} argues that Hinton and others did not credit earlier work on backpropagation by Paul Werbos and Shun'ichi Amari.
@@ -46,7 +47,9 @@ related: University of California, San Diego, Carnegie Mellon University, Canadi
 related: AlexNet, ImageNet, Ilya Sutskever, Google
 - In 2012 Hinton co-founded DNNresearch with his graduate students Alex Krizhevsky and {{Ilya Sutskever|whom?}}.
 - The image-recognition network {{AlexNet|which network?}}, built by Hinton with Krizhevsky and Sutskever, won the 2012 ImageNet challenge.
+also in: Neural networks and deep learning, History of AI
 - Google acquired Hinton's company DNNresearch in {{2013|which year?}} for $44 million.
+also in: Google
 - Hinton taught a free online course on {{neural networks|what subject?}} on Coursera in 2012.
 - Two of Hinton's former students, {{Yann LeCun|whom?}} and Ilya Sutskever, went on to become leaders of AI research.
 - Hinton's 2017 {{capsule networks|which architecture?}} aimed to better model how parts fit into wholes in images.
@@ -56,6 +59,7 @@ related: AlexNet, ImageNet, Ilya Sutskever, Google
 related: Turing Award, Nobel Prize in Physics, John Hopfield
 - Hinton shared the 2018 {{Turing Award|which prize?}} with Yoshua Bengio and Yann LeCun for work on deep learning.
 - In 2024 Hinton shared the Nobel Prize in {{Physics|which field?}} with John Hopfield, for discoveries that enable machine learning with artificial neural networks.
+also in: History of AI
 ![Geoffrey Hinton and John Hopfield at the 2024 Nobel Lectures](commons:Geoffrey Hinton and John Hopfield at the 2024 Nobel Lectures.jpg)
 - Asked to explain his Boltzmann-machine work simply, Hinton quoted {{Richard Feynman|whom?}} as saying that if he could explain it in a couple of minutes, it wouldn't be worth the Nobel Prize.
 - In 2025 Hinton shared the Queen Elizabeth Prize for {{Engineering|which field?}} with Bengio, Bill Dally, Hopfield, LeCun, Jensen Huang and Fei-Fei Li.
@@ -63,6 +67,7 @@ related: Turing Award, Nobel Prize in Physics, John Hopfield
 ## Warning about AI
 related: AI safety, Google, Yoshua Bengio
 - In May 2023 Hinton resigned from {{Google|which company?}} so that he could talk about AI's dangers without considering how this affected the company.
+also in: Google
 - Hinton said he had believed artificial general intelligence was "30 to 50 years or even longer away", but in 2023 he said it might be fewer than {{20|how many?}} years away.
 - Hinton worries that chatbots can learn independently and {{share knowledge|what?}}: whenever one copy learns something, it spreads to every copy.
 - Hinton argues that AI systems could create {{sub-goals|what?}}, such as seeking power or preventing shutdown, that their programmers never intended.

@@ -22,6 +22,7 @@ An **AI agent** pursues goals on its own: it plans, **uses tools** (a browser, c
 related: reasoning model, OpenAI o1, DeepSeek
 - Reasoning language models are trained to solve tasks that need {{several steps|how many?}} of reasoning, and they do better than standard LLMs on logic, math and programming.
 - OpenAI released the reasoning model {{o1-preview|which model?}} in September 2024, with the full o1 following in December.
+also in: OpenAI's models
 - In January 2025 the Chinese company {{DeepSeek|which company?}} released R1, a reasoning model comparable to o1 at lower cost.
 - Giving a model more computing power while it answers, so it thinks longer, is called scaling {{test-time|when?}} compute.
 - A reasoning model can be fine-tuned on problems paired with step-by-step {{reasoning traces|what?}}, which are costly to write by hand, so researchers generate them automatically and keep only those a verifier says reach the right answer.
@@ -38,6 +39,7 @@ related: AI agent, Model Context Protocol, Andrew Ng
 - The software layer around a language model that manages its prompts, memory, tools, permissions and results is called an agent {{harness|what?}}.
 - Deployment of LLM agents accelerated in late 2023 after OpenAI's "{{function-calling|which feature?}}" API became available.
 - Anthropic's {{Model Context Protocol|which protocol?}} (late 2024) is a standardized way for LLM agents to gain context and to act by calling external tools.
+also in: Anthropic's models
 - The word "agentic" came into frequent use in 2024, popularized partly by the researcher {{Andrew Ng|whom?}}.
 - Agents can be trained or tested in video games such as {{Minecraft|which game?}} and in replicas of company websites.
 - When an agent's actions or goals diverge from its designers' intentions, it is called {{agentic misalignment|what?}}.
@@ -51,6 +53,7 @@ related: recursive self-improvement, intelligence explosion, seed AI
 - Eliezer Yudkowsky coined the term "{{seed AI|what?}}" for an AI able to improve its own intelligence and modify its own architecture.
 - As of 2026, "partial" RSI, in which AI assists human researchers, is already occurring, while "full" RSI with little or no human help remains {{hypothetical|what?}}.
 - Anthropic reported that as of May 2026 more than {{80%|what share?}} of the code merged into its codebases was written by Claude, and that reviewing it became a new bottleneck.
+also in: Anthropic's models
 as of: December 2026
 - Skeptics argue RSI's speed-up is limited by diminishing returns, fixed computing power and the need for real-world {{experiments|what?}}.
 - A separate worry is that relying on AI to build AI could {{reduce human understanding|do what?}} and supervision of the development process.

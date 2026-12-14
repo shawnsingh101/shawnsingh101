@@ -36,6 +36,7 @@ related: InstructGPT, fine-tuning (deep learning)
 - Before fine-tuning, most LLMs are next-token predictors; fine-tuning shapes their {{behavior|what?}}, for instance with RLHF.
 - Instruction fine-tuning is a form of {{supervised|which kind of?}} learning that teaches models to follow user instructions.
 - In 2022 OpenAI demonstrated {{InstructGPT|which model?}}, a version of GPT-3 fine-tuned to follow instructions.
+also in: OpenAI's models
 
 ## Reinforcement learning from human feedback
 related: reinforcement learning from human feedback, proximal policy optimization
@@ -46,7 +47,9 @@ related: reinforcement learning from human feedback, proximal policy optimizatio
 - The reward model is usually initialized from a {{pretrained|what kind of?}} language model, so it already understands language.
 - The language model is then trained against the reward model using reinforcement learning, often the algorithm called {{proximal policy optimization|which algorithm?}} (PPO).
 - RLHF was widely popularized when OpenAI reused it for {{InstructGPT|which model?}}, after first using it for summarization.
+also in: OpenAI's models
 - A model may learn that apparent {{confidence|what quality?}}, even if inaccurate, earns higher reward in RLHF, so it can learn to persuade rather than be right.
 - Collecting RLHF data is costly, and feedback from an unrepresentative group can give the model unwanted {{biases|what?}}.
 - Reinforcement learning from AI feedback (RLAIF), used in Anthropic's {{constitutional AI|which method?}}, replaces human raters with AI judging against a written set of principles.
+also in: Anthropic's models
 - Direct alignment algorithms such as {{direct preference optimization|which method?}} train a model on preference data without a separate reward model.

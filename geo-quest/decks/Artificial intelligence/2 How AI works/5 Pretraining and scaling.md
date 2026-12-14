@@ -34,6 +34,7 @@ related: neural scaling law, Chinchilla (language model)
 - A neural scaling law is an empirical law relating a model's performance to {{its size, data and cost|what?}}.
 - A 2020 study led by {{Kaplan|whose?}} and Henighan found similar scaling laws over many orders of magnitude and across text, video, image and text-to-image data.
 - The scaling law L = L₀ + (C₀/C)^0.048 was confirmed during the training of {{GPT-3|which model?}}.
+also in: OpenAI's models
 - The "{{Chinchilla|which?}}" scaling law (Hoffmann et al., 2022) says that for a given compute budget, parameters and training tokens should grow in equal proportion.
 - Kaplan et al. had found that for a given budget the model should be grown {{faster|how?}} than the data.
 - Under Chinchilla scaling, the training dataset size for the largest models already approaches what is available on the {{internet|where?}}, so researchers study how to cope with limited data.

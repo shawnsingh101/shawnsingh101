@@ -37,6 +37,7 @@ related: tokenization, byte-pair encoding, Philip Gage
 - In byte-pair encoding the original data "aaabdaaabac" first replaces the most common pair {{aa|which pair?}} with a new symbol.
 - After tokenizing, each token is given an integer ID and then an {{embedding|what?}}, a vector of numbers standing for it.
 - Word2vec, released in 2013 by Tomáš Mikolov's team at Google, learned vector representations of {{words|what?}} from large amounts of scraped text.
+also in: Google
 - Simple embeddings can show that a relationship such as country-to-capital corresponds to a {{direction|what?}} in the vector space, an idea called the linear representation hypothesis.
 
 ## Generating text
@@ -44,6 +45,8 @@ related: inference, context window, hallucination (artificial intelligence)
 - Using a trained model to turn input into output is called {{inference|what?}}.
 - The amount of text a model can take into account at once is its {{context window|what?}}.
 - GPT-2 (2019) got widespread attention because OpenAI claimed to have first judged it too powerful to {{release|do what?}}.
+also in: OpenAI's models
 - A model producing fluent text that is factually wrong or inconsistent with its training data is said to {{hallucinate|do what?}}.
 - Training GPT-2 (1.5 billion parameters) in 2019 cost about $50,000, while Google's PaLM (540 billion parameters) cost about {{$8 million|how much?}} in 2022.
+also in: Google DeepMind's models
 - The word "large" in "large language model" is vague: there is no fixed threshold for the number of {{parameters|what?}} that makes a model large.

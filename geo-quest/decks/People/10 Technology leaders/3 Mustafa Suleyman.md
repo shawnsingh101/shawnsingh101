@@ -36,8 +36,10 @@ related: Muslim Youth Helpline, Ken Livingstone
 ## A lab in London
 related: DeepMind, Demis Hassabis, Shane Legg
 - In 2010 Suleyman co-founded {{DeepMind|which company?}} with Demis Hassabis and Shane Legg.
+also in: Demis Hassabis, Google DeepMind's models
 - At DeepMind Suleyman's first job title was chief {{product|what kind of?}} officer.
 - In 2014 Google bought DeepMind for a reported {{£400 million|how much?}}, its largest European acquisition at that time.
+also in: Google, Demis Hassabis, Google DeepMind's models
 - In 2016 Suleyman led an effort that used DeepMind's machine learning to cut Google's data-center {{cooling|what?}} energy by up to 40%.
 - Suleyman launched {{DeepMind Health|which unit?}} in 2016 to build clinician-led technology for the British National Health Service.
 - Suleyman set up DeepMind's research unit {{DeepMind Ethics & Society|which unit?}} to study the real-world impacts of AI.
@@ -52,6 +54,7 @@ related: Inflection AI, Reid Hoffman
 ## Microsoft
 related: Microsoft AI, Karén Simonyan
 - In March 2024 Microsoft made Suleyman the CEO of its new consumer AI unit, {{Microsoft AI|which unit?}}.
+also in: Satya Nadella
 - Joining Suleyman at Microsoft AI was his Inflection co-founder {{Karén Simonyan|whom?}}.
 
 ## Ideas

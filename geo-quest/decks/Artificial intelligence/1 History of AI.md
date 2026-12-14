@@ -105,8 +105,10 @@ related: Edward Feigenbaum, Fifth Generation Computer Systems, Cyc
 related: John Hopfield, Geoffrey Hinton, Yann LeCun, Rodney Brooks, Judea Pearl, Richard Sutton
 - In 1982 {{John Hopfield|whom?}} showed a form of neural network, now called a Hopfield net, could learn and process information.
 - Geoffrey Hinton proved a similar result about a device called a {{Boltzmann machine|which device?}}.
+also in: Geoffrey Hinton
 - The two-volume {{*Parallel Distributed Processing*|which collection?}} (1986) brought neural networks widespread attention under the name "connectionism".
 - Hinton called symbols the "luminous {{aether|what?}} of AI", meaning an unworkable and misleading model of intelligence.
+also in: Geoffrey Hinton
 - In 1990 Yann LeCun at Bell Labs used {{convolutional|what kind of?}} neural networks to recognize handwritten digits, read on zip codes and checks, the first genuinely useful neural-network application.
 - Rodney Brooks's 1990 paper "{{Elephants Don't Play Chess|which paper?}}" argued that real intelligence needs a body, and that "the world is its own best model".
 - Judea Pearl's 1988 book *Probabilistic Reasoning in Intelligent Systems* brought {{probability|what branch of math?}} and decision theory into AI.
@@ -130,39 +132,51 @@ related: Deep Blue, Garry Kasparov, DARPA Grand Challenge
 related: ImageNet, Fei-Fei Li, AlexNet, Watson, Geoffrey Hinton
 - The 2000s success of machine learning depended on vast amounts of training {{data|what?}} and faster computers.
 - Geoffrey Hinton recalled that in the 1980s and 1990s "our labeled datasets were thousands of times too small" and "our computers were millions of times too {{slow|what?}}".
+also in: Geoffrey Hinton
 - Fei-Fei Li developed {{ImageNet|which dataset?}}, released in 2009, a database of captioned images used as training data and a benchmark.
 - In February 2011 IBM's {{Watson|which system?}} beat the two best *Jeopardy!* champions, Brad Rutter and Ken Jennings.
 - In 2013 Tomáš Mikolov and colleagues at Google released {{word2vec|which tool?}}, which turned words into numbers (vectors) using large amounts of scraped text.
 - In 2012 {{AlexNet|which network?}} won the ImageNet challenge with significantly fewer errors than the runner-up, a turning point for deep learning.
+also in: Geoffrey Hinton, Neural networks and deep learning
 - AlexNet was built by Alex Krizhevsky with Geoffrey Hinton and {{Ilya Sutskever|whom?}} at the University of Toronto.
+also in: Geoffrey Hinton
 - In 2012 Hinton and his students, approached by Baidu, held an auction and sold themselves to {{Google|which company?}} for $44 million.
+also in: Geoffrey Hinton, Google
 - After AlexNet, dozens of other approaches to {{image recognition|what task?}} were abandoned in favor of deep learning.
 
 ## Aiming for general intelligence
 related: DeepMind, OpenAI, Anthropic, Nick Bostrom, Stuart Russell
 - In the early 2000s Ben Goertzel and others argued for more direct research into {{artificial general intelligence|what?}}, meaning versatile, fully intelligent machines.
 - DeepMind was founded in 2010 by Demis Hassabis, Shane Legg and {{Mustafa Suleyman|whom?}}, with funding from Peter Thiel and later Elon Musk.
+also in: Demis Hassabis, Mustafa Suleyman, Google DeepMind's models
 - Hassabis sold DeepMind to Google in 2014 on condition that it would not accept {{military|what kind of?}} contracts and would be overseen by an ethics board.
+also in: Google, Demis Hassabis
 - Elon Musk and Larry Page argued about AGI risk at Musk's 2015 birthday party; frustrated by his lack of influence at DeepMind, Musk founded {{OpenAI|which company?}} in 2015.
+also in: Elon Musk, OpenAI's models
 - Nick Bostrom's influential 2014 book {{*Superintelligence*|which book?}} argued that a machine given poorly defined goals could harm humanity while pursuing them.
 - Stuart Russell's example, "you can't fetch the coffee if you're dead", illustrates {{instrumental convergence|what problem?}}: a machine may resist being switched off because that helps it reach any goal.
 - Making AI pursue goals people actually want is called the {{alignment|what?}} problem.
 - In 2021 Dario Amodei and other scientists left OpenAI over concerns about profits coming before safety, and formed {{Anthropic|which company?}}.
+also in: Dario Amodei, Anthropic's models
 - The 2016 controversy over the COMPAS system, which showed racial bias under some measures, helped bring concern about {{fairness|what?}} in AI to conferences and funding.
 
 ## Transformers and the boom (2017–now)
 related: Transformer (deep learning), GPT-3, ChatGPT, Nobel Prize in Physics
 - In 2017 researchers at Google Brain introduced the transformer architecture in the paper "{{Attention Is All You Need|which paper?}}".
+also in: Google, The transformer
 - The transformer is based on {{self-attention|what mechanism?}}, and became the basis of many large language models.
 - The 2020 public release of a scaled-up large language model, {{GPT-3|which model?}} from OpenAI, began the new era and was the predecessor of ChatGPT.
+also in: OpenAI's models
 - Large language models are called {{foundation models|what?}}: trained on vast unlabeled data and adaptable to many downstream tasks.
 - ChatGPT launched on November {{30|which day?}}, 2022, and gained over 100 million users in two months, the fastest-growing consumer software application in history.
+also in: OpenAI's models, Sam Altman
 - In March 2023 over 20,000 people, including Yoshua Bengio, Elon Musk and Steve Wozniak, signed an open letter calling for a {{six-month pause|what?}} on training systems more powerful than GPT-4.
 - In 2023 Microsoft Research concluded GPT-4 could reasonably be viewed as an early, incomplete version of {{artificial general intelligence|what?}}.
 - In 2024 OpenAI's reasoning model {{o3|which model?}} scored 87.5% on François Chollet's ARC-AGI benchmark, above the typical human score of 84%.
 - Chollet said "You'll know AGI is here when the exercise of creating tasks that are easy for regular humans but hard for AI becomes simply {{impossible|what?}}."
 - Total AI investment rose from $18 billion in 2014 to {{$119 billion|how much?}} in 2021, and the United States led in venture capital, startups and AI patents.
 - In 2024 the {{Nobel|which prize?}} Prizes recognized AI: Hinton and Hopfield in Physics, and Hassabis and John Jumper shared the Chemistry prize for AlphaFold.
+also in: Geoffrey Hinton, Demis Hassabis
 - By mid-2024 investors such as Jeremy Grantham and Jeffrey Gundlach compared the AI boom with the {{dot-com|which earlier bubble?}} bubble.
 - In 2025 {{China|which country?}} invested about 730 billion yuan (roughly US$100 billion) in AI and robotics for manufacturing and healthcare.
 as of: December 2026

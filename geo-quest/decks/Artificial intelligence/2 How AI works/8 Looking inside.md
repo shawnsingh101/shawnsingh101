@@ -25,6 +25,7 @@ related: mechanistic interpretability, Chris Olah, explainable artificial intell
 - Mechanistic interpretability is a branch of {{explainable AI|which field?}} that tries to understand the internal workings of neural networks through their structures, algorithms and circuits.
 - The approach analyzes neural networks in a way similar to {{reverse engineering|what?}} conventional software.
 - The term "mechanistic interpretability" was coined by {{Chris Olah|whom?}}, a co-founder of Anthropic.
+also in: Anthropic's models
 - Olah's circuit analysis tried to fully characterize individual features and circuits, unlike broader approaches built on gradient-based tools such as {{saliency maps|what?}}.
 - Earlier work combined feature visualization, dimensionality reduction and attribution to analyze vision models such as {{Inception v1|which model?}}.
 - Earlier interpretability methods gave "{{black box|what?}}" explanations, whereas mechanistic interpretability looks for structures and algorithms encoded in the model's weights.
@@ -36,8 +37,10 @@ related: linear representation hypothesis, sparse autoencoder, superposition
 - Simple word embeddings support that hypothesis: a relation such as country-to-capital is encoded as a consistent {{direction|what?}}, though the hypothesis does not hold universally.
 - A {{sparse autoencoder|what?}} is a model trained to break a network's activations into directions of which only a few are active at once, each often matching a simple, human-understandable concept.
 - Anthropic applied sparse autoencoders to large language models to find {{features|what?}} the models represent.
+also in: Anthropic's models
 - A network packing more features than it has neurons into the same neurons, so that single neurons are hard to read, is called {{superposition|what?}}.
 - In 2024 Anthropic's feature-finding work on Claude 3 Sonnet found a feature for the {{Golden Gate Bridge|which landmark?}}; turning it up made the model bring the bridge into almost every answer.
+also in: Anthropic's models
 
 ## Circuits
 related: circuit (neural network), causal inference
