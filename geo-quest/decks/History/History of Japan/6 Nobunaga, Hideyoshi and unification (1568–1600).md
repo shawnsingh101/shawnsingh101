@@ -1,0 +1,20 @@
+---
+title: Nobunaga, Hideyoshi and unification (1568–1600)
+era: Early modern
+---
+Chapters follow Wikipedia's History of Japan article. Written from Wikipedia, December 2026.
+
+## Two warlords
+related: Japan, Kyoto
+- The period is named after Azuchi Castle, the base of Oda {{Nobunaga|who?}}, and Momoyama Castle, the base of Toyotomi Hideyoshi.
+- Nobunaga burst onto the scene in 1560 by winning at {{Okehazama|which battle?}} against a much larger force.
+- Nobunaga equipped his armies with {{muskets|what weapons?}} and promoted talented men whatever their social status.
+- In 1568 Nobunaga seized Kyoto and ended the {{Ashikaga|which shogunate?}} shogunate.
+- In 1582 his officer Akechi {{Mitsuhide|who?}} killed him in a sudden attack.
+- Hideyoshi, a peasant's son who had risen to be Nobunaga's best general, avenged him and became his {{successor|what?}}.
+- Hideyoshi confiscated {{swords|what?}} from the peasantry and carried out a thorough land survey.
+- A new law forbade peasants and samurai from changing their social {{class|what?}}.
+- Hideyoshi launched two massive invasions of {{Korea|which country?}}, starting in 1592, aiming at China.
+- Hideyoshi's death in 1598 ended that war, and his infant son was {{Hideyori|who?}}.
+- Tokugawa Ieyasu won the Battle of {{Sekigahara|which battle?}} in 1600.
+![Sekigahara screen](commons:Sekigahara Kassen Byōbu-zu (Gifu History Museum).jpg)
