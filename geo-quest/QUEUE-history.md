@@ -20,7 +20,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 9 | Islam | built v1.144 (11 decks) |
 | 10 | Judaism | built v1.145 (10 decks) |
 | 11 | Buddhism | built v1.146 (11 decks) |
-| 12 | Hinduism | queued |
+| 12 | Hinduism | built v1.147 (9 decks) |
 | 13 | Nelson Mandela (deeper) | Life deck exists (People › Political leaders); needs an Ideas/Works or "apartheid" deck |
 | 14 | Alexander Pushkin (deeper) | Eugene Onegin built v1.137 (`decks/Literature/1 Russian literature/1 Eugene Onegin.md`, `depth: deep`); not yet: Boris Godunov, The Bronze Horseman, the 1837 duel |
 

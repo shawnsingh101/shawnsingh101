@@ -1,5 +1,6 @@
 // Shown on the home screen. Add a line at the top with each update (and bump package.json "version").
 export const CHANGELOG: { version: string; notes: string }[] = [
+  { version: '1.147.0', notes: 'History of Hinduism, 9 decks: Indus roots, Vedic religion, the Hindu synthesis, Gupta age, Shankara, medieval kingdoms, reform and the modern world, plus beliefs.' },
   { version: '1.146.0', notes: 'History of Buddhism, 11 decks: the Buddha, Ashoka, Mahayana, Silk Road, Tibet, East and Southeast Asia, modern era, plus beliefs.' },
   { version: '1.145.0', notes: 'Jewish history, 10 decks: ancient Israel to the State of Israel, plus beliefs and practice.' },
   { version: '1.144.0', notes: 'History of Islam, 11 decks following Wikipedia’s chapters: Arabia and the life of Muhammad, the four Rashidun caliphs, the Umayyads, the Abbasid golden age and the House of Wisdom, the Fatimids, Crusaders, Ayyubids and Mamluks, the Mongols and Timur, Al-Andalus and the Maghreb, Islam in Africa and Asia, the Ottoman, Safavid and Mughal empires, the modern Muslim world, and a short deck on what Muslims believe and do. Arabic names come with their Arabic writing and a speaker.' },
