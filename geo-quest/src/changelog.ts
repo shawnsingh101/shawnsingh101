@@ -1,5 +1,6 @@
 // Shown on the home screen. Add a line at the top with each update (and bump package.json "version").
 export const CHANGELOG: { version: string; notes: string }[] = [
+  { version: '1.161.0', notes: 'History of the Ottoman Empire, 7 decks following Wikipedia’s chapters: the beylik and the fall of Constantinople, the Classical Age under Selim and Suleiman, the Köprülü era and Vienna, stagnation and reform, the Tanzimat and the Eastern Question, the Young Turks and the Balkan Wars, and the First World War and the end. History of Turkey, 5 decks: ancient Anatolia and Thrace, Rome to the Seljuks, Atatürk’s Republic, the Cold War and coups, and Turkey since 2002.' },
   { version: '1.160.0', notes: 'Artificial intelligence now has its own icon in the Library (a brain).' },
   { version: '1.159.0', notes: 'Dante deep dive, 4 deep decks in Literature: the design of the Divine Comedy, the Inferno, the Purgatorio and the Paradiso.' },
   { version: '1.158.0', notes: 'Nelson Mandela life deck (People) with a Faces entry, plus The apartheid era, 4 History decks.' },

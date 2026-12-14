@@ -28,6 +28,12 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 17 | Middle Ages | built v1.150 (7 decks) |
 | 18 | Nelson Mandela | built, see #13 |
 | 19 | Dante deep dive | built v1.152 (4 deep decks, Literature › 4 Italian literature); not yet: a Dante life deck in People, Vita Nuova, canto-by-canto cards |
+| 20 | Ottoman Empire | built v1.161 (7 decks, from Wikipedia's History of the Ottoman Empire); not yet: the Ottoman state in depth (millet system, Janissaries and devshirme, harem, architecture, Sinan), the Armenian genocide and the Greek and Assyrian genocides in their own deep deck |
+| 21 | History of Turkey | built v1.161 (5 decks; the Ottoman centuries point to #20); not yet: Atatürk life deck, Kurdish question, Turkish cuisine and culture |
+| 22 | History of South America | queued (owner request 2026-12-14): next; home History › History of South America; source Wikipedia *History of South America* plus the country articles; about 8 decks (pre-Columbian Andes and Amazon, Inca, conquest, colonial, independence under Bolívar and San Martín, 19th century, 20th century dictatorships, now) |
+| 23 | History of the Middle East | queued (owner request 2026-12-14); source Wikipedia *History of the Middle East*; about 8 decks (Mesopotamia and Egypt are in other decks, so start at the Persians/Greeks, the Islamic conquests are in the Islam decks, so focus on the Crusades, Mamluks, colonial partition, Israel-Palestine, oil, 1979, Arab Spring) |
+| 24 | History of South Asia | queued (owner request 2026-12-14); source Wikipedia *History of South Asia* and *History of India*; about 10 decks (Indus, Vedic, Mauryas, Guptas, medieval sultanates, Mughals, Maratha and Sikhs (Sikhism has its own decks), British Raj, independence and Partition, Pakistan, Bangladesh, Sri Lanka) |
+| 25 | History of Central Asia | already built (#15, v1.148) |
 
 ## History (home: History › `History of …`)
 
