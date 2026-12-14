@@ -1,7 +1,7 @@
 ---
 title: Meta
 shelves: Artificial intelligence
-icon: company
+icon: people
 era: Contemporary
 ---
 The company behind Facebook, Instagram and WhatsApp, which renamed itself for the metaverse, then spent tens of billions on AI: from the Llama models to the 2026 Muse Spark. The 2026 items rest on Wikipedia's articles only, and are marked.

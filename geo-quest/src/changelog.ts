@@ -1,5 +1,6 @@
 // Shown on the home screen. Add a line at the top with each update (and bump package.json "version").
 export const CHANGELOG: { version: string; notes: string }[] = [
+  { version: '1.160.0', notes: 'Artificial intelligence now has its own icon in the Library (a brain).' },
   { version: '1.159.0', notes: 'Dante deep dive, 4 deep decks in Literature: the design of the Divine Comedy, the Inferno, the Purgatorio and the Paradiso.' },
   { version: '1.158.0', notes: 'Nelson Mandela life deck (People) with a Faces entry, plus The apartheid era, 4 History decks.' },
   { version: '1.157.0', notes: 'Middle Ages, 7 decks: early, high and late medieval Europe, from the fall of Rome to the eve of exploration.' },
