@@ -177,6 +177,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q11256 Fidel Castro
 - Q5809 Che Guevara
 
+## Anti-apartheid struggle
+- Q8023 Nelson Mandela
+
 ## Czech dissent
 - Q36233 Václav Havel
 

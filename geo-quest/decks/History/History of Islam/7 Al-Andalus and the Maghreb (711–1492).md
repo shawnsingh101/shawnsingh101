@@ -1,0 +1,28 @@
+---
+title: Al-Andalus and the Maghreb (711–1492)
+era: Medieval
+---
+Chapters follow Wikipedia's History of Islam article. Written from Wikipedia, December 2026.
+
+## Muslim Spain
+related: Spain, Morocco
+- The Berber general {{Tariq ibn Ziyad|who?}} began the conquest of Iberia in 711.
+- Tariq's name survives in {{Gibraltar|which place?}}, named for him.
+- The Visigothic king {{Roderic|who?}} was defeated and killed at the Battle of Guadalete.
+- By 718 the Muslims dominated most of the {{peninsula|what?}}.
+- {{Abd al-Rahman I|who?}} escaped the Abbasid massacre of the Umayyads and founded an independent emirate in Spain.
+- {{Abd al-Rahman III|who?}} took the title Caliph of Córdoba.
+- Al-Hakam II's reign is the heyday of Muslim Spain, with irrigation works and {{markets|what?}}.
+- The caliphate collapsed in {{1031|what year?}} and broke into petty kingdoms called taifas.
+- Córdoba's great mosque is known as the {{Mezquita|which building?}}.
+![The Mezquita, Córdoba](commons:Lamezquitacordoba.jpg)
+- The Christian Reconquista was completed with the fall of {{Granada|which city?}} in 1492.
+- The Alhambra is the palace of Granada.
+![The Alhambra](commons:Adolf Seel Innenhof der Alhambra.jpg)
+
+## The Maghreb
+related: Tunisia, Morocco
+- Uqba ibn Nafi founded {{Kairouan|which city?}} in 670, the first Muslim city in the Maghreb.
+- The {{Idrisid|which dynasty?}} dynasty were the first Arab rulers in Morocco, ruling from 788 to 985.
+- The {{Almoravids|which dynasty?}} were Berbers from the Sahara who ruled Morocco and Spain in the 11th century.
+- The Almohads, the "{{Unitarians|what?}}," replaced them in the 12th century.

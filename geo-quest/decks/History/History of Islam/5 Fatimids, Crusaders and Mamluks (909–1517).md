@@ -1,0 +1,27 @@
+---
+title: Fatimids, Crusaders and Mamluks (909–1517)
+era: Medieval
+---
+Chapters follow Wikipedia's History of Islam article. Written from Wikipedia, December 2026.
+
+## The Fatimids and the Crusades
+related: Egypt, Syria, Jerusalem
+- The Fatimid dynasty was founded in 909 by Abdullāh al-{{Mahdī|who?}} Billah, who claimed descent from Muhammad through his daughter Fātima.
+- The Fatimids founded the city of {{Cairo|which city?}} in 973.
+![Al-Hakim Mosque, Cairo](commons:Mosquee al-akim le caire 1.jpg)
+- Fatimid officials were appointed on merit, and Christians and {{Jews|who?}} reached high office.
+- A notable exception to Fatimid tolerance was al-{{Hakim|which caliph?}}.
+- In {{1095|what year?}} Pope Urban II called for the First Crusade, which captured Jerusalem.
+- Crusaders massacred Jerusalem's inhabitants, but neither the {{Sultan|who?}} nor the Caliph sent an army west.
+- Shirkuh ended Fatimid rule in {{1169|what year?}}, uniting Egypt with Syria.
+- His nephew {{Saladin|who?}} reconquered most of the Crusader lands in 1187.
+- The {{Fourth Crusade|which crusade?}} was diverted to Constantinople and weakened the Byzantines.
+
+## The Egyptian sultanates
+related: Egypt, Syria
+- Saladin founded the {{Ayyubid|which dynasty?}} dynasty, and proclaimed himself sultan in 1174.
+- In 1250 the Ayyubids were overthrown by slave regiments, the {{Mamluks|who?}}.
+- The Mamluks stopped the Mongols at the Battle of {{Ain Jalut|which battle?}} in 1260.
+- The Mamluks then conquered the last of the {{Crusader|which?}} states in the Levant.
+- Mamluk rule united Egypt and Syria from 1250 to {{1517|what year?}}.
+- Mamluk sultans sponsored mosques, madrasas and {{khanqahs|what?}}, many of which survive in Cairo.

@@ -1,0 +1,25 @@
+---
+title: The Hindu synthesis (c. 200 BCE – 320 CE)
+era: Ancient
+---
+Chapters follow Wikipedia's History of Hinduism article. Written from Wikipedia, December 2026.
+
+## A new Brahmanism
+related: India
+- Brahmins responded by offering new services and absorbing local traditions into the {{Hindu synthesis|what?}}.
+- The process by which people adapted to Brahmanic norms is called {{Sanskritization|what?}}.
+- Texts that proclaimed the authority of the Vedas were called {{smriti|what?}}.
+- Accepting the {{Vedas|which texts?}} became a central criterion for defining Hinduism.
+- The two great Sanskrit epics are the Ramayana and the {{Mahabharata|which?}}.
+- The Bhagavad {{Gita|what?}} sealed the consolidation of Hinduism, joining Brahmanic ideas with devotion.
+- The six classical schools of philosophy include Samkhya, Yoga, Nyaya, Vaisheshika, Mimamsa and {{Vedanta|which?}}.
+- The Tamil Sangam literature, from 300 BCE to 400 CE, contains the earliest evidence of {{bhakti|what?}} devotion.
+- Gods mentioned in Sangam poems include Vishnu, Shiva and {{Murugan|which?}}.
+
+## Foreign converts
+related: Greece, India
+- The Heliodorus pillar inscription of about 113 BCE records an Indo-Greek ambassador's devotion to {{Vaishnavism|which?}}.
+![Heliodorus pillar inscription](commons:Heliodorus pillar inscription.jpg)
+- A coin of the Greco-Bactrian king {{Agathocles|who?}} carries the earliest unambiguous image of Krishna.
+![Krishna-Vasudeva on a coin](commons:Deity Krishna-Vasudeva on a coin of Agathocles of Bactria 190-180 BCE.jpg)
+- Trade with East Africa left an Indian presence but no {{conversion|what?}} to Hinduism.
