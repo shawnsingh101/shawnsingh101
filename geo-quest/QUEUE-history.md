@@ -10,7 +10,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | # | Topic | Status |
 | --- | --- | --- |
 | 1 | Ancient Greece | built v1.136: 5 decks from the Ancient Greece article's History section; not yet: Sparta and Athens society, Bronze Age (Minoans, Mycenaeans), Greek culture and religion, Persian Wars and Peloponnesian War articles in depth |
-| 2 | Ancient Persia | queued |
+| 2 | Ancient Persia | built v1.137: 5 decks (Achaemenids from Cyrus to Alexander, how the empire worked, Seleucids/Parthians/Sasanians) from Wikipedia's Achaemenid Empire and History of Iran; not yet: Elam and the Medes in depth, Sasanian society, Zoroastrianism as a religion |
 | 3 | French history | queued |
 | 4 | Napoleonic Wars (deeper dive) | queued |
 | 5 | Crimean War (deeper dive) | queued |
@@ -22,7 +22,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 11 | Buddhism | queued |
 | 12 | Hinduism | queued |
 | 13 | Nelson Mandela (deeper) | Life deck exists (People › Political leaders); needs an Ideas/Works or "apartheid" deck |
-| 14 | Alexander Pushkin (deeper) | Life deck, Literature deck and poems already exist; deeper: Eugene Onegin, Boris Godunov, the duel |
+| 14 | Alexander Pushkin (deeper) | Eugene Onegin built v1.137 (`decks/Literature/1 Russian literature/1 Eugene Onegin.md`, `depth: deep`); not yet: Boris Godunov, The Bronze Horseman, the 1837 duel |
 
 ## History (home: History › `History of …`)
 
