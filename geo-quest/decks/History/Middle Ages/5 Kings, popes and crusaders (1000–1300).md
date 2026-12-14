@@ -1,0 +1,30 @@
+---
+title: Kings, popes and crusaders (1000–1300)
+era: Medieval
+---
+Chapters follow Wikipedia's Middle Ages article. Written from Wikipedia, December 2026.
+
+## Rising states
+related: England, Germany, Spain
+- The Magyars settled Hungary around 900 under King {{Árpád|who?}}.
+- The German dynasty that ruled until 1024 was the {{Ottonian|which?}} dynasty.
+- The dispute between Pope Gregory VII and Emperor Henry IV was the {{Investiture|which?}} Controversy.
+- The French dynasty that grew out of the Île-de-France was the {{Capetian|which?}} dynasty.
+- William the Conqueror conquered England in {{1066|what year?}}.
+![William, Odo and Robert in the Bayeux Tapestry](commons:Bayeux Tapestry scene44 William Odo Robert.jpg)
+- The Christian push back against Muslim states in Iberia is the {{Reconquista|what?}}.
+- By about 1150 the Christian north had five kingdoms: León, Castile, Aragon, Navarre and {{Portugal|which?}}.
+- In 1031 the Caliphate of Córdoba broke up into petty states called {{taifas|what?}}.
+
+## Crusades
+related: Israel, Turkey, Syria
+- The Seljuk Turks took Jerusalem in {{1070|what year?}}.
+- The First Crusade was proclaimed by {{Urban II|who?}} at the Council of Clermont in 1095.
+- Crusaders captured Jerusalem in {{1099|what year?}}.
+- {{Saladin|who?}} captured Jerusalem in 1187.
+- The Third Crusade was called to regain {{Jerusalem|which?}}.
+- The Fourth Crusade was diverted to {{Constantinople|which city?}}.
+![Krak des Chevaliers](commons:Crac des chevaliers syria.jpeg)
+- The crusader castle of Krak des Chevaliers was built for the Knights {{Hospitallers|which?}}.
+- Besides the Holy Land, crusades were also called in Spain, southern France and the {{Baltic|which sea?}} region.
+- Military religious orders include the Templars, the Hospitallers, and the Spanish orders of Calatrava and {{Santiago|which?}}.
