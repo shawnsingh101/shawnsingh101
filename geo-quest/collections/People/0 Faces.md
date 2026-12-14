@@ -133,6 +133,11 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Artificial intelligence
 - Q3022141 Demis Hassabis
+- Q92894 Geoffrey Hinton
+- Q103335665 Dario Amodei
+- Q7407093 Sam Altman
+- Q16847797 Mustafa Suleyman
+- Q305177 Jensen Huang
 
 ## Chinese communism
 - Q5816 Mao Zedong
