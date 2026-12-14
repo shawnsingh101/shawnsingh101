@@ -150,6 +150,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q36591 Vladimir Nabokov
 - Q34474 Aleksandr Solzhenitsyn
 
+## Italian literature
+- Q1067 Dante Alighieri
+
 ## Modern literature
 - Q909 Jorge Luis Borges
 - Q35155 Thomas Pynchon
