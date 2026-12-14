@@ -138,6 +138,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q7407093 Sam Altman
 - Q16847797 Mustafa Suleyman
 - Q305177 Jensen Huang
+- Q7426870 Satya Nadella
+- Q317521 Elon Musk
+- Q36215 Mark Zuckerberg
 
 ## Chinese communism
 - Q5816 Mao Zedong
