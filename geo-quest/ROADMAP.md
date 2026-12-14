@@ -17,7 +17,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 - **AI queue** (done, v1.136–1.142; see the AI entry below): Dante life deck, AI people, History of AI, how AI works, companies, cross-links. The old `QUEUE-ai.md` is now only a record.
 
-- **History, owner request 2026-12-14 (second list)**: built v1.161: Ottoman Empire (7 decks) and History of Turkey (5). History of Central Asia was already built (v1.148). Still to build, in this order, see `QUEUE-history.md` rows 22–24: South America, Middle East, South Asia.
+- **History, owner request 2026-12-14 (second list)**: built v1.161: Ottoman Empire (7 decks) and History of Turkey (5). History of Central Asia was already built (v1.148). v1.162: South America (9 decks, from the whole *History of South America* article; no pictures). Still to build, in this order, see `QUEUE-history.md` rows 23–24: Middle East, South Asia.
 
 **History and religion queue** (owner request 2026-12-14): Ancient Greece, Ancient Persia, French history, Napoleonic Wars, Crimean War, Japan, African civilizations, then Christianity, Islam, Judaism, Buddhism, Hinduism, plus deeper Mandela and Pushkin. Proposals and build order in [QUEUE-history.md](QUEUE-history.md); statuses there.
 
