@@ -1,0 +1,25 @@
+---
+title: Marathas, Sikhs and other kingdoms (1600s–1857)
+era: Early modern
+---
+Chapters follow Wikipedia's History of India article. The Sikh Empire is covered further in History of Sikhism. Written from Wikipedia, December 2026.
+
+## The Peshwa era
+related: India, Pakistan
+- The Maratha Empire was founded and consolidated by Chatrapati {{Shivaji|who?}}.
+- Bajirao I was a Peshwa, meaning {{chief minister|what?}}, and may be regarded as the second founder of the empire.
+- The Marathas' northwestern expansion was stopped after the Third Battle of {{Panipat|which battle?}} in 1761.
+- Under Madhavrao I the strongest knights were granted semi-autonomy, forming a {{confederacy|what?}}.
+- The Maratha confederacy included the Gaekwads of Baroda, the Holkars of Indore and the {{Scindias|which family?}} of Gwalior and Ujjain.
+- The war that began in 1817 and ended the confederacy's power to the British was the Third Anglo-{{Maratha|which?}} War.
+
+## The Sikh Empire and the princely states
+related: Pakistan, India
+- The Sikh Empire governed the northwest from {{1799|which year?}} to 1849.
+- The Sikh Empire was under the leadership of Maharaja {{Ranjit Singh|who?}}.
+- Ranjit Singh's Khalsa Army was trained in {{European|whose?}} military techniques.
+- After Ranjit Singh's death, the empire weakened, leading to the Anglo-Sikh {{Wars|what?}} with the East India Company.
+- Under the 1846 Treaty of Amritsar, the British sold {{Kashmir|which region?}} to Maharaja Gulab Singh.
+- The Kingdom of Mysore expanded under Hyder Ali and his son {{Tipu Sultan|who?}}.
+- The Nizam of {{Hyderabad|which state?}} declared himself independent in 1724.
+- On 23 June 1757 the last independent Nawab of Bengal, {{Siraj ud-Daulah|who?}}, was betrayed at the Battle of Plassey.

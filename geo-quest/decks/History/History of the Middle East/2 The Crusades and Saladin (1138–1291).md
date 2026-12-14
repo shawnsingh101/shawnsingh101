@@ -1,0 +1,31 @@
+---
+title: The Crusades and Saladin (1138–1291)
+era: Medieval
+---
+Chapters follow Wikipedia's History of the Middle East article. Written from Wikipedia, December 2026.
+
+## The 12th century
+related: Syria, Egypt, Cyprus
+- In October 1138 an earthquake struck {{Aleppo|which city?}}, killing an estimated 230,000 people.
+- The Seljuk recapture of {{Edessa|which city?}} in 1144 prompted the Second Crusade.
+- Unlike the first, the Second Crusade was led by kings: Conrad III of Germany and {{Louis VII|which king?}} of France.
+- The Second Crusade began to collapse after it failed to take {{Damascus|which city?}} in 1148.
+- The Kurdish warrior family of Najm al-Din Ayyub gave its name to the {{Ayyubid|which?}} dynasty.
+- In 1171 {{Saladin|who?}} abolished the Shi'ite Fatimid Caliphate and founded the Ayyubid dynasty.
+- The Third Crusade was led by Frederick Barbarossa, Philip II of France and {{Richard I|which English king?}}.
+- Frederick Barbarossa died in {{Cilicia|where?}} in 1190, leaving his army leaderless.
+- In 1191 the English landed on {{Cyprus|which island?}}, which Crusaders then controlled until 1571.
+- The English captured Acre and {{Jaffa|which city?}} in 1191, but the Third Crusade ended in stalemate.
+- Frederick Barbarossa's successor Henry VI led the {{1197|which year?}} Crusade, but abandoned a siege after hearing of the emperor's death.
+
+## The 13th century
+related: Turkey, Egypt, Italy
+- Pope {{Innocent III|which pope?}} called the Fourth Crusade in August 1198.
+- The Fourth Crusade was led by the Italian Boniface I, Marquis of {{Montferrat|which place?}}.
+- The Fourth Crusade attacked {{Constantinople|which city?}}, a Christian city, to depose Alexios III.
+- The Fifth Crusade (1217–1221) captured {{Damietta|which city?}} in Egypt, then lost it.
+- The Ayyubids defeated the Fifth Crusade on the banks of the {{Nile|which river?}} in August 1221.
+- Holy Roman Emperor {{Frederick II|who?}} led the Sixth Crusade, landing at Acre in 1228 with an army of 12,000.
+- Frederick II secured Jerusalem by negotiation in {{1229|which year?}}, rather than by battle.
+- In 1244 the {{Khwarazmians|which people?}} took Jerusalem back from the Christians.
+- The Christian army was defeated by the Ayyubids at the Battle of {{Forbie|which battle?}} in Gaza.
