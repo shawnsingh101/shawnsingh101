@@ -4,7 +4,7 @@ era: Early modern
 ---
 Chapters follow Wikipedia's History of India article. The Sikh Empire is covered further in History of Sikhism. Written from Wikipedia, December 2026.
 
-## Rise of a Deccan confederacy
+## The Peshwa era
 related: India, Pakistan
 - The Maratha Empire was founded and consolidated by Chatrapati {{Shivaji|who?}}.
 - Bajirao I was a Peshwa, meaning {{chief minister|what?}}, and may be regarded as the second founder of the empire.
