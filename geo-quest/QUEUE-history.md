@@ -27,7 +27,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 16 | Byzantine Empire | built v1.149 (8 decks) |
 | 17 | Middle Ages | built v1.150 (7 decks) |
 | 18 | Nelson Mandela | built, see #13 |
-| 19 | Dante deep dive | queued (Divine Comedy, canto by canto; home Literature) |
+| 19 | Dante deep dive | built v1.152 (4 deep decks, Literature › 4 Italian literature); not yet: a Dante life deck in People, Vita Nuova, canto-by-canto cards |
 
 ## History (home: History › `History of …`)
 
