@@ -35,11 +35,11 @@ also in: History of AI
 
 ## Empire of AI: how it works
 - In 2017 Google invented the {{Transformer|what?}}, a kind of neural network that reads each word in a long context: the "T" in GPT.
-also in: How AI works, History of AI
+also in: AI notes from your books, History of AI
 - {{Scaling laws|what?}}: the finding, by Dario Amodei's team at OpenAI, that models improve predictably with more data, computing power and size. Hao argues it became a self-fulfilling strategy.
-also in: How AI works
+also in: AI notes from your books
 - ChatGPT learned to follow instructions through {{reinforcement learning from human feedback (RLHF)|what technique?}}: people rate its answers, over and over.
-also in: How AI works
+also in: AI notes from your books
 
 ## Empire of AI: the industry and its costs
 - In 2021 a group led by {{Dario Amodei|whom?}} left OpenAI over safety (and power), a split insiders called "The Divorce", and founded Anthropic.
