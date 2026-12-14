@@ -1,5 +1,6 @@
 // Shown on the home screen. Add a line at the top with each update (and bump package.json "version").
 export const CHANGELOG: { version: string; notes: string }[] = [
+  { version: '1.148.0', notes: 'History of Central Asia, 7 decks: the steppe, ancient empires, Tang and the Arabs, Mongols and Timur, the Great Game, Soviet era, independence.' },
   { version: '1.147.0', notes: 'History of Hinduism, 9 decks: Indus roots, Vedic religion, the Hindu synthesis, Gupta age, Shankara, medieval kingdoms, reform and the modern world, plus beliefs.' },
   { version: '1.146.0', notes: 'History of Buddhism, 11 decks: the Buddha, Ashoka, Mahayana, Silk Road, Tibet, East and Southeast Asia, modern era, plus beliefs.' },
   { version: '1.145.0', notes: 'Jewish history, 10 decks: ancient Israel to the State of Israel, plus beliefs and practice.' },

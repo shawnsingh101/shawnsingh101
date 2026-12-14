@@ -23,6 +23,11 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 12 | Hinduism | built v1.147 (9 decks) |
 | 13 | Nelson Mandela (deeper) | Life deck exists (People › Political leaders); needs an Ideas/Works or "apartheid" deck |
 | 14 | Alexander Pushkin (deeper) | Eugene Onegin built v1.137 (`decks/Literature/1 Russian literature/1 Eugene Onegin.md`, `depth: deep`); not yet: Boris Godunov, The Bronze Horseman, the 1837 duel |
+| 15 | Central Asia | built v1.148 (7 decks) |
+| 16 | Byzantine Empire | queued (History of the Byzantine Empire) |
+| 17 | Middle Ages | queued (Middle Ages: Europe's medieval period) |
+| 18 | Nelson Mandela | queued (same as #13; the deeper deck) |
+| 19 | Dante deep dive | queued (Divine Comedy, canto by canto; home Literature) |
 
 ## History (home: History › `History of …`)
 
