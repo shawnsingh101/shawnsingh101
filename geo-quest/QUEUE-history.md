@@ -11,7 +11,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | --- | --- | --- |
 | 1 | Ancient Greece | built v1.136: 5 decks from the Ancient Greece article's History section; not yet: Sparta and Athens society, Bronze Age (Minoans, Mycenaeans), Greek culture and religion, Persian Wars and Peloponnesian War articles in depth |
 | 2 | Ancient Persia | built v1.137: 5 decks (Achaemenids from Cyrus to Alexander, how the empire worked, Seleucids/Parthians/Sasanians) from Wikipedia's Achaemenid Empire and History of Iran; not yet: Elam and the Medes in depth, Sasanian society, Zoroastrianism as a religion |
-| 3 | French history | queued |
+| 3 | French history | built v1.138: 11 decks from Wikipedia's History of France (whole article); not yet: French culture and cuisine, Revolution in depth (Robespierre, the Terror's phases), the Paris Commune, Dreyfus, May 1968 |
 | 4 | Napoleonic Wars (deeper dive) | queued |
 | 5 | Crimean War (deeper dive) | queued |
 | 6 | History of Japan | queued |
