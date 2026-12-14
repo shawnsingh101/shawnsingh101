@@ -9,7 +9,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 
 | # | Topic | Status |
 | --- | --- | --- |
-| 1 | Ancient Greece | queued |
+| 1 | Ancient Greece | built v1.136: 5 decks from the Ancient Greece article's History section; not yet: Sparta and Athens society, Bronze Age (Minoans, Mycenaeans), Greek culture and religion, Persian Wars and Peloponnesian War articles in depth |
 | 2 | Ancient Persia | queued |
 | 3 | French history | queued |
 | 4 | Napoleonic Wars (deeper dive) | queued |
