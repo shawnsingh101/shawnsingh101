@@ -1,0 +1,30 @@
+---
+title: Roman rule and the destruction of the Temple (63 BCE – 136 CE)
+era: Ancient
+---
+Chapters follow Wikipedia's Jewish history article. Written from Wikipedia, December 2026.
+
+## Rome in Judea
+related: Judea, Rome
+- The Roman Senate named {{Herod the Great|who?}} "King of the Jews."
+- The Roman province of {{Judaea|which province?}} was formed after the census of Quirinius in 6 CE.
+- Jesus of Nazareth was crucified in Jerusalem under the Roman prefect {{Pontius Pilate|who?}}.
+- The Great Revolt, the First Jewish–Roman War, began in {{66|what year?}} CE.
+- {{Vespasian|who?}} put down the revolt in Galilee, and his son Titus besieged Jerusalem.
+- Jerusalem fell and the Second Temple was destroyed in {{70|what year?}} CE.
+![Arch of Titus menorah](commons:Arch of Titus Menorah.png)
+- The Roman victory was celebrated in Rome with the display of the {{menorah|what?}}.
+- The war ended with the siege of {{Masada|which fortress?}} in 73–74 CE.
+- After the Temple fell, the Sadducees and {{Essenes|which sect?}} faded away, and the Pharisees' traditions became the foundation of Rabbinic Judaism.
+- Yohanan ben Zakkai set up a center of Torah study at {{Yavneh|which place?}}.
+- Worship shifted to prayer, Torah study and gatherings in {{synagogues|what?}}.
+
+## Revolts in the diaspora and Judea
+related: Egypt, Judea
+- The Diaspora Revolt of 115–117 CE nearly destroyed Jewish communities in Libya, Cyprus and {{Egypt|which country?}}.
+- The Bar Kokhba revolt of 132–136 CE was triggered by Hadrian's plan to build a pagan colony called {{Aelia Capitolina|what?}} on Jerusalem's ruins.
+![Bar Kokhba tetradrachm](commons:Barkokhba-silver-tetradrachm.jpg)
+- The revolt's leader {{Simon Bar Kokhba|who?}} was styled "prince of Israel."
+- After the revolt, Jews were banned from entering {{Jerusalem|which city?}}.
+- The Romans renamed the province {{Syria Palaestina|what?}}.
+- From this point Jews regarded {{Christianity|which religion?}} as a separate religion, since Christians had refused to join the revolt.

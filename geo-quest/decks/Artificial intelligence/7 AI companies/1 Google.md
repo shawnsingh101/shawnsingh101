@@ -1,7 +1,7 @@
 ---
 title: Google
 shelves: Artificial intelligence
-icon: company
+icon: people
 era: Contemporary
 ---
 How a Stanford research project became the company that runs the world's most-used search engine, and then bet its future on AI: from PageRank to the Transformer, the TPU chip and Gemini. The newest items (2026) rest on Wikipedia's article only, and are marked.

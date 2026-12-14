@@ -1,0 +1,29 @@
+---
+title: Justinian and his successors (518–610)
+era: Medieval
+---
+Chapters follow Wikipedia's History of the Byzantine Empire article. Written from Wikipedia, December 2026.
+
+## The great reconquest
+related: Italy, Tunisia
+- {{Justin I|who?}}, a peasant who joined the palace guard, became emperor in 518.
+- Justinian survived the {{Nika|which?}} riots of 532.
+- Justinian's general who reclaimed North Africa from the Vandals was {{Belisarius|who?}}.
+- The Vandal capital was {{Carthage|which city?}}.
+- The Ostrogoth king who captured Rome in 546 was {{Totila|who?}}.
+- The Armenian eunuch who finished the war in Italy was {{Narses|who?}}.
+- Justinian's empire reached its greatest extent, holding Rome and {{Italy|which?}} for two more centuries.
+- The Roman–Persian wars ended in 561 with a {{50-year|how long?}} peace.
+
+## Law, church and silk
+related: Turkey, Italy
+- The new collection of Roman law of 529–534 is the {{Corpus Juris Civilis|what?}}, or Justinian's Code.
+- The law commission was led by {{Tribonian|who?}}, and Justinian's textbook for law schools was the Institutes.
+- The great church built after the Nika riots is {{Hagia Sophia|which?}}.
+![Hagia Sophia](commons:Hagia Sophia Mars 2013.jpg)
+- Justinian's wife, a former mime actress, was {{Theodora|who?}}.
+![Empress Theodora mosaic at Ravenna](commons:Theodora mosaik ravenna.jpg)
+- Her early life is described in the {{Secret History|which?}} of Procopius.
+- Monks sent by Justinian smuggled the eggs of the {{silkworm|what?}} from China.
+- After Justinian, the {{Lombards|which people?}} invaded Italy.
+- The emperor {{Maurice|who?}} was murdered by Phocas in 602.

@@ -1,0 +1,28 @@
+---
+title: Mongols, Timur and the khanates
+era: Medieval
+---
+Chapters follow Wikipedia's History of Central Asia article. Written from Wikipedia, December 2026.
+
+## The great conquerors
+related: Mongolia, Uzbekistan
+- The most powerful nomad group of the 6th and 7th centuries was the {{Hephthalites|which?}}.
+![Hephthalite sponsors at Bamiyan](commons:Hephthalite sponsors at Bamiyan (ceiling of the 38 meter Buddha).jpg)
+- In the 10th and 11th centuries the region was divided among the Samanids, the {{Seljuk|which?}} Turks and the Khwarezmid Empire.
+- {{Genghis Khan|who?}} united the Mongol tribes and conquered all of Central Asia.
+- After he died in 1227 most of Central Asia fell to the {{Chagatai|which?}} Khanate.
+- In 1369 the Turco-Mongol ruler {{Timur|who?}} conquered most of the region.
+- Timur is known in the West as {{Tamerlane|what name?}}.
+- Under Timur nomadic steppe culture fused with the settled culture of {{Iran|which?}}.
+- Timur's empire collapsed soon after his {{death|what?}}.
+- Later the region split among khanates such as Khiva, Bukhara, Kokand and {{Kashgar|which?}}.
+
+## The end of nomad power
+related: Central Asia
+- Ocean trade routes pioneered by Europeans drew trade away from the {{Silk Road|what?}}.
+- Gunpowder weapons let settled peoples defeat steppe {{horsemen|whom?}} in open battle for the first time.
+- The last steppe empire was that of the {{Dzungars|which?}}.
+- The Qing emperor {{Qianlong|who?}} took control of Xinjiang in 1758.
+- The founder of the Mughal Empire, {{Babur|who?}}, traced descent to Timur.
+- Babur's original home was the {{Fergana|which?}} Valley.
+- Persia expanded north past the Oxus under {{Nader Shah|who?}}.
