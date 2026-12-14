@@ -133,6 +133,14 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Artificial intelligence
 - Q3022141 Demis Hassabis
+- Q92894 Geoffrey Hinton
+- Q103335665 Dario Amodei
+- Q7407093 Sam Altman
+- Q16847797 Mustafa Suleyman
+- Q305177 Jensen Huang
+- Q7426870 Satya Nadella
+- Q317521 Elon Musk
+- Q36215 Mark Zuckerberg
 
 ## Chinese communism
 - Q5816 Mao Zedong
@@ -149,6 +157,9 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q835 Mikhail Bulgakov
 - Q36591 Vladimir Nabokov
 - Q34474 Aleksandr Solzhenitsyn
+
+## Italian literature
+- Q1067 Dante Alighieri
 
 ## Modern literature
 - Q909 Jorge Luis Borges

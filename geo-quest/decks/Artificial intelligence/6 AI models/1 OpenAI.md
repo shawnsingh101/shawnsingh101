@@ -7,6 +7,7 @@ The milestone models of OpenAI, from GPT-1 to the Astra line: what each one made
 
 ## The first GPTs
 - OpenAI's 2018 {{GPT-1|which model?}} showed that pretraining a transformer on lots of text, then fine-tuning it, works across many language tasks.
+also in: Pretraining and scaling
 lineup: OpenAI | GPT-1
 - OpenAI's 2019 {{GPT-2|which model?}} wrote fluent paragraphs, and was released in stages because OpenAI feared it could be misused.
 lineup: OpenAI | GPT-2
@@ -17,8 +18,10 @@ lineup: OpenAI | GPT-3
 
 ## Chat, voice and images
 - {{ChatGPT|which product?}} launched in November 2022 on OpenAI's GPT-3.5, tuned with human feedback (RLHF), and became the fastest-growing consumer app of its time.
+also in: Making models useful, History of AI, Sam Altman
 lineup: OpenAI | ChatGPT (GPT-3.5)
 - Training a model to prefer the answers people rate highly is called reinforcement learning from {{human feedback|from what?}}; it turned OpenAI's GPT-3.5 into ChatGPT.
+also in: Making models useful
 lineup: OpenAI | ChatGPT (GPT-3.5)
 - OpenAI's March 2023 {{GPT-4|which model?}} made a big jump in reasoning and exams, accepted images as well as text, and set the bar for about a year.
 lineup: OpenAI | GPT-4
@@ -27,10 +30,12 @@ lineup: OpenAI | GPT-4o
 
 ## Thinking before answering
 - OpenAI's September 2024 {{o1|which model?}} was the first "reasoning model": trained with reinforcement learning to think through a chain of thought before it answers.
+also in: Reasoning, agents and self-improvement
 lineup: OpenAI | o1
 - A model that spends extra computing time thinking before it answers, rather than answering at once, is called a {{reasoning|what kind of?}} model.
 lineup: OpenAI | o1
 - OpenAI's {{o3|which model?}}, announced December 2024, was much stronger at math, coding and the ARC-AGI test, and with tools became a base for AI agents.
+also in: Reasoning, agents and self-improvement
 lineup: OpenAI | o3
 
 ## The newest models
