@@ -17,7 +17,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 6 | History of Japan | built v1.141 (13 decks) |
 | 7 | African civilizations | built v1.142 (11 decks) |
 | 8 | Christianity | built v1.143 (8 decks) |
-| 9 | Islam | queued |
+| 9 | Islam | built v1.144 (11 decks) |
 | 10 | Judaism | queued |
 | 11 | Buddhism | queued |
 | 12 | Hinduism | queued |
