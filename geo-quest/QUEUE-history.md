@@ -15,7 +15,7 @@ Not copied from books (the repo is public). Order is the recommended build order
 | 4 | Napoleonic Wars (deeper dive) | built v1.139 (9 decks) |
 | 5 | Crimean War (deeper dive) | built v1.140 (8 decks) |
 | 6 | History of Japan | built v1.141 (13 decks) |
-| 7 | African civilizations | queued |
+| 7 | African civilizations | built v1.142 (11 decks) |
 | 8 | Christianity | queued |
 | 9 | Islam | queued |
 | 10 | Judaism | queued |
