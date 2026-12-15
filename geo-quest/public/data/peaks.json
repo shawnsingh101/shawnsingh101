@@ -2333,7 +2333,7 @@
    "countryName": "Hungary",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "1,014 m · Mátra · Heves County, Hungary",
+   "facts": "1,014 m · North Hungarian Mountains · Heves County, Hungary",
    "admin1Ids": [
     "Q191604"
    ],
@@ -2373,7 +2373,7 @@
    "countryName": "Chile and Argentina",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "3,406 m · Patagonian Andes · Chile, Argentina",
+   "facts": "3,406 m · Fitz Roy massif · Chile, Argentina",
    "admin1Ids": [
     "Q2189",
     "Q44821"
@@ -2837,6 +2837,22 @@
    "admin1": "Taranaki Region"
   },
   {
+   "id": "Q1048225",
+   "layer": "peak",
+   "name": "Villarrica",
+   "group": "m-am",
+   "lon": -71.939,
+   "lat": -39.42,
+   "image": "Pucon-y-su-Volcan.jpg",
+   "wiki": "Villarrica_(volcano)",
+   "elevation": 2850,
+   "country": "Q298",
+   "countryName": "Chile",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "2,850 m · Patagonian Andes · Chile"
+  },
+  {
    "id": "Q26544",
    "layer": "peak",
    "name": "La Soufrière",
@@ -2876,22 +2892,6 @@
     "Q883907"
    ],
    "admin1": "San Marcos Department"
-  },
-  {
-   "id": "Q1048225",
-   "layer": "peak",
-   "name": "Villarrica",
-   "group": "m-am",
-   "lon": -71.939,
-   "lat": -39.42,
-   "image": "Pucon-y-su-Volcan.jpg",
-   "wiki": "Villarrica_(volcano)",
-   "elevation": 2850,
-   "country": "Q298",
-   "countryName": "Chile",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "2,850 m · Patagonian Andes · Chile"
   },
   {
    "id": "Q1147144",

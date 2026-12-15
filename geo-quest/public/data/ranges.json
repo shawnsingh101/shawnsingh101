@@ -757,6 +757,27 @@
    "capitalAnswer": null
   },
   {
+   "id": "Q155322",
+   "layer": "range",
+   "name": "Sikhote-Alin",
+   "image": "Sopka in south Sikhote-Alin.JPG",
+   "lon": 136.167,
+   "lat": 45.333,
+   "wiki": "Sikhote-Alin",
+   "group": "m-ranges2",
+   "nameThe": "the Sikhote-Alin",
+   "facts": "Russia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "Сихотэ-Алинь",
+     "lang": "Russian",
+     "code": "ru"
+    }
+   ]
+  },
+  {
    "id": "Q207692",
    "layer": "range",
    "name": "Wuyi Mountains",
@@ -780,27 +801,6 @@
     "han": "武夷山",
     "pinyin": "Wǔyí Shān"
    }
-  },
-  {
-   "id": "Q155322",
-   "layer": "range",
-   "name": "Sikhote-Alin",
-   "image": "Sopka in south Sikhote-Alin.JPG",
-   "lon": 136.167,
-   "lat": 45.333,
-   "wiki": "Sikhote-Alin",
-   "group": "m-ranges2",
-   "nameThe": "the Sikhote-Alin",
-   "facts": "Russia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "Сихотэ-Алинь",
-     "lang": "Russian",
-     "code": "ru"
-    }
-   ]
   },
   {
    "id": "Q215917",
@@ -1370,6 +1370,27 @@
    ]
   },
   {
+   "id": "Q26955",
+   "layer": "range",
+   "name": "Sierra Nevada (Spain)",
+   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
+   "lon": -3.311,
+   "lat": 37.053,
+   "wiki": "Sierra_Nevada_(Spain)",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Nevada (Spain)",
+   "facts": "Spain",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "Sierra Nevada",
+     "lang": "Spanish",
+     "code": "es"
+    }
+   ]
+  },
+  {
    "id": "Q189915",
    "layer": "range",
    "name": "Dinaric Alps",
@@ -1397,27 +1418,6 @@
      "name": "Dinaridi",
      "lang": "Croatian",
      "code": "hr"
-    }
-   ]
-  },
-  {
-   "id": "Q26955",
-   "layer": "range",
-   "name": "Sierra Nevada (Spain)",
-   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
-   "lon": -3.311,
-   "lat": 37.053,
-   "wiki": "Sierra_Nevada_(Spain)",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Nevada (Spain)",
-   "facts": "Spain",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "Sierra Nevada",
-     "lang": "Spanish",
-     "code": "es"
     }
    ]
   },

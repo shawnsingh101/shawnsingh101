@@ -1910,6 +1910,30 @@
    "source": "Adamawa Plateau"
   },
   {
+   "id": "Q903306",
+   "layer": "river",
+   "name": "Brazos River",
+   "image": "Brazos River railroad bridge Waco TX.jpg",
+   "lon": -100.01,
+   "lat": 33.269,
+   "wiki": "Brazos_River",
+   "countries": [
+    "Q30"
+   ],
+   "group": "r-am",
+   "alsoIn": [
+    "r-us"
+   ],
+   "nameThe": "the Brazos River",
+   "facts": "1,352 km long · from the Double Mountain Fork Brazos River to the Gulf of Mexico · Texas",
+   "size": 1352,
+   "mouthName": "Gulf of Mexico",
+   "source": "Double Mountain Fork Brazos River",
+   "stateIds": [
+    "Q1439"
+   ]
+  },
+  {
    "id": "Q131210",
    "layer": "river",
    "name": "Dniester",
@@ -1935,30 +1959,6 @@
     }
    ],
    "source": "Ukrainian Carpathians"
-  },
-  {
-   "id": "Q903306",
-   "layer": "river",
-   "name": "Brazos River",
-   "image": "Brazos River railroad bridge Waco TX.jpg",
-   "lon": -100.01,
-   "lat": 33.269,
-   "wiki": "Brazos_River",
-   "countries": [
-    "Q30"
-   ],
-   "group": "r-am",
-   "alsoIn": [
-    "r-us"
-   ],
-   "nameThe": "the Brazos River",
-   "facts": "1,352 km long · from the Double Mountain Fork Brazos River to the Gulf of Mexico · Texas",
-   "size": 1352,
-   "mouthName": "Gulf of Mexico",
-   "source": "Double Mountain Fork Brazos River",
-   "stateIds": [
-    "Q1439"
-   ]
   },
   {
    "id": "Q234004",

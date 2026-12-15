@@ -1337,11 +1337,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahamat%20D%C3%A9by.jpg?width=450",
-   "party": "Patriotic Salvation Movement",
-   "partyLong": "Patriotic Salvation Movement",
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q16206405",
    "noFace": false,
-   "facts": "President of Chad · Patriotic Salvation Movement"
+   "facts": "President of Chad · Independent politician"
   },
   {
    "id": "L-Q657-prime-minister",
@@ -3074,7 +3074,7 @@
    "lat": 31,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gadi%20Eisenkot%202%20(cropped).jpg?width=450",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gadi%20Eisenkot%202%20(cropped2).jpg?width=450",
    "party": "Yashar",
    "partyLong": "Yashar",
    "wikidata": "Q796885",
@@ -5536,11 +5536,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/La%CA%BBauli%20Leuatea%20Schmidt%20in%202023.jpg?width=450",
-   "party": "Human Rights Protection Party",
-   "partyLong": "Human Rights Protection Party",
+   "party": "Faʻatuatua i le Atua Samoa ua Tasi",
+   "partyLong": "Faʻatuatua i le Atua Samoa ua Tasi",
    "wikidata": "Q16734600",
    "noFace": false,
-   "facts": "Prime Minister of Samoa · Human Rights Protection Party"
+   "facts": "Prime Minister of Samoa · Faʻatuatua i le Atua Samoa ua Tasi"
   },
   {
    "id": "L-Q1039-president",
@@ -6108,11 +6108,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dissanayake%202026.jpg?width=450",
-   "party": "Janatha Vimukthi Peramuna",
-   "partyLong": "Janatha Vimukthi Peramuna",
+   "party": "National People's Power",
+   "partyLong": "National People's Power",
    "wikidata": "Q4777855",
    "noFace": false,
-   "facts": "President of Sri Lanka · Janatha Vimukthi Peramuna"
+   "facts": "President of Sri Lanka · National People's Power"
   },
   {
    "id": "L-Q730-president",
@@ -7273,11 +7273,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brahim%20Ghali.jpg?width=450",
-   "party": "Movement for the Liberation of Saguia el Hamra and Wadi el Dhahab",
-   "partyLong": "Movement for the Liberation of Saguia el Hamra and Wadi el Dhahab",
+   "party": "Polisario Front",
+   "partyLong": "Polisario Front",
    "wikidata": "Q4955460",
    "noFace": false,
-   "facts": "President of the Sahrawi Arab Democratic Republic · Movement for the Liberation of Saguia el Hamra and Wadi el Dhahab"
+   "facts": "President of the Sahrawi Arab Democratic Republic · Polisario Front"
   },
   {
    "id": "L-Q40362-prime-minister",
@@ -7454,6 +7454,28 @@
    "wikidata": "Q110644463",
    "noFace": false,
    "facts": "Prime Minister of Transnistria · Independent politician"
+  },
+  {
+   "id": "L-Q907112-presidentelect",
+   "topic": "leaders",
+   "layer": "senate",
+   "label": "President-elect of Transnistria",
+   "name": "Vitali Neagu",
+   "wiki": "Vitali Neagu",
+   "place": "Q907112",
+   "placeName": "Transnistria",
+   "office": "President-elect of Transnistria",
+   "rolePrefix": "President-elect of",
+   "lon": 29.25,
+   "lat": 47.3,
+   "capitals": [],
+   "capitalAnswer": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%8F%D0%B3%D1%83%20%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87.jpg?width=450",
+   "party": null,
+   "partyLong": null,
+   "wikidata": "Q108872339",
+   "noFace": false,
+   "facts": "President-elect of Transnistria"
   },
   {
    "id": "L-Q805-houthis",

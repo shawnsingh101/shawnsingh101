@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-15",
+  "id": "L-Q907112-presidentelect",
+  "name": "President-elect of Transnistria",
+  "field": "added",
+  "from": null,
+  "to": "Vitali Neagu"
+ },
+ {
+  "date": "2026-12-15",
+  "id": "Q1075023",
+  "name": "Chitwan National Park",
+  "field": "added",
+  "from": null,
+  "to": "Chitwan National Park"
+ },
+ {
+  "date": "2026-12-15",
+  "id": "Q207917",
+  "name": "Mount Nemrut",
+  "field": "removed",
+  "from": "Mount Nemrut",
+  "to": null
+ },
+ {
   "date": "2026-12-12",
   "id": "Q26422",
   "name": "Salween River",
