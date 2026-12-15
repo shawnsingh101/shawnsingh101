@@ -20,6 +20,8 @@ related: Russia, Ottoman Empire, Britain, France
 ## The Danube front
 related: Danube, Austria, Bulgaria
 - The Ottoman general {{Omar Pasha|who?}} crossed the Danube at Vidin and won at Oltenița, the first battle after the declaration of war.
+![Omer Pascha Litho](commons:Omer Pascha Litho.jpg)
+![Omar Pascha](commons:Omer Pascha Litho.jpg)
 - The Russians besieged {{Silistra|which fortress?}} from April 1854 with 60,000 troops, against 15,000 defenders.
 - The siege was lifted on 23 June 1854, partly because {{Austria|which country?}} massed troops and threatened Russian supply lines.
 - The Allied army landed at {{Varna|which port?}} in June 1854 but did little there; Karl Marx joked that the French did nothing while the British helped them.

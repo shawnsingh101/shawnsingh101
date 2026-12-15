@@ -11,6 +11,7 @@ related: Egypt, Sudan
 - The Old Kingdom fell apart under the 6th dynasty, worsened by drought and {{famine|what?}}.
 - The 11th dynasty, based in {{Thebes|which city?}}, reunified Egypt around 2055 BCE as the Middle Kingdom.
 - The Kingdom of {{Kerma|which kingdom?}} dominated Nubia between the first and fourth cataracts of the Nile.
+![Ancient city of Kerma](commons:Kerma city.JPG)
 - Around 1700 BCE the {{Hyksos|which people?}} from Palestine conquered Lower Egypt.
 - In 1550 BCE the 18th dynasty expelled the Hyksos and began the {{New Kingdom|which kingdom?}}.
 - The New Kingdom conquered the {{Levant|which region?}} and destroyed Kerma, bringing Nubia into the empire.
