@@ -14,6 +14,8 @@ subjects it belongs to with `shelves:` (Music, Art, Philosophy, Math, Science, H
   works, the turning points. Dates stay in the sentence. Names of places, people and works get `native:`.
 - **Pictures of the place or thing the card is about**, right after that card, from Commons (check the file exists).
   Paintings still in copyright (Kline) are not copied; leave them out or hot-link the Wikipedia lead image.
+- **A painter's works** get their own decks by period, and every name card carries the date, place, medium, size and museum
+  on the flip: see `guides/art.md`.
 - **Fair to the record**: leaders get their crimes and failures with the same care as their achievements (Mao's
   famine and Cultural Revolution; Oppenheimer's hearing).
 
