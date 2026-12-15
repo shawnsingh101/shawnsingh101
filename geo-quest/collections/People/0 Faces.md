@@ -11,7 +11,18 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q1268 Frédéric Chopin
 - Q7304 Gustav Mahler
 
+## Impressionism
+- Q40599 Édouard Manet
+- Q296 Claude Monet
+- Q39931 Pierre-Auguste Renoir
+- Q46373 Edgar Degas
+- Q134741 Camille Pissarro
+- Q105320 Berthe Morisot
+- Q175130 Alfred Sisley
+- Q173223 Mary Cassatt
+
 ## Post-Impressionism
+- Q35548 Paul Cézanne
 - Q5582 Vincent van Gogh
 - Q37693 Paul Gauguin
 
