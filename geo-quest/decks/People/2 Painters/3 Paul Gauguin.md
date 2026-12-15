@@ -45,25 +45,25 @@ Vollard and others kept his name alive; Picasso, Matisse and many others learned
 related: Paris, Peru, Orléans
 - Gauguin was born in 1848 in {{Paris|which city?}}, but spent his first six years in Peru.
 native: Paris (French)
-- His father died on the voyage to {{Peru|which country?}} in 1850, so Paul and his mother and sister arrived without him.
+- Gauguin's father died on the voyage to {{Peru|which country?}} in 1850, so Gauguin, his mother and his sister arrived without him.
 native: Perú (Spanish)
-- His grandmother {{Flora Tristan|who?}} was a writer and early socialist, whose books he kept with him to the end of his life.
+- Gauguin's grandmother {{Flora Tristan|who?}} was a writer and early socialist, whose books he kept with him to the end of his life.
 native: Flora Tristan (French)
 
 ## Before painting
 related: Paris, Denmark, Copenhagen
-- Before he painted full-time, Gauguin worked as a sailor and then, from 1871, as a {{stockbroker|what job?}} at the Paris Bourse.
-- In 1873 he married the Danish woman {{Mette-Sophie Gad|who?}}; they had five children.
+- Before painting full-time, Gauguin worked as a sailor and then, from 1871, as a {{stockbroker|what job?}} at the Paris Bourse.
+- In 1873 Gauguin married the Danish woman {{Mette-Sophie Gad|who?}}; they had five children.
 native: Mette-Sophie Gad (Danish)
-- He learned to paint partly from the Impressionist {{Camille Pissarro|who?}}, who took him under his wing and introduced him to other artists.
+- Gauguin learned to paint partly from the Impressionist {{Camille Pissarro|who?}}, who took him under his wing and introduced him to other artists.
 native: Camille Pissarro (French)
-- His income fell after the stock market {{crash|what event?}} of 1882, and in 1883 he decided to live by painting.
+- Gauguin's income fell after the stock market {{crash|what event?}} of 1882, and in 1883 he decided to live by painting.
 
 ## Brittany
 related: Pont-Aven, Brittany
 - Gauguin spent the summer of 1886 in the artists' colony of {{Pont-Aven|which village?}} in Brittany, partly because it was cheap to live there.
 native: Pont-Aven (French)
-- At Pont-Aven he painted with the younger {{Émile Bernard|who?}}, and their flat areas of strong color with dark outlines became known as Cloisonnism.
+- At Pont-Aven Gauguin painted with the younger {{Émile Bernard|who?}}, and their flat areas of strong color with dark outlines became known as Cloisonnism.
 native: Émile Bernard (French)
 - In The Yellow Christ the picture is reduced to areas of {{pure color|what?}} separated by heavy black outlines, ignoring classical perspective.
 ![The Yellow Christ (1889)](commons:Paul Gauguin - The Yellow Christ (Le Christ jaune) 1889.jpg)
@@ -71,26 +71,26 @@ native: Le Christ jaune (French)
 
 ## Across the Atlantic
 related: Panama, Martinique
-- In 1887 he sailed with the painter {{Charles Laval|who?}} to Panama, where he found work digging on the French canal project.
+- In 1887 Gauguin sailed with the painter {{Charles Laval|who?}} to Panama, where he found work digging on the French canal project.
 native: Charles Laval (French)
-- From Panama he went on to {{Martinique|which island?}}, a French island in the Caribbean, where he painted his first tropical scenes.
+- From Panama Gauguin went on to {{Martinique|which island?}}, a French island in the Caribbean, where he painted his first tropical scenes.
 native: Martinique (French)
 
 ## Arles
 related: Arles
 - Gauguin was invited to Arles by Vincent van Gogh's brother {{Theo|whom?}}, an art dealer who bought his Martinique paintings.
 native: Theo van Gogh (Dutch)
-- They lived and painted together for {{nine weeks|how long?}} in the Yellow House before Vincent cut off part of his ear and Gauguin left.
+- Gauguin and Vincent van Gogh lived and painted together for {{nine weeks|how long?}} in the Yellow House before Van Gogh cut off part of his own ear and Gauguin left.
 
 ## The first voyage
 related: Tahiti, French Polynesia, Papeete
 - In April 1891 Gauguin sailed to {{Tahiti|which island?}}, hoping to escape European civilization.
-- Papeete was already so French that he settled in the village of {{Mataiea|which village?}}, in a native-style hut.
-- He often gave his pictures Tahitian titles, though some were so badly {{conjugated|what was wrong with them?}} that Tahitian speakers could hardly read them.
-- His travelogue {{Noa Noa|which book?}} described his Tahiti years, though critics now think much of it was invented or borrowed.
+- Papeete was already so French that Gauguin settled in the village of {{Mataiea|which village?}}, in a native-style hut.
+- Gauguin often gave his pictures Tahitian titles, though some were so badly {{conjugated|what was wrong with them?}} that Tahitian speakers could hardly read them.
+- Gauguin's travelogue {{Noa Noa|which book?}} described his Tahiti years, though critics now think much of it was invented or borrowed.
 > Noa Noa means "fragrant" in Tahitian.
-- In Tahiti he took as his *vahine* a {{13-year-old|how old?}} girl, Tehamana, and left her and their child when he sailed home in 1893. Today he is widely criticized for this.
-> In the Marquesas he took another 14-year-old girl as his *vahine*. Biographers still disagree about how far he exploited the girls and how far he followed local custom.
+- In Tahiti Gauguin took as his *vahine* a {{13-year-old|how old?}} girl, Tehamana, and left her and their child when he sailed home in 1893. Today he is widely criticized for this.
+> In the Marquesas Gauguin took another 14-year-old girl as his *vahine*. Biographers still disagree about how far he exploited the girls and how far he followed local custom.
 
 ## Back in France
 related: Paris
@@ -100,20 +100,20 @@ native: Edgar Degas (French)
 
 ## The second Tahiti
 related: Tahiti, Puna'auia
-- His huge painting Where Do We Come From? What Are We? Where Are We Going? was meant as his artistic {{testament|what?}}, and he wrote that he tried to kill himself after finishing it.
+- Gauguin's huge painting Where Do We Come From? What Are We? Where Are We Going? was meant as his artistic {{testament|what?}}, and he wrote that he tried to kill himself after finishing it.
 ![Where Do We Come From? What Are We? Where Are We Going? (1897–98)](commons:Gauguin - Where Do We Come From? What Are We? Where Are We Going? (1897-98).jpg)
-- The Paris dealer {{Ambroise Vollard|who?}} began buying his paintings by contract in 1899, which kept him supplied with money and materials.
+- The Paris dealer {{Ambroise Vollard|who?}} began buying Gauguin's paintings by contract in 1899, which kept him supplied with money and materials.
 native: Ambroise Vollard (French)
-- In Tahiti he edited a newspaper that attacked the {{governor|which official?}} and the colonial authorities, but it was not a champion of Tahitians.
+- In Tahiti Gauguin edited a newspaper that attacked the {{governor|which official?}} and the colonial authorities, but it was not a champion of Tahitians.
 
 ## The Marquesas
 related: Hiva Oa, French Polynesia
-- In 1901 he moved to {{Atuona|which town?}} on Hiva Oa in the Marquesas Islands.
-- He named his house the {{Maison du Jouir|which house?}}, French for "House of Pleasure", with a carved wooden lintel over its door.
+- In 1901 Gauguin moved to {{Atuona|which town?}} on Hiva Oa in the Marquesas Islands.
+- Gauguin named his house the {{Maison du Jouir|which house?}}, French for "House of Pleasure", with a carved wooden lintel over its door.
 native: Maison du Jouir (French)
 - Gauguin attacked the Catholic {{bishop|what office?}} and the mission schools in sculptures and in writing.
-- In March 1903 he was fined and sentenced to prison after being convicted of {{libeling|what crime?}} a gendarme, and he died before his appeal.
-- He died on 8 May 1903 in {{Atuona|which town?}}, and a cast of Oviri stands on his grave.
+- In March 1903 Gauguin was fined and sentenced to prison after being convicted of {{libeling|what crime?}} a gendarme, and he died before his appeal.
+- Gauguin died on 8 May 1903 in {{Atuona|which town?}}, and a cast of Oviri stands on his grave.
 ![Gauguin's grave at Atuona](commons:Grab Gauguin.jpg)
 
 ## After his death
@@ -121,5 +121,5 @@ related: Paris
 - The Russian collector {{Sergei Shchukin|who?}} bought many of Gauguin's later paintings, and they now hang in Russian museums.
 native: Сергей Щукин (Russian)
 - Gauguin's life inspired Somerset Maugham's novel {{The Moon and Sixpence|which novel?}}.
-- His painting When Will You Marry? (1892) is reported to have sold privately in 2014 for about {{$210 million|how much?}}, one of the highest prices ever paid for an artwork.
+- Gauguin's painting When Will You Marry? (1892) is reported to have sold privately in 2014 for about {{$210 million|how much?}}, one of the highest prices ever paid for an artwork.
 ![When Will You Marry? (1892)](commons:Paul Gauguin, Nafea Faa Ipoipo? 1892, oil on canvas, 101 x 77 cm.jpg)

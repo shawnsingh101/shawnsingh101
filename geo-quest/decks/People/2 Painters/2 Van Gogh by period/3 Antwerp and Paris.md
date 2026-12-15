@@ -19,32 +19,32 @@ His browns gave way to blues, oranges and yellows. He painted the windmills of M
 
 ## A Belgian winter
 related: Antwerp
-- In November 1885 he moved to {{Antwerp|which city?}} and rented a room above a paint dealer's shop.
+- In November 1885 Van Gogh moved to {{Antwerp|which city?}} and rented a room above a paint dealer's shop.
 native: Antwerpen (Dutch)
-- He lived on bread, coffee and tobacco, preferring to spend Theo's money on {{models and paint|what?}}.
-- In Antwerp he studied colors in the paintings of {{Rubens|which painter?}} and added carmine, cobalt blue and emerald green to his palette.
+- Van Gogh lived on bread, coffee and tobacco, preferring to spend Theo's money on {{models and paint|what?}}.
+- In Antwerp Van Gogh studied colors in the paintings of {{Rubens|which painter?}} and added carmine, cobalt blue and emerald green to his palette.
 native: Peter Paul Rubens (Dutch)
-- He bought Japanese {{woodcuts|what kind of prints?}} in the docklands and later used elements of their style in the backgrounds of his paintings.
-- Told to draw the Venus de Milo in class, he drew instead the torso of a {{Flemish peasant woman|what?}}, and quarreled with his teacher.
+- Van Gogh bought Japanese {{woodcuts|what kind of prints?}} in the docklands and later used elements of their style in the backgrounds of his paintings.
+- Told to draw the Venus de Milo in class, Van Gogh drew instead the torso of a {{Flemish peasant woman|what?}}, and quarreled with his teacher.
 
 ## Montmartre
 related: Paris, Montmartre
-- In March 1886 he moved to {{Paris|which city?}} and shared his brother's apartment in Montmartre.
+- In March 1886 Van Gogh moved to {{Paris|which city?}} and shared his brother's apartment in Montmartre.
 native: Paris (French)
-- In spring 1886 he worked at the studio of {{Fernand Cormon|which teacher?}}, where he met Émile Bernard and Toulouse-Lautrec.
+- In spring 1886 Van Gogh worked at the studio of {{Fernand Cormon|which teacher?}}, where he met Émile Bernard and Toulouse-Lautrec.
 native: Fernand Cormon (French)
 - Painters met at the shop of the colorman {{Julien Tanguy|who?}}, then the only place in Paris where Cézanne's paintings were displayed.
-- After seeing paintings by {{Adolphe Monticelli|which painter?}}, whose colors he admired, Van Gogh adopted a brighter palette and a bolder attack.
+- After seeing paintings by {{Adolphe Monticelli|which painter?}}, whose colors Van Gogh admired, Van Gogh adopted a brighter palette and a bolder attack.
 native: Adolphe Monticelli (French)
 - In 1886 two large exhibitions at Tanguy's shop showed {{Pointillism|which style?}} and Neo-Impressionism, bringing attention to Seurat and Signac.
 
 ## The Seine suburbs
 related: Asnières-sur-Seine
-- In early 1887 he moved to {{Asnières|which suburb?}}, northwest of Paris, where he met the painter Paul Signac and painted parks, restaurants and the Seine.
-- He adopted elements of {{Pointillism|which technique?}}, in which small dots of color blend optically when seen from a distance.
-- In November 1887 he and Theo befriended {{Paul Gauguin|who?}}, who had just arrived in Paris.
+- In early 1887 Van Gogh moved to {{Asnières|which suburb?}}, northwest of Paris, where he met the painter Paul Signac and painted parks, restaurants and the Seine.
+- Van Gogh adopted elements of {{Pointillism|which technique?}}, in which small dots of color blend optically when seen from a distance.
+- In November 1887 Van Gogh and Theo befriended {{Paul Gauguin|who?}}, who had just arrived in Paris.
 - Late in 1887 Vincent arranged an exhibition with Bernard, Anquetin and probably Lautrec at a restaurant on the avenue de {{Clichy|which avenue?}}.
-- In February 1888, worn out, he left Paris after painting more than {{200|how many?}} paintings in two years.
+- In February 1888, worn out, Van Gogh left Paris after painting more than {{200|how many?}} paintings in two years.
 
 ## Name it: Paris, 1886–88
 related: Paris
@@ -69,7 +69,7 @@ native: Portrait du père Tanguy (French)
 ![Flowering Plum Tree, after Hiroshige (1887)](commons:Vincent van Gogh - Bloeiende pruimenboomgaard- naar Hiroshige - Google Art Project.jpg)
 native: Bloeiende pruimenboomgaard (Dutch)
 > Painted in Paris, 1887 · Oil on canvas · 55 × 46 cm · Van Gogh Museum, Amsterdam
-- Which of his works is this? [picture] :: Self-Portrait with Grey Felt Hat
+- Which of Van Gogh's works is this? [picture] :: Self-Portrait with Grey Felt Hat
 ![Self-Portrait with Grey Felt Hat (1887)](commons:Zelfportret met grijze vilthoed - s0016V1962 - Van Gogh Museum.jpg)
 > Painted in Paris, 1887 · Oil on canvas · 44 × 37.5 cm · Van Gogh Museum, Amsterdam
 - Identify this painting. [picture] :: Self-Portrait as a Painter
@@ -81,16 +81,16 @@ native: Bloeiende pruimenboomgaard (Dutch)
 
 ## About the paintings
 related: Paris
-- He painted the windmills of {{Montmartre|which hill?}}, among them Le Moulin de la Galette, then still at the edge of Paris.
+- Van Gogh painted the windmills of {{Montmartre|which hill?}}, among them Le Moulin de la Galette, then still at the edge of Paris.
 ![Le Moulin de la Galette (1886)](commons:Vincent van Gogh - Le Moulin de la Galette - Google Art Project.jpg)
-- {{Agostina Segatori|who?}}, an Italian model who ran the Café du Tambourin in Paris, sat for him in 1887.
+- {{Agostina Segatori|who?}}, an Italian model who ran the Café du Tambourin in Paris, sat for Van Gogh in 1887.
 ![Agostina Segatori in the Café du Tambourin (1887)](commons:Vincent van Gogh - In the café - Agostina Segatori in Le Tambourin - Google Art Project.jpg)
 native: Agostina Segatori (Italian)
-- In his portrait of the Paris paint dealer {{Julien Tanguy|who?}}, known as Père Tanguy, the wall behind the sitter is covered with Japanese prints.
+- In Van Gogh's portrait of the Paris paint dealer {{Julien Tanguy|who?}}, known as Père Tanguy, the wall behind the sitter is covered with Japanese prints.
 ![Portrait of Père Tanguy (1887)](commons:Van Gogh - Portrait of Pere Tanguy 1887-8.JPG)
 native: Julien Tanguy (French)
-- His Flowering Plum Tree copies a Japanese woodblock print by {{Utagawa Hiroshige|which artist?}}, which he enlarged and framed with a border of his own.
+- Van Gogh's Flowering Plum Tree copies a Japanese woodblock print by {{Utagawa Hiroshige|which artist?}}, which he enlarged and framed with a border of his own.
 ![Flowering Plum Tree, after Hiroshige (1887)](commons:Vincent van Gogh - Bloeiende pruimenboomgaard- naar Hiroshige - Google Art Project.jpg)
 native: Utagawa Hiroshige (Japanese)
-- In Paris he painted dozens of self-portraits, partly because he could not afford {{models|what?}}.
+- In Paris Van Gogh painted dozens of self-portraits, partly because he could not afford {{models|what?}}.
 ![Self-Portrait with Grey Felt Hat (1887)](commons:Zelfportret met grijze vilthoed - s0016V1962 - Van Gogh Museum.jpg)
