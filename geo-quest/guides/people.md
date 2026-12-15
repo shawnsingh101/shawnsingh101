@@ -19,6 +19,9 @@ subjects it belongs to with `shelves:` (Music, Art, Philosophy, Math, Science, H
 - **Fair to the record**: leaders get their crimes and failures with the same care as their achievements (Mao's
   famine and Cultural Revolution; Oppenheimer's hearing).
 
+- **Name who you mean** (owner, 2026-12-15): in a life deck, every card names its person at least once, and wherever two
+  people are in the sentence (Van Gogh and Theo, Gauguin and Van Gogh) a pronoun must be clear or replaced by the name.
+
 ## Thinkers: a Life deck and an Ideas deck (the people list in QUEUE-people-ir.md)
 
 For someone whose ideas matter as much as their life, two decks, so the owner can quiz the lives, the ideas, or one school across people.

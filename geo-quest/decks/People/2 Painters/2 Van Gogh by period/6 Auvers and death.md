@@ -21,23 +21,23 @@ He was buried on 30 July in the cemetery of Auvers. **Theo** died six months lat
 related: Auvers-sur-Oise
 - Camille Pissarro recommended the doctor and amateur painter {{Paul Gachet|who?}} at Auvers-sur-Oise, so in May 1890 Van Gogh moved there.
 - Van Gogh's first impression was that Gachet was "{{iller than I am|what judgement?}}, it seemed to me, or let's say just as much".
-- In about seventy days at Auvers he painted roughly {{70|how many?}} oils.
+- In about seventy days at Auvers Van Gogh painted roughly {{70|how many?}} oils.
 - The landscape painter {{Charles Daubigny|who?}} had moved to Auvers in 1861 and drawn other artists there, including Corot and Daumier.
-- In July he described the plain as "vast fields of {{wheat|what crop?}} under turbulent skies".
+- In July Van Gogh described the plain as "vast fields of {{wheat|what crop?}} under turbulent skies".
 - Hulsker links Wheatfield with Crows to "melancholy and extreme {{loneliness|what feeling?}}".
-- Besides oil paintings, in June 1890 he made his only {{etching|what kind of print?}}, a portrait of Dr. Gachet.
+- Besides oil paintings, in June 1890 Van Gogh made his only {{etching|what kind of print?}}, a portrait of Dr. Gachet.
 
 ## Death
 related: Auvers-sur-Oise
 - On 27 July 1890, aged {{37|how old?}}, Van Gogh shot himself in the chest.
-- He walked back to the {{Auberge Ravoux|which inn?}}, where he was attended by two doctors, one of them Dr. Gachet.
-- The next morning {{Theo|who?}} rushed to his side and found him in good spirits.
-- He died in the early hours of {{29 July|when?}}, with infection from the wound.
+- Van Gogh walked back to the {{Auberge Ravoux|which inn?}}, where he was attended by two doctors, one of them Dr. Gachet.
+- The next morning {{Theo|who?}} rushed to Van Gogh's side and found him in good spirits.
+- Van Gogh died in the early hours of {{29 July|when?}}, with infection from the wound.
 - According to Theo, Vincent's last words were: "The {{sadness|what feeling?}} will last forever."
-- He was buried on 30 July in the cemetery of {{Auvers-sur-Oise|which village?}}.
+- Van Gogh was buried on 30 July in the cemetery of {{Auvers-sur-Oise|which village?}}.
 native: Auvers-sur-Oise (French)
-- Theo died only {{six months|how long?}} later, in January 1891; in 1914 his widow had him reburied beside Vincent.
-- Experts have suggested bipolar disorder, acute intermittent {{porphyria|what illness?}} and temporal-lobe epilepsy; the consensus is that he had an episodic condition with periods of normal functioning.
+- Theo died only {{six months|how long?}} later, in January 1891; in 1914 Theo's widow, Jo van Gogh-Bonger, had Theo reburied beside Vincent van Gogh.
+- Experts have suggested bipolar disorder, acute intermittent {{porphyria|what illness?}} and temporal-lobe epilepsy; the consensus is that Van Gogh had an episodic condition with periods of normal functioning.
 
 ## Name it: Auvers, 1890
 related: Auvers-sur-Oise
@@ -61,7 +61,7 @@ native: Portrait du docteur Gachet (French)
 ![Wheatfield with Crows (1890)](commons:Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg)
 native: Korenveld met kraaien (Dutch)
 > Painted in Auvers-sur-Oise, July 1890 · Oil on canvas · 50.5 × 103 cm · Van Gogh Museum, Amsterdam
-- Which of his works is this? [picture] :: Daubigny's Garden
+- Which of Van Gogh's works is this? [picture] :: Daubigny's Garden
 ![Daubigny's Garden (1890)](commons:Van Gogh - Der Garten von Daubigny1.jpeg)
 > Painted in Auvers-sur-Oise, July 1890 · Oil on canvas · 50 × 101.5 cm · Kunstmuseum Basel
 - Identify this painting. [picture] :: Tree Roots
@@ -70,14 +70,14 @@ native: Korenveld met kraaien (Dutch)
 
 ## About the paintings
 related: Auvers-sur-Oise
-- In his portrait of Dr. Gachet, a sprig of {{foxglove|what plant?}}, a heart medicine, lies on the table, and the doctor's head rests sadly on his hand.
+- In Van Gogh's portrait of Dr. Gachet, a sprig of {{foxglove|what plant?}}, a heart medicine, lies on the table, and the doctor's head rests sadly on his hand.
 ![Portrait of Dr. Gachet (1890)](commons:Vincent van Gogh - Dr Paul Gachet - Google Art Project.jpg)
 - The Church at Auvers shows the Gothic church of {{Auvers-sur-Oise|which village?}}, which still stands.
 ![The Church at Auvers (1890)](commons:Vincent van Gogh - The Church in Auvers-sur-Oise, View from the Chevet - Google Art Project.jpg)
 native: Auvers-sur-Oise (French)
-- In July he wrote that he was absorbed in the immense plain at Auvers, "boundless as the {{sea|what?}}".
+- In July Van Gogh wrote that he was absorbed in the immense plain at Auvers, "boundless as the {{sea|what?}}".
 ![The Plain of Auvers (1890)](commons:The Plain of Auvers - Vincent van Gogh - Google Cultural Institute.jpg)
-- He described the wheat fields of Auvers as representing his "sadness and extreme {{loneliness|what feeling?}}"; Wheatfield with Crows is from July 1890.
+- Van Gogh described the wheat fields of Auvers as representing his "sadness and extreme {{loneliness|what feeling?}}"; Wheatfield with Crows is from July 1890.
 ![Wheatfield with Crows (1890)](commons:Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg)
 - Daubigny's Garden shows the garden of the landscape painter {{Charles-François Daubigny|who?}}, who had moved to Auvers in 1861; one of Van Gogh's two versions is likely his last work.
 ![Daubigny's Garden (1890)](commons:Van Gogh - Der Garten von Daubigny1.jpeg)

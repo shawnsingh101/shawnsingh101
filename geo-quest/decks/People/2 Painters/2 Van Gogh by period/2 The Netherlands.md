@@ -22,26 +22,26 @@ Dark browns, olives and grays; peasants with heavy hands and faces; thick, muddy
 
 ## The Hague
 related: The Hague, Etten
-- In 1881 he proposed to his widowed cousin {{Kee Vos-Stricker|who?}}, who refused him with the words "No, nay, never".
+- In 1881 Van Gogh proposed to his widowed cousin {{Kee Vos-Stricker|who?}}, who refused him with the words "No, nay, never".
 native: Cornelia Vos-Stricker (Dutch)
-- To "see her for as long as I can keep my hand in the flame", he held his {{left hand|what?}} over a lamp after she refused to meet him.
-- In The Hague he was taught by {{Anton Mauve|who?}}, a successful painter and his second cousin, who introduced him to watercolor.
+- To "see her for as long as I can keep my hand in the flame", Van Gogh held his {{left hand|what?}} over a lamp after she refused to meet him.
+- In The Hague Van Gogh was taught by {{Anton Mauve|who?}}, a successful painter and his second cousin, who introduced him to watercolor.
 native: Anton Mauve (Dutch)
 - Van Gogh and Mauve fell out, possibly over whether to draw from plaster casts or from {{living models|what?}} hired from the street.
-- In 1882 he first painted with {{oil paints|what?}}, bought with money borrowed from Theo, and was surprised by how good the results were.
-- In January 1882 he met {{Sien Hoornik|who?}}, a pregnant woman with a young daughter, and took them into his home.
-- In late 1883 he left Sien; his {{father|whose pressure?}} had pressed him to abandon her and her children.
+- In 1882 Van Gogh first painted with {{oil paints|what?}}, bought with money borrowed from Theo, and was surprised by how good the results were.
+- In January 1882 Van Gogh met {{Sien Hoornik|who?}}, a pregnant woman with a young daughter, and took them into his home.
+- In late 1883 Van Gogh left Sien; his {{father|whose pressure?}} had pressed him to abandon her and her children.
 
 ## Leaving The Hague
 related: Drenthe, Nuenen
-- In September 1883 he moved to {{Drenthe|which region?}} in the northern Netherlands, then, driven by loneliness, to his parents in Nuenen.
-- In Nuenen he sketched and painted {{weavers|which craftsmen?}} and their cottages, working outside and very quickly.
-- Margot Begemann, a neighbor's daughter ten years older than he, fell in love with him and, when their families refused to let them marry, took an overdose of {{strychnine|what poison?}} but survived.
-- His father died of a {{heart attack|what?}} on 26 March 1885.
-- During his two years in Nuenen he made nearly {{200|how many?}} oil paintings, in sombre earth tones, especially dark brown.
-- In 1885 a dealer in Paris was interested, but Theo thought his work too {{dark|what color problem?}} and not in keeping with the bright style of Impressionism.
-- His work was first shown publicly in August 1885 in the shop windows of the dealer {{Leurs|which dealer?}} in The Hague.
-- When one of his young peasant sitters became pregnant, Van Gogh was accused of the blame and the village {{priest|who?}} forbade parishioners to model for him.
+- In September 1883 Van Gogh moved to {{Drenthe|which region?}} in the northern Netherlands, then, driven by loneliness, to his parents in Nuenen.
+- In Nuenen Van Gogh sketched and painted {{weavers|which craftsmen?}} and their cottages, working outside and very quickly.
+- Margot Begemann, a neighbor's daughter ten years older than Van Gogh, fell in love with him and, when their families refused to let them marry, took an overdose of {{strychnine|what poison?}} but survived.
+- Van Gogh's father died of a {{heart attack|what?}} on 26 March 1885.
+- During Van Gogh's two years in Nuenen he made nearly {{200|how many?}} oil paintings, in sombre earth tones, especially dark brown.
+- In 1885 a dealer in Paris was interested, but Theo thought Van Gogh's work too {{dark|what color problem?}} and not in keeping with the bright style of Impressionism.
+- Van Gogh's work was first shown publicly in August 1885 in the shop windows of the dealer {{Leurs|which dealer?}} in The Hague.
+- When one of Van Gogh's young peasant sitters became pregnant, Van Gogh was accused of being responsible, and the village {{priest|who?}} forbade parishioners to model for him.
 
 ## Name it: Nuenen, 1884–85
 related: Nuenen
@@ -64,16 +64,16 @@ related: Nuenen
 ![Still Life with Bible (1885)](commons:Still Life with Bible - Stilleven met bijbel - Vincent van Gogh.png)
 native: Stilleven met bijbel (Dutch)
 > Painted in Nuenen, October 1885 · Oil on canvas · 65.7 × 78.5 cm · Van Gogh Museum, Amsterdam
-- Which of his works is this? [picture] :: The Potato Eaters
+- Which of Van Gogh's works is this? [picture] :: The Potato Eaters
 ![The Potato Eaters (1885)](commons:Vincent van Gogh - The potato eaters - Google Art Project.jpg)
 native: De aardappeleters (Dutch)
 > Painted in Nuenen, April 1885 · Oil on canvas · 82 × 114 cm · Van Gogh Museum, Amsterdam
 
 ## About the paintings
 related: Nuenen
-- In Nuenen he painted and drew {{weavers|which craftsmen?}} at their looms, in the cottages where they worked.
+- In Nuenen Van Gogh painted and drew {{weavers|which craftsmen?}} at their looms, in the cottages where they worked.
 ![The Weaver (1884)](commons:Vincent van Gogh - Weaver - Google Art Project.jpg)
-- The Parsonage Garden at Nuenen, painted at his parents' home, was {{stolen|what happened to it?}} from a museum in 2020.
+- The Parsonage Garden at Nuenen, painted at Van Gogh's parents' home, was {{stolen|what happened to it?}} from a museum in 2020.
 ![The Parsonage Garden at Nuenen (1884)](commons:Van Gogh - The Parsonage Garden at Nuenen.jpg)
 - In Still Life with Bible, a large Bible stands open beside a small yellow copy of Émile Zola's novel {{La Joie de vivre|which novel?}}.
 ![Still Life with Bible (1885)](commons:Still Life with Bible - Stilleven met bijbel - Vincent van Gogh.png)
