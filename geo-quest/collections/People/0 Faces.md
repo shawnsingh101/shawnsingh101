@@ -13,6 +13,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 
 ## Post-Impressionism
 - Q5582 Vincent van Gogh
+- Q37693 Paul Gauguin
 
 ## Abstract Expressionism
 - Q374492 Franz Kline
