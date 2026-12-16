@@ -1,0 +1,44 @@
+name: GeoQuest weekly briefing
+
+# Monday morning: the week in numbers, what was released since the last briefing, where things stand, and a technocratic read.
+# Uses the dashboard data (refreshed nightly). Same secrets as the release watch.
+on:
+  schedule:
+    - cron: '0 12 * * 1'   # 8 AM ET in summer, 7 AM in winter
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: geo-quest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Build the briefing
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/weekly-report.mjs --out="$RUNNER_TEMP/reports"
+      - name: Email it
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+        run: node scripts/send-email.mjs "$RUNNER_TEMP/reports"
+      - name: Remember what was reported
+        run: |
+          if git diff --quiet -- data/report-snapshot.json; then exit 0; fi
+          git config user.name "geoquest-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/report-snapshot.json
+          git commit -m "GeoQuest: weekly briefing snapshot"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push

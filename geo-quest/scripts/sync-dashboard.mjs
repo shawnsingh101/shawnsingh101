@@ -69,6 +69,10 @@ function yoy(s) {
 }
 
 const sections = [];
+// FAST MODE (release alerts): ONLY=inflation,producer,jobs,growth,rates,treasury,markets refreshes just those cards (all FRED, about a
+// minute) and merges them into the existing file, so a fresh CPI or jobs number is on the dashboard minutes after it is released.
+const ONLY = process.env.ONLY ? new Set(process.env.ONLY.split(',')) : null;
+const on = (...ids) => !ONLY || ids.some(i => ONLY.has(i));
 const PARTNER = { USA: 'United States', 'Russian Federation': 'Russia', 'Rep. of Korea': 'South Korea', 'Türkiye': 'Türkiye', 'United Rep. of Tanzania': 'Tanzania', 'China, Hong Kong SAR': 'Hong Kong', 'Viet Nam': 'Vietnam', 'Iran (Islamic Rep. of)': 'Iran', 'Bolivarian Rep. of Venezuela': 'Venezuela', 'United Kingdom': 'United Kingdom', 'Dem. Rep. of the Congo': 'DR Congo' };
 // EIA uses ISO alpha-3 codes for partner countries.
 const COUNTRY3 = { CAN: 'Canada', MEX: 'Mexico', VEN: 'Venezuela', BRA: 'Brazil', GUY: 'Guyana', SAU: 'Saudi Arabia', IRQ: 'Iraq', COL: 'Colombia', ECU: 'Ecuador', NGA: 'Nigeria', NLD: 'Netherlands', JPN: 'Japan', CHN: 'China', KOR: 'South Korea', IND: 'India', GBR: 'United Kingdom', FRA: 'France', DEU: 'Germany', ITA: 'Italy', ESP: 'Spain', SGP: 'Singapore', PAN: 'Panama', CHL: 'Chile', PER: 'Peru', ARG: 'Argentina', TWN: 'Taiwan', THA: 'Thailand', NOR: 'Norway', RUS: 'Russia', KWT: 'Kuwait', ARE: 'United Arab Emirates', LBY: 'Libya', AGO: 'Angola', DZA: 'Algeria', GTM: 'Guatemala', DOM: 'Dominican Republic', BHS: 'Bahamas', TTO: 'Trinidad and Tobago', JAM: 'Jamaica', HND: 'Honduras', SLV: 'El Salvador', CRI: 'Costa Rica', NIC: 'Nicaragua', CUW: 'Curaçao', ABW: 'Aruba', VIR: 'US Virgin Islands', PRI: 'Puerto Rico', BEL: 'Belgium', TUR: 'Türkiye', ISR: 'Israel', EGY: 'Egypt', AUS: 'Australia', NZL: 'New Zealand', VNM: 'Vietnam', IDN: 'Indonesia', MYS: 'Malaysia', PHL: 'Philippines', KAZ: 'Kazakhstan', GAB: 'Gabon', CMR: 'Cameroon', GNQ: 'Equatorial Guinea', COG: 'Republic of the Congo', TCD: 'Chad', GHA: 'Ghana', SEN: 'Senegal', CIV: 'Ivory Coast', MAR: 'Morocco', TUN: 'Tunisia', POL: 'Poland', SWE: 'Sweden', DNK: 'Denmark', FIN: 'Finland', PRT: 'Portugal', GRC: 'Greece', IRL: 'Ireland', CHE: 'Switzerland', AUT: 'Austria', URY: 'Uruguay', PRY: 'Paraguay', BOL: 'Bolivia', HTI: 'Haiti', BRB: 'Barbados', BMU: 'Bermuda', CYM: 'Cayman Islands', SUR: 'Suriname', LCA: 'Saint Lucia', GRD: 'Grenada', ATG: 'Antigua and Barbuda', VCT: 'Saint Vincent', KNA: 'Saint Kitts and Nevis', DMA: 'Dominica', BLZ: 'Belize' };
@@ -125,35 +129,35 @@ async function yoyRow(id, name) {
 }
 
 console.log('Markets…');
-sections.push({ id: 'markets', title: 'Markets', mode: 'pct', source: 'FRED (S&P Dow Jones Indices, Nasdaq, Cboe)',
+if (on('markets')) sections.push({ id: 'markets', title: 'Markets', mode: 'pct', source: 'FRED (S&P Dow Jones Indices, Nasdaq, Cboe)',
   rows: await series([['SP500', 'S&P 500', ''], ['DJIA', 'Dow Jones', ''], ['NASDAQCOM', 'Nasdaq', ''], ['VIXCLS', 'VIX', '']], 'pct') });
 console.log('Oil…');
-sections.push({ id: 'oil', title: 'Oil', mode: 'pct', source: 'FRED (US Energy Information Administration)',
+if (on('oil')) sections.push({ id: 'oil', title: 'Oil', mode: 'pct', source: 'FRED (US Energy Information Administration)',
   rows: await series([['DCOILWTICO', 'WTI crude', '$/barrel'], ['DCOILBRENTEU', 'Brent crude', '$/barrel']], 'pct') });
 console.log('Treasury yields…');
-sections.push({ id: 'treasury', title: 'US Treasury yields', mode: 'pp', source: 'FRED (US Treasury)', note: 'Changes are in percentage points.',
+if (on('treasury')) sections.push({ id: 'treasury', title: 'US Treasury yields', mode: 'pp', source: 'FRED (US Treasury)', note: 'Changes are in percentage points.',
   rows: await series([['DGS1MO', '1 month', '%'], ['DGS1', '1 year', '%'], ['DGS2', '2 years', '%'], ['DGS5', '5 years', '%'], ['DGS10', '10 years', '%'], ['DGS30', '30 years', '%']], 'pp') });
 console.log('Policy rates…');
-sections.push({ id: 'rates', title: 'Policy & money-market rates', mode: 'pp', source: 'FRED (Federal Reserve, NY Fed, ECB)', note: 'Changes are in percentage points.',
+if (on('rates')) sections.push({ id: 'rates', title: 'Policy & money-market rates', mode: 'pp', source: 'FRED (Federal Reserve, NY Fed, ECB)', note: 'Changes are in percentage points.',
   rows: await series([['DFF', 'Fed funds (effective)', '%'], ['SOFR', 'SOFR', '%'], ['ECBDFR', 'ECB deposit rate', '%'], ['ECBMRRFR', 'ECB main refi rate', '%'],
     ['MORTGAGE30US', '30-year mortgage', '%'], ['MORTGAGE15US', '15-year mortgage', '%']], 'pp') });
 
 console.log('Inflation & jobs…');
 const infl = [];
-for (const [id, name] of [['CPIAUCSL', 'CPI (headline)'], ['CPILFESL', 'Core CPI (excl. food & energy)'], ['PCEPI', 'PCE prices (headline)'], ['PCEPILFE', 'Core PCE (the Fed\'s 2% target)']]) {
+if (on('inflation', 'producer')) for (const [id, name] of [['CPIAUCSL', 'CPI (headline)'], ['CPILFESL', 'Core CPI (excl. food & energy)'], ['PCEPI', 'PCE prices (headline)'], ['PCEPILFE', 'Core PCE (the Fed\'s 2% target)']]) {
   const s = await fred(id);
   const yh = s?.length ? s.map((x, i) => { const ref = onOrBefore(s, back(x.date, { years: 1 })); return ref && ref.date < x.date ? [x.date, +((100 * (x.value - ref.value)) / ref.value).toFixed(2)] : null; }).filter(Boolean) : [];
   infl.push(s?.length ? { id, name, unit: '% y/y', ...yoy(s), hist: yh } : { id, name, missing: true });
 }
-sections.push({ id: 'inflation', title: 'US inflation', kind: 'yoy', source: 'FRED (BLS, BEA)', rows: infl });
+if (infl.length) sections.push({ id: 'inflation', title: 'US inflation', kind: 'yoy', source: 'FRED (BLS, BEA)', rows: infl });
 const jobs = [];
-{ const s = await fred('UNRATE'); if (s?.length) jobs.push({ id: 'UNRATE', name: 'Unemployment rate', unit: '%', value: s.at(-1).value, prev: s.at(-2).value, asOf: s.at(-1).date, hist: s.map(x => [x.date, x.value]) }); }
-{ const s = await fred('CES0500000003', 3); if (s?.length) jobs.push({ id: 'CES0500000003', name: 'Average hourly earnings, total private', unit: '$', value: s.at(-1).value, prev: s.at(-2).value, asOf: s.at(-1).date, yoy: yoy(s).value }); }
-sections.push({ id: 'jobs', title: 'US jobs', kind: 'monthly', source: 'FRED (BLS)', rows: jobs });
+if (on('jobs')) { const s = await fred('UNRATE'); if (s?.length) jobs.push({ id: 'UNRATE', name: 'Unemployment rate', unit: '%', value: s.at(-1).value, prev: s.at(-2).value, asOf: s.at(-1).date, hist: s.map(x => [x.date, x.value]) }); }
+if (on('jobs')) { const s = await fred('CES0500000003', 3); if (s?.length) jobs.push({ id: 'CES0500000003', name: 'Average hourly earnings, total private', unit: '$', value: s.at(-1).value, prev: s.at(-2).value, asOf: s.at(-1).date, yoy: yoy(s).value }); }
+if (jobs.length) sections.push({ id: 'jobs', title: 'US jobs', kind: 'monthly', source: 'FRED (BLS)', rows: jobs });
 
 // ---- producer prices vs consumer prices: are producers still passing costs on? ----
 console.log('Producer prices…');
-{
+if (on('producer')) {
   const ppi = await yoyRow('PPIFIS', 'PPI, final demand'), core = await yoyRow('PPICOR', 'Core PPI (excl. food, energy, trade)');
   const cpi = infl.find(r => r.id === 'CPIAUCSL');
   const rows = [ppi, core, cpi ? { ...cpi, name: 'CPI (consumers)' } : { id: 'CPIAUCSL', name: 'CPI (consumers)', missing: true }];
@@ -168,9 +172,18 @@ console.log('Producer prices…');
 
 // ---- growth, jobs and sentiment ----
 console.log('Growth & sentiment…');
-sections.push({ id: 'growth', title: 'Growth, jobs and sentiment', kind: 'level', source: 'FRED (BEA, BLS, Department of Labor, University of Michigan)',
+if (on('growth')) sections.push({ id: 'growth', title: 'Growth, jobs and sentiment', kind: 'level', source: 'FRED (BEA, BLS, Department of Labor, University of Michigan)',
   rows: await levelRows([['A191RL1Q225SBEA', 'Real GDP growth, annualized', '%'], ['PAYEMS', 'Jobs added in the month', 'k', { transform: 'diff' }], ['ICSA', 'New jobless claims (weekly)', 'k', { scale: 0.001 }],
     ['JTSJOL', 'Job openings', 'k'], ['UMCSENT', 'Consumer sentiment (Michigan)', 'index']]) });
+
+if (ONLY) { // fast mode ends here: merge what was refreshed into the existing file and stop
+  const old = JSON.parse(readFileSync(OUT, 'utf8'));
+  for (const n of sections) { const i = old.sections.findIndex(x => x.id === n.id); if (i >= 0) old.sections[i] = n; else old.sections.push(n); }
+  old.updated = new Date().toISOString();
+  writeFileSync(OUT, JSON.stringify(old) + '\n');
+  console.log(`Fast refresh: ${sections.map(x => x.id).join(', ')}`);
+  process.exit(0);
+}
 
 // ---- household and consumer credit ----
 console.log('Credit…');

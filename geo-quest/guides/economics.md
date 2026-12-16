@@ -16,3 +16,18 @@
   superscripts and subscripts match the words (nominal vs. real, 1 vs. 2).
 - **Math is KaTeX**, bundled; the audit renders every formula. Numbers in "going further" cards are computed.
 - **Next**: typed math answers (MathLive), checked by the app's Python (SymPy), for problem sets.
+
+## Dashboard alerts and reports
+
+- **Release watch** (`scripts/release-watch.mjs`, workflow `geo-quest-release-watch.yml`): every 5 minutes in the hours US data comes out, it
+  looks for a new CPI, PPI, jobs report or FOMC statement (FRED for the BLS numbers; the Fed's press feed for the Fed). On a new one it
+  refreshes just those dashboard cards (`ONLY=…` fast mode of `sync-dashboard.mjs`, about a minute), emails a flash report, commits the
+  numbers and redeploys. State is `data/release-state.json` (run `--seed` once so old releases don't fire).
+- **Weekly briefing** (`scripts/weekly-report.mjs`, Monday): the week in markets, what was released since the last one
+  (`data/report-snapshot.json`), where things stand, and a read of it all.
+- **Reports** are laid out in `scripts/lib/report.mjs`. The analysis is rules-based; with the `ANTHROPIC_API_KEY` secret, Claude writes it from
+  the same numbers and may use no others. Never put the recipient in the repo (it is public): secrets `SMTP_USER`, `SMTP_PASS` (a Gmail
+  app password), `ALERT_TO`. With no secrets, the jobs still update the data and log what they would have sent.
+- Test: `node scripts/release-watch.mjs --force=cpi --dry-run --out=DIR` (needs `NODE_USE_ENV_PROXY=1` in the cloud sandbox), then
+  `node scripts/send-email.mjs DIR --dry-run`.
+- Not built: BEA's GDP and PCE releases (no calendar source yet), a BLS API check (the BLS website blocks automated requests; FRED is minutes slower).

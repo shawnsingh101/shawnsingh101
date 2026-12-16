@@ -1,0 +1,67 @@
+name: GeoQuest release watch
+
+# Every 5 minutes during the hours when US data comes out (8:30 AM ET for CPI, PPI and jobs; 2 PM ET for the Fed), look for
+# a NEW release. When one lands: refresh the cards it touches, email a flash report, commit the new numbers and redeploy.
+# Most runs find nothing and finish in seconds. GitHub's scheduler can run a few minutes late.
+# Secrets (Settings > Secrets and variables > Actions): SMTP_USER, SMTP_PASS (Gmail app password), ALERT_TO. Optional:
+# ANTHROPIC_API_KEY (Claude writes the analysis; without it a rules-based note is used), FRED_KEY.
+on:
+  schedule:
+    - cron: '*/5 12-15 * * 1-5'   # 8 AM to noon ET in summer, 7 to 11 AM in winter
+    - cron: '*/5 18-20 * * 1-5'   # 2 PM Fed decisions: 2 to 4 PM ET in summer, 1 to 3 PM in winter
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Test: pretend this release just came out (cpi, ppi, jobs or fomc)'
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: geo-quest-release-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: geo-quest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Look for a new release
+        env:
+          FRED_KEY: ${{ secrets.FRED_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: node scripts/release-watch.mjs --out="$RUNNER_TEMP/reports" ${FORCE:+--force=$FORCE}
+      - name: Email the flash report
+        run: |
+          if ls "$RUNNER_TEMP"/reports/*.json >/dev/null 2>&1; then
+            npm ci --no-audit --no-fund
+            node scripts/send-email.mjs "$RUNNER_TEMP/reports"
+          else
+            echo "Nothing new."
+          fi
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+      - name: Commit the new numbers and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- public/data/dashboard.json data/release-state.json; then echo "No changes."; exit 0; fi
+          git config user.name "geoquest-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/dashboard.json data/release-state.json
+          git commit -m "GeoQuest: new data release"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
+          gh workflow run geo-quest-pages.yml --ref "${GITHUB_REF_NAME}"
