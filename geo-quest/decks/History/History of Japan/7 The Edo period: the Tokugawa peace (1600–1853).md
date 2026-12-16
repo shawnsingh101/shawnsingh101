@@ -36,6 +36,7 @@ related: Japan
 - The greatest master of haiku was {{Matsuo Bashō|who?}}.
 ![Bashō meets two farmers celebrating the mid-autumn moon festival in a print from Yoshitoshi's One Hundred Aspects of the Moon. The haiku reads: "Since the crescent moon, I have been waiting for tonight."](commons:Poet-Basho-and-Moon Festival-Tsukioka-Yoshitoshi-1891.png)
 - The shogunate used Neo-{{Confucianism|which philosophy?}} to divide society into four classes.
+![Edo neo-Confucianism](commons:木鐸 --- Confucian wooden-clapper bell.svg)
 - The samurai claimed to follow {{bushido|what?}}, "the way of the warrior."
 ![A samurai in his armor in the 1860s](commons:Koboto Santaro, a Japanese military commander Wellcome V0037661.jpg)
 - Japanese scholars studied Western science through Dutch books, called {{rangaku|what?}}, "Dutch learning."

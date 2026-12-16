@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Japan article. Written from Wikipedia, De
 related: Tokyo, Japan
 - In 1869 Edo was renamed {{Tokyo|which city?}}, "eastern capital," and the imperial family moved there.
 - The real power belonged to the Meiji oligarchs, former samurai from Chōshū and {{Satsuma|which domain?}}.
+![Satsuma ware](commons:Tea Storage Jar with Paulownia and Thunder Pattern LACMA M.2007.130a-b.jpg)
 - The government replaced the daimyō domains with {{prefectures|what?}}.
 - Writer {{Fukuzawa Yukichi|who?}} was a leading advocate of Westernization.
 ![Fukuzawa Yukichi](commons:Fukuzawa Yukichi 1891 (cropped).jpg)

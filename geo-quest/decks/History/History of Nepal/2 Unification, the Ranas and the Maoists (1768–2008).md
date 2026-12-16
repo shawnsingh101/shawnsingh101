@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Nepal article. Written from Wikipedia, De
 ## Unification and the Ranas
 related: Nepal, India, China
 - Modern Nepal was unified by Prithvi Narayan Shah, ruler of {{Gorkha|which principality?}}.
+![Gorkha kingdom](commons:Sugauli Treaty cessions.png)
 - Prithvi Narayan Shah began his conquest in 1744 by taking {{Nuwakot|which town?}}.
 - Prithvi Narayan Shah described Nepal's geopolitical position as "a {{yam|what?}} between two boulders".
 - The Anglo-Nepalese War was fought from {{1814|which year?}} to 1816, and Nepal suffered substantial losses.
