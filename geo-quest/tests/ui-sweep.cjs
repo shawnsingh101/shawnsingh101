@@ -17,15 +17,15 @@ const SHOTS = process.env.SHOTS ?? '/tmp/';
     // The list view (Atlas) is inside Map; the Dashboard is a card in the Library.
     if (process.env.SWEEP_LOG) require("fs").appendFileSync(process.env.SWEEP_LOG, [name, 'The list view (Atlas) is inside Map; the', new Date().toISOString().slice(11, 19)].join(" ") + "\n");
     await page.click('.tabs >> text=Map'); await page.click('.view-switch >> text=List'); await page.waitForTimeout(500);
-    await page.click('.tabs >> text=Library'); await page.locator('.subject-card', { hasText: 'Dashboard' }).click(); await page.waitForTimeout(700);
+    await page.click('.tabs >> text=Library'); await page.locator('.always-on .chip', { hasText: 'Dashboard' }).click(); await page.waitForTimeout(700);
     // Library: every subject opens, has content
     if (process.env.SWEEP_LOG) require("fs").appendFileSync(process.env.SWEEP_LOG, [name, 'Library: every subject opens, has conten', new Date().toISOString().slice(11, 19)].join(" ") + "\n");
     await page.click('.tabs >> text=Library'); await page.waitForTimeout(300);
-    const subjects = await page.$$eval('.subject-card b', e => e.map(x => x.textContent));
+    const subjects = await page.$$eval('.dtile-name', e => e.map(x => x.textContent));
     for (const s of subjects) {
       if (s === 'Dashboard') continue;
       await page.click('.tabs >> text=Library'); await page.waitForTimeout(200);
-      await page.locator('.subject-card', { hasText: s }).first().click(); await page.waitForTimeout(300);
+      await page.locator('.dtile', { hasText: s }).first().click(); await page.waitForTimeout(300);
       // Geography's sections start closed until you're learning something in them: open the first one.
       if (!(await page.$('.skill, .deck-row'))) { await page.locator('.section-row').first().click({ timeout: 3000 }).catch(() => {}); await page.waitForTimeout(300); }
       const skills = await page.$$eval('.skill, .deck-row', e => e.length);

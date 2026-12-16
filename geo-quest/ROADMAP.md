@@ -15,7 +15,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
-- **History tidy-up, owner request 2026-12-16 (v1.168)**: History folders now sit on seven shelves (`HISTORY_SHELVES` in `src/notes.ts`; display only, ids unchanged). About 110 cards across History were reworded to stand alone (the audit only catches "That/Its…" openers; `scripts/suggest-pictures.mjs` is new for finding pictures). Open: (1) pictures: Turkey, Nepal, Bangladesh, Sri Lanka and most other History decks have none yet; run the suggester per deck and let the owner approve; (2) Library front page redesign: mock-up "Library districts" shown to the owner (six districts, tile size by card count, a resume row), waiting on their yes before it is built in `src/views/Tree.tsx`.
+- **History tidy-up, owner request 2026-12-16 (v1.168)**: History folders now sit on seven shelves (`HISTORY_SHELVES` in `src/notes.ts`; display only, ids unchanged). About 110 cards across History were reworded to stand alone (the audit only catches "That/Its…" openers; `scripts/suggest-pictures.mjs` is new for finding pictures). Open: (1) pictures: Turkey, Nepal, Bangladesh, Sri Lanka and most other History decks have none yet; run the suggester per deck and let the owner approve; (2) Library front page: built v1.169 (districts in `src/subjects.ts` `DISTRICTS`/`SHORT`; a new subject not listed there lands in "More"). `npm run sweep` takes over 20 minutes here; its Library selectors were updated but it did not finish, so a focused check opened all 33 subject tiles at both sizes.
 
 - **AI queue** (done, v1.136–1.142; see the AI entry below): Dante life deck, AI people, History of AI, how AI works, companies, cross-links. The old `QUEUE-ai.md` is now only a record.
 

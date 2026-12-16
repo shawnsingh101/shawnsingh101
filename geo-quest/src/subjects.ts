@@ -21,3 +21,27 @@ export const SUBJECTS: Subject[] = [
 export const subjectOfSection = (sec: string) => { const top = sectionChain(sec)[0]; return SUBJECTS.find(s => s.sections().includes(top)) ?? SUBJECTS[0]; };
 export const isGeography = (sec: string) => subjectOfSection(sec).id === 'geography';
 export { CONTINENTS };
+
+/**
+ * The Library's front page groups subjects into districts instead of one long grid. A subject not listed here lands in
+ * "More", so a new folder under decks/ shows up by itself. `short` is the one line on its tile (the longer `blurb`
+ * stays for search and other screens).
+ */
+export const DISTRICTS: { id: string; name: string; tagline: string; hue: string; subjects: string[] }[] = [
+  { id: 'world', name: 'The world', tagline: 'Where things are and what happened', hue: '#2f6fde', subjects: ['Geography', 'History', 'People', 'Languages', 'Earth history', 'Anthropology'] },
+  { id: 'arts', name: 'Arts and letters', tagline: 'What people made', hue: '#c2376a', subjects: ['Art', 'Music', 'Literature', 'Books', 'Architecture', 'Film', 'Poetry'] },
+  { id: 'ideas', name: 'Ideas', tagline: 'How people have thought about it all', hue: '#6b4fd0', subjects: ['Philosophy', 'Religion', 'Critical theory', 'Political thought', 'Psychology', 'Sociology'] },
+  { id: 'power', name: 'Power and money', tagline: 'How states and markets work', hue: '#c7720f', subjects: ['Government', 'International relations', 'Economics', 'Policy', 'Foreign Service'] },
+  { id: 'science', name: 'Science and technology', tagline: 'How the world and our tools work', hue: '#1e8a5f', subjects: ['Life', 'Math', 'Science', 'Artificial intelligence', 'Computer science', 'Cybersecurity'] },
+  { id: 'life', name: 'Everyday life', tagline: 'Things you use', hue: '#7a7a1e', subjects: ['Home systems', 'Food & drink', 'Games'] },
+];
+export const SHORT: Record<string, string> = {
+  Geography: 'Countries, capitals, flags, rivers, mountains', History: 'By region, by era, by person', People: 'Faces, lives and why they matter', Languages: 'Your first 250 words, with sound',
+  'Earth history': 'Eons, eras and the rock record', Anthropology: 'How cultures differ and what they share', Art: 'Famous works, named from the picture', Music: 'Hear it, name the piece',
+  Literature: 'What great writers wrote and meant', Books: 'Essential reading, shelved by topic', Architecture: 'Famous buildings and tours', Film: 'Directors and what their films show', Poetry: 'Poems to say line by line',
+  Philosophy: 'From the Presocratics to Nietzsche', Religion: 'Sacred places, texts and practice', 'Critical theory': 'Saussure to Butler', 'Political thought': 'Revolutionaries and what they argued',
+  Psychology: 'How the mind has been explained', Sociology: 'How societies hold together', Government: 'Constitution, branches, departments', 'International relations': 'Why states go to war',
+  Economics: 'Macro, trade and markets', Policy: 'What governments decide, by topic', 'Foreign Service': 'Interview prep and consular facts', Life: 'The tree of life, branch by branch',
+  Math: 'From functions to integrals', Science: 'Biology, physics, astronomy', 'Artificial intelligence': 'Models, companies and people', 'Computer science': 'Python and how apps are built',
+  Cybersecurity: 'Security+ from the ground up', 'Home systems': 'How a house works, part by part', 'Food & drink': 'Cocktails, spirits, wine', Games: 'Blackjack, craps and strategy',
+};

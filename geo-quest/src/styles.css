@@ -1557,3 +1557,30 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .recall-answer .say-wrap { margin-left: .4rem; vertical-align: middle; }
 .recall-roman { display: block; font-size: .85rem; font-style: italic; color: var(--accent); margin-top: .1rem; }
 .recall-whole { display: flex; align-items: center; gap: .5rem; justify-content: center; margin: .5rem 0 0; color: var(--muted); font-size: .9rem; }
+
+/* ---- Library districts ---- */
+.resume h2, .district-head h2 { margin: 0; }
+.resume h2 { font: 600 .75rem var(--font); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 1rem 0 .5rem; }
+.resume-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: .6rem; }
+.resume-card { display: flex; align-items: center; gap: .8rem; text-align: left; border: 0; border-radius: 16px; padding: .8rem 1rem; background: var(--ink); color: var(--bg); }
+.resume-card .grow { display: flex; flex-direction: column; min-width: 0; } .resume-card small { opacity: .75; }
+.resume-ring { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; }
+.resume-ring i { font-style: normal; font-size: .7rem; font-weight: 600; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); }
+.district-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1rem 0; }
+.district-chips .chip { min-height: 40px; padding: .4rem .9rem; font-size: .88rem; }
+.district { margin: 0 0 1.6rem; }
+.district-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .9rem; margin-bottom: .6rem; }
+.district-head h2 { font: 600 1.55rem var(--serif); color: var(--d); } .district-head .count { margin-left: auto; }
+.district-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); grid-auto-flow: dense; gap: .7rem; }
+.dtile { display: flex; flex-direction: column; gap: .4rem; align-items: flex-start; text-align: left; min-height: 140px; padding: .9rem; border: 0; border-radius: 18px; color: var(--ink);
+  background: color-mix(in srgb, var(--d) 13%, var(--surface)); transition: transform .15s, box-shadow .15s; }
+.dtile:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.dtile.big { grid-column: span 2; }
+.dtile-top { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; }
+.dtile-mark { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--d); color: #fff; }
+.dtile-name { font: 600 1.2rem/1.15 var(--serif); } .dtile.big .dtile-name { font-size: 1.5rem; }
+.dtile-blurb { color: var(--muted); font-size: .82rem; line-height: 1.35; }
+.dtile-foot { margin-top: auto; width: 100%; display: flex; flex-direction: column; gap: .3rem; } .dtile-foot small { color: var(--muted); font-size: .75rem; }
+.dtile .mini-bar { background: color-mix(in srgb, var(--surface) 70%, transparent); } .dtile .mini-bar i { background: var(--d); }
+.always-on { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+@media (max-width: 760px) { .district-tiles { grid-template-columns: 1fr 1fr; gap: .55rem; } .dtile { padding: .75rem; border-radius: 15px; min-height: 124px; } .dtile-name { font-size: 1.05rem; } .dtile.big .dtile-name { font-size: 1.2rem; } .dtile-blurb { display: none; } }
