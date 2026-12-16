@@ -1218,6 +1218,26 @@
    "admin1": "Mandalay Region"
   },
   {
+   "id": "Q172613",
+   "layer": "site",
+   "name": "Teotihuacan",
+   "group": "u-am",
+   "lon": -98.844,
+   "lat": 19.692,
+   "image": "ZA77 Teotihuacán edo de mex Herberto de la rosa.jpg",
+   "wiki": "Teotihuacan",
+   "whsId": "414",
+   "country": "Q96",
+   "countryName": "Mexico",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #414 · State of Mexico, Mexico",
+   "admin1Ids": [
+    "Q82112"
+   ],
+   "admin1": "State of Mexico"
+  },
+  {
    "id": "Q173148",
    "layer": "site",
    "name": "Delos",
@@ -1323,26 +1343,6 @@
     "Q831370"
    ],
    "admin1": "North Kivu, Orientale Province"
-  },
-  {
-   "id": "Q172613",
-   "layer": "site",
-   "name": "Teotihuacan",
-   "group": "u-am",
-   "lon": -98.844,
-   "lat": 19.692,
-   "image": "ZA77 Teotihuacán edo de mex Herberto de la rosa.jpg",
-   "wiki": "Teotihuacan",
-   "whsId": "414",
-   "country": "Q96",
-   "countryName": "Mexico",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #414 · State of Mexico, Mexico",
-   "admin1Ids": [
-    "Q82112"
-   ],
-   "admin1": "State of Mexico"
   },
   {
    "id": "Q188754",
@@ -4092,8 +4092,8 @@
    "layer": "site",
    "name": "Manovo-Gounda St. Floris National Park",
    "group": "u-af",
-   "lon": 21.5,
-   "lat": 8.5,
+   "lon": 21.453,
+   "lat": 8.964,
    "image": "Manovo.jpg",
    "wiki": "Manovo-Gounda_St._Floris_National_Park",
    "whsId": "475",
@@ -4666,6 +4666,27 @@
    "admin1": "Bas-Sassandra District, Montagnes District"
   },
   {
+   "id": "Q464004",
+   "layer": "site",
+   "name": "Great Smoky Mountains National Park",
+   "group": "u-am",
+   "lon": -83.425,
+   "lat": 35.611,
+   "image": "Great Smoky Mountains Cades Cove View.jpg",
+   "wiki": "Great_Smoky_Mountains_National_Park",
+   "whsId": "259",
+   "country": "Q30",
+   "countryName": "United States",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #259 · Tennessee, North Carolina, United States",
+   "admin1Ids": [
+    "Q1509",
+    "Q1454"
+   ],
+   "admin1": "Tennessee, North Carolina"
+  },
+  {
    "id": "Q241074",
    "layer": "site",
    "name": "Rocas Atoll",
@@ -4766,27 +4787,6 @@
     "Q693658"
    ],
    "admin1": "Izabal Department"
-  },
-  {
-   "id": "Q464004",
-   "layer": "site",
-   "name": "Great Smoky Mountains National Park",
-   "group": "u-am",
-   "lon": -83.425,
-   "lat": 35.611,
-   "image": "Great Smoky Mountains Cades Cove View.jpg",
-   "wiki": "Great_Smoky_Mountains_National_Park",
-   "whsId": "259",
-   "country": "Q30",
-   "countryName": "United States",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #259 · Tennessee, North Carolina, United States",
-   "admin1Ids": [
-    "Q1509",
-    "Q1454"
-   ],
-   "admin1": "Tennessee, North Carolina"
   },
   {
    "id": "Q539518",
@@ -4922,6 +4922,33 @@
    "admin1": "Western Australia"
   },
   {
+   "id": "Q647777",
+   "layer": "site",
+   "name": "Lençóis Maranhenses National Park",
+   "group": "u-am",
+   "lon": -43.133,
+   "lat": -2.483,
+   "image": "Lençóis Maranhenses 2018.jpg",
+   "wiki": "Lençóis_Maranhenses_National_Park",
+   "whsId": "1611",
+   "country": "Q155",
+   "countryName": "Brazil",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1611 · Maranhão, Brazil",
+   "native": [
+    {
+     "name": "Parque Nacional dos Lençóis Maranhenses",
+     "lang": "Portuguese",
+     "code": "pt"
+    }
+   ],
+   "admin1Ids": [
+    "Q42362"
+   ],
+   "admin1": "Maranhão"
+  },
+  {
    "id": "Q391391",
    "layer": "site",
    "name": "Nahanni National Park Reserve",
@@ -5008,33 +5035,6 @@
     "Q139907"
    ],
    "admin1": "Manawatū-Whanganui Region"
-  },
-  {
-   "id": "Q647777",
-   "layer": "site",
-   "name": "Lençóis Maranhenses National Park",
-   "group": "u-am",
-   "lon": -43.133,
-   "lat": -2.483,
-   "image": "Lençóis Maranhenses 2018.jpg",
-   "wiki": "Lençóis_Maranhenses_National_Park",
-   "whsId": "1611",
-   "country": "Q155",
-   "countryName": "Brazil",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1611 · Maranhão, Brazil",
-   "native": [
-    {
-     "name": "Parque Nacional dos Lençóis Maranhenses",
-     "lang": "Portuguese",
-     "code": "pt"
-    }
-   ],
-   "admin1Ids": [
-    "Q42362"
-   ],
-   "admin1": "Maranhão"
   },
   {
    "id": "Q752181",

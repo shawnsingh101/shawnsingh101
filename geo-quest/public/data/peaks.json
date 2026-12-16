@@ -432,6 +432,26 @@
    "admin1": "Canton of Valais, Aosta Valley"
   },
   {
+   "id": "Q82613",
+   "layer": "peak",
+   "name": "Krakatoa",
+   "group": "m-icons",
+   "lon": 105.423,
+   "lat": -6.102,
+   "image": "Krakatoa NasaWorldWind 2000.jpg",
+   "wiki": "Krakatoa",
+   "elevation": 813,
+   "country": "Q252",
+   "countryName": "Indonesia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "813 m · Lampung, Indonesia",
+   "admin1Ids": [
+    "Q2110"
+   ],
+   "admin1": "Lampung"
+  },
+  {
    "id": "Q229107",
    "layer": "peak",
    "name": "Mount Kailash",
@@ -461,26 +481,6 @@
     "han": "冈仁波齐峰",
     "pinyin": "Gāngrénbōqí Fēng"
    }
-  },
-  {
-   "id": "Q82613",
-   "layer": "peak",
-   "name": "Krakatoa",
-   "group": "m-icons",
-   "lon": 105.423,
-   "lat": -6.102,
-   "image": "Krakatoa NasaWorldWind 2000.jpg",
-   "wiki": "Krakatoa",
-   "elevation": 813,
-   "country": "Q252",
-   "countryName": "Indonesia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "813 m · Lampung, Indonesia",
-   "admin1Ids": [
-    "Q2110"
-   ],
-   "admin1": "Lampung"
   },
   {
    "id": "Q130736",
@@ -1253,6 +1253,29 @@
    "admin1": "Martinique"
   },
   {
+   "id": "Q4777",
+   "layer": "peak",
+   "name": "Mount Roraima",
+   "group": "m-am",
+   "lon": -60.764,
+   "lat": 5.142,
+   "image": "Roraima3 (79).JPG",
+   "wiki": "Mount_Roraima",
+   "elevation": 2810,
+   "country": "Q155",
+   "countryName": "Brazil, Venezuela and Guyana",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "2,810 m · Pakaraima Mountains · Brazil, Venezuela, Guyana",
+   "native": [
+    {
+     "name": "Monte Roraima",
+     "lang": "Portuguese",
+     "code": "pt"
+    }
+   ]
+  },
+  {
    "id": "Q190562",
    "layer": "peak",
    "name": "Mount Cameroon",
@@ -1278,29 +1301,6 @@
     "Q607499"
    ],
    "admin1": "Southwest"
-  },
-  {
-   "id": "Q4777",
-   "layer": "peak",
-   "name": "Mount Roraima",
-   "group": "m-am",
-   "lon": -60.764,
-   "lat": 5.142,
-   "image": "Roraima3 (79).JPG",
-   "wiki": "Mount_Roraima",
-   "elevation": 2810,
-   "country": "Q155",
-   "countryName": "Brazil, Venezuela and Guyana",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "2,810 m · Pakaraima Mountains · Brazil, Venezuela, Guyana",
-   "native": [
-    {
-     "name": "Monte Roraima",
-     "lang": "Portuguese",
-     "code": "pt"
-    }
-   ]
   },
   {
    "id": "Q207132",
@@ -1890,26 +1890,6 @@
    "admin1": "Kagoshima Prefecture"
   },
   {
-   "id": "Q217142",
-   "layer": "peak",
-   "name": "Snowdon",
-   "group": "m-eu",
-   "lon": -4.076,
-   "lat": 53.069,
-   "image": "Snowdon from Llyn Llydaw.jpg",
-   "wiki": "Snowdon",
-   "elevation": 1085,
-   "country": "Q145",
-   "countryName": "United Kingdom",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "1,085 m · Snowdonia · Wales, United Kingdom",
-   "admin1Ids": [
-    "Q25"
-   ],
-   "admin1": "Wales"
-  },
-  {
    "id": "Q272593",
    "layer": "peak",
    "name": "Nevado Sajama",
@@ -1935,6 +1915,26 @@
     "Q1061368"
    ],
    "admin1": "Oruro Department"
+  },
+  {
+   "id": "Q217142",
+   "layer": "peak",
+   "name": "Snowdon",
+   "group": "m-eu",
+   "lon": -4.076,
+   "lat": 53.069,
+   "image": "Snowdon from Llyn Llydaw.jpg",
+   "wiki": "Snowdon",
+   "elevation": 1085,
+   "country": "Q145",
+   "countryName": "United Kingdom",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "1,085 m · Snowdonia · Wales, United Kingdom",
+   "admin1Ids": [
+    "Q25"
+   ],
+   "admin1": "Wales"
   },
   {
    "id": "Q504991",
