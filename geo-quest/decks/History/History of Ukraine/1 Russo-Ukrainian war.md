@@ -2,7 +2,7 @@
 title: Russo-Ukrainian war
 era: Contemporary
 follows: Russo-Ukrainian war (2022–present); Peace negotiations in the Russo-Ukrainian war (2022–present)
-checked: 2026-11-24
+checked: 2026-12-16
 ---
 The war Russia began against Ukraine in 2014, and its full-scale invasion of 24 February 2022: the largest and deadliest war in Europe since World War II. A live topic: every Wednesday the Wikipedia articles it follows are checked, and new cards or updates to the "as of" cards are suggested. Written from Wikipedia, November 2026.
 
@@ -43,12 +43,16 @@ related: Kyiv, Belarus
 ![Destructions in Myrnohrad after Russian attack, 2024-08-17 (01)](commons:Destructions in Myrnohrad after Russian attack, 2024-08-17 (01).jpg)
 - Ukraine's biggest gains in two and a half years came in February 2026, when Russian forces were cut off from {{Starlink|which satellite internet?}}.
 ![Starlink in the Russo-Ukrainian war](commons:Wladimir and Vitali Klitschko with a Starlink user terminal.jpg)
+- On 16–17 November 2026 an attack demolished the main span of the road bridge linking Crimea to Russia across the {{Kerch Strait|which strait?}}.
 
 ## Beyond the front line
 - In March 2023 the International Criminal Court issued an arrest warrant for {{Vladimir Putin|whom?}}, over the deportation of Ukrainian children to Russia.
 - {{North Korea|which country?}} sent troops to help Russia; Iran supplied drones.
 ![North Korean involvement in the Russo-Ukrainian war (2022–present)](commons:Russia's President Vladimir Putin on state visit to North Korea.jpg)
 - In 2026 US, Russian and Ukrainian envoys held the war's first three-way talks, in Abu Dhabi and {{Geneva|which city?}}.
+
+## How many?
+- In November 2026 {{Meduza and Mediazona|which news outlets?}}, using Russian state statistics obtained by hackers, estimated that more than 700,000 Russian soldiers had died in the war.
 
 ## Where things stand
 - Russian troops occupy roughly {{20%|how much?}} of Ukraine.
