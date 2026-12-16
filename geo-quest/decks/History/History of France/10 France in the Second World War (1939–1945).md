@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of France article ("World War II", "Vichy Fr
 ## Defeat
 related: France, Germany, Belgium
 - After the declaration of war in 1939 the Allies did not launch massive assaults, a period called the Phoney War, or the {{drôle de guerre|what French name?}}.
+![Phoney War](commons:8inchHowitzerCamouflagedLaquielle20October1939.jpg)
 native: drôle de guerre = drôle de guerre (French)
 - In May 1940 the Wehrmacht bypassed the Maginot Line by marching through the {{Ardennes|which forest?}}.
 ![German troops at the Arc de Triomphe in Paris](commons:Bundesarchiv Bild 101I-126-0347-09A, Paris, Deutsche Truppen am Arc de Triomphe.jpg)

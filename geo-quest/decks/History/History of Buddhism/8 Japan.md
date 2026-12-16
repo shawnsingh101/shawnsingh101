@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 ## Buddhism in Japan
 related: Japan, Korea
 - Buddhism was introduced to Japan in the {{6th|which?}} century by monks from Korea.
+![6th century](commons:East-Hem 500ad.jpg)
 - Emperor {{Shomu|who?}} ordered temples built throughout the realm in the Nara period.
 ![Emperor Shōmu](commons:Emperor Shomu.jpg)
 - The temple with a five-story pagoda and Golden Hall near Nara is {{Horyu-ji|which?}}.

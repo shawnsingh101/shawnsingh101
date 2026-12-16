@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Africa article. Written from Wikipedia, D
 ## How African history is told
 related: Africa
 - Most African cultures passed history down through {{oral tradition|what?}}, performed and handed on across generations.
+![Oral tradition](commons:Kyrgyz Manaschi, Karakol.jpg)
 - The historian and anthropologist Jan {{Vansina|who?}} said that interpreting oral traditions needs a deep understanding of the language and culture.
 - Besides stories, music and {{proverbs|what?}} were used to preserve and pass on knowledge.
 

@@ -12,7 +12,9 @@ related: Russia, Moscow, Vladimir
 - Only the {{Novgorod Republic|which state?}} escaped occupation and kept flourishing in the orbit of the Hanseatic League.
 ![Novgorod around 1400](commons:Novgorod1400.png)
 - The Mongol rulers of Russia, the Golden Horde, ruled from their western capital at {{Sarai|which city?}} on the lower Volga.
+![Golden Horde](commons:Map of the Golden Horde (with text).png)
 - The princes of Rus' paid tribute to the khans but received charters that let them act as the khans' deputies, and the {{Orthodox Church|which church?}} even had a spiritual revival.
+![Russian Orthodox Church](commons:Moscow - Cathedral of Christ the Saviour 29-8-2024 1.jpg)
 - Under Mongol rule Muscovy developed its postal road network, census, fiscal system and {{military organization|what?}}.
 
 ## Novgorod and the west
@@ -28,4 +30,5 @@ related: Moscow
 ![Dmitry Donskoy at the Battle of Kulikovo](commons:Dmitry Donskoy in the Battle of Kulikovo.jpg)
 native: Dmitry Donskoy = Дмитрий Донской Dmitriy Donskoy (Russian)
 - The victory at Kulikovo did not end Mongol rule: two years later Khan {{Tokhtamysh|which khan?}} sacked Moscow as punishment.
+![Tokhtamysh](commons:Battle between Timur and Toqtamish Khan in 1391. Zafarnama of 1436 (Toqtamish detail).jpg)
 - The standoff at the {{Ugra River|which river?}} in 1480 is traditionally called the end of the "Tatar yoke", though historians note that it was an indecisive standoff.

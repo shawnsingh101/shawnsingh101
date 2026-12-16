@@ -33,6 +33,7 @@ related: Lahore, Nankana Sahib, Pakistan
 - At Partition nearly all the Sikhs of the West Punjab moved to {{India|where?}}.
 - The deaths of Partition are put at between {{200,000 and two million|how many?}}.
 - The Akali leader at Partition, who had opposed the making of Pakistan: Master {{Tara Singh|who?}}.
+![Tara Singh (activist)](commons:Master Tara Singh.png)
 
 ## A Punjabi-speaking state
 ![The Punjab in India before 1966](commons:Punjab in India (1961).png)
@@ -42,14 +43,19 @@ native: ਪੰਜਾਬੀ ਸੂਬਾ Panjābī Sūbā (Punjabi)
 - The Punjab was divided again on 1 November {{1966|when?}}.
 - In 1966 the Punjab was split three ways: a smaller {{c1::Punjab}}, {{c1::Haryana}}, and hill districts given to {{c1::Himachal Pradesh}}.
 - After 1966 the shared capital of Punjab and Haryana was {{Chandigarh|which city?}}.
+![Chandigarh](commons:Open Hand monument, Chandigarh.jpg)
 - The university opened at Patiala in 1962 to teach and study in Punjabi: {{Punjabi University|what?}}.
 - The university founded at Amritsar in 1969, for Guru Nanak's 500th birth anniversary: {{Guru Nanak Dev University|what?}}.
 
 ## Soldiers and farmers
 - In 1971 the general who took Pakistan's surrender at Dhaka: Lt. Gen. {{Jagjit Singh Aurora|who?}}.
+![Jagjit Singh Aurora](commons:Gen. Jagjit Singh Aurora sign surrender document (cropped).webp)
 - The Sikh general who commanded India's western front in the war of 1965: Lt. Gen. {{Harbaksh Singh|who?}}.
+![Harbaksh Singh](commons:Harbaksh Singh.jpg)
 - From the late 1960s new seeds, irrigation and fertilizer made the Punjab India's granary: the {{Green Revolution|what?}}.
+![Green Revolution in India](commons:Punjab Monsoon.jpg)
 
 ## The 1970s
 - The Akali Dal's resolution of 1973, asking for more power for the states: the {{Anandpur Sahib Resolution|what?}}.
 - From 1975 to 1977 the Akali Dal led a long morcha against Indira Gandhi's {{Emergency|what?}}.
+![The Emergency (India)](commons:Indira Gandhi 1966.png)

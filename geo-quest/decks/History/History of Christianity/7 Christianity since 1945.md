@@ -20,6 +20,7 @@ related: Africa, Asia, Europe
 related: Vatican, Europe
 - The Second {{Vatican Council|which council?}} of 1962–1965 reformed liturgy and promoted the involvement of laypeople.
 - In 1992 the Catholic Church and the {{Lutheran World Federation|which group?}} signed the Joint Declaration on Justification.
+![Justification (theology)](commons:Fra Angelico 024.jpg)
 - {{Pentecostalism|which movement?}} is the largest and fastest-growing branch of Protestantism.
 - The three main branches of Eastern Christianity are Eastern Orthodox, Oriental Orthodox and {{Eastern Catholic|which branch?}}.
 - {{Liberation theology|what?}} combined with the social gospel to aid Latin America's poor.

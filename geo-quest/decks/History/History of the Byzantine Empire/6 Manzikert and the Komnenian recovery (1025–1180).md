@@ -11,6 +11,7 @@ related: Turkey, Italy
 - The Norman leader who captured Reggio in 1060 was {{Robert Guiscard|who?}}.
 - The disaster at Manzikert came in {{1071|what year?}}.
 - The Seljuk sultan who captured Emperor Romanos Diogenes was {{Alp Arslan|who?}}.
+![Alp Arslan](commons:Alp Arslan on throne Majma al-Tawarikh by Hafiz Abru (cropped).png)
 - The defeat opened Anatolia to {{Turkish|which?}} settlement.
 
 ## The Komnenoi
@@ -24,6 +25,7 @@ related: Turkey, Israel
 - The Norman who became Prince of Antioch was {{Bohemund|who?}}.
 - The Treaty of {{Devol|which?}} in 1108 made Bohemund Alexios's vassal.
 - John II Komnenos was called the Byzantine {{Marcus Aurelius|who?}}.
+![John II Komnenos](commons:Jean II Comnene.jpg)
 - Manuel I suffered a major defeat in 1176 at {{Myriokephalon|which battle?}} against the Turks.
 - There were an estimated {{60,000|how many?}} Latins in Constantinople.
 - The Komnenian age saw a renewed interest in {{classical|which?}} authors, a kind of humanism.

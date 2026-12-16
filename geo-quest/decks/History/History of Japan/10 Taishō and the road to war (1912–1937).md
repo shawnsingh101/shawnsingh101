@@ -30,6 +30,7 @@ related: Japan, China
 ![Inukai Tsuyoshi](commons:Inukai Tsuyoshi.jpg)
 - In February {{1936|what year?}} young army officers tried a coup and assassinated many moderate politicians.
 - The Imperial Rule Assistance Association of 1940 replaced the {{political parties|what?}}.
+![Imperial Rule Assistance Association](commons:Imperial Rule Assistance Association badge.svg)
 - The Second Sino-Japanese War began in {{1937|what year?}}.
 ![The Imperial Japanese Navy (IJN) Special Naval Landing Forces troops in gas masks prepare for an advance in the rubble of Shanghai, China.](commons:Japanese Special Naval Landing Forces in Battle of Shanghai 1937.jpg)
 - After taking Nanjing, the Japanese military committed the infamous {{Nanjing Massacre|what?}}.

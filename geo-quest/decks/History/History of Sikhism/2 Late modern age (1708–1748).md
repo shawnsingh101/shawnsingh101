@@ -31,25 +31,31 @@ related: Nanded, Sirhind, Samana, Delhi
 - Banda Singh Bahadur was born Lachhman Dev, in 1670 at {{Rajouri|where?}}, in the Jammu hills.
 - Before he met Guru Gobind Singh, Banda was a bairagi ascetic called {{Madho Das|what name?}}.
 - Banda met Guru Gobind Singh in 1708 at {{Nanded|where?}}, on the Godavari.
+![Guru Gobind Singh](commons:Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail).jpg)
 - Guru Gobind Singh sent Banda to the {{Punjab|where?}} to lead the Khalsa.
+![Punjab](commons:Punjab map (topographic) with cities.png)
 - The leader of the Sikhs after Guru Gobind Singh: {{Banda Singh Bahadur|who?}}.
+![Banda Singh Bahadur](commons:Possible depiction of Banda Singh Bahadur from an illustrated folio of ‘Tawarikh-i Jahandar Shah’, Awadh or Lucknow, ca.1770.jpg)
 native: ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ Bandā Siṅgh Bahādar (Punjabi)
 - In 1709 Banda's first great victory was the sack of {{Samana|which town?}}, home of the executioners of Guru Tegh Bahadur and of the Guru's sons.
 - In May 1710 Banda defeated Wazir Khan at the Battle of {{Chappar Chiri|which battle?}}.
 ![Fateh Burj, the victory tower at Chappar Chiri](commons:Fateh Burj.jpg)
 > Today marked by the Fateh Burj, India's tallest victory tower.
 - At Chappar Chiri Banda's army killed {{Wazir Khan|whom?}}, the governor of Sirhind who had the Guru's younger sons put to death.
+![Wazir Khan (Sirhind)](commons:Possible depiction of Wazir Khan of Sirhind being beheaded from an illustrated folio of ‘Tawarikh-i Jahandar Shah’, Awadh or Lucknow, ca.1770.jpg)
 - After Chappar Chiri Banda took the city of {{Sirhind|which city?}}.
 - Banda made his capital at Mukhlisgarh, renamed {{Lohgarh|what?}}, "fortress of iron".
 - At Lohgarh Banda struck coins in the names of {{Guru Nanak and Guru Gobind Singh|whose?}}.
 - Banda broke up the great estates and gave the land to {{those who tilled it|whom?}}.
 - In 1715 Banda's last stand was an eight-month siege at {{Gurdas Nangal|where?}}, near Gurdaspur.
 - Banda was executed in {{Delhi|where?}} in June 1716, after refusing to convert.
+![Delhi](commons:Jama Masjid 2011.jpg)
 > His young son Ajai Singh was killed before him; hundreds of his men were beheaded in the days before.
 
 ## The jungles and the hills
 - After Banda's death, the emperor {{Farrukhsiyar|which emperor?}} ordered the Sikhs to convert or be killed, with a reward for each head.
 - While the Sikhs were in hiding, the gurdwaras were kept by the {{Udasis|whom?}}, followers of Guru Nanak's son Sri Chand.
+![Udasi](commons:Portrait of two Udasi mendicants of Sikhism in Delhi, Shepherd & Robertson (possibly), ca.1859–69.png)
 - Mata {{Sundari|who?}}, Guru Gobind Singh's widow, guided the Sikhs from Delhi in these years.
 - Mata Sundari sent Bhai {{Mani Singh|whom?}} to Amritsar as the keeper of Harmandir Sahib.
 - Governor of Lahore from 1726, who hunted the Sikhs for nearly twenty years: {{Zakariya Khan|who?}}.

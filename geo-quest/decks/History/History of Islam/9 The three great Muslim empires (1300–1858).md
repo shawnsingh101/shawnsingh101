@@ -26,6 +26,7 @@ related: Iran, India
 - The Safavid dynasty rose to power in {{Tabriz|which city?}} in 1501 under Shah Ismail I.
 - Ismail made the Twelver branch of {{Shīʿa|which branch?}} Islam the official religion of Iran.
 - Shah {{Abbas I|who?}} moved the capital to Isfahan and built Naqsh-e Jahan Square.
+![Naqsh-e Jahan Square](commons:Naqsh-i Jahan Square, Jan. 2018.jpg)
 - The Safavids were toppled in {{1722|what year?}} by the Hotaki dynasty.
 - The Mughal Empire began with Babur's victory at the First Battle of {{Panipat|which battle?}} in 1526.
 - {{Akbar|which emperor?}} began the classic period of the Mughal Empire in 1556, and experimented with a syncretic religion.

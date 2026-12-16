@@ -9,7 +9,9 @@ related: France, Canada, United States
 - Louis XIV was succeeded in 1715 by his five-year-old great-grandson, {{Louis XV|which king?}}.
 ![Louis XVI](commons:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg)
 - In the Seven Years' War French forces were defeated at the Battle of the {{Plains of Abraham|which battle?}} in Quebec.
+![Battle of the Plains of Abraham](commons:Benjamin West 005.jpg)
 - By the Treaty of {{Paris|which treaty?}} in 1763, France lost its North American empire.
+![Treaty of Paris (1763)](commons:SevenYearsWar.png)
 - France bought {{Corsica|which island?}} from Genoa in 1767.
 - France allied with the Americans in {{1778|what year?}}, and an army and navy that turned the American Revolution into a world war.
 ![The surrender of Cornwallis at Yorktown](commons:Surrender of Lord Cornwallis.jpg)

@@ -13,6 +13,7 @@ related: Turkey, Syria, Egypt, Iraq
 - Iraq was conquered over almost 40 years from the Iranian {{Safavids|which dynasty?}}.
 - The Ottomans united the whole region under one ruler for the first time since the Abbasid caliphs, and held it for about {{400|how many?}} years.
 - Wikipedia calls the rising gap of wealth and technology between Europe and the Muslim world the Great {{Divergence|what?}}.
+![Great Divergence](commons:Maddison GDP per capita 1500-1950.svg)
 - Nader Shah, called "the last great Asiatic military conqueror", was assassinated in {{1747|which year?}}.
 
 ## A French invasion
@@ -21,8 +22,10 @@ related: Egypt, France, Syria
 - France aimed to halt British trade and to threaten British possessions in {{India|which country?}}.
 - Napoleon won the Battle of the {{Pyramids|which?}} against the Mamluks in July 1798.
 - Admiral Horatio {{Nelson|who?}} destroyed most of Napoleon's fleet at Abu Qir in the Battle of the Nile.
+![Battle of the Nile](commons:The Battle of the Nile.jpg)
 - In 1799 Napoleon marched into Ottoman Syria and besieged {{Acre|which city?}}.
 - French researchers in Egypt discovered the {{Rosetta Stone|what?}}, which led to the decoding of hieroglyphs.
+![Rosetta Stone](commons:Rosetta Stone.JPG)
 
 ## Reform and loss
 related: Greece, Cyprus, Libya, Algeria, Tunisia
@@ -30,6 +33,7 @@ related: Greece, Cyprus, Libya, Algeria, Tunisia
 - France annexed {{Algeria|which country?}} in 1830.
 - The British occupied {{Egypt|which country?}} in 1882, though it remained under nominal Ottoman sovereignty.
 - In 1878 the Ottomans handed the government of an eastern Mediterranean island to Britain as a protectorate: {{Cyprus|which island?}}.
+![Cyprus](commons:Flag of Cyprus.svg)
 - Cypriots grew angry at heavy taxes imposed to pay off Ottoman {{Crimean War|which war?}} loans.
 - In 1912 Italy seized Libya and the {{Dodecanese|which islands?}}.
 - Abdul Hamid II ruled by decree for about {{30|how many?}} years after abolishing parliament.

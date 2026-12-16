@@ -10,6 +10,7 @@ related: Saint Petersburg, Sweden
 ![Peter the Great](commons:Peter de Grote.jpg)
 native: Peter the Great = Пётр Великий Pyotr Velikiy (Russian)
 - Peter's secret alliance with Poland-Lithuania and Denmark against Sweden began the {{Great Northern War|which war?}}.
+![Great Northern War](commons:Great Northern War Collage.jpg)
 - The Great Northern War ended in {{1721|what year?}} and gave Russia the Baltic coast it wanted: a "window to the sea".
 - At the Battle of {{Poltava|which battle?}} in 1709, Peter defeated the Swedish army.
 ![The Victory at Poltava](commons:'The Victory at Poltava' by Alexander Evstafyevich Kotzebue, 1862, Hermitage.JPG)
@@ -19,7 +20,9 @@ native: Saint Petersburg = Санкт-Петербург Sankt-Peterburg (Russia
 - Peter replaced the old boyar council with a {{Senate|what body?}} in 1711.
 - Peter's Table of Ranks of 1722 tied rank and status to {{state service|what?}}.
 - Peter abolished the patriarchate and put the Church under a {{Holy Synod|what body?}} led by a government official.
+![Most Holy Synod](commons:Здание Сената и Синода (1).jpg)
 - After Peter's death in 1725 the succession was unsettled, and the throne passed through his wife Catherine I, his grandson Peter II, his niece Anna and finally his daughter {{Elizabeth|who?}}, who ruled 1741–1762.
+![Elizabeth of Russia](commons:Elizabeth of Russia by V.Eriksen.jpg)
 
 ## Catherine the Great
 related: Crimea, Poland, Ukraine
@@ -29,11 +32,14 @@ native: Catherine the Great = Екатерина Великая Yekaterina Velik
 - Catherine supported the ideals of the {{Enlightenment|what movement?}} and is called an enlightened despot, but she allied with the nobility and left serfdom in place.
 - Catherine's Charter to the Gentry freed nobles from {{mandatory state service|what?}}.
 - A huge peasant uprising in 1773 was led by the Cossack {{Yemelyan Pugachev|who?}}, whose cry was "Hang all the landlords!"
+![Yemelyan Pugachev](commons:Yemelyan Pugachev (2).jpg)
 native: Yemelyan Pugachev = Емельян Пугачёв Yemelyan Pugachyov (Russian)
 - Catherine won two wars against the {{Ottoman Empire|which empire?}}, pushing Russia's southern border to the Black Sea.
+![Ottoman Empire](commons:Flag of the Ottoman Empire (1844–1922).svg)
 - Russia annexed {{Crimea|which peninsula?}} in 1783 and created the Black Sea fleet.
 ![Russian Empire in 1792](commons:Russian Empire 1792 Map.jpg)
 - Russia, Austria and Prussia divided the {{Polish–Lithuanian Commonwealth|which state?}} in the Partitions of Poland.
+![Polish–Lithuanian Commonwealth](commons:Chorągiew królewska króla Zygmunta III Wazy.svg)
 - On the lands of the former Zaporozhian Cossacks, Catherine's governors founded new cities such as Kherson and {{Odessa|which port?}}.
 - In the mid-18th century the first major Russian universities opened, in Saint Petersburg and in {{Moscow|which city?}}.
 ![Moscow University](commons:Московский университет и река Неглинная.jpg)
@@ -48,7 +54,9 @@ related: Moscow, France, Finland
 - Napoleon invaded Russia in {{1812|what year?}} with about 450,000 men.
 ![Napoleon's retreat from Moscow](commons:Napoleons retreat from Moscow by Adolph Northen.jpg)
 - The one major battle of Napoleon's campaign, indecisive but very costly, was fought at {{Borodino|where?}}.
+![Battle of Borodino](commons:Battle of Borodino.jpg)
 - The Russians retreated and burned crops and supplies, a {{scorched earth|what?}} policy that destroyed most of Napoleon's army.
+![Scorched earth](commons:F.O.C. Darley and Alexander Hay Ritchie - Sherman's March to the Sea.jpg)
 - Russian troops pursued Napoleon across Europe and finally captured {{Paris|which city?}} in 1814.
 ![Russian troops in Paris](commons:Russparis.jpg)
 - At the Congress of Vienna Alexander became king of {{Congress Poland|which kingdom?}}, and he formed the Holy Alliance with Austria and Prussia to suppress revolutionary movements.
@@ -59,6 +67,7 @@ related: Saint Petersburg, Poland, Turkey
 ![The Decembrists on Senate Square](commons:Kolman decembrists.jpg)
 - After the revolt, Nicholas I championed the doctrine "Orthodoxy, {{Autocracy|what?}} and Nationality".
 - Nicholas crushed the {{November Uprising|which uprising?}} in Poland in 1831.
+![November Uprising](commons:Marcin Zaleski, Wzięcie Arsenału.jpg)
 - The Slavophiles scorned the West and prized the village community, the {{mir|what community?}}; the Westernizers wanted Russia to follow the West.
 - Pyotr Chaadayev's *{{Philosophical Letters|which work?}}* of 1831 doubted the greatness of Russia's past and urged Russia to follow Western Europe.
 - In 1849 Nicholas sent his army into {{Hungary|which country?}} to put down a revolt for the Austrian Empire.

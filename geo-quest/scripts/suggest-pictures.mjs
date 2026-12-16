@@ -4,6 +4,7 @@
 //   node scripts/suggest-pictures.mjs "decks/History/History of Turkey/1 Ancient Anatolia and Thrace (to 330 BC).md"
 // By default it only PRINTS suggestions (matched article + `![caption](commons:File)` line) for a person to check: a search can
 // land on the wrong article ("Alma" the river vs the battle). A folder works too (every deck inside it).
+// --sentence (with --apply) is the second pass for cards the name match missed.
 // With --apply it writes the picture line right under the card, but only when the article's title closely matches the answer
 // (same name, or one contains the other), only for proper-name answers (not dates or ideas), and never the same file twice
 // in a deck. Review the diff afterward.
@@ -33,11 +34,13 @@ async function lookup(term, context) {
   cache[key] = hit; writeFileSync(CACHE, JSON.stringify(cache)); await sleep(1000);
   return hit;
 }
-const args = process.argv.slice(2), apply = args.includes('--apply'), target = args.find(a => !a.startsWith('--'));
+const args = process.argv.slice(2), apply = args.includes('--apply'), sentence = args.includes('--sentence'), target = args.find(a => !a.startsWith('--'));
 if (!target) { console.error('usage: suggest-pictures.mjs <deck.md or folder> [--apply]'); process.exit(1); }
 const walk = d => statSync(d).isDirectory() ? readdirSync(d).sort().flatMap(f => walk(join(d, f))) : d.endsWith('.md') ? [d] : [];
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\(.*?\)/g, '').replace(/^(the|a|an) /, '').replace(/[^a-z0-9]+/g, ' ').trim();
-const closeMatch = (answer, title) => { const a = norm(answer), b = norm(title); return a.length > 3 && b.length > 3 && (a === b || a.includes(b) || b.includes(a)); };
+const BROAD = /^(europe|asia|africa|america|russia|britain|great britain|england|france|germany|italy|spain|turkey|india|china|japan|egypt|iran|iraq|israel|united states|ottoman empire|soviet union|roman empire|middle east|world war i|world war ii|history|middle ages|nepal|sri lanka|bangladesh|pakistan|greece|rome|persia|islam|christianity|hinduism|buddhism|judaism)$/;
+const JUNK = /^(list|timeline|outline|index|bibliography|glossary|chronology)\b/i; // overview pages, not the thing itself
+const closeMatch = (answer, title) => { if (JUNK.test(title) && !JUNK.test(answer)) return false; const a = norm(answer), b = norm(title); return a.length > 3 && b.length > 3 && (a === b || a.includes(b) || b.includes(a)); };
 let found = 0, applied = 0;
 for (const file of walk(target)) {
   const lines = readFileSync(file, 'utf8').split('\n');
@@ -51,12 +54,15 @@ for (const file of walk(target)) {
     if (/^!\[/.test(lines[j] ?? '')) continue; // already has a picture
     const answers = [...m[1].matchAll(/\{\{(?:c\d+::)?([^}|]+)/g)].map(x => x[1].trim()).filter(a => a.length > 2 && !/^\d+$/.test(a));
     if (!answers.length) continue;
-    if (apply && !/^\p{Lu}/u.test(answers[0])) continue; // names only
-    const hit = await lookup(answers[0], context);
+    if (apply && !sentence && !/^\p{Lu}/u.test(answers[0])) continue; // names only
+    // --sentence: search with the whole card; accept only an article whose name appears in the card (and isn't a broad country or region)
+    const text = m[1].replace(/\{\{(?:c\d+::)?([^}|]*)[^}]*\}\}/g, '$1').replace(/[*_`]/g, '');
+    const hit = sentence ? await lookup(text.slice(0, 200), '') : await lookup(answers[0], context);
     if (!hit) continue;
+    if (sentence && (norm(hit.title).length < 5 || !` ${norm(text)} `.includes(` ${norm(hit.title)} `) || BROAD.test(norm(hit.title)) || JUNK.test(hit.title))) continue;
     found++;
     if (!apply) { console.log(`${file}:${i + 1}: ${answers[0]} → ${hit.title}\n   ![${hit.title}](commons:${hit.file})`); continue; }
-    if (!closeMatch(answers[0], hit.title) || used.has(hit.file) || /\.(ogg|oga|mp3|wav|webm)$/i.test(hit.file)) continue;
+    if ((!sentence && !closeMatch(answers[0], hit.title)) || used.has(hit.file) || /\.(ogg|oga|mp3|wav|webm)$/i.test(hit.file)) continue;
     used.add(hit.file); applied++; out.push(`![${hit.title.replace(/[\[\]]/g, '')}](commons:${hit.file})`);
   }
   if (apply && out.length !== lines.length) writeFileSync(file, out.join('\n'));

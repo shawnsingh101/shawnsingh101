@@ -9,6 +9,7 @@ related: Greece, Athens
 - The period after the collapse of Mycenaean power and before the Archaic period is the Greek {{Dark Age|what period?}}, known archaeologically for its geometric pottery designs.
 ![A Geometric vase](commons:Prothesis Dipylon Painter A517.jpg)
 - The Classical period is counted from the Persian invasion in {{480 BC|what year?}} to the death of Alexander the Great in 323 BC.
+![Alexander the Great](commons:Alexander Mosaic detail of Alexander the Great (3x4 cropped).jpg)
 - The Classical style was "classical" because later observers thought it exemplary, most famously in the {{Parthenon|which building?}} of Athens.
 - {{Herodotus|who?}}, whose *Histories* were written between the 450s and 420s BC, is called the "father of history".
 native: Herodotus = Ἡρόδοτος Hērodotos (Ancient Greek)
@@ -33,6 +34,7 @@ native: Draco = Δράκων Drákōn (Ancient Greek)
 - In 594 BC {{Solon|who?}} was given authority to enact reforms that tried to balance the power of the rich and the poor.
 native: Solon = Σόλων Sólōn (Ancient Greek)
 - In the middle of the 6th century {{Pisistratus|who?}} made himself tyrant of Athens, and his son Hippias inherited the position.
+![Pisistratus](commons:Statue of Peisistratos.jpg)
 - After Hippias was overthrown, {{Cleisthenes|who?}} carried out further democratizing reforms.
 native: Cleisthenes = Κλεισθένης Kleisthénēs (Ancient Greek)
 - Sparta's political system had two kings, a council of elders and five {{ephors|what officials?}}.

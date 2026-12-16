@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Russia article (Prehistory, Antiquity, Ea
 ## Prehistory
 related: Russia, Siberia
 - Fossils and DNA from {{Denisova Cave|which cave?}} in the Altai Mountains of Siberia revealed a previously unknown human species, the Denisovans.
+![Denisova Cave](commons:Известная на весь Мир Денисова пещера. 01.jpg)
 > A bone from the cave belonged to a girl whose mother was a Neanderthal and whose father was a Denisovan.
 - Some of the last surviving {{Neanderthals|which humans?}} lived in Mezmaiskaya cave, in the Caucasus; an infant skeleton there is only about 45,000 years old.
 - The oldest trace of modern humans (*Homo sapiens*) in Russia, about 45,000 years old, is the {{Ust'-Ishim}} man, found in central Siberia.
@@ -28,5 +29,6 @@ native: Darius I = Δαρεῖος Dareîos (Ancient Greek)
 ## The Early Slavs
 - Some scholars place the original home of the Slavs in the {{Pripet Marshes|where?}}.
 - From the 7th century the East Slavs made up most of the population of western Russia and absorbed the {{Finnic and Baltic|what peoples?}} tribes who lived there.
+![Slavs](commons:Slavic europe (Kosovo shaded).svg)
 - In 839 envoys called the {{Rhōs|what name?}}, who said they belonged to the "people of the Swedes", appeared at the court of the Frankish king Louis the Pious.
 > This is one of the first mentions of the Rus'; historians still dispute what it means.

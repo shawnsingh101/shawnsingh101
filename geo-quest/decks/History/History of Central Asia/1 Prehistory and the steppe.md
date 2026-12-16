@@ -13,6 +13,7 @@ related: Kazakhstan, Uzbekistan
 - By 1000 BC the horse and failing irrigation systems gave rise to pastoral {{nomadism|what way of life?}}.
 - Nomads lived in tents of hides and wood called {{yurts|what?}}, or gers.
 - The seasonal migration of herds to new pastures is called {{transhumance|what?}}.
+![Transhumance](commons:Mouton sur la route de Entrevaux a Annot 0566.JPG)
 - The first sedentary civilization of the region was the {{Bactria-Margiana|which?}} Archaeological Complex.
 ![Bactria–Margiana Archaeological Complex](commons:BMAC.png)
 - Wealth from the Silk Road made cities of the {{Sogdians|which people?}} prosperous after the 1st century BC.

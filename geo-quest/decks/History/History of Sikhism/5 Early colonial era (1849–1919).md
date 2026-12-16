@@ -29,6 +29,7 @@ From the 1890s Punjabi Sikhs also began to go abroad: to Malaya and Hong Kong as
 ## The last Maharaja
 - After 1849 Duleep Singh was taken to {{Britain|where?}}, where Queen Victoria made a favorite of him.
 - In 1853 the boy Maharaja Duleep Singh was baptized a {{Christian|what?}}.
+![Duleep Singh](commons:Maharajah Duleep Singh dressed for a State function, c. 1875.jpg)
 - In 1886 Duleep Singh took {{amrit|what?}} and returned to the Sikh faith, and tried, without success, to go back to the Punjab.
 > He died in Paris in 1893.
 
@@ -50,11 +51,13 @@ related: Saragarhi
 
 ## The revival
 - The movement to renew the Sikh faith that began at Amritsar in 1873: the {{Singh Sabha|what?}}.
+![Singh Sabha movement](commons:Singh Sabha movement figures.jpg)
 native: ਸਿੰਘ ਸਭਾ Siṅgh Sabhā (Punjabi)
 - The Singh Sabha answered the missionaries, the {{Arya Samaj|which Hindu movement?}} and Muslim preachers.
 - The second great Singh Sabha, more reforming than the first, was founded at {{Lahore|where?}} in 1879.
 - The Singh Sabha's college, founded at Amritsar in 1892: {{Khalsa College|what?}}.
 - In 1902 the Singh Sabhas came together in the {{Chief Khalsa Diwan|what?}}.
+![Khalsa](commons:Khanda (Sikh Symbol).svg)
 - The Singh Sabha's scholar who wrote the encyclopedia of Sikh literature, the Mahan Kosh: Bhai {{Kahn Singh Nabha|who?}}.
 > He also wrote *Ham Hindu Nahin*, "We are not Hindus" (1898).
 - The gurdwaras of the early colonial era were run by hereditary {{mahants|whom?}}, whom the reformers accused of idols and caste rules.
@@ -63,4 +66,6 @@ native: ਸਿੰਘ ਸਭਾ Siṅgh Sabhā (Punjabi)
 - From the 1890s Sikhs went abroad as soldiers and police to the British colonies of {{c1::Malaya}} and {{c1::Hong Kong}}.
 - By 1906 Sikhs were working in British Columbia, {{Canada|which country?}}, in lumber mills and on the railways.
 - The first gurdwara in North America was built at {{Vancouver|which city?}} in 1908.
+![Colony of Vancouver Island](commons:Flag of the United Kingdom.svg)
 - The first gurdwara in the United States was built at {{Stockton|which city?}}, California, in 1912.
+![Stockton, California](commons:Aerial view of Stockton, California skyline.jpg)

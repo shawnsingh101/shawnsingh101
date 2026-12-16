@@ -9,6 +9,7 @@ related: India, Sri Lanka
 - {{Ashoka|who?}} ruled the Mauryan Empire in the 3rd century BCE and became the model Buddhist king.
 ![Ashoka Chakra (military decoration)](commons:Ashoka-chakra.png)
 - Remorse after his invasion of {{Kalinga|which region?}} led the emperor Ashoka to work for the welfare of his subjects.
+![Ashoka](commons:Ashoka's visit to the Ramagrama stupa Sanchi Stupa 1 Southern gateway.jpg)
 - Ashoka built wells, rest houses and {{hospitals|what?}} for people and animals.
 - Ashoka's inscriptions on rocks and pillars are called the {{Edicts of Ashoka|what?}}.
 ![Edicts of Ashoka](commons:Ashoka Lauriya Areraj inscription.jpg)

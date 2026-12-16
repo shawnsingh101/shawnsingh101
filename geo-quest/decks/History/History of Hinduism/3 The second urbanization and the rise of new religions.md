@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Hinduism article. Written from Wikipedia,
 related: India
 - Between 600 and 200 BCE new ascetic movements arose, called {{shramana|which?}} movements.
 - Jainism's best-known teacher was {{Mahavira|who?}}.
+![Mahavira](commons:Mahavir.jpg)
 - Buddhism's founder was the {{Buddha|who?}}.
 - Ideas of samsara, the cycle of birth and death, and liberation came partly from the {{Shramana|which?}} traditions.
 - Brahmanism faced threats from urban growth, Buddhism, Alexander's campaign and the {{Maurya|which empire?}} Empire.
@@ -15,3 +16,4 @@ related: India
 - Buddhism was the mainstream religion until the {{Gupta|which period?}} period.
 - A last surviving element of Vedic ritual is the {{Shrauta|which?}} tradition, strong in South India.
 - The Nambudiri community of {{Kerala|which state?}} preserves these rituals.
+![Kerala](commons:Boathouse (7063399547).jpg)

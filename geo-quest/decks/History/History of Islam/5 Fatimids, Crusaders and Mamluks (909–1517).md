@@ -17,6 +17,7 @@ related: Egypt, Syria, Jerusalem
 - Shirkuh's nephew {{Saladin|who?}} reconquered most of the Crusader lands in 1187.
 ![Saladin](commons:Al-Nasir I Salah al-Din Yusuf (Saladin). AH 564-589 (1169-1193 CE) Æ Dirham (30.1mm, 13.28 g, 6h). Without mint-name. Dated AH 586 (AD 1190-91). Sultan sitting facing, cross-legged, on high-backed throne (obverse).jpg)
 - The {{Fourth Crusade|which crusade?}} was diverted to Constantinople and weakened the Byzantines.
+![Fourth Crusade](commons:ConquestOfConstantinopleByTheCrusadersIn1204.jpg)
 
 ## The Egyptian sultanates
 related: Egypt, Syria
@@ -29,3 +30,4 @@ related: Egypt, Syria
 ![Crusader invasions of Egypt](commons:Saladin in Egypt Conquest.png)
 - Mamluk rule united Egypt and Syria from 1250 to {{1517|what year?}}.
 - Mamluk sultans sponsored mosques, madrasas and {{khanqahs|what?}}, many of which survive in Cairo.
+![Cairo](commons:Cairo From Tower (cropped).jpg)

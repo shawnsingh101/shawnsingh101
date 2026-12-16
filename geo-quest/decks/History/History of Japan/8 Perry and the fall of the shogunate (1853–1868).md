@@ -13,6 +13,7 @@ related: Japan, United States
 - The southern domains of Chōshū and {{Satsuma|which domain?}} turned against the shogunate and formed an alliance.
 ![Samurai of the Satsuma clan, members of the Satchō Alliance, fighting for the Imperial side during the Boshin War period.](commons:Satsuma-samurai-during-boshin-war-period.jpg)
 - The slogan of the movement against the shogunate was sonnō jōi, "revere the {{emperor|who?}}, expel the barbarians."
+![Sonnō jōi](commons:Yokohama-Sumo-Wrestler-Defeating-a-Foreigner-1861-Ipposai-Yoshifuji.png)
 - The Boshin War of 1868–1869 toppled the shogunate, whose last shogun was Tokugawa {{Yoshinobu|who?}}.
 ![The Battle of Ueno](commons:UenoSenso.jpg)
 - After the Boshin War the new government centered on the young Emperor {{Meiji|which emperor?}}.

@@ -9,6 +9,7 @@ related: Bangladesh, India
 - After the Mauryas declined, Bengal's Buddhist centre of Pundra stayed significant, and local rulers paid tribute to the {{Gupta|which empire?}} Empire.
 - In the 6th century the Gauda kings rose in the west of Bengal, with their capital near modern Murshidabad, under {{Shashanka|which king?}}.
 - The Pala Empire ruled Bengal until the middle of the 12th century and was the first independent {{Buddhist|which religion?}} dynasty of Bengal.
+![Pala Empire](commons:Map of the Pala Empire.png)
 - The name Pala means "{{protector|what?}}".
 - The Pala empire peaked under Dharmapala and {{Devapala|who?}}.
 - From 1021 to 1023 the South Indian {{Chola|which dynasty?}} ruler Rajendra frequently invaded Bengal.

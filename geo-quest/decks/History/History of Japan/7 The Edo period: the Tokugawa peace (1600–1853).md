@@ -17,6 +17,7 @@ related: Japan, Tokyo
 - The third shogun, {{Iemitsu|who?}}, introduced sakoku, the "closed country" policy.
 ![Tokugawa Iemitsu](commons:Iemitu.jpg)
 - The only Europeans allowed in were the {{Dutch|which people?}}, who had a trading post on Dejima at Nagasaki.
+![Dejima](commons:Plattegrond van Deshima.jpg)
 - The Englishman William {{Adams|who?}} reached Japan in 1600, became a samurai, and inspired James Clavell's novel Shogun.
 ![William Adams before Shogun Tokugawa Ieyasu, in a 19th century illustration](commons:William-Adams-before-Shogun-Tokugawa-Ieyasu.png)
 - Satsuma invaded the {{Ryukyu|which kingdom?}} Kingdom in 1609.

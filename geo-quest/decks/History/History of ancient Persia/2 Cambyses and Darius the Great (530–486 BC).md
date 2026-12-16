@@ -22,6 +22,7 @@ related: Iran
 native: Darius I = داریوش Dâriyuš (Persian)
 - The historian Pierre Briant hypothesizes that Bardiya was not killed by Cambyses at all and was the legitimate king; he says that this {{has not been established|what status?}}.
 - In 513 BC Darius led an army into the Balkans and tried to defeat the {{Scythians|which people?}} north of the Danube.
+![Scythians](commons:Scythian Kingdom in West Asia.jpg)
 - Macedon became a {{vassal|what status?}} of Persia around 512–511 BC, and Persian and Macedonian elites intermarried.
 - By the 5th century BC the Persian kings ruled everything from Egypt and the Aegean to the western Indus basin and {{Central Asia|which region?}} as far as the Aral Sea.
 ![The empire at its greatest extent](commons:Achaemenid (greatest extent).svg)

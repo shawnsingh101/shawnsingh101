@@ -28,6 +28,7 @@ native: Eleanor of Aquitaine = Aliénor d'Aquitaine (French)
 ## Philip Augustus to Philip the Fair
 related: France, England, Bouvines
 - {{Philip II Augustus|which king?}} spent much of his reign fighting the Angevin Empire of the English kings.
+![Angevin Empire](commons:Angevin Empire 1190.svg)
 - Philip II allied himself with Richard the Lionheart against Richard's father Henry II, and later {{confiscated|what did he do?}} the French possessions of John Lackland.
 - At the Battle of {{Bouvines|which battle?}} in 1214 Philip defeated a coalition, ending the Angevin Empire and making France the most powerful kingdom in Europe.
 ![The Battle of Bouvines](commons:Bataille de Bouvines gagnee par Philippe Auguste.jpg)

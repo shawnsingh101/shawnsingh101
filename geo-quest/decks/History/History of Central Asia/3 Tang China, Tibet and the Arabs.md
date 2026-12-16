@@ -27,4 +27,5 @@ related: Tibet, Uzbekistan
 - At the Battle of {{Talas|which battle?}} in 751 an Arab army defeated a Tang force.
 ![Battle of Talas](commons:Battle of Talas.png)
 - Large-scale Islamization began in the {{9th|which?}} century.
+![9th century](commons:Viking Ship Museum - Oseberg ship - 3.jpg)
 - A local Iranian dynasty of the period was the {{Samanids|which?}}.

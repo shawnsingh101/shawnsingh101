@@ -9,6 +9,7 @@ related: Nepal
 - On 28 May 2008 the Constituent Assembly declared Nepal a federal democratic {{republic|what?}}, ending the 240-year-old monarchy.
 - The vote to abolish the monarchy was 560 to {{4|how many?}}.
 - The first President of the republic was Ram Baran {{Yadav|who?}}.
+![Ram Baran Yadav](commons:Ram Baran Yadav, portrait (August 2014).jpg)
 - On 25 April 2015 a magnitude {{7.8|how strong?}} earthquake killed nearly 9,000 people.
 - The 2015 constitution was protested by the {{Madhesi|which people?}} and Tharu minorities.
 - India suspended vital {{supplies|what?}} to landlocked Nepal in response to the 2015 protests, according to Wikipedia.
@@ -22,6 +23,7 @@ as of: December 2026
 - On 9 September 2025 {{Oli|which prime minister?}} resigned.
 as of: December 2026
 - Sushila Karki was sworn in as interim prime minister on 12 September, the first {{woman|what?}} in the role.
+![Sushila Karki](commons:Sushila Karki.jpg)
 as of: December 2026
 - On 27 March 2026 {{Balendra Shah|who?}} was sworn in as prime minister after a landslide victory.
 as of: December 2026

@@ -43,6 +43,7 @@ related: Bangladesh, Pakistan, India
 - The Provisional Government was formed at {{Mujibnagar|which town?}}, near the Indian border.
 ![Mujibnagar Memorial](commons:Statue representing the signing of the Pakistani Instrument of Surrender at the Mujibnagar Memorial Monument and Complex.jpg)
 - The freedom fighters were called the {{Mukti Bahini|which?}}.
+![Mukti Bahini](commons:Flag of the Mukti Bahini-DeFacto.svg)
 - India's military role escalated after Pakistan attacked Indian airfields on 3 {{December|which month?}}.
 - Pakistan's forces in the east surrendered on {{16 December|which date?}} 1971, signed by Lt Gen Niazi.
 - Over {{90,000|how many?}} Pakistani troops surrendered, the largest surrender since the Second World War.

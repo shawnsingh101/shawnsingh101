@@ -27,6 +27,7 @@ related: France, Germany, Syria, Lebanon
 - In 1923 France occupied the {{Ruhr|which region?}} to make Germany pay reparations, an intervention that failed.
 ![French troops enter Essen](commons:French enter Essen.jpg)
 - The elaborate border fortifications built in the 1920s, which did not extend into Belgium, were the {{Maginot Line|what?}}.
+![Maginot Line](commons:Maginot line 1.jpg)
 - Foreign minister {{Aristide Briand|who?}} directed French foreign policy from 1925 to 1932 and sought friendly relations with Weimar Germany.
 
 ## The thirties
@@ -36,3 +37,4 @@ related: France
 ![Léon Blum](commons:Léon Blum en 1936.jpg)
 - The Popular Front cut the working week to 40 hours and introduced mandatory two-week {{paid vacations|what?}}.
 - Appeasement of Germany was the policy after 1936, and Prime Minister Édouard Daladier refused to go to war without {{Britain|which country?}} at Munich in 1938.
+![Édouard Daladier](commons:Édouard Daladier.jpg)

@@ -9,10 +9,12 @@ related: Spain, Morocco
 - The Berber general {{Tariq ibn Ziyad|who?}} began the conquest of Iberia in 711.
 - Tariq's name survives in {{Gibraltar|which place?}}, named for him.
 - The Visigothic king {{Roderic|who?}} was defeated and killed at the Battle of Guadalete.
+![Battle of Guadalete](commons:The battle of Guadelete.jpg)
 - By 718 the Muslims dominated most of the {{peninsula|what?}}.
 - {{Abd al-Rahman I|who?}} escaped the Abbasid massacre of the Umayyads and founded an independent emirate in Spain.
 ![Abd al-Rahman I](commons:Dirham abd al rahman i 21816.jpg)
 - {{Abd al-Rahman III|who?}} took the title Caliph of Córdoba.
+![Abd al-Rahman III](commons:Dirham abd al rahman iii 20386.jpg)
 - Al-Hakam II's reign is the heyday of Muslim Spain, with irrigation works and {{markets|what?}}.
 - The caliphate collapsed in {{1031|what year?}} and broke into petty kingdoms called taifas.
 - Córdoba's great mosque is known as the {{Mezquita|which building?}}.
@@ -25,7 +27,9 @@ related: Spain, Morocco
 ## The Maghreb
 related: Tunisia, Morocco
 - Uqba ibn Nafi founded {{Kairouan|which city?}} in 670, the first Muslim city in the Maghreb.
+![Uqba ibn Nafi](commons:Statue de Okba ibn Nafi al Fihri en Algérie.jpg)
 - The {{Idrisid|which dynasty?}} dynasty were the first Arab rulers in Morocco, ruling from 788 to 985.
 ![Idrisid dynasty](commons:Idrisids in the 9th century.png)
 - The {{Almoravids|which dynasty?}} were Berbers from the Sahara who ruled Morocco and Spain in the 11th century.
+![Berbers](commons:Berber flag.svg)
 - The Almohads, the "{{Unitarians|what?}}," replaced them in the 12th century.

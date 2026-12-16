@@ -13,7 +13,9 @@ related: Christianity
 - The Christian Bible has an Old Testament and a {{New Testament|which part?}}, formalized by the fourth century.
 ![New Testament apocrypha](commons:Codex Tchacos p33.jpg)
 - The four {{Gospels|what?}} are accounts of Jesus' ministry.
+![Jesus](commons:Spas vsederzhitel sinay (cropped1).jpg)
 - The statement of faith from the Council of Nicaea is called the {{Nicene Creed|what?}}.
+![Nicene Creed](commons:Nicaea icon.jpg)
 
 ## Practice and branches
 related: Christianity

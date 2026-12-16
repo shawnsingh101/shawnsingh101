@@ -31,6 +31,7 @@ related: Amritsar, Akal Takht
 - The head of the Damdami Taksal who rose to fame after 1978: Jarnail Singh {{Bhindranwale|who?}}.
 - The Akali Dal's campaign of 1982, for the Anandpur Sahib Resolution's demands: the {{Dharam Yudh Morcha|what?}}.
 - The Akali leader of the Dharam Yudh Morcha: Sant Harchand Singh {{Longowal|who?}}.
+![Harchand Singh Longowal](commons:Harchand Singh Longowal 1987 stamp of India.jpg)
 - In 1983–84 Bhindranwale fortified the {{Akal Takht|what?}}, in the Harmandir Sahib complex.
 
 ## June 1984
@@ -44,18 +45,27 @@ related: Amritsar, Akal Takht
 ## November 1984
 related: Delhi
 - On 31 October 1984 Prime Minister {{Indira Gandhi|who?}} was shot by two of her Sikh bodyguards.
+![Assassination of Indira Gandhi](commons:PathOfMartyrdom.JPG)
 - In the days after Indira Gandhi's death, mobs killed thousands of Sikhs, most of them in {{Delhi|where?}}.
+![Indira Gandhi](commons:Indira Gandhi official portrait.png)
 - The official count of Sikhs killed in Delhi in November 1984 is about {{2,800|how many?}}; other counts are far higher.
+![Delhi](commons:Jama Masjid 2011.jpg)
 - In 2005 Prime Minister {{Manmohan Singh|who?}} apologized in Parliament for the killings of 1984.
+![Death and state funeral of Manmohan Singh](commons:Prime Minister Dr. Manmohan Singh in March 2014.jpg)
 
 ## The insurgency
 - The Punjab's insurgency for an independent Khalistan lasted from 1984 to about {{1995|when?}}.
 - In 1985 Rajiv Gandhi and Sant Longowal signed the {{Punjab Accord|what?}}; Longowal was shot a month later.
 - The chief minister of the Punjab killed by a bomb in 1995: {{Beant Singh|who?}}.
+![Beant Singh (politician)](commons:Beant Singh 2013 stamp of India (cropped).png)
 - The bombing of 1985 that killed 329 people on a flight from Canada: {{Air India Flight 182|what?}}.
+![Air India Flight 182](commons:Air India Boeing 747-237B VT-EFO "Emperor Kanishka" at London Heathrow Airport on 21 July 1984.jpg)
 
 ## The Sikhs today
 - India's first Sikh prime minister, from 2004 to 2014: {{Manmohan Singh|who?}}.
+![Manmohan Singh](commons:Official Portrait of the Prime Minister Dr. Manmohan Singh (3x4 cropped).jpg)
 - The visa-free crossing opened in 2019 for Guru Nanak's 550th birth anniversary: the {{Kartarpur Corridor|what?}}.
+![Kartarpur Corridor](commons:Gurdwara Darbar Sahib Kartarpur 04.jpg)
 - The Kartarpur Corridor lets Indian pilgrims cross to Gurdwara Darbar Sahib, in {{Pakistan|which country?}}.
 - Outside India, the largest Sikh communities are in {{c1::Canada}}, {{c1::the United Kingdom}} and the United States.
+![Canada Day](commons:Ottawa fireworks 49 (27768773120).jpg)

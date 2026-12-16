@@ -9,16 +9,20 @@ related: Russia, Ukraine, Belarus, Moscow
 - The Soviet Union was established in December {{1922|what year?}} and at first had four republics: Russia, Ukraine, Belarus and the Transcaucasian republic.
 ![Lenin and Stalin, 1922](commons:19220900-lenin stalin gorky-02.jpg)
 - Although the constitution of 1924 made the Congress of Soviets look sovereign, it was really controlled by the {{Communist Party|which party?}}, whose Politburo ran the country.
+![Communist Party of the Soviet Union](commons:КПСС.svg)
 - The years until 1921, when industry and small business were nationalized and grain was seized from peasants, are called {{war communism|what policy?}}.
 - Facing peasant opposition, Lenin began a retreat called the {{New Economic Policy|what policy?}} (NEP), which let peasants sell surplus grain and allowed private retail trade.
+![New Economic Policy](commons:Coat of arms of the Soviet Union (1956–1991).svg)
 - Under the NEP the state kept control of banking, transportation and {{heavy industry|what?}}.
 ![Lenin in Moscow, 1919](commons:19191107-lenin second anniversary october revolution moscow.jpg)
 - The Family Code of 1918 gave women equal status with men, and {{abortion|what?}} was made legal in 1920.
 - The Soviet campaign against illiteracy was called {{Likbez|what campaign?}}.
+![Likbez](commons:KruglikovaLikbez.jpg)
 
 ## Industrialization and collectivization
 related: Ukraine, Kazakhstan
 - After Lenin's death in 1924, {{Joseph Stalin|who?}} won the power struggle in the Politburo against rivals such as Leon Trotsky.
+![Joseph Stalin](commons:StalinCropped1943.jpg)
 native: Joseph Stalin = Иосиф Сталин Iosif Stalin (Russian)
 - In {{1929|what year?}} Stalin proposed the first five-year plan, which ended the NEP.
 - The first five-year plan aimed at fast growth of {{heavy industry|what?}} and the collectivization of agriculture.
@@ -37,6 +41,7 @@ related: Moscow
 > Wikipedia gives this as the number executed in those two years.
 - The network of forced-labor camps, the {{Gulag|what system?}}, was an important part of industrialization, especially in Siberia; an estimated 18 million people passed through it.
 - In the {{Katyn massacre|what?}} of 1940, the NKVD executed about 20,000 captured Polish officers.
+![Katyn massacre](commons:Katyn Massacre - Mass Graves 2.jpg)
 - Soviet leaders also carried out mass deportations of whole {{ethnic groups|what?}}, many of them to Central Asia.
 
 ## The road to war
@@ -45,6 +50,7 @@ related: Germany, Poland, Finland
 ![Soviet foreign minister Litvinov, 1934](commons:Beck, Litwinow 1934.jpg)
 - On {{17 September 1939|what date?}} the Red Army invaded eastern Poland.
 - The Soviet invasion of Finland in December 1939 began the {{Winter War|which war?}}; it cost the Red Army heavily, and Finland ceded the Karelian Isthmus and Ladoga Karelia.
+![Winter War](commons:A Finnish Maxim M-32 machine gun nest during the Winter War.jpg)
 - In 1940 the Soviet Union occupied the three Baltic states: Estonia, Latvia and {{Lithuania|which country?}}.
 
 ## The Second World War

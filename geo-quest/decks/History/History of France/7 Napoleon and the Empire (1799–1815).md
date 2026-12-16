@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of France article ("Napoleonic France"). A d
 related: France, Egypt
 - In 1798 Napoleon led an expedition to {{Egypt|which country?}} to attack Britain's ally the Ottoman Empire; the Directory was glad to send away the popular general.
 - Weeks after the Battle of the Pyramids, Nelson destroyed the French fleet at the Battle of the {{Nile|which battle?}}.
+![Battle of the Nile](commons:The Battle of the Nile.jpg)
 - In 1799 Napoleon seized power in a coup and set up the {{Consulate|which government?}}.
 - In 1801 Napoleon concluded a Concordat with {{Pope Pius VII|whom?}}, which restored peaceful relations between church and state while the Church did not get its lands back.
 - During the brief peace of 1802–03, Napoleon sold French {{Louisiana|which territory?}} to the United States, because it was indefensible.
@@ -41,6 +42,7 @@ related: Austria, Russia, Spain
 
 ## Napoleon's legacy in France
 - Napoleon governed the provinces through all-powerful {{prefects|which officials?}} he selected, which centralized power in Paris.
+![Napoleon](commons:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg)
 - The Napoleonic Code ended feudalism where it took effect and required that inheritances be {{divided equally|how?}} among all the children, ending primogeniture.
 - Under Napoleon's conscription system, promotion in the army was by {{merit|what basis?}} and not birth: every private "carried a marshal's baton".
 - Napoleon founded the {{École Polytechnique|which school?}}, focused on technology, among the new institutions replacing the old universities.

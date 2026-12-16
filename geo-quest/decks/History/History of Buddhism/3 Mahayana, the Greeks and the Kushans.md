@@ -7,9 +7,11 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 ## A new vehicle
 related: India
 - The movement called Mahayana means the "{{Great Vehicle|what?}}".
+![Mahayana](commons:Shishoin temple shibamata Five Tathagatas 2020.jpg)
 - Mahayana began between 150 BCE and {{100 CE|when?}}, drawing on Mahasamghika and Sarvastivada trends.
 - Mahayana stresses the path of the {{bodhisattva|what?}}.
 - The earliest Mahayana sutras include the {{Prajnaparamita|which?}} texts, possibly from the Andhra region.
+![Mahayana sutras](commons:Nepal Thangka with Prajnaparamita.jpg)
 - Mahayana remained a minority in India for a long time, but is now dominant in East Asia and {{Tibet|where?}}.
 - The Shunga king who is accused by Buddhist texts of persecution was {{Pushyamitra|who?}}.
 - Modern historians find no solid evidence of {{active persecution|what?}} under the Shungas.
@@ -18,6 +20,7 @@ related: India
 related: Afghanistan, Pakistan
 - The Indo-Greek king {{Menander|who?}} may have converted to Buddhism.
 - A dialogue between Menander and the monk Nagasena is the {{Milinda Pañha|which text?}}.
+![Milinda Panha](commons:Folios of the Bhikkhuni-patimokkha (BL IO Man.Pali 21).jpg)
 - The first human images of the Buddha appeared around the 1st century BCE in a style called {{Greco-Buddhist|which style?}}.
 ![Greco-Buddhist art](commons:Gandhara Buddha (tnm).jpeg)
 - The Buddha's wavy robe in Greco-Buddhist art resembles the Greek {{himation|what garment?}}.

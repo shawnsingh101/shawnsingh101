@@ -14,6 +14,7 @@ related: India, Bengal
 - Dayananda taught the infallible authority of the {{Vedas|which texts?}}.
 ![Vedas](commons:1500-1200 BCE Rigveda, manuscript page sample i, Mandala 1, Hymn 1 (Sukta 1), Adhyaya 1, lines 1.1.1 to 1.1.9, Sanskrit, Devanagari.jpg)
 - Western scholars who studied India included {{Max Müller|who?}}.
+![Max Müller](commons:Friedrich Max Müller by Bassano 1883.jpg)
 - The Hindu thinkers called "Hindu modernists" include Vivekananda, Aurobindo, Tagore and {{Radhakrishnan|who?}}.
 
 ## To the West and today
@@ -23,6 +24,7 @@ related: United States, India
 ![Ramakrishna Mission](commons:Emblem-Ramakrishna-Mission-Transparent.png)
 - Helena Blavatsky's Theosophical Society mixed Western occultism with Hindu {{mysticism|what?}}.
 - The Hare Krishna movement was founded by {{Prabhupada|who?}}.
+![Hare Krishna (mantra)](commons:Hare Krishna.png)
 - The Transcendental Meditation movement was led by Maharishi {{Mahesh Yogi|who?}}.
 ![Maharishi Mahesh Yogi](commons:Maharishi Huntsville Jan 1978A.JPG)
 - Around {{1.1 billion|how many?}} people follow Hinduism in India.

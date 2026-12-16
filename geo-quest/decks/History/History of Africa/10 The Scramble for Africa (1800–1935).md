@@ -14,6 +14,7 @@ related: Egypt, Nigeria, Ethiopia, South Africa
 - {{Menelik II|who?}} revived Ethiopia as an imperial state through his conquests.
 ![Menelik II in coronation garb, Emperor of Ethiopia](commons:Menelik II in coronation garb, Emperor of Ethiopia.jpg)
 - Campaigns to abolish the Atlantic slave trade led to the rapid growth of the {{Indian Ocean|which ocean?}} slave trade.
+![Atlantic slave trade](commons:Slave Auction Ad.jpg)
 - Boer republics were founded in Southern Africa, as the Mfecane caused widespread migrations.
 
 ## The European conquest
@@ -23,6 +24,7 @@ related: Europe, Congo
 ![Maxim gun, Georgian national museum](commons:Maxim gun, Georgian national museum.JPG)
 - The discovery of {{quinine|what?}} in 1854 helped protect Europeans from malaria.
 - The Scramble for Africa divided nearly all of the continent; only Ethiopia and {{Liberia|which country?}} stayed independent.
+![Scramble for Africa](commons:African-civilizations-map-pre-colonial.svg)
 - Colonial borders were drawn by Europeans, often cutting across ties of kinship, language and {{culture|what?}}.
 - Colonial rulers used {{indirect rule|what policy?}}, incorporating traditional leaders to extract resources and curb resistance.
 - Atrocities in the early years included those in the Congo Free State, German South West Africa and {{Algeria|which country?}}.

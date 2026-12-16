@@ -21,9 +21,11 @@ related: India
 - The oldest Veda, a collection of hymns, is the {{Rigveda|which?}}.
 ![Rigveda](commons:Rigveda MS2097.jpg)
 - The other two ritual collections are the Samaveda and the {{Yajurveda|which?}}.
+![Yajurveda](commons:1200-1000 BCE, Vajasneyi samhita sample i, Shukla Yajurveda, Sanskrit, Devanagari.jpg)
 - The Rigveda is divided into ten books called {{mandalas|what?}}.
 - The sacred ritual drink and god of the Rigveda was {{Soma|which?}}.
 - The fire god was {{Agni|who?}}, and the king of the gods and weather deity was Indra.
+![Indra](commons:Indra, Chief of the Gods LACMA M.69.13.4 (1 of 5).jpg)
 - The royal horse sacrifice is the {{Ashvamedha|what?}}.
 ![Ashvamedha](commons:Ashwamedha yagna of yudhisthira.jpg)
 - The Vedic texts were passed down by {{oral tradition|how?}} until about the 4th century CE.

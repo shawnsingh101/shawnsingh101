@@ -11,10 +11,13 @@ related: United States, Germany, Eastern Europe
 ![Soviet and American tanks face off in Berlin, 1961](commons:US Army tanks face off against Soviet tanks, Berlin 1961.jpg)
 - The Soviet Union ended the American nuclear monopoly by testing its own bomb in {{1949|what year?}}.
 - The Soviet answer to NATO, formed in 1955, was the {{Warsaw Pact|what alliance?}}.
+![Warsaw Pact](commons:Warsaw Pact in 1990 (orthographic projection).svg)
 - The Soviet Union crushed the {{Hungarian Revolution|which revolution?}} in 1956 and the Prague Spring in Czechoslovakia in 1968.
+![Hungarian Revolution of 1956](commons:Hungarian Revolution of 1956 collage.jpg)
 - In the 1970s the Cold War eased into {{détente|what?}}, producing treaties such as SALT I and the Anti-Ballistic Missile Treaty.
 ![Carter and Brezhnev sign SALT II](commons:Carter Brezhnev sign SALT II.jpg)
 - Relations worsened after the Soviet Union invaded {{Afghanistan|which country?}} in 1979, a war that lasted nine years.
+![Afghanistan](commons:Flag of the Taliban.svg)
 
 ## From Khrushchev to Brezhnev
 related: Moscow
@@ -22,6 +25,7 @@ related: Moscow
 ![Kennedy and Khrushchev, 1961](commons:John Kennedy, Nikita Khrushchev 1961.jpg)
 native: Nikita Khrushchev = Никита Хрущёв Nikita Khrushchyov (Russian)
 - In 1964 Khrushchev was removed by the Central Committee; his successor as leader was {{Leonid Brezhnev|who?}}.
+![Leonid Brezhnev](commons:Leonid Brezhnev, Staatshoofden, portretten, Bestanddeelnr 925-6564 (cropped)(2).jpg)
 native: Leonid Brezhnev = Леонид Брежнев Leonid Brezhnev (Russian)
 - Soviet leaders in the 1970s relied on {{oil and gas|what exports?}}, whose world prices quadrupled in 1973–1974, to cover the weaknesses of the economy.
 - The Soviet decision to copy the {{IBM 360|which computer?}} locked scientists into an old system and left the USSR behind in computing.
@@ -30,6 +34,7 @@ native: Leonid Brezhnev = Леонид Брежнев Leonid Brezhnev (Russian)
 ## The space race
 related: Kazakhstan
 - The Soviet space program was founded by {{Sergey Korolev|who?}}.
+![Soviet space program](commons:Sputnik-516.jpg)
 - On 4 October 1957 the Soviet Union launched {{Sputnik|which satellite?}}, the first satellite.
 - On 12 April 1961 {{Yuri Gagarin|who?}} became the first human in space, aboard Vostok 1.
 ![Yuri Gagarin](commons:Yuri Gagarin (1961) - Restoration.jpg)
@@ -46,6 +51,7 @@ native: Mikhail Gorbachev = Михаил Горбачёв Mikhail Gorbachyov (Ru
 native: glasnost = гласность glasnost' (Russian)
 - In the revolutions of {{1989|what year?}} the USSR lost its allies in Eastern Europe.
 - Gorbachev's rival, {{Boris Yeltsin|who?}}, became chairman of the Russian republic's Supreme Soviet in May 1990.
+![Boris Yeltsin](commons:WHPO-P02262 - DPLA - e888a6a2fc50a4becc98eb29c3ae23c2 (page 10).jpg)
 native: Boris Yeltsin = Борис Ельцин Boris Yeltsin (Russian)
 - A coup against Gorbachev in {{August 1991|when?}} collapsed in three days, but the breakup of the Union became unavoidable.
 - The Soviet Union officially ended on {{25 December 1991|what date?}}, and the Russian Federation took over its place the next day.

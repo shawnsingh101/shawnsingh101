@@ -18,7 +18,10 @@ related: Israel, United Nations
 - The United Nations passed Resolution {{181|what number?}} in 1947, recommending partition of Palestine.
 - The Jewish leadership accepted partition, while the {{Arab League|which body?}} and Palestinian Arab leaders opposed it.
 - {{David Ben-Gurion|who?}} proclaimed the State of Israel on 14 May 1948.
+![David Ben-Gurion](commons:David Ben-Gurion (D597-087).jpg)
 - Israel then absorbed hundreds of thousands of Jews from all over the world, notably from {{Arab countries|where?}}.
 - Wars since 1948 include the 1956 Suez Crisis, the 1967 Six-Day War and the 1973 {{Yom Kippur|which war?}} War.
+![Yom Kippur](commons:Maurycy Gottlieb - Jews Praying in the Synagogue on Yom Kippur.jpg)
 - The largest Jewish communities today are in Israel and the {{United States|which country?}}.
 - On October 7, 2023, Hamas and other groups attacked Israel from Gaza, the deadliest day for Jews since the {{Holocaust|what?}}.
+![The Holocaust](commons:Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1b.jpg)

@@ -6,6 +6,7 @@ Chapters follow Wikipedia's History of China article.
 
 ## Three Kingdoms
 - The Three Kingdoms lasted from {{c1::AD 220|when?}} to {{c1::280|when?}}.
+![Three Kingdoms](commons:Three Kingdoms timelapse.gif)
 - The three kingdoms were {{c1::Wei|which?}}, {{c1::Shu|which?}} and {{c1::Wu|which?}}.
 native: 魏 Wèi; 蜀 Shǔ; 吴 Wú (Chinese)
 - The Three Kingdoms are the setting of the novel {{Romance of the Three Kingdoms|which novel?}}.

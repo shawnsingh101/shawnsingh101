@@ -12,4 +12,5 @@ Chapters follow Wikipedia's History of the United States article. Cards about a 
 - During the War of 1812, the British burned {{Washington, D.C.|what city?}}.
 ![The burning of Washington, 1814](commons:British Burning Washington.jpg)
 - In 1800 the capital moved from {{Philadelphia|what city?}} to Washington, D.C.
+![Philadelphia](commons:Philadelphia skyline 20240528 (cropped 2-1).jpg)
 also in: Philadelphia

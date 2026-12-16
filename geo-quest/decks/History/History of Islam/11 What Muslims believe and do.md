@@ -10,7 +10,9 @@ related: Islam
 - Muslims believe the {{Quran|which book?}} was revealed to Muhammad through the angel Gabriel.
 ![Quran](commons:Birmingham Quran manuscript full.jpg)
 - The profession of faith is called the {{shahada|what?}}.
+![Profession of faith](commons:Westminster Confession of Faith title page.jpg)
 - Muslims pray five times a day, a duty called {{ṣalāh|what?}}.
+![Salah](commons:Different postures of a Muslim service.jpg)
 - {{Sawm|what?}} is fasting, observed during the month of Ramadan.
 - {{Zakat|what?}} is the alms levy paid for the benefit of the poor.
 ![Zakat](commons:Zakat categories.svg)

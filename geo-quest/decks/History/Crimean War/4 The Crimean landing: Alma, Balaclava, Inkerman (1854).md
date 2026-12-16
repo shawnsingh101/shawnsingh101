@@ -25,6 +25,7 @@ related: Balaclava, Britain, Russia
 - The Times correspondent William Howard Russell called them a "thin red {{streak|what?}} topped with steel," which became the Thin Red Line.
 ![The Thin Red Line](commons:Robert Gibb - The Thin Red Line.jpg)
 - The {{Heavy Brigade|which brigade?}} charged and drove back Russian cavalry in hand-to-hand fighting.
+![Cavalry](commons:Edouard Detaille - Vive L'Empereur - Google Art Project.jpg)
 - A muddled written order from Raglan, delivered by Captain Louis {{Nolan|who?}}, led to the Charge of the Light Brigade.
 ![Louis Nolan](commons:Louis-nolan-watercolour.jpg)
 - Lord {{Cardigan|who?}} led the Light Brigade down the valley under fire from Russian guns.

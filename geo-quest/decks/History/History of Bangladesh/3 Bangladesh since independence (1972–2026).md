@@ -15,6 +15,7 @@ related: Bangladesh, India
 - In January 1975 Mujib created a one-party state under {{BAKSAL|which party?}}.
 - Mujib was assassinated on {{15 August|which date?}} 1975.
 - Army chief Ziaur Rahman founded the {{Bangladesh Nationalist Party|which party?}} (BNP).
+![Ziaur Rahman](commons:Bangladeshi president Ziaur Rahman, Bir Uttom.jpg)
 - Zia was assassinated in {{1981|which year?}}.
 - General {{Ershad|who?}} proclaimed martial law in 1982.
 ![Hussain Muhammad Ershad](commons:Hussain Muhammad Ershad.jpg)

@@ -23,6 +23,9 @@ related: India
 - Shankara taught that the inner self, atman, and the ultimate reality, {{brahman|what?}}, are one.
 - The world as a changing multiplicity is regarded as {{maya|what?}}, illusion.
 - Shankara's teacher's teacher {{Gaudapada|who?}} was influenced by Buddhism.
+![Gaudapada](commons:Shri Gaudapadacharya Statue.jpg)
 - Until the 10th century Shankara was overshadowed by {{Mandana Mishra|who?}}.
 - In the 14th century {{Vidyaranya|who?}} helped make Shankara a famous symbol.
+![Vidyaranya](commons:Plate-5-vidyaranya-taken-in-procession.jpg)
 - The Persian emperor Khosrow I sent the physician Borzuya to India, who brought back the {{Panchatantra|which book?}}.
+![Khosrow I](commons:Plate of the Sasanian king Khosrow I Anushirvan.jpg)

@@ -20,6 +20,7 @@ related: Mongolia, China
 - The Mongol emperor Kublai Khan invited the Sakya lama {{Phagpa|who?}} to spread Buddhism.
 ![Drogön Chögyal Phagpa](commons:Chogyal.JPG)
 - The new script Phagpa designed in 1269 is the {{'Phags-pa|which script?}} script.
+![ʼPhags-pa script](commons:Yang Wengshe 1314.jpg)
 - In 1578 {{Altan Khan|who?}} met the 3rd Dalai Lama and gave him the title.
 ![Altan Khan](commons:Altan Khan.jpg)
 - Dalai Lama means "{{Ocean Lama|what?}}."
