@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-16",
+  "id": "S-OH-junior",
+  "name": "Junior senator from Ohio",
+  "field": "name",
+  "from": "Jon Husted",
+  "to": "Sherrod Brown"
+ },
+ {
+  "date": "2026-12-16",
+  "id": "S-OH-junior",
+  "name": "Junior senator from Ohio",
+  "field": "party",
+  "from": "Republican",
+  "to": "Democrat"
+ },
+ {
   "date": "2026-12-15",
   "id": "L-Q907112-presidentelect",
   "name": "President-elect of Transnistria",

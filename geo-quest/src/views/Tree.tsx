@@ -5,7 +5,7 @@ import { Builder } from '../components/Builder';
 import { Popup } from '../components/Settings';
 import { TokenSetup } from '../components/EditCard';
 import { getToken, proposeChange, type Sent } from '../github';
-import { buildQueue, isUnlocked, learnMore, nodeStats, reloadApp, removeDeviceDecks, update, useProgress } from '../srs';
+import { activeNodes, buildQueue, isUnlocked, learnMore, nodeStats, reloadApp, removeDeviceDecks, update, useProgress } from '../srs';
 import { makeQuiz, scopeGroups, type Scope } from '../quiz';
 import { sounds } from '../sound';
 import { Icon, type IconName } from '../components/Icons';
@@ -286,7 +286,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
     { id: 'more', name: 'More', tagline: 'Everything else', hue: '#6b7286', subjects: [] as string[], items: withStats.filter(x => !listed.has(x.sub.name) && !lens(x)) }]
     .filter(d => d.items.length).map(d => ({ ...d, cards: d.items.reduce((n, x) => n + x.st.total, 0) }));
   const alwaysOn = withStats.filter(lens);
-  const resume = p.active.map(n => ({ node: n, st: nodeStats(ds, p, n) })).filter(x => x.st.due > 0).sort((a, b) => b.st.due - a.st.due).slice(0, 3).map(({ node, st }) => {
+  const resume = activeNodes(p).map(n => ({ node: n, st: nodeStats(ds, p, n) })).filter(x => x.st.due > 0).sort((a, b) => b.st.due - a.st.due).slice(0, 3).map(({ node, st }) => {
     const g = groupById(parseNode(node).groupId);
     return { node, name: g.name, where: sectionChain(g.section).slice(0, 2).join(' › '), due: st.due, pct: Math.round((st.known / Math.max(1, st.total)) * 100) };
   });
