@@ -103,6 +103,8 @@ food-and-drink, home-systems, people, art, games, policy, religion, foreign-serv
   big sets start with the essentials.
 - **Sources set the outline**: history follows the "History of …" article's chapters; textbooks follow the book
   (subject › unit › chapter, source credited); courses follow the syllabus.
+- **History is shelved by region** (`HISTORY_SHELVES` in `src/notes.ts`): Ancient, European, Middle Eastern, Asian, African, American
+  and Religious history. A new History folder is added to a shelf there; the shelf only changes where it is *shown*, never its id.
 - **Architecture** holds buildings (tours: one deck per building, written as a walk); **Art** holds what's inside.
   **Geography** is split into countries/regions vs **Physical geography**.
 - Every section can be studied whole; search is a view, not a deck (make cards findable with real and native names).

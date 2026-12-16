@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of Hinduism article. Written from Wikipedia,
 ## Many roots
 related: India
 - Scholars regard Hinduism as a synthesis of many cultures, with {{no single founder|who founded it?}}.
-- It took shape around the beginning of the {{Common Era|what era?}}.
+- Hinduism took shape around the beginning of the {{Common Era|what era?}}.
 - Hinduism's roots include the Vedic religion, the renouncer traditions called {{Shramana|which?}}, and local tribal religions.
 - Rock paintings about 10,000 years old at {{Bhimbetka|which shelters?}} may point to prehistoric roots.
 

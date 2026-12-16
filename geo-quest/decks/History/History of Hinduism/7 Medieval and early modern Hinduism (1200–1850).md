@@ -19,7 +19,7 @@ related: India, Nepal
 - The Hindu empire founded in 1336 by Harihara I and Bukka Raya I was {{Vijayanagara|which?}}.
 - The capital of the Vijayanagara Empire was at {{Hampi|which?}}.
 - Vijayanagara declined after the Battle of {{Talikota|which?}} in 1565.
-- The greatest ruler of that empire was {{Krishnadevaraya|who?}}.
+- The greatest ruler of the Vijayanagara Empire was {{Krishnadevaraya|who?}}.
 - The Hindu empire led by Shivaji and later the Peshwas was the {{Maratha|which?}} Empire.
 - The Maratha Empire lasted from 1674 to {{1818|what year?}}.
 - {{Prithvi Narayan Shah|who?}} unified Nepal and called it the "real land of Hindus."

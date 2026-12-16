@@ -13,7 +13,7 @@ related: Sri Lanka, India
 - The July {{1983|which year?}} communal riots followed the ambush of 13 soldiers by the Tamil Tigers, and Jaffna's library was burned.
 - The Indo-Sri Lankan Accord of {{1987|which year?}} brought Indian troops, and stirred Sinhalese nationalism.
 - The government declared victory over the {{LTTE|which group?}} on 18 May 2009, ending a 26-year conflict.
-- The war's death toll for civilians is given as 80,000–{{100,000|how many?}} by Wikipedia.
+- The Sri Lankan Civil War's death toll for civilians is given as 80,000–{{100,000|how many?}} by Wikipedia.
 
 ## Recent years
 related: Sri Lanka

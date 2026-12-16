@@ -16,7 +16,7 @@ related: Macedonia, Greece
 - The power vacuum in Greece was filled by Macedon under {{Philip II|which king?}}.
 - In 338 BC Philip defeated a Greek alliance at the Battle of {{Chaeronea|which battle?}} and formed the League of Corinth.
 - Philip planned to lead the League against {{Persia|which empire?}} but was murdered in 336 BC.
-- His son {{Alexander the Great|who?}} began his campaign against Persia in 334 BC.
+- Philip's son {{Alexander the Great|who?}} began his campaign against Persia in 334 BC.
 ![The Alexander Mosaic](commons:Alexander the Great mosaic.jpg)
 native: Alexander the Great = Ἀλέξανδρος ὁ Μέγας Aléxandros ho Mégas (Ancient Greek)
 - Alexander defeated the Persian king Darius III at the Battle of {{Issus|which battle?}} in 333 BC.

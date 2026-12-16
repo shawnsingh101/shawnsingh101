@@ -23,7 +23,7 @@ related: Nicaea, Ephesus, Chalcedon
 - The First Council of {{Nicaea|which council?}} in 325 produced the Nicene Creed.
 ![Council of Nicaea](commons:First Nicea Council Icon from Protatos Church, 1770.jpg)
 - The Donatists in North Africa refused to take back those who had cooperated with Romans during {{Diocletian|which emperor?}}'s persecution.
-- Augustine defended using force against them, saying coercion could soften resistance and make {{conversion|what?}} possible.
+- Augustine defended using force against the Donatists, saying coercion could soften resistance and make {{conversion|what?}} possible.
 - {{Nestorius|who?}} declared Mary the mother of Jesus' humanity, not his divinity, and was condemned at the Council of Ephesus in 431.
 - The Persian church refused to accept Ephesus and became the Church of the {{East|which direction?}}.
 - The Council of {{Chalcedon|which council?}} in 451 stated that the Son is "one person in two natures."

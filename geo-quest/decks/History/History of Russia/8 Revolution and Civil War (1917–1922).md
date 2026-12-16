@@ -27,7 +27,7 @@ related: Russia, Ukraine, Finland, Poland
 ![The Russian Civil War in the west](commons:Russian civil war in the west.svg)
 - Allied powers sent expeditionary armies to support the anti-Communist forces, partly to push Russia to rejoin the {{World War|which war?}}.
 - By 1921 the Bolsheviks had defeated their internal enemies, but Finland, the Baltic States and {{Poland|which country?}}, with which they had fought the Polish–Soviet War, stayed independent.
-- Both sides committed atrocities; the massacres of Jews in Ukraine and southern Russia by Petlyura's and Denikin's forces are now called the {{White Terror|what?}}.
+- In the Russian Civil War both sides committed atrocities; the massacres of Jews in Ukraine and southern Russia by Petlyura's and Denikin's forces are now called the {{White Terror|what?}}.
 - The Bolsheviks' own campaign of repression is called the {{Red Terror|what?}}; estimates of the dead range from tens of thousands to more than a million.
 > Wikipedia gives a range from 10,000 to 1.3 million, and calls about 100,000 the most reliable estimate.
 - The economy collapsed: the droughts of 1920–1921 and the famine of {{1921|what year?}} added to the toll, and about 3 million people died of typhus in 1920 alone.

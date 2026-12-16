@@ -9,10 +9,10 @@ related: Rome, Italy, Tiber
 - According to the Romans' own founding myth, Rome was founded by the twins {{Romulus and Remus|which twins?}}, children of Mars and a princess of Alba Longa.
 ![The Capitoline Wolf](commons:Lupa Capitolina.jpg)
 native: Romulus and Remus = Romulus et Remus (Latin)
-- In the story, the twins were rescued by a {{she-wolf|what animal?}}, and after a dispute Romulus killed Remus and became the city's only founder.
+- In the legend of Rome's founding, the twins Romulus and Remus were rescued by a {{she-wolf|what animal?}}, and after a dispute Romulus killed Remus and became the city's only founder.
 - The Roman scholar Marcus Terentius {{Varro|who?}} dated the founding of Rome to 753 BC.
 - Romulus's first settlement on the Palatine Hill was later called {{Roma quadrata|what?}}, "Square Rome".
-- Another legend, told by Dionysius of Halicarnassus and in Virgil's *Aeneid*, says that Rome was founded by Trojans led by {{Aeneas|who?}}.
+- A rival legend about the founding of Rome, told by Dionysius of Halicarnassus and in Virgil's *Aeneid*, says that Rome was founded by Trojans led by {{Aeneas|who?}}.
 native: Aeneas = Aeneas (Latin)
 - Virgil told the Aeneas legend in his epic poem, the {{Aeneid|which poem?}}.
 - In the legend, a woman named {{Roma|who?}} burned the Trojans' ships so they could not leave, and the settlement was named after her.

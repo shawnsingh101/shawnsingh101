@@ -9,7 +9,7 @@ related: Russia, Sweden, Serbia
 - King {{Charles XII|which Swedish king?}} of Sweden was welcomed as an ally after his defeat by Russia at Poltava in 1709.
 - Charles XII persuaded Sultan Ahmed III to declare war on Russia, which led to Ottoman victory in the {{Pruth River|which?}} Campaign of 1710–1711.
 - The Treaty of {{Passarowitz|which treaty?}} (1718) brought peace but showed that the Ottomans were on the defensive in Europe.
-- The treaty of 1739 that ended the war with Austria and Russia, the Treaty of {{Belgrade|which city?}}, returned that city to the Ottomans but lost them Azov.
+- The treaty of 1739 that ended the war with Austria and Russia, the Treaty of {{Belgrade|which city?}}, returned the city it is named for to the Ottomans but lost them Azov.
 - The Russo-Turkish War of 1768–1774 ended with the Treaty of {{Küçük Kaynarca|which treaty?}}, which made Russia the guarantor of Christian worship in Wallachia and Moldavia.
 
 ## An age of peace and flowers

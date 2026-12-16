@@ -195,7 +195,7 @@ export const CONTINENTS = SECTIONS.slice(0, 5);
 // The skill tree, quiz and atlas all drill down through this, so new regions never pile up at the bottom.
 /** The groups listed in a section: its own, plus any filed elsewhere that also belong here. */
 export const groupsShownIn = (sec: string) => GROUPS.filter(g => g.section === sec || g.alsoInSections?.includes(sec));
-export const SECTION_PARENT: Record<string, string> = { 'United States': 'Americas', China: 'Asia', 'Interstate Highways': 'United States', Presidents: 'History of the United States', 'History of the United States': 'History',
+export const SECTION_PARENT: Record<string, string> = { 'United States': 'Americas', China: 'Asia', 'Interstate Highways': 'United States', Presidents: 'History of the United States', 'History of the United States': 'American history', 'American history': 'History',
   // Physical geography: the land and water themselves, apart from countries and their regions.
   Mountains: 'Physical geography', Rivers: 'Physical geography', Lakes: 'Physical geography', 'Oceans & Seas': 'Physical geography', Deserts: 'Physical geography',
   'Rivers of Europe': 'Rivers', 'Rivers of Asia & Oceania': 'Rivers', 'Rivers of Africa': 'Rivers', 'Rivers of the Americas': 'Rivers', 'Rivers of the United States': 'Rivers of the Americas' };

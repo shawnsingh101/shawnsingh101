@@ -12,8 +12,8 @@ related: India, Bengal
 - Xuanzang noted that in various regions Buddhism was giving way to Jainism and {{Hinduism|which?}}.
 - The empire that strongly supported Buddhism in Bengal from the 8th to 12th century was the {{Pala|which?}} Empire.
 - Pala-era centers included Vikramashila, Somapura and {{Odantapuri|which?}}.
-- The scholars Atisha and {{Shantarakshita|who?}} date from this period.
-- A tantric movement arose in this period, called {{Vajrayana|what?}}.
+- The scholars Atisha and {{Shantarakshita|who?}} date from the Pala period.
+- A tantric movement arose in the Pala period, called {{Vajrayana|what?}}.
 - Vajrayana practices include mantras, mudras, mandalas and the visualization of {{deities|what?}}.
 - In 1193, Turkic raiders under Muhammad Khilji burned {{Nalanda|which university?}}.
 - By the end of the 12th century Buddhism had retreated to the Himalayan foothills and {{Sri Lanka|where?}}.

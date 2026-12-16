@@ -23,7 +23,7 @@ related: Turkey, Italy
 ![Hagia Sophia](commons:Hagia Sophia Mars 2013.jpg)
 - Justinian's wife, a former mime actress, was {{Theodora|who?}}.
 ![Empress Theodora mosaic at Ravenna](commons:Theodora mosaik ravenna.jpg)
-- Her early life is described in the {{Secret History|which?}} of Procopius.
+- Theodora's early life is described in the {{Secret History|which?}} of Procopius.
 - Monks sent by Justinian smuggled the eggs of the {{silkworm|what?}} from China.
 - After Justinian, the {{Lombards|which people?}} invaded Italy.
 - The emperor {{Maurice|who?}} was murdered by Phocas in 602.

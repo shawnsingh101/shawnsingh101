@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of France article ("Early Valois Kings and t
 ## The war
 related: France, England, Aquitaine
 - A succession crisis in {{1328|what year?}} led to a long conflict between the House of Valois and the Plantagenets, who claimed the French throne.
-- The war began in {{1337|what year?}} after Philip VI tried to seize the Duchy of Aquitaine from Edward III of England.
+- The Hundred Years' War began in {{1337|what year?}} after Philip VI tried to seize the Duchy of Aquitaine from Edward III of England.
 - Though called the Hundred Years' War, the conflict from 1337 to 1453 was really {{several separate wars|what?}}.
 - The Black Death and several devastating civil wars struck France during the war.
 - The humiliating French defeats at {{Poitiers|which battle?}} in 1356 and Agincourt in 1415 convinced the nobility that they could not stand as armored knights alone.

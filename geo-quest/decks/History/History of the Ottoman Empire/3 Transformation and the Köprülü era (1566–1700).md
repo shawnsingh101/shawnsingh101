@@ -28,7 +28,7 @@ related: Italy, Cyprus, Austria
 - European military changes made the Ottoman {{Sipahi|which cavalry?}} cavalry lose importance.
 - The Long War against Austria (1593–1606) required many more infantry with {{firearms|what?}}, so the Janissary corps grew.
 - Unemployed sharpshooters called Sekban turned to brigandage in the {{Jelali|which?}} revolts, causing anarchy in Anatolia.
-- The empire's population reached about {{30 million|how many?}} by 1600.
+- The Ottoman Empire's population reached about {{30 million|how many?}} by 1600.
 - The "Sultanate of {{women|whom?}}" (1534–1683) was a period when mothers of young sultans held great power through the Imperial Harem.
 - Hürrem Sultan, who became prominent in the 1530s, succeeded {{Hafsa|which valide sultan?}}, the first valide sultan.
 - Kösem Sultan and Turhan Hatice rivaled each other until Kösem's {{murder|what?}} in 1651.
@@ -36,12 +36,12 @@ related: Italy, Cyprus, Austria
 ## The grand viziers and Vienna
 related: Austria, Poland, Ukraine, Armenia
 - From 1656 effective power was held by Grand Viziers of the {{Köprülü|which family?}} family.
-- The first of them, {{Köprülü Mehmed Pasha|who?}}, accepted the seals of office in 1656 as an octogenarian.
+- The first Köprülü grand vizier, {{Köprülü Mehmed Pasha|who?}}, accepted the seals of office in 1656 as an octogenarian.
 - Under Köprülü Fazıl Ahmed the Ottomans completed the conquest of {{Crete|which island?}} in 1669.
 - In 1676 the Ottomans gained Podolia, with the fortresses of Khotyn and Kamianets-Podilskyi, in southern {{Ukraine|which country?}}.
 - Grand Vizier {{Kara Mustafa Pasha|who?}} led a huge army to attempt a second siege of Vienna in 1683.
 - At the Battle of Vienna the Ottomans were beaten by Habsburg, German and Polish forces led by King Jan {{Sobieski|which Polish king?}}.
-- The empire reached its maximum territorial extent in {{1683|which year?}}.
+- The Ottoman Empire reached its maximum territorial extent in {{1683|which year?}}.
 ![The Ottoman Empire in 1683](commons:Ottoman 1683 (orthographic projection).png)
 - The Treaty of {{Karlowitz|which treaty?}} (1699) ended the Great Turkish War, and for the first time the Ottomans gave up significant European lands, including Hungary.
 - Murad IV (1612–1640) recaptured Yerevan in 1635 and {{Baghdad|which city?}} in 1639 from the Safavids.

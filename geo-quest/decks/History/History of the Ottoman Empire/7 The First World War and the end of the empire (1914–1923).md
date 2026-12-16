@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of the Ottoman Empire article. Written from 
 ## Into the war
 related: Germany, Russia, Armenia
 - In August 1914 the Young Turk government made a secret alliance with {{Germany|which country?}}.
-- The empire entered the war after two German ships, the *Goeben* and the *{{Breslau|which?}}*, sheltered in Ottoman waters and then attacked the Russian port of Sevastopol.
+- The Ottoman Empire entered the First World War after two German ships, the *Goeben* and the *{{Breslau|which?}}*, sheltered in Ottoman waters and then attacked the Russian port of Sevastopol.
 - The Ottoman Empire fought on the side of the {{Central Powers|which alliance?}}.
 - Two notable early Ottoman victories were at Gallipoli and the Siege of {{Kut|where?}}.
 - The Caucasus Campaign against {{Russia|which country?}} was a disaster for the Ottomans.

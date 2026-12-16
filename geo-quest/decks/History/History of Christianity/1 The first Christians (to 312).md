@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of Christianity article. Written from Wikipe
 ## Jesus and the first century
 related: Israel, Rome
 - Christianity began in the first century with {{Jesus of Nazareth|who?}}, a Jewish preacher in Galilee and the Roman province of Judea.
-- His followers saw him as the {{Messiah|what title?}}, the redeemer promised from the line of King David.
+- The followers of Jesus saw him as the {{Messiah|what title?}}, the redeemer promised from the line of King David.
 ![The Last Supper](commons:The Last Supper - Leonardo Da Vinci - High Resolution 32x16.jpg)
 - The earliest Christian beliefs were incarnation and {{resurrection|what?}}.
 - The earliest rituals were baptism, a rite of initiation, and the communal {{Eucharist|what?}}.

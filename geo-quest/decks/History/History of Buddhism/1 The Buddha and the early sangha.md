@@ -8,18 +8,18 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 related: India, Nepal
 - Buddhism began in the 5th century BCE around the kingdom of {{Magadha|which kingdom?}} in ancient India.
 - Buddhism's founder, Siddhartha {{Gautama|which family name?}}, was born into the small Shakya republic, in modern Nepal.
-- He is also called {{Shakyamuni|what title?}}, meaning "the sage of the Shakya clan."
+- The Buddha is also called {{Shakyamuni|what title?}}, meaning "the sage of the Shakya clan."
 - Biographies of the Buddha with legendary details were written only after {{200 BCE|when?}}.
-- All texts agree he renounced home life as a {{shramana|what kind of ascetic?}} before attaining awakening through meditation.
+- All texts agree the Buddha renounced home life as a {{shramana|what kind of ascetic?}} before attaining awakening through meditation.
 - Awakening is called {{bodhi|what?}}, and the extinguishment of suffering is called nirvana.
-- He then spent about {{45|how many?}} years teaching across the Ganges plain.
-- He taught in local languages and had {{thousands|how many?}} of followers by his death at age 80.
+- After his awakening the Buddha spent about {{45|how many?}} years teaching across the Ganges plain.
+- The Buddha taught in local languages and had {{thousands|how many?}} of followers by his death at age 80.
 
 ## After his death
 related: India
 - The community of Buddhist monks and nuns is called the {{sangha|what?}}.
 - The first council is traditionally said to have been held at {{Rajagriha|which city?}} after the Buddha's death.
-- The monk who presided over it was {{Mahakashyapa|who?}}.
+- The monk who presided over the first Buddhist council was {{Mahakashyapa|who?}}.
 - The council recited the orally transmitted {{teachings|what?}} and settled questions of monastic discipline.
 - A council a century later at {{Vaishali|which city?}} is traditionally linked to the first schism.
 - The split produced the Sthavira, meaning "Elders," and the {{Mahasamghika|which group?}}, meaning "Great Sangha."

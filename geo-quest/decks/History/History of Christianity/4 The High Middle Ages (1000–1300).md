@@ -17,7 +17,7 @@ related: Rome, Constantinople, Jerusalem
 - The Investiture Controversy pitted Pope Gregory VII against Emperor {{Henry IV|who?}}.
 - A papal bull of 1059 gave the {{College of Cardinals|what?}} the right to elect popes.
 - In 1215 {{confession|what?}} became required, and purgatory an official doctrine.
-- The {{seven sacraments|what?}} were defined as doctrine in this period.
+- The {{seven sacraments|what?}} were defined as doctrine in the High Middle Ages.
 
 ## Monks, heretics and scholars
 related: France, Europe

@@ -35,4 +35,4 @@ related: South Africa
 ## Removed from the roll
 related: Cape Town
 - The Cape's Coloured voters were removed from the common voters' roll, and in 1969 Coloureds lost the right to {{vote|what?}} for white seats.
-- After that, {{whites|which group?}} were the only enfranchised group, since Indians had never been allowed to vote.
+- After Coloureds lost the vote, {{whites|which group?}} were the only enfranchised group, since Indians had never been allowed to vote.

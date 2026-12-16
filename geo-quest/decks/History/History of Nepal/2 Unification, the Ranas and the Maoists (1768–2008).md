@@ -8,7 +8,7 @@ Chapters follow Wikipedia's History of Nepal article. Written from Wikipedia, De
 related: Nepal, India, China
 - Modern Nepal was unified by Prithvi Narayan Shah, ruler of {{Gorkha|which principality?}}.
 - Prithvi Narayan Shah began his conquest in 1744 by taking {{Nuwakot|which town?}}.
-- He described Nepal's geopolitical position as "a {{yam|what?}} between two boulders".
+- Prithvi Narayan Shah described Nepal's geopolitical position as "a {{yam|what?}} between two boulders".
 - The Anglo-Nepalese War was fought from {{1814|which year?}} to 1816, and Nepal suffered substantial losses.
 - Nepal's war with Tibet and China, from 1788 to 1791, was the Sino-{{Nepalese|which?}} War.
 - The first Rana ruler was {{Jung Bahadur|who?}} Rana.

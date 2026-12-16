@@ -18,7 +18,7 @@ related: France, Europe
 related: Germany, Italy, Norway, Belgium, Latin America
 - Napoleon's consolidation of small states began the path to the nation-states of {{Germany|which country?}} and Italy.
 - Denmark had to cede a country to Sweden, though it had written its own constitution on 17 May 1814; it was {{Norway|which country?}}.
-- The union of those two countries was dissolved peacefully in {{1905|what year?}}.
+- The union of Sweden and Norway was dissolved peacefully in {{1905|what year?}}.
 - The United Kingdom of the Netherlands broke up when {{Belgium|which country?}} became independent in 1830.
 - Spain's weakened authority fed the independence movements of {{Spanish America|which region?}}.
 - Mass conscription and guerrilla fighting were among the new methods of {{war|what?}} introduced.

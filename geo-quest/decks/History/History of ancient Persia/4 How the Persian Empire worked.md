@@ -6,7 +6,7 @@ Sources: Wikipedia's Achaemenid Empire article (Government, Culture, Legacy). Wr
 
 ## Government
 related: Iran, Persepolis
-- The empire was governed from four capital cities: Pasargadae, Babylon, Ecbatana and {{Susa|which city?}}.
+- The Persian Empire was governed from four capital cities: Pasargadae, Babylon, Ecbatana and {{Susa|which city?}}.
 - The Achaemenids gave regions a degree of autonomy through the system of provinces called {{satrapies|what?}}, whose governor was called a satrap.
 native: satrap = خشَثرپاوَن xšaθrapāvā (Old Persian)
 - A satrap had a general to supervise military recruitment and a {{state secretary|what official?}} to keep the records, and both also reported to the central government.
@@ -32,12 +32,12 @@ related: Iran, Turkey
 ## Religion and art
 related: Iran
 - A "remarkable feature" of the empire was religious {{toleration|what?}}.
-- Zoroastrianism reached southwestern Iran during this period and brought new ideas including {{free will|what idea?}}.
+- Zoroastrianism reached southwestern Iran in the Achaemenid period and brought new ideas including {{free will|what idea?}}.
 - Herodotus wrote that the Persians had no images of gods, temples or altars, and offered sacrifice to the sun, moon, earth, fire, water and {{winds|what?}}.
 - The god {{Mithra|which god?}} was widely worshipped: his temples and symbols were the most widespread, and most people bore names related to him.
 - Achaemenid architecture was eclectic, mixing Median, Assyrian and Asiatic {{Greek|which style?}} elements into a Persian whole.
 ![Persepolis](commons:History History Travel from Shiraz to Isfahan, Iran (26376451617).jpg)
 - The palace of Darius at {{Susa|which city?}} served as the model for Persepolis.
 native: Persepolis = تخت جمشید Takht-e Jamshid (Persian)
-- The empire has been called the first {{"world empire"|what term?}}, with many peoples and languages under one king.
+- The Persian Empire has been called the first {{"world empire"|what term?}}, with many peoples and languages under one king.
 - Persian methods of government were adopted by the Greeks and Romans and later shaped the {{Abbasid|which caliphate?}} caliphate.

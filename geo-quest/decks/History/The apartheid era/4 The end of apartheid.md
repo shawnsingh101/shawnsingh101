@@ -7,7 +7,7 @@ Chapters follow Wikipedia's Apartheid article. Written from Wikipedia, December 
 ## Reform and talks
 related: South Africa
 - Botha's 1983 constitution created a {{tricameral|how many chambers?}} parliament.
-- It gave Coloureds and Indians their own houses but excluded {{black Africans|which group?}}.
+- The tricameral parliament gave Coloureds and Indians their own houses but excluded {{black Africans|which group?}}.
 - Botha and later de Klerk began contact with the {{ANC|which?}}.
 - The president who dismantled apartheid with Mandela was {{F. W. de Klerk|who?}}.
 - The talks between the National Party and the ANC ran from 1987 to {{1993|what year?}}.

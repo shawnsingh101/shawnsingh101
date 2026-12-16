@@ -10,7 +10,7 @@ related: Ethiopia, Somalia, Mali, Nigeria
 - The port of {{Zeila|which port?}} in northern Somalia was a landing place for them.
 - Islam reached the Swahili coast along existing {{trade|what?}} routes.
 - In West Africa, Islam spread from the 8th century along {{trans-Saharan|what?}} trade networks.
-- At first it was a religion of merchants, clerics and {{elites|who?}}, while most followed traditional religions.
+- In Africa, Islam was at first a religion of merchants, clerics and {{elites|who?}}, while most followed traditional religions.
 - In 1802 the Fulani scholar {{Uthman dan Fodio|who?}} led a jihad that created the Sokoto Caliphate.
 - {{Umar Tal|who?}} conquered Bambara states in the 1850s and spread the Tijaniyyah Sufi order.
 - {{Samori Touré|who?}} founded the Wassoulou Empire and resisted the French until his capture in 1898.

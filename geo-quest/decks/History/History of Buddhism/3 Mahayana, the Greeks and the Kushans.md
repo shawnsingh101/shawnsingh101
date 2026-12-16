@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 ## A new vehicle
 related: India
 - The movement called Mahayana means the "{{Great Vehicle|what?}}".
-- It began between 150 BCE and {{100 CE|when?}}, drawing on Mahasamghika and Sarvastivada trends.
+- Mahayana began between 150 BCE and {{100 CE|when?}}, drawing on Mahasamghika and Sarvastivada trends.
 - Mahayana stresses the path of the {{bodhisattva|what?}}.
 - The earliest Mahayana sutras include the {{Prajnaparamita|which?}} texts, possibly from the Andhra region.
 - Mahayana remained a minority in India for a long time, but is now dominant in East Asia and {{Tibet|where?}}.
@@ -19,10 +19,10 @@ related: Afghanistan, Pakistan
 - The Indo-Greek king {{Menander|who?}} may have converted to Buddhism.
 - A dialogue between Menander and the monk Nagasena is the {{Milinda Pañha|which text?}}.
 - The first human images of the Buddha appeared around the 1st century BCE in a style called {{Greco-Buddhist|which style?}}.
-- The Buddha's wavy robe in this art resembles the Greek {{himation|what garment?}}.
+- The Buddha's wavy robe in Greco-Buddhist art resembles the Greek {{himation|what garment?}}.
 - The Kushan Empire was formed by invading {{Yuezhi|which people?}} nomads.
 - The Kushan emperor known for supporting Buddhism was {{Kanishka|who?}}.
 - Kanishka's capital in Gandhara was {{Peshawar|which city?}}.
 - The oldest Buddhist manuscripts yet found were written in the {{Gandhari|which language?}} language.
 - Kushan support helped Buddhism spread along the {{Silk Road|what?}}.
-- Later, under the Hephthalites, the region was visited by the Chinese pilgrim {{Xuanzang|who?}}.
+- Later, under the Hephthalites, Gandhara was visited by the Chinese pilgrim {{Xuanzang|who?}}.

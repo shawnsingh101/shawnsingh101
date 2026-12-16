@@ -57,5 +57,5 @@ related: Moscow, Stalingrad, Leningrad, Berlin
 - The Red Army captured {{Berlin|which city?}} in May 1945.
 ![Raising the flag over the Reichstag](commons:Raising a flag over the Reichstag - Restoration.jpg)
 - At the Yalta Conference the USSR agreed to attack {{Japan|which country?}} three months after victory in Europe, and invaded Manchuria in August 1945.
-- The war killed about {{26 to 27 million|how many?}} Soviet people, the estimates varying, and destroyed some 70,000 settlements.
+- The Second World War killed about {{26 to 27 million|how many?}} Soviet people, the estimates varying, and destroyed some 70,000 settlements.
 > About 3.6 million of 5.5 million Soviet prisoners of war died in German camps. The Holocaust almost wiped out the Jewish population of the occupied territories.

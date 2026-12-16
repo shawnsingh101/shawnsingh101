@@ -14,7 +14,7 @@ related: Egypt, Syria, Jerusalem
 - In {{1095|what year?}} Pope Urban II called for the First Crusade, which captured Jerusalem.
 - Crusaders massacred Jerusalem's inhabitants, but neither the {{Sultan|who?}} nor the Caliph sent an army west.
 - Shirkuh ended Fatimid rule in {{1169|what year?}}, uniting Egypt with Syria.
-- His nephew {{Saladin|who?}} reconquered most of the Crusader lands in 1187.
+- Shirkuh's nephew {{Saladin|who?}} reconquered most of the Crusader lands in 1187.
 - The {{Fourth Crusade|which crusade?}} was diverted to Constantinople and weakened the Byzantines.
 
 ## The Egyptian sultanates

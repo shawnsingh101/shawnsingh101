@@ -27,7 +27,7 @@ related: Sevastopol, France, Russia
 ![Siege of Sevastopol](commons:Siege of Sevastopol 1855.jpg)
 - In August 1855 the Russians attacked at the {{Chernaya|which river?}} and were beaten, with Sardinian troops fighting alongside the French.
 - The French captured the Malakoff, and the British attacked the Great {{Redan|which position?}}.
-- The city fell on 9 September 1855 after a siege of {{337|how many?}} days.
+- Sevastopol fell on 9 September 1855 after a siege of {{337|how many?}} days.
 - Leo {{Tolstoy|who?}} wrote Sevastopol Sketches about the siege.
 ![Sevastopol Book Cover](commons:Leo Tolstoy - Sevastopol Book Cover.jpg)
 - The Russians blew up the docks in {{February|which month?}} 1856, since the siege's aim was to destroy the Russian fleet and docks.

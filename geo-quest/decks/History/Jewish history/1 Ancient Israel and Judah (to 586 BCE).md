@@ -19,11 +19,11 @@ related: Jerusalem, Samaria
 - By tradition the monarchy began in 1037 BCE under {{Saul|who?}}, anointed by the prophet Samuel.
 - {{David|who?}} conquered Jerusalem from the Jebusites and made it the capital.
 - David's son {{Solomon|who?}} built the First Temple in Jerusalem.
-- After his death about 930 BCE the kingdom split into Israel in the north and {{Judah|which kingdom?}} in the south.
+- After Solomon's death about 930 BCE the kingdom split into Israel in the north and {{Judah|which kingdom?}} in the south.
 - The {{Tel Dan Stele|which inscription?}}, found in 1993, shows a kingdom existed by the middle of the 9th century BCE.
 - The northern Kingdom of Israel had its capital at {{Samaria|which city?}} and was destroyed by the Neo-Assyrian Empire.
 - Judah's king {{Hezekiah|who?}} revolted against the Assyrian king Sennacherib.
-- Much of the Hebrew Bible was written during this period, including the first edition of the {{Deuteronomistic|which?}} history.
+- Much of the Hebrew Bible was written during the time of the two kingdoms, including the first edition of the {{Deuteronomistic|which?}} history.
 
 ## Exile
 related: Babylon, Jerusalem

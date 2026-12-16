@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 ## Tibet
 related: Tibet, India
 - Buddhism arrived late in Tibet, during the {{7th|which?}} century.
-- The native shamanistic religion that opposed it was {{Bon|which religion?}}.
+- The native shamanistic religion that opposed Buddhism in Tibet was {{Bon|which religion?}}.
 - Buddhism peaked under King {{Ralpachen|who?}} (817–836).
 - After 836 King {{Langdarma|who?}} reversed Buddhist influence.
 - Many Indian sources survive only in {{Tibetan|which language?}} translation.
