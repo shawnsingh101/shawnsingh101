@@ -57,6 +57,7 @@ related: Anthropic, Claude, Sam Altman
 - In {{2021|which year?}} Amodei co-founded Anthropic with his sister Daniela and five other former senior members of OpenAI.
 also in: Anthropic's models
 - Among Anthropic's co-founders are the physicist {{Jared Kaplan|whom?}} and the interpretability researcher Chris Olah.
+![Jared Kaplan](commons:Jared Kaplan (3×4 cropped).jpg)
 - Anthropic is the company behind the {{Claude|which model series?}} family of language models.
 also in: Anthropic's models
 - In November 2023, after OpenAI's board fired Sam Altman, it asked Amodei to replace Altman and to {{merge|what?}} the two companies; he declined both offers.

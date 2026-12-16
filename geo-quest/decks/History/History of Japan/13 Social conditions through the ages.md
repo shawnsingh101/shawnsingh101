@@ -22,3 +22,4 @@ related: Japan
 - A samurai could marry a rich merchant's daughter by having her {{adopted|what?}} into the samurai class first.
 - Social classes were legally abolished at the start of the {{Meiji|which period?}} period, though income inequality increased.
 - Workers in jobs considered unclean, like leatherworking, became the hereditary {{burakumin|what?}} outcast communities.
+![Staged photo by Suzuki Shin'ichi I depicting burakumin leather workers, 1873](commons:Eta or Burakumin by Suzuki Shin'ichi I, 1871.jpg)
