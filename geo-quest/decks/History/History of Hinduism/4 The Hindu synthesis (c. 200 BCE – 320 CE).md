@@ -12,6 +12,7 @@ related: India
 - Accepting the {{Vedas|which texts?}} became a central criterion for defining Hinduism.
 - The two great Sanskrit epics are the Ramayana and the {{Mahabharata|which?}}.
 - The Bhagavad {{Gita|what?}} sealed the consolidation of Hinduism, joining Brahmanic ideas with devotion.
+![Bhagavad Gita](commons:BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter 1.20.21.jpg)
 - The six classical schools of philosophy include Samkhya, Yoga, Nyaya, Vaisheshika, Mimamsa and {{Vedanta|which?}}.
 - The Tamil Sangam literature, from 300 BCE to 400 CE, contains the earliest evidence of {{bhakti|what?}} devotion.
 - Gods mentioned in Sangam poems include Vishnu, Shiva and {{Murugan|which?}}.

@@ -25,4 +25,5 @@ native: 三国 Sānguó (Chinese)
 
 ## In order
 - After the Han dynasty came the {{Three Kingdoms|which period?}}.
+![Wars of the Three Kingdoms](commons:Sir Anthony Van Dyck - Charles I (1600-49) - Google Art Project.jpg)
 native: 三国 Sānguó (Chinese)

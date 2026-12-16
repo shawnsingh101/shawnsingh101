@@ -10,12 +10,14 @@ related: Arabia, Yemen, Mecca
 - Christianity took root in the {{Persian Gulf|which region?}}.
 - The {{Ḥanīf|who?}} were monotheists who sought a faith separate from both foreign religions and Arab polytheism.
 - The polytheistic {{Kaaba|which temple?}} in Mecca was a popular pilgrimage site and an important source of income.
+![Kaaba](commons:The Ka'ba, Great Mosque of Mecca, Saudi Arabia (4).jpg)
 - Jewish and Christian loanwords from {{Aramaic|which language?}} began replacing old pagan vocabulary in Arabic.
 
 ## The life of Muhammad
 related: Mecca, Medina
 - According to tradition, Muhammad was born in {{Mecca|which city?}}, a caravan trading center, around 570 CE.
 - Muhammad's family belonged to the {{Quraysh|which tribe?}}, the chief tribe of Mecca.
+![Quraysh](commons:Pre Islamic Arabian Tribes (Harold Dixon).svg)
 - In 610 CE, at the cave of {{Hira|which cave?}}, he began receiving what Muslims regard as divine revelations delivered through the angel Gabriel.
 - Muhammad's revelations later formed the {{Quran|which book?}}.
 - Muhammad's first followers are called the {{ṣaḥāba|who?}}, "companions."

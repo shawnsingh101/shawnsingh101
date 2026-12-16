@@ -21,7 +21,9 @@ related: Crimea, Black Sea
 - In 513 BC the Persian king {{Darius I|which king?}} led a campaign against Scythia and reached the Don River.
 native: Darius I = Δαρεῖος Dareîos (Ancient Greek)
 - The Khazars, a {{Turkic|what kind of people?}} people, ruled the lower Volga steppe until the 8th century and were the main trade link between the Baltic and the Muslim Abbasid caliphate.
+![Turkic peoples](commons:Turkic Languages distribution map.png)
 - A semi-legendary Gothic kingdom in southern Russia in the 3rd and 4th centuries AD was overrun by the {{Huns|which nomads?}}.
+![Huns](commons:Huns450.png)
 
 ## The Early Slavs
 - Some scholars place the original home of the Slavs in the {{Pripet Marshes|where?}}.

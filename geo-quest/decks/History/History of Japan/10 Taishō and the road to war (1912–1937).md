@@ -11,6 +11,7 @@ related: Japan, Tokyo
 - Universal {{male|which gender?}} suffrage was introduced in 1925.
 - The Peace Preservation Law of the same year set harsh penalties for political {{dissidents|who?}}.
 - Fighting with the Allies in the First World War earned Japan German colonies in the South {{Pacific|which ocean?}}.
+![Pacific War](commons:Raising the Flag on Iwo Jima, larger - edit1.jpg)
 - The Great Kantō earthquake of {{1923|what year?}} left over 100,000 dead.
 ![Marunouchi in flames](commons:Marunouchi after the Great Kanto Earthquake.JPG)
 - After the earthquake, false rumors that Koreans had poisoned wells led to the {{Kantō Massacre|what event?}} of thousands of Koreans.

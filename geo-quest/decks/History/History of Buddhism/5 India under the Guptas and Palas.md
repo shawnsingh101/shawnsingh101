@@ -7,10 +7,12 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 ## The great universities
 related: India, Bengal
 - Kumaragupta I enlarged {{Nalanda|which university?}}, the most influential Buddhist university in India.
+![Nalanda mahavihara](commons:Temple No.- 3, Nalanda Archaeological Site.jpg)
 - The Chinese pilgrim {{Faxian|who?}} visited India in 405 during the reign of Chandragupta II.
 - The pilgrim {{Xuanzang|who?}} praised the patronage of the emperor Harsha.
 - Xuanzang noted that in various regions Buddhism was giving way to Jainism and {{Hinduism|which?}}.
 - The empire that strongly supported Buddhism in Bengal from the 8th to 12th century was the {{Pala|which?}} Empire.
+![Pala Empire](commons:Map of the Pala Empire.png)
 - Pala-era centers included Vikramashila, Somapura and {{Odantapuri|which?}}.
 - The scholars Atisha and {{Shantarakshita|who?}} date from the Pala period.
 - A tantric movement arose in the Pala period, called {{Vajrayana|what?}}.

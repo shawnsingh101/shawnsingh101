@@ -19,10 +19,15 @@ related: Afghanistan, Pakistan
 - The Indo-Greek king {{Menander|who?}} may have converted to Buddhism.
 - A dialogue between Menander and the monk Nagasena is the {{Milinda Pañha|which text?}}.
 - The first human images of the Buddha appeared around the 1st century BCE in a style called {{Greco-Buddhist|which style?}}.
+![Greco-Buddhist art](commons:Gandhara Buddha (tnm).jpeg)
 - The Buddha's wavy robe in Greco-Buddhist art resembles the Greek {{himation|what garment?}}.
 - The Kushan Empire was formed by invading {{Yuezhi|which people?}} nomads.
+![Yuezhi](commons:Noin-Ula nobleman and priest over fire altar.jpg)
 - The Kushan emperor known for supporting Buddhism was {{Kanishka|who?}}.
+![Kanishka](commons:KanishkaCoin3.JPG)
 - Kanishka's capital in Gandhara was {{Peshawar|which city?}}.
 - The oldest Buddhist manuscripts yet found were written in the {{Gandhari|which language?}} language.
 - Kushan support helped Buddhism spread along the {{Silk Road|what?}}.
+![Silk Road](commons:Silk road Kazakhstan.svg)
 - Later, under the Hephthalites, Gandhara was visited by the Chinese pilgrim {{Xuanzang|who?}}.
+![Xuanzang](commons:Xuanzang w.jpg)

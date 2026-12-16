@@ -25,4 +25,5 @@ related: Cambodia, Indonesia, Vietnam
 ![Angkor Wat](commons:Angkor Wat W-Seite.jpg)
 - Angkor Wat was built by King {{Suryavarman II|who?}}.
 - One of the last and greatest Hindu empires in maritime Southeast Asia was {{Majapahit|which?}}.
+![Majapahit](commons:Naval flag of Majapahit Kingdom.svg)
 - Hindu communities survive today on the Indonesian island of {{Bali|which?}}.

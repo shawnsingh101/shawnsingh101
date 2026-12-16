@@ -21,5 +21,6 @@ related: Japan
 - Since about 1995 scholars have shown peasants, craftsmen and merchants were a social classification, not a {{pecking order|what?}}.
 - A samurai could marry a rich merchant's daughter by having her {{adopted|what?}} into the samurai class first.
 - Social classes were legally abolished at the start of the {{Meiji|which period?}} period, though income inequality increased.
+![Japanese clothing during the Meiji period](commons:Yōshū Chikanobu Yōfuku.jpg)
 - Workers in jobs considered unclean, like leatherworking, became the hereditary {{burakumin|what?}} outcast communities.
 ![Staged photo by Suzuki Shin'ichi I depicting burakumin leather workers, 1873](commons:Eta or Burakumin by Suzuki Shin'ichi I, 1871.jpg)

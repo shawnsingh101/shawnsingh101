@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Japan article. Written from Wikipedia, De
 related: Japan, United States, Pacific
 - In 1940 Japan joined the {{Tripartite Pact|what?}} with Germany and Italy.
 - In July 1941 the US, Britain and the Netherlands froze Japanese assets after Japan occupied southern French {{Indochina|which region?}}.
+![French Indochina in World War II](commons:Flag of Japan (1870–1999).svg)
 - On 7 December 1941 Japan attacked {{Pearl Harbor|which place?}}, bringing the US into the war.
 ![Arizona during the attack](commons:The USS Arizona (BB-39) burning after the Japanese attack on Pearl Harbor - NARA 195617 - Edit.jpg)
 - Japan's prime minister was General {{Hideki Tojo|who?}}.
@@ -16,6 +17,7 @@ related: Japan, United States, Pacific
 ![Japanese carrier Shōkaku](commons:Carrier shokaku.jpg)
 - In 1944 the navy began deploying {{kamikaze|what?}} pilots who crashed planes into enemy ships.
 - After the US captured {{Saipan|which island?}} in 1944, bombing raids began on the Japanese mainland.
+![Battle of Saipan](commons:Marines and King Kong on Saipan.jpg)
 - The Battle of {{Okinawa|which battle?}} in 1945 left 115,000 soldiers and 150,000 civilians dead.
 ![1st Marine Regiment during fighting at Wana Ridge during the Battle of Okinawa, May 1945](commons:Ww2 158.jpg)
 - The atomic bomb dropped on {{Hiroshima|which city?}} on 6 August 1945 killed over 70,000 people.

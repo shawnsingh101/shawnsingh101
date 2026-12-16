@@ -26,6 +26,7 @@ related: Balaclava, Britain, Russia
 ![The Thin Red Line](commons:Robert Gibb - The Thin Red Line.jpg)
 - The {{Heavy Brigade|which brigade?}} charged and drove back Russian cavalry in hand-to-hand fighting.
 - A muddled written order from Raglan, delivered by Captain Louis {{Nolan|who?}}, led to the Charge of the Light Brigade.
+![Louis Nolan](commons:Louis-nolan-watercolour.jpg)
 - Lord {{Cardigan|who?}} led the Light Brigade down the valley under fire from Russian guns.
 - The Light Brigade lost 278 casualties out of {{700|how many?}} men.
 - Tennyson's poem "The {{Charge of the Light Brigade|which poem?}}" made it famous.

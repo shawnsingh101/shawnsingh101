@@ -33,5 +33,6 @@ related: France, Germany, Syria, Lebanon
 related: France
 - The Great Depression hit France around {{1931|what year?}} and was relatively mild, with unemployment under 5%.
 - In 1936 the Socialist {{Léon Blum|who?}}, leading the Popular Front, became the first Socialist and the first Jew to lead France.
+![Léon Blum](commons:Léon Blum en 1936.jpg)
 - The Popular Front cut the working week to 40 hours and introduced mandatory two-week {{paid vacations|what?}}.
 - Appeasement of Germany was the policy after 1936, and Prime Minister Édouard Daladier refused to go to war without {{Britain|which country?}} at Munich in 1938.

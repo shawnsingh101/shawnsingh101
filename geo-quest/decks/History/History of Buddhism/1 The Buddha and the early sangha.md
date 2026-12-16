@@ -22,6 +22,7 @@ related: India
 - The monk who presided over the first Buddhist council was {{Mahakashyapa|who?}}.
 - The council recited the orally transmitted {{teachings|what?}} and settled questions of monastic discipline.
 - A council a century later at {{Vaishali|which city?}} is traditionally linked to the first schism.
+![Vaishali (ancient city)](commons:N-BR-69 Raja Vishal Garh (5).jpg)
 - The split produced the Sthavira, meaning "Elders," and the {{Mahasamghika|which group?}}, meaning "Great Sangha."
 - The Theravada school descends from the {{Sthaviras|which group?}}.
 - Early schools disagreed first over {{monastic discipline|what?}}, and later over doctrine.

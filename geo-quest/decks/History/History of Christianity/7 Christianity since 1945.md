@@ -13,6 +13,7 @@ related: Africa, Asia, Europe
 - By 2060 more than forty percent of Christians are projected to live in {{sub-Saharan Africa|where?}}.
 - Chinese Protestants have grown by about {{10|what percent?}} percent a year since 1979.
 - Orthodox Christianity partially revived in the former {{Soviet Union|which state?}} after 1991.
+![Dissolution of the Soviet Union](commons:Map of USSR with SSR names.svg)
 - Christianity embraces over {{3,000|how many?}} of the world's languages.
 
 ## Movements and reform

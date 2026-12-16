@@ -12,9 +12,11 @@ related: Africa, Libya, Algeria, Kenya
 - Most colonies became independent in the 1950s and {{1960s|which decade?}}.
 - {{1960|what year?}}, the "Year of Africa," saw 17 nations become independent.
 - Long, bitter wars of independence were fought in places like {{Algeria|which country?}} and Kenya.
+![Algerian War](commons:National Liberation Army Soldiers (7).jpg)
 - Portugal clung to its colonies; Guinea-Bissau (1974), Mozambique and {{Angola|which country?}} (both 1975) gained independence later.
 - The last to gain independence were Zimbabwe in 1980 and {{Namibia|which country?}} in 1990.
 - {{Eritrea|which country?}} split from Ethiopia in 1993.
+![Eritrean War of Independence](commons:Eritrean Independence War Map.png)
 
 ## Borders and unity
 related: Africa

@@ -14,12 +14,15 @@ related: Kazakhstan, Uzbekistan
 - Nomads lived in tents of hides and wood called {{yurts|what?}}, or gers.
 - The seasonal migration of herds to new pastures is called {{transhumance|what?}}.
 - The first sedentary civilization of the region was the {{Bactria-Margiana|which?}} Archaeological Complex.
+![Bactria–Margiana Archaeological Complex](commons:BMAC.png)
 - Wealth from the Silk Road made cities of the {{Sogdians|which people?}} prosperous after the 1st century BC.
+![Sogdia](commons:Map of Sogdia.png)
 - Steppe nomads depended on settled people for goods, and when they could not trade they carried out {{raids|what?}}.
 
 ## Steppe warfare
 related: Mongolia, Kazakhstan
 - The {{Scythians|which people?}} developed the saddle, and later peoples adopted the stirrup.
+![Scythians](commons:Scythian Kingdom in West Asia.jpg)
 - Steppe horsemen were deadly because they could shoot a composite {{bow|which weapon?}} from horseback.
 - Steppe empires often declined quickly because conquests were divided among all of a khan's {{sons|whom?}}.
 - Nomads could simply retreat deep into the steppe, as the Scythians did when the {{Persians|which empire?}} invaded.

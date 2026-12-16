@@ -9,6 +9,7 @@ related: France
 - The earliest evidence of modern humans in France comes from {{Mandrin Cave|which cave?}}, dated to between 56,800 and 51,700 years ago.
 - The Neanderthals, present in Europe from about 400,000 BC, died out about {{40,000|how many?}} years ago, possibly out-competed by modern humans during a cold period.
 - In the Iron Age two cultures developed, the Hallstatt and the {{La Tène|which culture?}}, and the first written records of French history appear.
+![La Tène culture](commons:Hallstatt LaTene.png)
 
 ## Greeks, Celts and Gauls
 related: Marseille, Nice, Paris
