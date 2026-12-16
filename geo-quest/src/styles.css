@@ -1584,3 +1584,18 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .dtile .mini-bar { background: color-mix(in srgb, var(--surface) 70%, transparent); } .dtile .mini-bar i { background: var(--d); }
 .always-on { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
 @media (max-width: 760px) { .district-tiles { grid-template-columns: 1fr 1fr; gap: .55rem; } .dtile { padding: .75rem; border-radius: 15px; min-height: 124px; } .dtile-name { font-size: 1.05rem; } .dtile.big .dtile-name { font-size: 1.2rem; } .dtile-blurb { display: none; } }
+
+/* Dashboard: the (i) explainer button and its pop-up */
+.dash-h { display: flex; align-items: center; gap: .5rem; }
+.help-btn { flex: none; width: 1.35rem; height: 1.35rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--muted); font: italic 700 .78rem/1 Georgia, serif; padding: 0; cursor: pointer; }
+.help-btn:hover, .help-btn:focus-visible { color: var(--ink); border-color: color-mix(in srgb, var(--ink) 40%, var(--line)); }
+.pop-back { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, .45); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.pop { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); width: min(100%, 640px); max-height: min(85vh, 760px); overflow: auto; padding: 1rem 1.1rem 1.2rem; box-shadow: 0 10px 40px rgba(0, 0, 0, .3); }
+.pop-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; position: sticky; top: -1rem; background: var(--surface); padding: .2rem 0 .4rem; }
+.pop-head h3 { margin: 0; font-size: 1.1rem; }
+.pop-x { border: 0; background: none; color: var(--muted); font-size: 1.6rem; line-height: 1; cursor: pointer; padding: 0 .3rem; }
+.pop-intro { margin: .2rem 0 .8rem; }
+.pop dl { margin: 0; } .pop-item { padding: .55rem 0; border-top: 1px solid var(--line); font-size: .9rem; } .pop dt { font-weight: 700; margin-bottom: .15rem; } .pop dd { margin: 0; }
+.trade-head { margin: .6rem 0 .3rem; }
+.dash-card tr.lvl-row.on td { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+@media (max-width: 760px) { .dash-card .bar-label { white-space: normal; line-height: 1.15; } } /* long product names wrap instead of being cut off */
