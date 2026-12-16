@@ -417,12 +417,41 @@ export const ERAS = [
   { key: 'contemporary', section: 'All contemporary history', span: '1945 to today' },
 ];
 
+/**
+ * History's shelves. Thirty country and topic folders side by side was too long to scan, so they sit on a few regional
+ * shelves (History › European history › History of France). This only changes where a deck is *shown*: a deck's id still
+ * comes from its folder, so no progress is lost and no file has to move. Order here is the order on screen. A folder can
+ * also sit inside another (Bangladesh, Nepal and Sri Lanka inside South Asia; the apartheid era inside Africa).
+ * A History folder that isn't listed simply stays directly under History until it is given a shelf.
+ */
+export const HISTORY_SHELVES: { shelf: string; folders: { name: string; inside?: string }[] }[] = [
+  { shelf: 'Ancient history', folders: [{ name: 'History of ancient Greece' }, { name: 'History of ancient Rome' }, { name: 'History of ancient Persia' }] },
+  { shelf: 'European history', folders: [{ name: 'Middle Ages' }, { name: 'History of the Byzantine Empire' }, { name: 'History of France' }, { name: 'Napoleonic Wars' }, { name: 'History of Russia' }, { name: 'Crimean War' }, { name: 'History of Ukraine' }] },
+  { shelf: 'Middle Eastern history', folders: [{ name: 'History of the Middle East' }, { name: 'History of the Ottoman Empire' }, { name: 'History of Turkey' }, { name: 'Jewish history' }] },
+  { shelf: 'Asian history', folders: [{ name: 'History of China' }, { name: 'History of Japan' }, { name: 'History of Central Asia' }, { name: 'History of South Asia' }, { name: 'History of Bangladesh', inside: 'History of South Asia' }, { name: 'History of Nepal', inside: 'History of South Asia' }, { name: 'History of Sri Lanka', inside: 'History of South Asia' }] },
+  { shelf: 'African history', folders: [{ name: 'History of Africa' }, { name: 'The apartheid era', inside: 'History of Africa' }] },
+  { shelf: 'American history', folders: [{ name: 'History of the United States' }, { name: 'History of South America' }] },
+  { shelf: 'Religious history', folders: [{ name: 'History of Christianity' }, { name: 'History of Islam' }, { name: 'History of Hinduism' }, { name: 'History of Buddhism' }, { name: 'History of Sikhism' }] },
+];
+export const HISTORY_SHELF_NAMES = new Set(HISTORY_SHELVES.map(s => s.shelf));
+/** The sections between History and a folder: its shelf, and the folder it sits inside, if any. */
+const historyPrefix = (folder: string): string[] => {
+  for (const s of HISTORY_SHELVES) { const f = s.folders.find(x => x.name === folder); if (f) return f.inside ? [s.shelf, f.inside] : [s.shelf]; }
+  return [];
+};
+
 /** Register note decks as sections (subject › path…) and groups (one per deck), and return their cards as items. */
 export function registerNotes(): Place[] {
   const out: Place[] = [];
+  // History's shelves are claimed first, in their on-screen order (sections list in the order they were claimed).
+  if (DECKS.some(d => d.subject === 'History')) for (const s of HISTORY_SHELVES) {
+    claimSection(s.shelf, claimSection('History', null));
+    for (const f of s.folders) claimSection(f.name, f.inside ?? s.shelf);
+  }
   for (const d of DECKS) {
     const chain: string[] = [];
-    for (const sec of [d.subject, ...d.path]) chain.push(claimSection(sec, chain.length ? chain[chain.length - 1] : null));
+    const secs = d.subject === 'History' && d.path.length ? [d.subject, ...historyPrefix(d.path[0]), ...d.path] : [d.subject, ...d.path];
+    for (const sec of secs) chain.push(claimSection(sec, chain.length ? chain[chain.length - 1] : null));
     const gid = 'n-' + d.id;
     // Deep cuts unlock once half of the core deck beside them (same folder, not deep) is known.
     const core = d.deep ? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/') && d.title.startsWith(x.title)) ?? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/')) : undefined;

@@ -10,7 +10,7 @@ related: Kamakura, Japan
 ![Minamoto no Yoritomo](commons:Minamoto no Yoritomo.jpg)
 - In 1192 the emperor declared Yoritomo {{shōgun|what title?}}.
 ![Portrait by Fujiwara no Takanobu, 1179](commons:Minamoto no Yoritomo.jpg)
-- His government was called the {{bakufu|what?}}, meaning "tent government."
+- Yoritomo's government was called the {{bakufu|what?}}, meaning "tent government."
 - Japan stayed largely under military rule until {{1868|what year?}}.
 - Yoritomo's wife Hōjō {{Masako|who?}} became the true power after his death in 1199.
 ![Minamoto no Yoritomo being admitted to the house of Masako, daughter of Hojo Tokimasa (right).](commons:Odawara 小田原 (BM 2008,3037.04310).jpg)

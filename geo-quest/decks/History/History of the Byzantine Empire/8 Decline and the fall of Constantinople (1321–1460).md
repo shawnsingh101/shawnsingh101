@@ -18,9 +18,9 @@ related: Turkey, Serbia
 ## 1453
 related: Turkey
 - The Sultan's army laid siege to the city on {{2 April|what date?}} 1453.
-- It numbered about {{80,000|how many?}} men.
+- The Sultan's besieging army numbered about {{80,000|how many?}} men.
 - Constantinople's defenders numbered about {{7,000|how many?}}, 2,000 of them foreign.
-- The city fell on {{29 May|what date?}} 1453.
+- Constantinople fell on {{29 May|what date?}} 1453.
 - The last Byzantine emperor was {{Constantine XI Palaiologos|who?}}.
 - The sultan who conquered the city was {{Mehmed II|who?}}.
 - The Despotate of the Morea fell in {{1460|what year?}}.

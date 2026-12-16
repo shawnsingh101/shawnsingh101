@@ -9,7 +9,7 @@ related: Europe, France, England
 - The Great Famine lasted from 1315 to {{1317|what year?}}.
 - Climate was shifting from the Medieval Warm Period to the {{Little Ice Age|what?}}.
 - The Black Death arrived in {{1347|what year?}}.
-- It killed about {{one-third|what share?}} of Europeans.
+- The Black Death killed about {{one-third|what share?}} of Europeans.
 - After the plague, {{wages|what?}} rose because workers were scarce.
 - Serfdom declined in Western Europe but became {{more common|what happened?}} in Eastern Europe.
 - Jews were expelled from England in {{1290|what year?}}.
@@ -20,7 +20,7 @@ related: Europe, France, England
 ## The church in trouble
 related: France, Italy, Czechia
 - The papacy moved to {{Avignon|which city?}} in 1309–1376.
-- It is also called the "Babylonian {{Captivity|what?}}" of the papacy.
+- The papacy's stay in Avignon is also called the "Babylonian {{Captivity|what?}}" of the papacy.
 - The Great Schism lasted from {{1378|what year?}} to 1418, with rival popes.
 - The council that ended the schism met at {{Constance|which?}}.
 - The English theologian condemned as a heretic in 1415 was John {{Wycliffe|who?}}.

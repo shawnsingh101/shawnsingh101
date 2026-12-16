@@ -14,7 +14,7 @@ related: Judea, Rome
 - Jerusalem fell and the Second Temple was destroyed in {{70|what year?}} CE.
 ![Arch of Titus menorah](commons:Arch of Titus Menorah.png)
 - The Roman victory was celebrated in Rome with the display of the {{menorah|what?}}.
-- The war ended with the siege of {{Masada|which fortress?}} in 73–74 CE.
+- The First Jewish–Roman War ended with the siege of {{Masada|which fortress?}} in 73–74 CE.
 - After the Temple fell, the Sadducees and {{Essenes|which sect?}} faded away, and the Pharisees' traditions became the foundation of Rabbinic Judaism.
 - Yohanan ben Zakkai set up a center of Torah study at {{Yavneh|which place?}}.
 - Worship shifted to prayer, Torah study and gatherings in {{synagogues|what?}}.
@@ -27,4 +27,4 @@ related: Egypt, Judea
 - The revolt's leader {{Simon Bar Kokhba|who?}} was styled "prince of Israel."
 - After the revolt, Jews were banned from entering {{Jerusalem|which city?}}.
 - The Romans renamed the province {{Syria Palaestina|what?}}.
-- From this point Jews regarded {{Christianity|which religion?}} as a separate religion, since Christians had refused to join the revolt.
+- After the Bar Kokhba revolt Jews regarded {{Christianity|which religion?}} as a separate religion, since Christians had refused to join the revolt.

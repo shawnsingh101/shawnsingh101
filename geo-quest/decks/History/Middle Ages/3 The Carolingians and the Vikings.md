@@ -9,7 +9,7 @@ related: France, Germany
 - The Mayor of the Palace whose descendants became the Carolingians was {{Charles Martel|who?}}.
 - The Carolingian dynasty took power in a coup of {{753|what year?}} led by Pippin.
 - Charlemagne was crowned emperor on Christmas Day in the year {{800|what year?}}.
-- His court at {{Aachen|which city?}} was the center of a cultural revival.
+- Charlemagne's court at {{Aachen|which city?}} was the center of a cultural revival.
 ![Palatine Chapel at Aachen](commons:Aachener Dom Pfalzkapelle vom Münsterplatz 2014.jpg)
 - The English monk invited to Aachen to help the revival was {{Alcuin|who?}}.
 - The new standard script of Charlemagne's chancery is {{Carolingian minuscule|what?}}.

@@ -10,7 +10,7 @@ related: Saint Petersburg, Sweden
 ![Peter the Great](commons:Peter de Grote.jpg)
 native: Peter the Great = Пётр Великий Pyotr Velikiy (Russian)
 - Peter's secret alliance with Poland-Lithuania and Denmark against Sweden began the {{Great Northern War|which war?}}.
-- The war ended in {{1721|what year?}} and gave Russia the Baltic coast it wanted: a "window to the sea".
+- The Great Northern War ended in {{1721|what year?}} and gave Russia the Baltic coast it wanted: a "window to the sea".
 - At the Battle of {{Poltava|which battle?}} in 1709, Peter defeated the Swedish army.
 ![The Victory at Poltava](commons:'The Victory at Poltava' by Alexander Evstafyevich Kotzebue, 1862, Hermitage.JPG)
 - In 1703 Peter founded {{Saint Petersburg|which city?}}, which became the new capital.
@@ -68,5 +68,5 @@ related: Saint Petersburg, Poland, Turkey
 related: Crimea, Sevastopol, Turkey
 - The {{Crimean War|which war?}} began in 1853 when Russia invaded Ottoman-controlled areas; Britain and France sided with the Ottomans.
 ![Sevastopol memorial](commons:Crimea Sevastopol Istorychny boulevard Memorial complex-54.jpg)
-- The war exposed Russia as {{militarily weak and technologically backward|what?}}, with few railroads and a corrupt bureaucracy.
+- The Crimean War exposed Russia as {{militarily weak and technologically backward|what?}}, with few railroads and a corrupt bureaucracy.
 - The peace forced Russia to demilitarize the {{Black Sea|which sea?}}.

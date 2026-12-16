@@ -26,7 +26,7 @@ related: Peru, Ecuador
 - The first evidence of farming in South America, around 6500 BC, was of potatoes, chilies and {{beans|what?}} in the Amazon Basin.
 - {{Manioc|which crop?}}, still a staple, was cultivated by 2000 BC.
 - Llamas and alpacas were domesticated in the Andes around {{3500 BC|which date?}}.
-- {{Guinea pigs|which animals?}} were also domesticated as a food source at that time.
+- {{Guinea pigs|which animals?}} were domesticated in the Andes as a food source at about the same time as llamas and alpacas.
 - Cotton was the only major {{fiber|what kind of crop?}} crop.
 - The Huaca Prieta site on the coast of Peru, dated to 4700 BC, is among the earliest permanent {{settlements|what?}}.
 - The Valdivia culture of {{Ecuador|which country?}} dates to 3500 BC.

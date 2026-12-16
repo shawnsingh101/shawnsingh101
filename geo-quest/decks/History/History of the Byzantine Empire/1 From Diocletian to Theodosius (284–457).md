@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of the Byzantine Empire article. Written fro
 ## The new Rome
 related: Turkey, Italy
 - Diocletian formally divided the empire's administration in {{285|what year?}}.
-- His system of four co-rulers is called the {{tetrarchy|what?}}.
+- Diocletian's system of four co-rulers is called the {{tetrarchy|what?}}.
 - After the tetrarchy collapsed, {{Constantine I|who?}} replaced it with hereditary succession.
 - Constantine founded a second Rome in 330 on the site of {{Byzantium|which city?}}.
 ![The Baptism of Constantine by Raphael's workshop](commons:Raphael Baptism Constantine.jpg)

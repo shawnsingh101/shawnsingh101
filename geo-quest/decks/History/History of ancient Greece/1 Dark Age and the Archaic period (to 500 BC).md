@@ -20,7 +20,7 @@ related: Greece
 - In the Archaic period (about 800–500 BC) the most important unit of political life became the {{polis|what?}}, or city-state.
 native: polis = πόλις pólis (Ancient Greek)
 - Greece's mountainous {{geography|what?}}, together with the absence of strong states after the Mycenaean collapse, encouraged many small independent city-states.
-- Several states were ruled by {{tyrants|what kind of rulers?}} in this period, most famously at Corinth from 657 BC.
+- Several states were ruled by {{tyrants|what kind of rulers?}} in the Archaic period, most famously at Corinth from 657 BC.
 - Greek colonies were founded around the Mediterranean, with Euboean settlements at {{Al-Mina|where?}} in the east and Ischia in the west.
 - Contact with the Near East inspired Greek art and architecture, the adoption of {{coinage|what?}}, and the development of the Greek alphabet.
 ![An early Athenian coin](commons:EarlyAthenianCoin.jpg)

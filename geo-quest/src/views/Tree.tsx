@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { GROUPS, groupsShownIn, nodeId, parseNode, placesIn, slotOf, groupById, LAYER_NOUN, childSections, sectionAndDescendants, SECTION_PARENT, sectionChain } from '../cards';
-import { DECKS, ERAS, NOTE_SUBJECTS, LIVE, EQUATIONS, deckText, repoPath, type Deck } from '../notes';
+import { DECKS, ERAS, NOTE_SUBJECTS, LIVE, EQUATIONS, HISTORY_SHELF_NAMES, deckText, repoPath, type Deck } from '../notes';
 import { Builder } from '../components/Builder';
 import { Popup } from '../components/Settings';
 import { TokenSetup } from '../components/EditCard';
@@ -172,7 +172,8 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
   /** A deck with one skill (every note deck and collection): one row, not a box with a single button inside. */
   const deckRow = (g: (typeof GROUPS)[number], sec: string, from?: string) => {
     const id = nodeId(g.id, g.topics[0].id), st = nodeStats(ds, p, id), active = p.active.includes(id), locked = !isUnlocked(ds, p, id);
-    const elsewhere = from ?? (g.section !== sec ? sectionChain(g.section)[1] ?? g.section : null);
+    // Where else this deck lives. In History, name the country or topic ("History of Japan"), not its shelf ("Asian history").
+    const chain = sectionChain(g.section), elsewhere = from ?? (g.section !== sec ? (HISTORY_SHELF_NAMES.has(chain[1]) ? chain[2] : chain[1]) ?? g.section : null);
     return (
       <button key={g.id} className={'deck-row' + (active ? ' active' : '') + (locked ? ' locked' : '')} onClick={() => setSel(id)} title={locked ? 'Unlocks once you know half of the deck before it' : undefined}>
         <span className="ring-wrap">
@@ -224,7 +225,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
     // A subject with a single outline section opens one level deeper too (Games › Casino games › Blackjack and Craps).
     const folds = (k: string) => childSections(k).filter(x => !/^By /.test(x)).length;
     const onlyChild = depth >= 2 && (folds(SECTION_PARENT[sec] ?? '') === 1 || (depth === 2 && folds(sectionChain(sec)[0]) === 1));
-    const byDefault = !geo && (depth <= 1 || onlyChild) && !/^By (era|exam objective|book chapter|CRS policy area)/.test(sec); // lenses start closed
+    const byDefault = !geo && (depth <= 1 || onlyChild) && !/^By (era|exam objective|book chapter|CRS policy area)/.test(sec) && !HISTORY_SHELF_NAMES.has(sec) && !sec.startsWith('History: '); // lenses and History's shelves start closed
     const isOpen = open.has(sec) ? !byDefault : byDefault;
     const bare = !geo && depth === 0; // a notes subject's own section: the page title already names it
     return (

@@ -10,7 +10,7 @@ related: India
 - Buddhism lost its position after the {{8th|which?}} century as royal donors withdrew.
 - The Puranas spread mainstream religion among {{tribal|which?}} societies.
 - The main deities of Puranic Hinduism were Vishnu, Shiva and {{Shakti|who?}}.
-- In this period the Buddha was made into an {{avatar|what?}} of Vishnu.
+- In the Puranic period the Buddha was made into an {{avatar|what?}} of Vishnu.
 - Rama and Krishna became the focus of devotion in the {{Bhagavata Purana|which text?}}.
 - In 12th-century Karnataka, Basavanna founded the {{Lingayat|which?}} sect.
 

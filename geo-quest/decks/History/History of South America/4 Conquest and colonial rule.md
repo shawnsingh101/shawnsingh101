@@ -9,7 +9,7 @@ related: Portugal, Spain, Brazil
 - Before Europeans arrived, an estimated {{20–30 million|how many?}} people lived in South America.
 - Papal bulls between 1452 and 1493 paved the way for European colonization and {{Catholic|which?}} missions.
 - In 1494 Spain and Portugal signed the Treaty of {{Tordesillas|which treaty?}}.
-- The treaty drew a line 370 leagues west of the {{Cape Verde|which islands?}} Islands.
+- The Treaty of Tordesillas drew a line 370 leagues west of the {{Cape Verde|which islands?}} Islands.
 - Land west of the line went to {{Spain|which country?}}, and land to the east to Portugal.
 - The line was not strictly enforced because longitude could not be measured accurately, so {{Brazil|which country?}} expanded across it.
 - On his third voyage in 1498 Columbus landed in the Gulf of {{Paria|which gulf?}}, in present-day Venezuela.

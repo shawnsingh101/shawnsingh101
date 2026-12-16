@@ -27,5 +27,5 @@ related: Britain, Russia
 - By one calculation only {{one in six|what fraction?}} Russian deaths in the war came from combat, the rest from disease.
 - Reform of the British Army was blocked by the aristocratic leadership, and the Indian Rebellion of {{1857|what year?}} shifted attention away from it.
 ![Lieutenant William Alexander Kerr, 1857](commons:Lt WA Kerr earning the Victoria Cross during the Indian Mutiny.jpg)
-- The first tactical use of {{railways|what?}} and the electric telegraph was in this war.
-- The war's most crippling Russian deficiency was poor communications: only 8,000 km of paved roads and under 1,600 km of {{rail|what?}} in the whole empire.
+- The first tactical use of {{railways|what?}} and the electric telegraph was in the Crimean War.
+- The Crimean War's most crippling Russian deficiency was poor communications: only 8,000 km of paved roads and under 1,600 km of {{rail|what?}} in the whole empire.

@@ -57,7 +57,7 @@ native: ਸਿੰਘ ਸਭਾ Siṅgh Sabhā (Punjabi)
 - In 1902 the Singh Sabhas came together in the {{Chief Khalsa Diwan|what?}}.
 - The Singh Sabha's scholar who wrote the encyclopedia of Sikh literature, the Mahan Kosh: Bhai {{Kahn Singh Nabha|who?}}.
 > He also wrote *Ham Hindu Nahin*, "We are not Hindus" (1898).
-- The gurdwaras of this time were run by hereditary {{mahants|whom?}}, whom the reformers accused of idols and caste rules.
+- The gurdwaras of the early colonial era were run by hereditary {{mahants|whom?}}, whom the reformers accused of idols and caste rules.
 
 ## Abroad
 - From the 1890s Sikhs went abroad as soldiers and police to the British colonies of {{c1::Malaya}} and {{c1::Hong Kong}}.

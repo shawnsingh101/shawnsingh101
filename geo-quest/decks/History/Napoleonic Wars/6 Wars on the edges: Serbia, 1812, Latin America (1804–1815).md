@@ -18,7 +18,7 @@ related: Serbia, Ottoman Empire, United States, Latin America
 ## Latin America
 related: Spain, Portugal, Brazil, Haiti
 - Napoleon's removal of Spain's kings led many Spanish-American elites to form juntas ruling in the name of {{Ferdinand VII|which king?}}.
-- This began the Spanish American wars of {{independence|what?}}.
+- Napoleon's removal of Spain's kings began the Spanish American wars of {{independence|what?}}.
 - The Portuguese royal family fled to {{Brazil|which colony?}}, which kept Portuguese America stable.
 - Brazil became independent six years after being raised to equal status in 1816, in {{1822|what year?}}.
 - France's loss of Saint-Domingue (Haiti) led Napoleon to sell {{Louisiana|which territory?}} to the United States.

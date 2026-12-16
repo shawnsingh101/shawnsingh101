@@ -11,7 +11,7 @@ related: Japan, Tokyo
 - The Siege of {{Osaka|which city?}} ended in 1615 with the destruction of the Toyotomi clan.
 ![Siege of Osaka](commons:Osakarakuzyou.jpg)
 - Under the alternate attendance system, every daimyō had to spend every other year in {{Edo|which city?}}.
-- The emperor stayed in Kyoto, lavishly funded but with no political {{power|what?}}.
+- Under the Tokugawa shogunate the emperor stayed in Kyoto, lavishly funded but with no political {{power|what?}}.
 - The Shimabara Rebellion of {{1638|what year?}} led to Christianity being completely outlawed.
 ![Shimabara Rebellion Battle Folding Screen by Saito Shuho](commons:Shimabara Rebellion Battle Folding Screen by Saito Shuho.jpg)
 - The third shogun, {{Iemitsu|who?}}, introduced sakoku, the "closed country" policy.

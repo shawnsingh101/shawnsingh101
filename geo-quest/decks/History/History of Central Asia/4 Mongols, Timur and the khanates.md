@@ -10,12 +10,12 @@ related: Mongolia, Uzbekistan
 ![Hephthalite sponsors at Bamiyan](commons:Hephthalite sponsors at Bamiyan (ceiling of the 38 meter Buddha).jpg)
 - In the 10th and 11th centuries the region was divided among the Samanids, the {{Seljuk|which?}} Turks and the Khwarezmid Empire.
 - {{Genghis Khan|who?}} united the Mongol tribes and conquered all of Central Asia.
-- After he died in 1227 most of Central Asia fell to the {{Chagatai|which?}} Khanate.
+- After Genghis Khan died in 1227 most of Central Asia fell to the {{Chagatai|which?}} Khanate.
 - In 1369 the Turco-Mongol ruler {{Timur|who?}} conquered most of the region.
 - Timur is known in the West as {{Tamerlane|what name?}}.
 - Under Timur nomadic steppe culture fused with the settled culture of {{Iran|which?}}.
 - Timur's empire collapsed soon after his {{death|what?}}.
-- Later the region split among khanates such as Khiva, Bukhara, Kokand and {{Kashgar|which?}}.
+- Later Central Asia split among khanates such as Khiva, Bukhara, Kokand and {{Kashgar|which?}}.
 
 ## The end of nomad power
 related: Central Asia

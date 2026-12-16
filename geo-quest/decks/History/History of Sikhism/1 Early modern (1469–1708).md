@@ -33,11 +33,11 @@ related: Nankana Sahib, Sultanpur Lodhi, Kartarpur, Pakistan
 > Today in Pakistan.
 - Guru Nanak's parents were Mehta {{c1::Kalu}} and Mata {{c1::Tripta}}.
 - Guru Nanak's father was a {{patwari, a village land-revenue accountant|what work?}}.
-- His older sister, Bibi {{Nanki|who?}}, is remembered as Guru Nanak's first disciple.
+- Guru Nanak's older sister, Bibi {{Nanki|who?}}, is remembered as his first disciple.
 - As a boy, Guru Nanak refused the {{janeu, the sacred thread|what?}}.
 - Guru Nanak worked as manager of the government {{granary|what?}} at Sultanpur.
 - At Sultanpur, Guru Nanak went into the river and was gone {{three days|how long?}}.
-- His first words on coming back from the river: "There is no {{c1::Hindu}}, there is no {{c1::Muslim}}."
+- Guru Nanak's first words on coming back from the river: "There is no {{c1::Hindu}}, there is no {{c1::Muslim}}."
 - Guru Nanak's four great journeys, in four directions, are called the {{udasis|what?}}.
 - Guru Nanak's companion on his journeys, a Muslim who played the rabab, was Bhai {{Mardana|who?}}.
 ![Bhai Mardana, from a Janamsakhi painting](commons:Detail of Bhai Mardana from a Janamsakhi series of painting.png)

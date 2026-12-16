@@ -22,8 +22,8 @@ related: Ukraine, Russia
 - The Varangians, later called the Russians, first attacked Constantinople in {{860|what year?}}.
 - Constantinople's trade partner state to the north was {{Kiev Rus|which?}}.
 - The Rus prince who converted to Orthodoxy was {{Vladimir the Great|who?}}.
-- He sent the famous {{Varangian Guard|what unit?}} of Scandinavian mercenaries to Constantinople.
+- Vladimir the Great sent the famous {{Varangian Guard|what unit?}} of Scandinavian mercenaries to Constantinople.
 - The Cyrillic alphabet was shaped on {{Byzantine|which?}} writing.
-- Constantinople at this time had about {{400,000|how many?}} people, the largest city in Europe.
+- Under the Macedonian dynasty Constantinople had about {{400,000|how many?}} people, the largest city in Europe.
 - The East–West split of 1054 is called the Great {{Schism|what?}}.
 - Papal legates placed a bull of excommunication on the altar of {{Hagia Sophia|which church?}}.

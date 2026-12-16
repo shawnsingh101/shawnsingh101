@@ -32,7 +32,7 @@ related: Japan
 ![Seated wooden statue of Minamoto no Yoritomo in Tokyo National Museum.](commons:Seated Portrait of Minamoto no Yoritomo Tokyo National Museum 1.jpg)
 - The naval battle of {{Dan-no-ura|which battle?}} in 1185 sealed the Minamoto victory.
 ![The Battle of Akama Strait at Dan no Ura in Choshu in 1185.](commons:Battle-of-Akama-Strait-at-Dan-no-Ura-in-Choshu-1185.png)
-- It was won by Yoritomo's younger brother Minamoto no {{Yoshitsune|who?}}.
+- The Battle of Dan-no-ura was won by Yoritomo's younger brother Minamoto no {{Yoshitsune|who?}}.
 ![The fight between Ushiwakamaru and the bandit chief Kumasaka Chōhan in 1174. According to legend, Yoshitsune was only 15 when he defeated the notorious bandit leader. Ukiyo-e by Tsukioka Yoshitoshi, from Warriors Trembling with Courage.](commons:NDL-DC 1302763-Tsukioka Yoshitoshi-芳年武者无類 源牛若丸・熊坂長範-明治16-crd.jpg)
 
 ## Heian culture

@@ -29,8 +29,8 @@ related: Japan, United States
 - General Douglas {{MacArthur|who?}} was the Supreme Commander of Allied Powers and the de facto leader of Japan during the occupation.
 ![MacArthur and Hirohito](commons:Emperor Hirohito and General MacArthur.jpg)
 - The occupation broke up the {{zaibatsu|what?}} and gave farmland to tenant farmers.
-- The emperor had to renounce his claim to {{divinity|what?}}.
-- The new constitution came into effect in {{1947|what year?}} and gave women the vote.
+- Under the Occupation, Emperor Hirohito had to renounce his claim to {{divinity|what?}}.
+- Japan's new constitution came into effect in {{1947|what year?}} and gave women the vote.
 - In Article {{9|which article?}}, Japan renounced the right to go to war.
 - The San Francisco Peace Treaty was signed in {{1951|what year?}}, and the occupation ended in 1952.
 ![Japanese prime minister Shigeru Yoshida signs the San Francisco Peace Treaty on September 8, 1951](commons:Yoshida signs San Francisco Peace Treaty.jpg)

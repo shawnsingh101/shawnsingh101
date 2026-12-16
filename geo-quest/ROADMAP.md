@@ -15,6 +15,8 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+- **History tidy-up, owner request 2026-12-16 (v1.168)**: History folders now sit on seven shelves (`HISTORY_SHELVES` in `src/notes.ts`; display only, ids unchanged). About 110 cards across History were reworded to stand alone (the audit only catches "That/Its…" openers; `scripts/suggest-pictures.mjs` is new for finding pictures). Open: (1) pictures: Turkey, Nepal, Bangladesh, Sri Lanka and most other History decks have none yet; run the suggester per deck and let the owner approve; (2) Library front page redesign: mock-up "Library districts" shown to the owner (six districts, tile size by card count, a resume row), waiting on their yes before it is built in `src/views/Tree.tsx`.
+
 - **AI queue** (done, v1.136–1.142; see the AI entry below): Dante life deck, AI people, History of AI, how AI works, companies, cross-links. The old `QUEUE-ai.md` is now only a record.
 
 - **History, owner request 2026-12-14 (second list)**: built v1.161: Ottoman Empire (7 decks) and History of Turkey (5). History of Central Asia was already built (v1.148). v1.162: South America (9 decks, from the whole *History of South America* article; no pictures). v1.163: Middle East (11 decks, 11th century to 2026; no pictures; 2023–2026 only from the one article, marked `as of`). v1.164: South Asia (11 decks, built from *History of India* and *History of Pakistan*; Bangladesh, Sri Lanka and Nepal added in v1.165: 3, 4 and 3 decks). All six requested topics are done.

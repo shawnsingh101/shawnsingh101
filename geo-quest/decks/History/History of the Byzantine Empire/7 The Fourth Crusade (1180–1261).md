@@ -23,6 +23,6 @@ related: Turkey, Greece
 - After 1204 the successor states were Nicaea, Epirus and {{Trebizond|which?}}.
 - The Nicaean dynasty was the {{Laskarid|which?}} dynasty.
 - Constantinople was reclaimed in {{1261|what year?}}.
-- The emperor who reclaimed it was Michael VIII {{Palaiologos|which dynasty?}}.
+- The emperor who reclaimed Constantinople in 1261 was Michael VIII {{Palaiologos|which dynasty?}}.
 - To avoid another sack, Michael VIII forced the church to submit to {{Rome|which?}}.
 - The mercenary band that ravaged the countryside under Andronikos II was the {{Catalan Company|what?}}.

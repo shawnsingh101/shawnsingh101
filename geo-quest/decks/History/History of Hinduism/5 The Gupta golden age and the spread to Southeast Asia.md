@@ -7,7 +7,7 @@ Chapters follow Wikipedia's History of Hinduism article. Written from Wikipedia,
 ## The Gupta era
 related: India
 - The Gupta dynasty, c. 320–650 CE, was {{Vaishnava|which?}}, worshippers of Vishnu.
-- The first Puranas were written in this period, and the first {{temples|what?}} to Hindu deities appeared late in it.
+- The first Puranas were written in the Gupta period, and the first {{temples|what?}} to Hindu deities appeared late in it.
 - The famous astronomer {{Aryabhata|who?}} belongs to this age.
 - The Gupta society was ordered by Brahmanical beliefs including a strict {{caste|what?}} system.
 - The southern dynasty that built shore temples at Mahabalipuram was the {{Pallavas|which?}}.

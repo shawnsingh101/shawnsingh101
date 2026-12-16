@@ -18,7 +18,7 @@ related: Mongolia, China, Tajikistan
 
 ## Faiths
 related: Central Asia
-- The largest religion of Central Asia in this period was {{Buddhism|which?}}, concentrated in the east.
+- The largest religion of Central Asia before 500 CE was {{Buddhism|which?}}, concentrated in the east.
 - Near Persia the important religion was {{Zoroastrianism|which?}}.
 - Nestorian Christianity was only ever a {{minority|what?}} faith.
 - Manichaeism became the {{third|which place?}} largest faith.

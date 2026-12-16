@@ -22,7 +22,7 @@ related: Lebanon, Iraq, Iran
 - The PLO fighters left Lebanon for {{Tunisia|which country?}} under an agreement.
 - Lebanese president-elect {{Bachir Gemayel|who?}} was assassinated in 1982.
 - The 1982 massacre of 2,000 to 3,500 civilians took place at {{Sabra and Shatila|which camps?}}.
-- The Lebanese Shi'ite party and militant group supported by Iran that came out of this conflict is {{Hezbollah|which?}}.
+- The Lebanese Shi'ite party and militant group supported by Iran that came out of Lebanon's civil war and the 1982 Israeli invasion is {{Hezbollah|which?}}.
 - Saddam Hussein invaded Iran in {{1980|which year?}}, starting the Iran–Iraq War.
 - Hussein wanted to overturn the 1975 {{Algiers|which?}} Agreement, which gave Iran control of the Shatt al-Arab waterway.
 
