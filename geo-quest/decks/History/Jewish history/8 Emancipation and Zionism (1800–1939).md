@@ -18,10 +18,12 @@ related: Europe, United States
 ## Zionism
 related: Palestine, Israel
 - The first Zionist settlement, {{Rishon LeZion|which settlement?}}, was founded in 1882.
+![Rishon LeZion](commons:Rishon-LeZion-Gan-Moshava-0002.jpg)
 - The World Zionist Congress of {{1897|what year?}} was held to found a state for Jews.
 - {{Theodor Herzl|who?}} initiated the struggle to establish a state for the Jews.
 ![Herzl](commons:Herzl on a balcony full.jpg)
 - The {{Balfour Declaration|what?}} of 1917 promised a "National Home" for the Jewish people.
+![Balfour Declaration](commons:Balfour declaration unmarked.jpg)
 - The British Mandate for Palestine was set up in {{1920|what year?}}.
 - The Jewish leadership created the {{Haganah|what?}} to protect its farms and kibbutzim.
 - The Hebrew University of {{Jerusalem|which city?}} was established under the Mandate.

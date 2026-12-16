@@ -22,6 +22,7 @@ related: Turkey, Italy
 - Irene was deposed by her own treasurer, who took the name {{Nicephorus I|who?}}.
 - Nicephorus I was killed in battle in 811 by the Bulgar {{Krum|who?}}.
 - The Frankish ruler crowned emperor in Rome in 800 was {{Charlemagne|who?}}.
+![Charlemagne](commons:Charlemagne denier Mayence 812 814.jpg)
 - Leo V the Armenian restored iconoclasm in 813, beginning the Second Iconoclasm, which lasted until {{842|what year?}}.
 - Icon veneration was finally restored in 843 by Empress {{Theodora|who?}}.
 ![Theodora (wife of Theophilos)](commons:Theodora in the Madrid Skylitzes2.png)

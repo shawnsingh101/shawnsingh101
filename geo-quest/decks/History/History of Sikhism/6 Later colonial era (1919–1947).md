@@ -41,6 +41,7 @@ native: ਊਧਮ ਸਿੰਘ Ūdham Siṅgh (Punjabi)
 - The party founded in 1913 by Punjabis in the United States and Canada to overthrow British rule by force: the {{Ghadar party|what?}}.
 - Ghadar means {{"revolt, mutiny"|what?}}.
 - The Ghadar party's founding president: {{Sohan Singh Bhakna|who?}}.
+![Sohan Singh Bhakna](commons:Baba Sohansingh Bakna painting.jpg)
 - The Ghadar revolutionary hanged in 1915, at nineteen: Kartar Singh {{Sarabha|who?}}.
 ![Kartar Singh Sarabha](commons:Kartar Singh Sarabha.jpg)
 - In 1914 a Japanese ship hired by Baba Gurdit Singh carried 376 passengers, most of them Sikhs, to {{Vancouver|which city?}}.

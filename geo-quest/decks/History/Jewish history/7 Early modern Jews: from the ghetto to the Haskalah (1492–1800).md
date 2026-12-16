@@ -15,6 +15,7 @@ related: Europe, Turkey, Poland
 ![Shulchan Aruch](commons:Brockhaus and Efron Jewish Encyclopedia e9 327-0.jpg)
 - The Khmelnytsky Uprising of {{1648|what year?}} saw hundreds of thousands of Jews in Poland-Lithuania slaughtered.
 - The Partitions of {{Poland|which country?}} in the late 18th century split its Jewish population among Russia, Austria and Prussia.
+![Prussia](commons:Flag of the Kingdom of Prussia (1803-1892).svg)
 
 ## Enlightenment and Hasidism
 related: Germany, Eastern Europe

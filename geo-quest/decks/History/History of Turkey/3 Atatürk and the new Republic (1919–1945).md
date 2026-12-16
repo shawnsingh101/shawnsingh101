@@ -11,7 +11,9 @@ related: Turkey, Greece, United Kingdom
 - In 1921–1923 the Armenian, Greek, French and British armies were expelled; the Armistice of {{Mudanya|which?}} was signed on 11 October 1922.
 - The Chanak Crisis of 1922 between the UK and the Ankara government helped to topple the ministry of David {{Lloyd George|which prime minister?}}.
 - The Treaty of Lausanne (24 July 1923) replaced the Treaty of {{Sèvres|which treaty?}}.
+![Treaty of Lausanne](commons:Turkey-Greece-Bulgaria on Treaty of Lausanne.png)
 - The Lausanne Convention required a population exchange between Greece and {{Turkey|which country?}}.
+![Population exchange between Greece and Turkey](commons:Asia Minor Moudania Port Greek refugees 28 August 1922.jpg)
 - The last Allied troops left Istanbul on 4 October {{1923|which year?}}.
 - The Turkish Republic was proclaimed on 29 {{October|which month?}} 1923, with Ankara as capital.
 
@@ -36,4 +38,5 @@ related: Germany, United Kingdom
 - In October 1939 Turkey signed a treaty with {{Britain|which country?}}, which would defend it if Germany attacked.
 - The Allies tried to stop German purchases of Turkish {{chrome|which mineral?}}, used in making better steel.
 - Turkish leaders met Roosevelt and Churchill at the {{Cairo|which city?}} Conference in November 1943.
+![November 1943](commons:Teheran conference-1943.jpg)
 - In February 1945 Turkey declared war on Germany and Japan, a symbolic move that let it join the {{United Nations|which organization?}}.

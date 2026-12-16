@@ -9,6 +9,7 @@ related: Syria, Egypt, Cyprus
 - In October 1138 an earthquake struck {{Aleppo|which city?}}, killing an estimated 230,000 people.
 - The Seljuk recapture of {{Edessa|which city?}} in 1144 prompted the Second Crusade.
 - Unlike the first, the Second Crusade was led by kings: Conrad III of Germany and {{Louis VII|which king?}} of France.
+![Second Crusade](commons:BattleOfInab.jpg)
 - The Second Crusade began to collapse after it failed to take {{Damascus|which city?}} in 1148.
 - The Kurdish warrior family of Najm al-Din Ayyub gave its name to the {{Ayyubid|which?}} dynasty.
 ![Ayyubid dynasty](commons:Ayyubid Sultanate 1193 AD.jpg)
@@ -25,6 +26,7 @@ related: Syria, Egypt, Cyprus
 ## The 13th century
 related: Turkey, Egypt, Italy
 - Pope {{Innocent III|which pope?}} called the Fourth Crusade in August 1198.
+![Pope Innocent III](commons:Pope Innocent III (Monastery of Subiaco).jpg)
 - The Fourth Crusade was led by the Italian Boniface I, Marquis of {{Montferrat|which place?}}.
 - The Fourth Crusade attacked {{Constantinople|which city?}}, a Christian city, to depose Alexios III.
 - The Fifth Crusade (1217–1221) captured {{Damietta|which city?}} in Egypt, then lost it.

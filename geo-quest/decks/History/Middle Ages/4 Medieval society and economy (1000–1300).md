@@ -12,6 +12,7 @@ related: Europe
 ![The three classes: cleric, knight and workman](commons:Cleric, Knight, and Workman representing the Three Classes.jpg)
 - The system of peasants owing rent and labor to nobles is {{manorialism|what?}}.
 - The system where knights owed military service in return for land is {{feudalism|what?}}.
+![Feudalism](commons:BNF Fr 4274 8v knight detail.jpg)
 - Land granted by an overlord was called a {{fief|what?}}.
 - Monks were usually less than {{one|how many?}} percent of the population.
 - Jews were mostly confined to {{cities|where?}}, as they could not own land.

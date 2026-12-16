@@ -17,6 +17,7 @@ related: Iran, Uzbekistan, Iraq, Egypt
 ![Hulegu Khan](commons:Ğāmi‛ al-tavārīḫ. Rašīd al-Dīn Fazl-ullāh Hamadānī - btv1b8427170s (360 of 597) - Hulegu Khan detail.jpg)
 - Mongol expansion halted when Möngke Khan died in 1259 and Hulegu had to return for the election of a new {{khagan|what?}}.
 - The first defeat of the Mongols by the Mamluks was at the Battle of {{Ain Jalut|which battle?}} in 1260.
+![Battle of Ain Jalut](commons:Campaign of the Battle of Ain Jalut 1260.svg)
 
 ## Slave soldiers who ruled
 related: Egypt, Syria
@@ -29,9 +30,11 @@ related: Egypt, Syria
 ## Plague and Timur
 related: Uzbekistan, Azerbaijan
 - The Black Death of 1346–1353 was caused by the bacterium {{Yersinia pestis|which?}}.
+![Black Death](commons:1346-1353 spread of the Black Death in Europe map.svg)
 - The plague reached Europe on ships from {{Crimea|which place?}} after Mongol warriors and traders carried it from Central Asia, according to Wikipedia.
 - The warlord Timur grew up in the {{Barlas|which?}} tribe of Transoxiana.
 - Timur made {{Samarkand|which city?}} his base, declaring himself a sovereign of the Chagatai line.
+![Timur](commons:Timur reconstruction03.jpg)
 - Timur entered Persia in {{1383|which year?}}.
 - Timur's army sacked {{Aleppo|which city?}} and deported Damascus's artisans to Samarkand.
 ![Sack of Aleppo (1400)](commons:Timur Attacks the walls of Aleppo in Mid-November 1400, Zafarnama 1436.jpg)

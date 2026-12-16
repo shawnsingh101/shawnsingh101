@@ -17,6 +17,7 @@ related: Macedonia, Greece
 - The power vacuum in Greece was filled by Macedon under {{Philip II|which king?}}.
 ![Philip II of Macedon](commons:Phillip II, king of Macedonia, Roman copy of Greek original, Ny Carlsberg Glyptotek, Copenhagen (36420294055).jpg)
 - In 338 BC Philip defeated a Greek alliance at the Battle of {{Chaeronea|which battle?}} and formed the League of Corinth.
+![Battle of Chaeronea (338 BC)](commons:Battle of Chaeronea, 338 BC en.svg)
 - Philip planned to lead the League against {{Persia|which empire?}} but was murdered in 336 BC.
 - Philip's son {{Alexander the Great|who?}} began his campaign against Persia in 334 BC.
 ![The Alexander Mosaic](commons:Alexander the Great mosaic.jpg)

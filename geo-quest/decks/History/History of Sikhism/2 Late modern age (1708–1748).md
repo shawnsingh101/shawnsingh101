@@ -31,6 +31,7 @@ related: Nanded, Sirhind, Samana, Delhi
 - Banda Singh Bahadur was born Lachhman Dev, in 1670 at {{Rajouri|where?}}, in the Jammu hills.
 - Before he met Guru Gobind Singh, Banda was a bairagi ascetic called {{Madho Das|what name?}}.
 - Banda met Guru Gobind Singh in 1708 at {{Nanded|where?}}, on the Godavari.
+![Guru Gobind Singh](commons:Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail).jpg)
 - Guru Gobind Singh sent Banda to the {{Punjab|where?}} to lead the Khalsa.
 ![Punjab](commons:Punjab map (topographic) with cities.png)
 - The leader of the Sikhs after Guru Gobind Singh: {{Banda Singh Bahadur|who?}}.

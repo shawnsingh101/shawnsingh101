@@ -15,6 +15,7 @@ related: Israel, Palestine
 ![Gaza war](commons:October 2023 Gaza−Israel conflict.svg)
 - Yasser Arafat died in {{2004|which year?}}.
 - {{Hamas|which group?}} won the 2006 Palestinian legislative election.
+![2006 Palestinian legislative election](commons:Palestine election results 2006.svg)
 - After the vote Israel started a blockade around the {{Gaza|which?}} Strip.
 - The 2006 Lebanon War began when Hezbollah crossed into Israel, killing eight Israeli soldiers and capturing two, and ended with UN Resolution {{1701|which number?}}.
 
@@ -35,6 +36,7 @@ related: Iraq, Afghanistan, United States
 ## Dubai and the Arab Spring
 related: United Arab Emirates, Tunisia, Egypt, Bahrain, Syria
 - Dubai opened the world's tallest building, the {{Burj Khalifa|which building?}}, in 2010.
+![Burj Khalifa](commons:Burj Khalifa (worlds tallest building) and the Dubai skyline (25781049892).jpg)
 - The Arab Spring started in 2010 with the revolution in {{Tunisia|which country?}}, which forced out president Ben Ali.
 ![Tunisia](commons:Flag of Tunisia.svg)
 - In 2011 the Egyptian Revolution forced the resignation of {{Hosni Mubarak|who?}}.
@@ -42,3 +44,4 @@ related: United Arab Emirates, Tunisia, Egypt, Bahrain, Syria
 - Protests in {{Bahrain|which country?}} were violently suppressed.
 ![Bahrain](commons:Flag of Bahrain.svg)
 - Protests in Syria against Bashar al-Assad were violently suppressed, which led to a {{civil war|what?}}.
+![Bashar al-Assad](commons:Bashar al-Assad in May 2024 (cropped).png)

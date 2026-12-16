@@ -43,6 +43,7 @@ related: Moscow, Ukraine, Siberia
 ![The election of Michael Romanov](commons:Election of Michael I of Russia by A. Krivshenko.jpg)
 - The Romanov dynasty ruled Russia until {{1917|what year?}}.
 - The Treaty of Pereyaslav between Russia and the {{Ukrainian Cossacks|which people?}} came during the Khmelnytsky Uprising against Polish rule and led to the Russo-Polish War of 1654–1667.
+![Khmelnytsky Uprising](commons:Pic I V Ivasiuk Mykola Bohdan Khmelnytskys Entry to Kyiv.jpg)
 - At the Treaty of Andrusovo Poland gave up Left-bank Ukraine, Smolensk and {{Kyiv|which city?}}.
 - The Cossack explorer Semyon Dezhnev found the strait between {{Asia and America|which continents?}}, and Russians reached the Pacific by the end of the 1640s.
 - The Treaty of Nerchinsk fixed the border with {{Qing China|which empire?}} in the Amur region.

@@ -16,12 +16,15 @@ related: Rome, Greece
 - The brothers Tiberius and Gaius {{Gracchus|which family?}} were tribunes who tried to pass land reform that would redistribute big estates.
 ![Gaius Gracchus](commons:Eugene Guillaume - the Gracchi (cropped) Gaius.jpg)
 - Both Gracchi brothers were {{killed|what happened?}}, and the Senate reversed their reforms.
+![Gracchi brothers](commons:Eugene Guillaume - the Gracchi.jpg)
 
 ## Generals against the Senate
 related: Rome, Libya
 - Gaius {{Marius|who?}} won an unprecedented seven consulships, the first in 107 BC.
+![Gaius Marius](commons:RRC 326.1 Gaius Fundanius depicting Gaius Marius triumphator.png)
 - Marius reformed the army by recruiting the very poor, so many {{landless|what?}} men entered the legions.
 - Marius was elected consul five times in a row, 104–100 BC, to defeat the Cimbri and the {{Teutones|which tribe?}}.
+![Cimbri](commons:Germanic Tribes in the Roman Imperial Period.png)
 - Rome's Italian allies, the *socii*, revolted in the {{Social War|which war?}} after the reformer Marcus Livius Drusus, who backed their request for citizenship, was assassinated.
 - In 88 BC {{Sulla|who?}} marched on Rome with his legions, an illegal act that killed many of Marius's supporters.
 ![Sulla](commons:Q. Pompeius Rufus, denarius, 54 BC, RRC 434-1 (Sulla only).jpg)

@@ -14,6 +14,7 @@ native: Senatus Populusque Romanus (Latin)
 related: Rome
 - The Romans' story that Romulus {{killed Remus|what did he do?}} after a dispute is a founding myth, and it is known at least from the 3rd century BC, far later than the supposed date of the founding.
 - The date 753 BC for the founding of Rome was fixed by the scholar {{Varro|who?}}, centuries after the event.
+![Founding of Rome](commons:Kapitolinische Wölfin Museum Capitolini.jpg)
 - Archaeological evidence suggests that Rome began as a settlement on its hills around the {{8th century BC|which century?}}, which roughly fits the traditional date but says nothing about Romulus.
 - The Romans also told a second founding story, in which survivors of {{Troy|which city?}} led by Aeneas settled in Italy.
 - The Roman monarchy is attested in fragmentary 6th-century BC texts, so there were really kings, but the story of exactly {{seven|how many?}} kings is tradition.
@@ -26,11 +27,13 @@ related: Rome, Italy
 - The Gracchi's land reform failed partly because the Senate defended the interests of {{the rich landholders|whom?}}.
 - In AD {{212|what year?}} the Edict of Caracalla gave Roman citizenship to nearly all free men in the empire.
 - The Edict of Caracalla left out the *dediticii* (people who had surrendered to Rome) and {{freed slaves|which group?}}.
+![Caracalla](commons:0 Caracalla - Museo Massimo alle Terme.JPG)
 - Mary Beard sees the edict of 212 as a turning point after which Rome was "effectively a new state masquerading under an {{old name|what?}}".
 
 ## Politics and personalities
 related: Rome
 - As consul, {{Cicero|who?}} had the main leaders of the Catilinarian conspiracy arrested and executed.
+![Catilinarian conspiracy](commons:Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png)
 native: Cicero = Marcus Tullius Cicero (Latin)
 - The Catilinarian conspiracy drew its support from debt-ridden aspirants and from the city's large {{proletariat|what class?}}, often impoverished farmers.
 - Augustus kept the outward form of the Republic while holding absolute power: the government was officially {{republican|what kind?}}.

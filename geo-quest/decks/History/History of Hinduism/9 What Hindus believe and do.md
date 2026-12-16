@@ -9,7 +9,9 @@ Basic beliefs and practices, supplemented from general knowledge. Written from W
 related: Hinduism
 - The eternal moral and cosmic order is called {{dharma|what?}}.
 - The law that actions have consequences is {{karma|what?}}.
+![Karma](commons:EndlessKnot03d.png)
 - The cycle of birth, death and rebirth is {{samsara|what?}}.
+![Saṃsāra](commons:The wheel of life, Buddhism Bhavachakra.jpg)
 - Liberation from the cycle is {{moksha|what?}}.
 - The ultimate reality is {{Brahman|what?}}.
 ![Brahman](commons:Aum Om black.svg)
@@ -23,3 +25,4 @@ related: Hinduism
 - The festival of colors is {{Holi|which?}}.
 - The traditional four-part division of society is the {{varna|what?}} system.
 - The Ganges is regarded as a {{holy river|what?}}, and the city of Varanasi is a major pilgrimage site.
+![Varanasi](commons:Varanasi, India, Ghats, Cremation ceremony in progress.jpg)

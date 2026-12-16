@@ -17,6 +17,7 @@ related: South Africa
 - The Herenigde Nasionale Party won the all-white election of {{1948|what year?}}.
 - Apartheid ran from 1948 to {{1994|what year?}}.
 - The prime minister known as the "Architect of Apartheid" was {{Hendrik Verwoerd|who?}}.
+![Hendrik Verwoerd](commons:Zuid Afrikaanse premier dr. H. Verwoerd, Bestanddeelnr 911-1297 (cropped) (b).jpg)
 - The "baasskap" ideology meant white {{domination|what?}}, or "boss-hood."
 - Apartheid also existed in {{South West Africa|where?}}, now Namibia.
 ![South West Africa](commons:Flag of South Africa (1928–1994, dark colors).svg)

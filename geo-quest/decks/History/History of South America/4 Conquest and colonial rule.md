@@ -9,6 +9,7 @@ related: Portugal, Spain, Brazil
 - Before Europeans arrived, an estimated {{20–30 million|how many?}} people lived in South America.
 - Papal bulls between 1452 and 1493 paved the way for European colonization and {{Catholic|which?}} missions.
 - In 1494 Spain and Portugal signed the Treaty of {{Tordesillas|which treaty?}}.
+![Treaty of Tordesillas](commons:Treaty of Tordesillas.jpg)
 - The Treaty of Tordesillas drew a line 370 leagues west of the {{Cape Verde|which islands?}} Islands.
 - Land west of the line went to {{Spain|which country?}}, and land to the east to Portugal.
 - The line was not strictly enforced because longitude could not be measured accurately, so {{Brazil|which country?}} expanded across it.
@@ -19,6 +20,7 @@ related: Portugal, Spain, Brazil
 - The overwhelming cause of depopulation of native peoples was {{European diseases|what?}}.
 - Spanish systems of forced labor included the {{encomienda|which system?}} and the mining labor draft called the mita.
 - Lower estimates put the population decline at 20–50 percent, and the highest at {{90 percent|how much?}}.
+![Population decline](commons:Population Growth Rates, 2021.png)
 - Enslaved {{Africans|whom?}}, who had immunity to the diseases, were brought to replace the lost workers.
 - Native peoples blended Catholicism with their {{traditional|what kind of?}} beliefs.
 - The missionary work of the Church in Quechua, Nahuatl and {{Guarani|which language?}} helped those languages spread, by giving them writing systems.

@@ -7,8 +7,10 @@ Chapters follow Wikipedia's History of the Middle East article. Written from Wik
 ## Iran
 related: Iran, United States
 - The Shah's program of reforms from 1963 to 1979 is called the {{White Revolution|which?}}.
+![White Revolution](commons:Mrplandreform1.jpg)
 - The Shah was criticized for forgoing democracy and human {{rights|what?}}, while the economy boomed from oil.
 - The anti-Western Shi'ite leader exiled by the Shah in 1964 was {{Ruhollah Khomeini|who?}}.
+![Ruhollah Khomeini](commons:Ruhollah Khomeini by Jamaran 1.jpg)
 - The Pahlavi dynasty was overthrown in the {{1979|which year?}} Iranian revolution.
 - Khomeini made Iran a Shi'ite {{theocratic|what kind of?}} state.
 - Shi'ite militants held 66 Americans hostage in the U.S. embassy in {{Tehran|which city?}} from 1979 to 1981.
@@ -22,6 +24,7 @@ related: Lebanon, Iraq, Iran
 - Israel invaded Lebanon in {{1982|which year?}}, reaching west Beirut where the PLO had its main stronghold.
 - The PLO fighters left Lebanon for {{Tunisia|which country?}} under an agreement.
 - Lebanese president-elect {{Bachir Gemayel|who?}} was assassinated in 1982.
+![Bachir Gemayel](commons:Bachir While Giving A Speech (cropped).jpg)
 - The 1982 massacre of 2,000 to 3,500 civilians took place at {{Sabra and Shatila|which camps?}}.
 - The Lebanese Shi'ite party and militant group supported by Iran that came out of Lebanon's civil war and the 1982 Israeli invasion is {{Hezbollah|which?}}.
 - Saddam Hussein invaded Iran in {{1980|which year?}}, starting the Iran–Iraq War.
@@ -32,6 +35,8 @@ related: Egypt, Nicaragua
 - Anwar Sadat was assassinated in {{1981|which year?}}, while inspecting troops in Cairo.
 - Sadat's assassins disliked his negotiations with Israel and that he let the {{Shah|whom?}} die in Egypt.
 - Sadat was succeeded by his vice president {{Hosni Mubarak|whom?}}.
+![Hosni Mubarak](commons:Hosni Mubarak - Official Photo (cropped).JPG)
 - In the Iran–Contra affair, Reagan secretly sold weapons to Iran for the release of hostages and diverted some of the revenue to the {{Contras|which group?}} in Nicaragua.
 - The First Intifada began in {{1987|which year?}}.
 - Likud's win in Israel's 1977 election led to more {{settlements|what?}} in the West Bank, according to Wikipedia.
+![Likud](commons:Flag of the Likud.svg)

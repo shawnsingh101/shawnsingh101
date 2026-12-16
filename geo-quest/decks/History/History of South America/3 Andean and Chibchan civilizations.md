@@ -20,6 +20,7 @@ related: Peru, Bolivia, Ecuador
 - The Inca called their realm *Tawantin suyu*, meaning "the land of the {{four regions|what?}}" in Quechua.
 - Inca rule extended over some 9 to 14 million people, connected by a road system of about {{25,000|how many?}} kilometers.
 - The Inca recorded information with {{quipu|what?}}, a system of knotted strings.
+![Quipu](commons:Inca Quipu.jpg)
 - The Inca farmed mountain slopes with {{terraces|what?}}.
 - The Spanish conquest of the Inca was led by Francisco {{Pizarro|who?}}.
 - The Inca fell through the spread of disease and {{internal strife|what?}}, as well as Spanish conquest.
@@ -39,4 +40,5 @@ related: Ecuador, Colombia
 - The legend of {{El Dorado|which?}}, the land, city or man of gold, grew from Muisca gold culture.
 ![El Dorado](commons:Laguna de Guatavita centro de la leyenda del Dorado.jpg)
 - The Spanish expedition that conquered the Muisca was led by Gonzalo Jiménez de {{Quesada|who?}}, in 1536.
+![Gonzalo Jiménez de Quesada](commons:El Licenciado Gonzalo Jiménez de Quesada.png)
 - Quesada's expedition lost about {{80%|what share?}} of its soldiers to the harsh climate, animals and attacks.

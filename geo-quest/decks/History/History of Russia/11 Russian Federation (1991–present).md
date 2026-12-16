@@ -28,6 +28,7 @@ native: Vladimir Putin = Владимир Путин Vladimir Putin (Russian)
 - The official results of the {{December 2011|when?}} Duma elections brought large protests, and observers reported falsification.
 ![Protest in Moscow, 12 June 2012](commons:Moscow rally 12 June 2012, Trubnaya Square (01).jpg)
 - Russia hosted the 2014 Winter Olympics in {{Sochi|which city?}}.
+![2014 Winter Olympics](commons:Sochi 2014 (Emblem).svg)
 - The long-term problems of the Russian economy include a shrinking workforce, rampant {{corruption|what?}} and underinvestment in infrastructure.
 
 ## War abroad

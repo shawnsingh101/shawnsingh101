@@ -10,6 +10,7 @@ related: France, Austria, Britain
 - In 1793 Austria, Prussia, Spain, Britain and others formed the {{First Coalition|which alliance?}} to curb revolutionary France, after the French king had been executed.
 - Napoleon forced Austria to sign the Treaty of {{Campo Formio|which treaty?}}, leaving only Britain at war with France.
 - Napoleon's campaign in Egypt aimed to disrupt British control of {{India|which country?}}.
+![Napoleon](commons:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg)
 - On 9 November 1799 Napoleon seized power in a bloodless coup, replacing the Directory with the {{Consulate|which government?}}.
 - The Austrians were defeated in Italy in June 1800 and in Bavaria that December; the Treaty of {{Lunéville|which treaty?}} sealed it.
 - The Treaty of {{Amiens|which treaty?}} gave Britain and France a tense peace in 1802.

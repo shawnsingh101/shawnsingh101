@@ -18,6 +18,7 @@ related: Venezuela, Colombia, Argentina, Chile, Peru, Bolivia
 ## Brazil's different road
 related: Brazil, Portugal
 - The French invasion of Portugal under General {{Junot|whom?}} captured Lisbon on 8 December 1807.
+![Invasion of Portugal (1807)](commons:La veritable entrée des protecteurs en Lisbonne le 30 de Novembre 1807.jpg)
 - The Portuguese court moved its capital to {{Rio de Janeiro|which city?}}, which was the capital of the Portuguese Empire from 1808 to 1821.
 ![History of Rio de Janeiro](commons:Ile-de-villegagnon.jpg)
 - After the Portuguese Liberal Revolution of 1820, the heir Pedro proclaimed Brazil's independence in {{1822|which year?}}.

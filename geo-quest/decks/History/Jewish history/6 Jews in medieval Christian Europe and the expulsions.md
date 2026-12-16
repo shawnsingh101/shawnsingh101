@@ -8,6 +8,7 @@ Chapters follow Wikipedia's Jewish history article. Written from Wikipedia, Dece
 related: Germany, France, England
 - The First Crusade of {{1096|what year?}} was marked by massacres of Jews in the Rhine Valley.
 - Many Jews chose death rather than {{baptism|what?}}.
+![Baptism](commons:The Baptism of Christ (Verrocchio & Leonardo).jpg)
 - In 1099 Crusaders burned many of Jerusalem's Jews in a {{synagogue|what?}}.
 - Early medieval Jews were protected by kings and bishops, because of services in finance, administration and {{medicine|what?}}.
 - By 1300 {{Passion Plays|what?}} staged during Holy Week depicted Jews killing Christ, and persecution became endemic.
@@ -27,3 +28,4 @@ related: Spain, Portugal
 - Many exiles went to the Ottoman Empire, especially {{Thessaloniki|which city?}}, which became the world's largest Jewish city.
 ![History of the Jews in Thessaloniki](commons:Jews of Salonika-1917.jpg)
 - The inquisition was led by {{Tomás de Torquemada|who?}}.
+![Tomás de Torquemada](commons:Tomás de Torquemada.jpg)

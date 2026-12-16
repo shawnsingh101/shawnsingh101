@@ -12,6 +12,7 @@ related: Iraq, Persia
 - The {{House of Wisdom|what?}} employed Christian and Persian scholars to translate works into Arabic.
 ![House of Wisdom](commons:Maqamat hariri.jpg)
 - Under al-Mahdi, Baghdad became the world's largest {{city|what?}}.
+![Al-Mahdi](commons:Abbasid Dinar - Al Mahdi - 167 AH (783 AD).jpg)
 - Al-Ma'mun introduced the {{Mihna|what?}}, an Abbasid inquisition, in 833, which the ulama opposed.
 - Islam grew from about 8 percent of the empire's residents in 750 to 15 percent by the end of al-{{Mansur|which caliph?}}'s reign.
 ![Al-Mansur](commons:Abbāsid Caliph al-Manṣūr from the genealogy (silsilanāma), Cream of Histories (Zübdet-üt Tevarih, 1598).jpg)

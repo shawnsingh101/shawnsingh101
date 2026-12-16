@@ -18,15 +18,19 @@ related: Turkey, Byzantine Empire
 ## Across the straits
 related: Turkey, Bulgaria
 - In 1326 Osman's son {{Orhan|who?}} captured Bursa and made it the capital.
+![Orhan](commons:Metehanzade orhangazi.jpg)
 - The capture of Bursa ended Byzantine control of {{northwestern Anatolia|which region?}}.
 - The Ottomans first crossed into Europe in {{1352|which year?}}, and soon took almost all of Thrace.
 - In 1369 the Ottoman capital moved to {{Edirne|which city?}}, also called Adrianople.
+![Edirne](commons:Selimiye Mosque and The Statue of Architect Sinan - panoramio.jpg)
 - In 1387 the Ottomans captured the city of {{Thessaloniki|which city?}} from the Venetians.
 - The Ottoman victory at {{Kosovo|where?}} in 1389 effectively ended Serbian power.
 - The Battle of {{Nicopolis|which battle?}} (1396), widely seen as the last large crusade of the Middle Ages, failed to stop the Ottoman advance.
+![Battle of Nicopolis](commons:NikopolisSchlacht.jpg)
 
 ## Defeat and recovery
 - In 1402 {{Timur|who?}} invaded Anatolia and defeated the Ottomans at the Battle of Ankara.
+![Battle of Ankara](commons:Timur reviews his troops in the plain of Sivas in the battle of Ankara in mid-summer 1402. Zafarnama of 1436, facing folios 356r (left), 355v (right).jpg)
 - In the Battle of Ankara Timur took Sultan {{Bayezid I|who?}} prisoner.
 ![Bayezid I](commons:The accession of Sultan Bayezid I (enthroned). Ahmedî, Iskendername, VBNM, circa 1460., Cod. Or. XC (57), y. 240b.jpg)
 - After Bayezid's capture his sons fought a civil war over the succession, called the {{Interregnum|what?}}, until 1413.

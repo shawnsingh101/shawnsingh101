@@ -23,6 +23,9 @@ related: Europe
 related: Italy, Turkey
 - The Roman army doubled in size in the 3rd century because of war with the {{Sasanian|which?}} Empire.
 - Emperor Valens was killed by the Goths at the Battle of {{Adrianople|which?}} in 378.
+![Battle of Adrianople](commons:Battle of Adrianople 378 en.svg)
 - The last emperor of the West, deposed in 476, was {{Romulus Augustulus|who?}}.
+![Romulus Augustulus](commons:Gold Solidus of Romulus Augustulus.jpg)
 - By 493 Italy was conquered by the {{Ostrogoths|which?}}.
+![Ostrogoths](commons:Tomb of Theodoric the Great Ravenna (cropped).jpg)
 - The large-scale movements of peoples between the 4th and 8th centuries are called the {{Migration Period|what?}}.

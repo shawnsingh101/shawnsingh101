@@ -10,6 +10,7 @@ related: France, Vietnam, Algeria, Egypt
 - The plan that framed postwar economic policy, supported by the Marshall Plan, was the {{Monnet Plan|which plan?}}.
 - The French defeat at the Battle of {{Dien Bien Phu|which battle?}} in 1954 led Pierre Mendès France to end the war in Indochina at the Geneva Conference.
 - At Geneva the Viet Minh gained control of Vietnam north of the {{17th parallel|which line?}}.
+![Viet Minh](commons:Flag of North Vietnam (1945–1955).svg)
 - In 1956 France, Britain and Israel attacked Egypt after Nasser nationalized the {{Suez Canal|which canal?}}.
 ![Port Said from the air](commons:Port Said from air.jpg)
 - The Suez Crisis ended when {{Eisenhower|which president?}} forced a ceasefire, and France largely disengaged from the Middle East.
@@ -17,6 +18,7 @@ related: France, Vietnam, Algeria, Egypt
 - The Algerian War of Independence ended with the {{Évian Accords|which accords?}} in 1962.
 ![Évian Accords](commons:Évian Accords.jpg)
 - The wave of immigration after Algerian independence included both Pieds-Noirs and the {{Harkis|which group?}}, Muslims who had supported France.
+![Pieds-noirs](commons:Cérémonie de communion solennelle de pieds-noirs à Sidi-Bel-Abbès, début du XXe siècle.tiff)
 
 ## De Gaulle's Fifth Republic
 related: France, Germany
@@ -32,7 +34,9 @@ related: France, Germany
 ## Europe and the new century
 related: France, European Union
 - In 1992 France ratified the {{Maastricht Treaty|which treaty?}}, establishing the European Union, and in 1999 the euro replaced the franc.
+![Maastricht Treaty](commons:GER — BY — Regensburg - Donaumarkt 1 (Museum der Bayerischen Geschichte; Vertrag von Maastricht) (cropped).JPG)
 - France abolished {{conscription|what?}} in 2001.
+![Conscription](commons:Conscription map of the world.svg)
 - In 2005 the largely Arab-immigrant suburbs of many French cities {{erupted in riots|what happened?}}.
 - In January 2015 the satirical newspaper {{Charlie Hebdo|which newspaper?}} came under attack in Paris, and world leaders rallied to support free speech.
 ![A silent crowd at the Place de la République](commons:Place de la République, 18h50, une foule silencieuse.jpg)

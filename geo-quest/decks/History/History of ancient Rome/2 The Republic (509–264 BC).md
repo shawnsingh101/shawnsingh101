@@ -12,6 +12,7 @@ native: consul = consul (Latin)
 - The consuls held executive authority, including {{military command|what?}}, and had to work with the Senate.
 - The Senate was at first an advisory council of the ranking nobility, the {{patricians|which class?}}.
 - The magistracies were at first limited to patricians but later opened to common people, the {{plebeians|which class?}}.
+![Plebeians](commons:Roman SPQR banner.svg)
 - Besides consuls the Republic had other magistrates: tribunes, quaestors, aediles, praetors and {{censors|which magistrates?}}.
 - The assembly that voted on war and peace and elected the highest officials was the {{centuriate assembly|which assembly?}}.
 - A constitution gave the Republic checks and balances and a {{separation of powers|what?}}.
@@ -26,4 +27,5 @@ related: Italy, Rome
 ![Marcus Furius Camillus](commons:Domenico ghirlandaio, affreschi della sala dei gigli 02 furio camillo.jpg)
 - The Romans gradually subdued the other peoples of Italy, including the {{Etruscans|which people?}}.
 - The last threat to Roman power in Italy came when the Greek city of {{Tarentum|which city?}} called in Pyrrhus of Epirus in 281 BC; that effort also failed.
+![Pyrrhus of Epirus](commons:Pyrrhus MAN Napoli Inv6150 n03.jpg)
 - The Romans held their conquests by founding {{colonies|what?}} in strategic places.

@@ -8,9 +8,11 @@ Chapters follow Wikipedia's Napoleonic Wars article. Written from Wikipedia, Dec
 ## Prussia falls
 related: Prussia, Germany
 - In July 1806 Napoleon formed the {{Confederation of the Rhine|what?}} out of many small German states.
+![Confederation of the Rhine](commons:Confederation of the Rhine (1812).svg)
 - On 14 October 1806 Napoleon beat the Prussians at {{Jena|which battle?}}, and on the same day Davout beat the main Prussian army at Auerstädt.
 - Napoleon needed only {{19|how many?}} days to knock Prussia out of the war and enter Berlin.
 - In Berlin Napoleon visited the tomb of Frederick the {{Great|which king?}} and told his marshals to remove their hats.
+![Frederick the Great](commons:Friedrich der Große - Johann Georg Ziesenis - Google Cultural Institute (cropped 2).jpg)
 
 ## Russia and the Treaty of Tilsit
 related: Russia, Poland

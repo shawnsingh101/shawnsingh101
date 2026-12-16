@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Japan article. Written from Wikipedia, De
 ## Hunter-gatherers
 related: Japan, Okinawa
 - The oldest evidence of people in Japan dates to about {{38,000–40,000|how many years ago?}} years ago, in the Paleolithic.
+![Paleolithic](commons:Glyptodon old drawing.jpg)
 - Japan's acidic soils destroy {{bone|what?}}, so little remains of its earliest people.
 - The Jōmon period lasted from about 13,000 BC to about {{1000 BC|when?}}.
 ![Reconstructed Jōmon pit dwelling interior](commons:Ōgushi Site Jōmon Pit Dwelling Interior.jpg)
@@ -22,6 +23,7 @@ related: Japan, China, Korea
 - The Book of Han, from 111 AD, calls Japan {{Wa|what name?}} and says it had a hundred kingdoms.
 - The Book of Wei says the kingdom of Yamatai was ruled by the queen {{Himiko|who?}}.
 - The Kofun period takes its name from the great keyhole-shaped burial {{mounds|what?}} built from about AD 250.
+![Kofun period](commons:Yamato Kingship ethnic groups.svg)
 - The Daisenryō Kofun, 486 m long, is thought to be the tomb of Emperor {{Nintoku|who?}}.
 ![Nintoku tomb](commons:NintokuTomb Aerial photograph 2007.jpg)
 - Clay figures of warriors and horses placed around the mounds are called {{haniwa|what?}}.

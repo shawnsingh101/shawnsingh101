@@ -11,6 +11,7 @@ related: Germany, Spain, France
 - After Russia, Prussia, Sweden and other German states switched sides; Napoleon rebuilt his army and won at {{Lützen|which battle?}} and Bautzen in spring 1813.
 ![Battle of Lützen (1813)](commons:Bataille de Lutzen, 2 mai 1813.jpg)
 - Austria's minister Klemens von {{Metternich|who?}} offered Napoleon the Frankfurt proposals in November 1813, which he rejected.
+![Klemens von Metternich](commons:Prince Metternich by Lawrence.jpeg)
 - Wellington crushed the French at {{Salamanca|which battle?}} in 1812.
 - At {{Vitoria|which battle?}} on 21 June 1813 the Allies broke French power in Spain.
 - Austria joined the coalition openly after the armistice of {{1813|what year?}}.
@@ -25,6 +26,7 @@ related: Germany, Spain, France
 related: France, Belgium, Britain, Prussia
 - Napoleon escaped Elba and landed at {{Cannes|which port?}} on 1 March 1815.
 - Napoleon struck first, defeating the Prussians at {{Ligny|which battle?}} on 16 June 1815.
+![Napoleon](commons:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg)
 - Marshal {{Ney|who?}} held the crossroads of Quatre Bras on the same day.
 - Napoleon delayed the start at Waterloo for hours to let the {{ground|what?}} dry after rain.
 - Marshal {{Grouchy|who?}} failed to stop the Prussians reaching the battlefield.

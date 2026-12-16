@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of the United States article. Cards about a 
 - In 1917 the United States entered {{World War I|which war?}}.
 ![American entry into World War I](commons:President Woodrow Wilson asking Congress to declare war on Germany, 2 April 1917.jpg)
 - The Wall Street crash of 1929 began the {{Great Depression|what?}}.
+![Wall Street crash of 1929](commons:Crowd outside nyse.jpg)
 also in: New York City
 - President {{Franklin D. Roosevelt|who?}} answered the Depression with the New Deal.
 ![The New Deal](commons:New Deal collage.jpg)

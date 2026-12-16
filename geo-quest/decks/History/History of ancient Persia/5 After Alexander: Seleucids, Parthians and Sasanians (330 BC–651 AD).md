@@ -28,6 +28,7 @@ native: Erânshahr = ایران‌شهر Êrânšahr (Persian)
 - The Sasanians defeated the Romans at the Battle of Edessa in 260 and held the emperor {{Valerian|who?}} prisoner for the rest of his life.
 ![Valerian (emperor)](commons:Valerianus Ny Carlsberg Glyptotek IN3387.jpg)
 - The long series of wars between Rome (later Byzantium) and Persia ended with the Byzantine–Sasanian War of {{602–628|which years?}}.
+![Byzantine–Sasanian War of 602–628](commons:Piero della Francesca 021.jpg)
 - Exhausted by war, the Persians lost the Battle of {{al-Qādisiyyah|which battle?}} in 632 to the invading Muslim forces.
 - Sasanian culture influenced the Muslim world so strongly that the Islamic conquest of Iran has been called a Persian {{Renaissance|what?}}.
 ![Renaissance](commons:Da Vinci Vitruve Luc Viatour.jpg)

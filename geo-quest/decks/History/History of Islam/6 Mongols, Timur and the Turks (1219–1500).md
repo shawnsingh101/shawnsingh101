@@ -14,6 +14,7 @@ related: Iran, Central Asia
 - {{Timur|who?}}, himself a Muslim, conquered Persia in the 1360s and imitated Chinggis Khan's brutality.
 ![Timur](commons:Timur reconstruction03.jpg)
 - The {{Black Death|what?}} may have killed one third of the Middle East's population from 1347.
+![Black Death](commons:1346-1353 spread of the Black Death in Europe map.svg)
 - The Maragheh {{observatory|what?}} was built by the Ilkhan Hulegu.
 
 ## The Timurid Renaissance

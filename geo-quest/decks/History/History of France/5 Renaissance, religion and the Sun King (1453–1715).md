@@ -9,6 +9,7 @@ related: France, Paris
 - Before the Revolution the representative assembly of the three estates, the clergy, the nobility and the commoners, was the {{Estates General|what assembly?}}, which could petition the king but pass no laws.
 - The courts called {{Parlements|what?}} were powerful, and the king had only about 10,000 officials for a very large country.
 - The Catholic Church controlled about {{40%|what share?}} of the wealth.
+![Catholic Church](commons:Saint Peter's Basilica facade, Rome, Italy.jpg)
 - Holy Roman Emperor Charles V quipped that he spoke Spanish to God, Italian to women, German to his horse and {{French|which language?}} to men.
 
 ## Habsburgs and Huguenots
@@ -16,13 +17,17 @@ related: France, Italy, Spain
 - France's long {{Italian Wars|which wars?}} (1494–1559) mark the beginning of early modern France.
 - Francis I was captured at {{Pavia|which battle?}}, and then allied with the Ottoman Empire against the Habsburgs.
 - The Protestant Reformation in France was inspired mainly by {{John Calvin|who?}}, and French Protestants were called Huguenots.
+![Huguenots](commons:ReformationsdenkmalGenf1.jpg)
 - The massacre of Huguenots at {{Vassy|where?}} in 1562 began the French Wars of Religion.
+![French Wars of Religion](commons:La masacre de San Bartolomé, por François Dubois.jpg)
 - Catherine de' Medici is often blamed for the {{St. Bartholomew's Day massacre|what event?}} of 1572, in which thousands of Huguenots were murdered.
 - In the War of the Three Henrys, King Henry III's bodyguards killed Henry de Guise in 1588 and in revenge a priest {{assassinated|what happened?}} Henry III in 1589.
 - The Huguenot Henry IV converted to Catholicism and issued the Edict of {{Nantes|which edict?}} in 1598, guaranteeing Protestants religious liberties.
 ![Henry IV of France](commons:Henry IV of france by pourbous younger.jpg)
 - Cardinal {{Richelieu|who?}}, chief minister of Louis XIII, broke the Huguenots' military power at the siege of La Rochelle in 1627–28.
+![Louis XIII](commons:Luis XIII, rey de Francia (Philippe de Champaigne).jpg)
 - Richelieu joined the Thirty Years' War on the Protestant side in 1636 because it was in the {{national interest|what?}}.
+![Thirty Years' War](commons:Carl Friedrich Lessing - The Siege (Defense of a Church Courtyard During the Thirty Years’ War) - Google Art Project.jpg)
 - The French victory at {{Rocroi|which battle?}} in 1643 broke the Spanish Tercio.
 - After the Thirty Years' War the civil unrest known as the {{Fronde|what?}} gave way to a Franco-Spanish war ended by the Treaty of the Pyrenees in 1659.
 

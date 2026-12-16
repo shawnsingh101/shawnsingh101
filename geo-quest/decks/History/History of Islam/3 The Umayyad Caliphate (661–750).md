@@ -10,6 +10,7 @@ related: Syria, Spain, India
 - Muawiyah's decision to name his son {{Yazid|who?}} as heir was one of his most controversial legacies.
 ![Yazid I](commons:Arab-Sasanian coin issued by Yazid I ibn Mu'awiya in the year of the Battle of Karbala.jpg)
 - At its largest the Umayyad empire stretched from the Iberian Peninsula to {{India|which country?}}.
+![Iberian Peninsula](commons:España y Portugal.jpg)
 - Abd al-Malik made {{Arabic|which language?}} the state language and minted a currency for the Muslim world.
 - The Umayyad caliph Abd al-Malik also organized a regular {{postal|what kind of?}} service.
 - The Umayyads asked new converts, the mawali, to keep paying the {{poll tax|what?}}, which caused discontent.

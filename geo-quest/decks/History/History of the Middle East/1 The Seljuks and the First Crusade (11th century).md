@@ -12,12 +12,14 @@ related: Iraq, Iran, Egypt
 - The Seljuk defeat of the Byzantine army at {{Manzikert|which battle?}} effectively ended Byzantine power in Anatolia.
 - The Seljuks ruled most of the Middle East for about {{200|how many?}} years before breaking into smaller sultanates.
 - Around 1078 the Seljuks formed the Sultanate of {{Rum|which?}}, with its capital at Nicaea.
+![Sultanate of Rum](commons:Sultanate of Rûm.svg)
 
 ## The call to arms
 related: Turkey, Israel, France
 - The Byzantine emperor who appealed to the west for help in 1095 was {{Alexios I Komnenos|who?}}.
 ![Alexios I Komnenos](commons:Alexios I Komnenos.jpg)
 - Pope {{Urban II|which pope?}} called for soldiers to retake the "Holy Land" at the Council of Clermont in France.
+![Pope Urban II](commons:Urbano II in consacrazione de l'altare del monastero di Cluny (detail) (crop).png)
 - The First Crusade began in {{1096|which year?}}.
 - About {{60,000|how many?}} Christians, including thousands of knights, joined the First Crusade, according to Wikipedia.
 - The Church of the Holy {{Sepulchre|which church?}} was among the Christian sites the Crusaders wanted to protect.

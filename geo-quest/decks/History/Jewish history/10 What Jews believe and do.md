@@ -9,8 +9,11 @@ Basic beliefs and practices, supplemented from the earlier decks. Written from W
 related: Judaism
 - The five books of Moses are called the {{Torah|what?}}.
 - The collected rabbinic writings that explain the law are the {{Talmud|what?}}.
+![Talmud](commons:Talmud-Druck von Daniel Bomberg und Ambrosius Froben.jpg)
 - The place of Jewish prayer and study is the {{synagogue|what?}}.
+![Jewish prayer](commons:Jews-pray-in-the-Western-Wall-1.jpg)
 - The Jewish teacher and legal scholar is called a {{rabbi|who?}}.
+![Rabbi](commons:Emil Orlik - Portrait of a Rabbi.jpg)
 - The sages' interpretations of Jewish law are called {{halakha|what?}}.
 - The Jewish day of rest is the {{Sabbath|what?}}, or Shabbat.
 - The Jewish festival of lights recalls the purification of the Temple by Judas Maccabeus and is called {{Hanukkah|which holiday?}}.

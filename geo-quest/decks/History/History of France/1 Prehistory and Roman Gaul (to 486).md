@@ -20,7 +20,9 @@ native: Massalia = Μασσαλία Massalía (Ancient Greek)
 - The Celts founded Lutetia, the city that became {{Paris|which city?}}, and Burdigala, now Bordeaux.
 ![Celtic expansion in Europe](commons:Celtic expansion in Europe.png)
 - The Roman Republic annexed Provence in {{122 BC|what year?}}, after Gauls fought on Hannibal's side at Cannae.
+![Roman Republic](commons:Roman republic, territory 44 BC.svg)
 - Julius Caesar conquered the rest of Gaul in the Gallic Wars of {{58–51 BC|which years?}}.
+![Julius Caesar](commons:Retrato de Julio César (26724093101) (cropped).jpg)
 - The Gaulish resistance was led by {{Vercingetorix|who?}}, who won at Gergovia but was defeated at Alesia in 52 BC.
 ![Vercingetorix surrenders to Caesar](commons:Lionel Royer - Vercingetorix Throwing down His Weapons at the feet of Julius Caesar.jpg)
 native: Vercingetorix = Vercingétorix (French)
@@ -31,6 +33,7 @@ related: France, Lyon, Nîmes
 - Under Roman rule the Gaulish language was gradually replaced by {{Vulgar Latin|which language?}}, and Celtic culture gave way to Gallo-Roman culture.
 ![The Roman temple at Nîmes](commons:Square House Roman Temple at Nimes, France (7179063926).jpg)
 - Emperors born in Gaul include {{Claudius|which emperor?}} and Caracalla.
+![Claudius](commons:Claudius crop.jpg)
 - During the crisis after Valerian's capture in 260, Postumus set up a short-lived {{Gallic Empire|what state?}}, which Aurelian ended at Châlons in 274.
 - In the 4th century Celts from Britain, said to be led by the legendary Conan Meriadoc, migrated to Armorica, and their language evolved into {{Breton|which language?}}.
 - In 451 the Romans and the Visigoths defeated {{Attila|who?}} at the Battle of Châlons.

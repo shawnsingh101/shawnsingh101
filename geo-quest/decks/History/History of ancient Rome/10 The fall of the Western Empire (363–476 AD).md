@@ -9,6 +9,7 @@ related: Rome, Italy, Turkey
 - The Battle of {{Adrianople|which battle?}} in 378 cost the life of the emperor Valens, and the victorious Goths were never expelled from the empire.
 ![Battle of Adrianople](commons:Battle of Adrianople 378 en.svg)
 - After {{Theodosius I|which emperor?}} died in 395, the empire was split between his sons Arcadius in the East and Honorius in the West.
+![Theodosius I](commons:Bust of Theodosius I.jpg)
 - The death of the general {{Stilicho|who?}} in 408 was followed by the collapse of the professional field army.
 ![Stilicho](commons:Diptych of Stilicho.jpg)
 - In {{410|what year?}} the Visigoths sacked Rome.

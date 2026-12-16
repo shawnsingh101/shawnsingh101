@@ -9,6 +9,7 @@ Chapters follow Wikipedia's Napoleonic Wars article. Written from Wikipedia, Dec
 related: Spain, Portugal, Britain
 - Napoleon invaded {{Portugal|which country?}} because it kept trading with Britain despite his restrictions.
 - Napoleon deposed the Spanish royal family and made his brother Joseph king of {{Spain|which country?}} in 1808.
+![Napoleon](commons:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg)
 - The Spanish rebelled against the French occupation, as shown in Goya's painting of the Second of {{May|which month?}} 1808.
 ![The Second of May 1808](commons:El dos de mayo de 1808 en Madrid.jpg)
 - The British army was driven from the peninsula at {{Corunna|which battle?}} in January 1809.
@@ -28,6 +29,7 @@ related: Austria, Britain
 ![Wagram](commons:Wagram-Napoleon and Bessières.jpg)
 - Marshal {{Bernadotte|who?}} was stripped of command at Wagram, and soon became Crown Prince of Sweden.
 - The Treaty of {{Schönbrunn|which treaty?}} (14 October 1809) ended the war.
+![Treaty of Schönbrunn](commons:Traité de paix conclu à Vienne le 14 octobre 1809.jpg)
 - The British expedition to Antwerp in 1809 failed; it is named for the island of {{Walcheren|which island?}}.
 - The Tyrolese rebel leader {{Andreas Hofer|who?}} fought on until November 1809.
 

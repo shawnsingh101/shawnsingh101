@@ -30,7 +30,9 @@ related: Italy, Cyprus, Austria
 - Unemployed sharpshooters called Sekban turned to brigandage in the {{Jelali|which?}} revolts, causing anarchy in Anatolia.
 - The Ottoman Empire's population reached about {{30 million|how many?}} by 1600.
 - The "Sultanate of {{women|whom?}}" (1534–1683) was a period when mothers of young sultans held great power through the Imperial Harem.
+![Sultanate of Women](commons:Coat of arms of the Ottoman Empire (1882–1922).svg)
 - Hürrem Sultan, who became prominent in the 1530s, succeeded {{Hafsa|which valide sultan?}}, the first valide sultan.
+![Hürrem Sultan](commons:Titian - Portrait of a Woman (La Sultana Rossa).jpg)
 - Kösem Sultan and Turhan Hatice rivaled each other until Kösem's {{murder|what?}} in 1651.
 
 ## The grand viziers and Vienna

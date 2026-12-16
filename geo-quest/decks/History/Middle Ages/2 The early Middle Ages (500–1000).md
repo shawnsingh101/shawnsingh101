@@ -7,8 +7,11 @@ Chapters follow Wikipedia's Middle Ages article. Written from Wikipedia, Decembe
 ## New kingdoms
 related: France, Italy, Spain
 - The Ostrogoths settled in Italy under {{Theoderic the Great|who?}}.
+![Ostrogoths](commons:Tomb of Theodoric the Great Ravenna (cropped).jpg)
 - The founder of the Merovingian dynasty, who converted the Franks to Christianity, was {{Clovis I|who?}}.
+![Clovis I](commons:Saint Remy baptise Clovis détail.jpg)
 - The Lombards settled in {{northern Italy|where?}} in the 6th century.
+![Lombards](commons:Italien zur Langobardenzeit.jpg)
 - The Vandals ruled {{North Africa|where?}}.
 - Latin was gradually replaced by the vernacular {{Romance|which?}} languages.
 - Rome shrank from hundreds of thousands of people to around {{30,000|how many?}} by the end of the 6th century.
@@ -30,5 +33,6 @@ related: Italy, Egypt
 related: Spain, France
 - Islamic forces reached the Iberian Peninsula in {{711|what year?}}.
 - The Franks defeated Muslim forces at the Battle of {{Tours|which?}} in 732.
+![Battle of Tours](commons:Steuben - Bataille de Poitiers.png)
 - The Umayyads were replaced by the {{Abbasids|which?}}, who moved the capital to Baghdad.
 - Umayyad descendants took over the {{Iberian|which?}} Peninsula.

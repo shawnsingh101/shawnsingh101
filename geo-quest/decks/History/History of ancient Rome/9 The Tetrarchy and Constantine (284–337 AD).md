@@ -17,12 +17,15 @@ related: Rome, Turkey
 ![The Aula Palatina in Trier](commons:Trier Konstantinbasilika BW 2017-06-16 14-07-56.jpg)
 - In 303 Diocletian and Galerius began a great {{persecution|what?}} of Christians, ordering their churches and scriptures destroyed.
 - In 305 Diocletian became the first Roman emperor to {{resign|what?}}.
+![Diocletian](commons:Istanbul Archaeology Museum Bust of Diocletian, from Nikomedia, Izmit, end 3rd century AD 1536.jpg)
 
 ## The first Christian emperor
 related: Rome, Istanbul
 - {{Constantine|who?}} became a tetrarch in 306, defeated Maxentius in 312 and Licinius in 324, and ruled the whole empire.
 - In 313 Constantine issued the Edict of {{Milan|which edict?}}, granting Christians freedom to practice their religion.
+![Edict of Milan](commons:Constantine Chiaramonti Inv1749.jpg)
 - Constantine rebuilt Byzantium as a new capital, called {{Nova Roma (New Rome)|what was its official name?}} but soon known as Constantinople.
 native: Constantinople = Κωνσταντινούπολις Konstantinoúpolis (Ancient Greek)
 - The emperor {{Julian|which emperor?}} tried to restore classical Roman and Hellenistic religion but only briefly interrupted the succession of Christian emperors.
 - From 286 the western capital was {{Milan (Mediolanum)|which city?}}, until Ravenna replaced it in the 5th century.
+![Milan](commons:Milan Cathedral from Piazza del Duomo.jpg)

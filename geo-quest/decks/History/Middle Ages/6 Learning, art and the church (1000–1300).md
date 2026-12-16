@@ -33,6 +33,7 @@ related: France, Italy
 - The reform movement that began at an abbey founded in 909 was the {{Cluniac|which?}} Reforms.
 - The Cistercians expanded rapidly under {{Bernard of Clairvaux|who?}}.
 - The orders approved in the 13th century, living by begging, were the Franciscans and the {{Dominicans|which?}}.
+![Franciscans](commons:FrancescoCoA PioM.svg)
 - The Franciscan order was founded by {{Francis of Assisi|who?}}.
 ![Francis of Assisi by Berlinghieri](commons:Bonaventura Berlinghieri Francesco.jpg)
 - The heretical movements condemned by the papacy included the Waldensians and the {{Cathars|which?}}.

@@ -18,9 +18,11 @@ related: Iran, Susa
 ## The founder of the empire
 related: Iran, Turkey, Iraq
 - In 550 BC {{Cyrus|which king?}} defeated the Medes, captured Astyages and took the Median capital Ecbatana.
+![Ecbatana](commons:Hegmataneh.jpg)
 native: Cyrus the Great = کوروش بزرگ Kuroš-e Bozorg (Persian)
 - Cyrus then inherited the Medes' quarrels with Lydia and the {{Neo-Babylonian Empire|which empire?}}.
 - In 546 BC Cyrus conquered {{Lydia|which kingdom?}} and captured its capital Sardis; its king was Croesus.
+![Croesus](commons:Croesus portrait.jpg)
 - Cyrus fought wars against Bactria and the nomadic {{Saka|which people?}} in Central Asia, where he founded garrison towns such as Cyropolis.
 - In October 539 BC Cyrus captured {{Babylon|which city?}}, taking its king Nabonidus prisoner.
 - In Babylon Cyrus portrayed himself as restoring the divine order disturbed by Nabonidus, who had favored the moon god Sin over the god {{Marduk|which god?}}.

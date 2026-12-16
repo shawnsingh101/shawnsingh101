@@ -35,6 +35,9 @@ related: India
 - The Pallavas built temples at Mamallapuram and {{Kanchipuram|which city?}}.
 ![Kanchipuram](commons:Parameswara Vinnagaram.JPG)
 - The Kadamba dynasty was founded in 345 CE by {{Mayurasharma|who?}}.
+![Kadamba dynasty](commons:Indian Kadamba Empire map.svg)
 - Harsha ruled northern India from 606 to {{647|which year?}} CE.
 - The Chinese traveler who visited Harsha's court was {{Xuanzang|who?}}.
+![Harsha](commons:Harshavardhana Circa AD 606-647.jpg)
 - Harsha's biography, the *Harshacharita*, was written by {{Bana|which poet?}}.
+![Harshacharita](commons:Folio of a manuscript of the Harshacharita by Banabhatta, written in Sharada script.jpg)

@@ -18,6 +18,7 @@ native: Oleg = Олег Oleg (Russian)
 - Rus' grew rich by controlling the river trade in {{furs, wax and slaves|what goods?}} between Scandinavia and the Byzantine Empire.
 ![Map of Kievan Rus' in 1015–1113](commons:Kievan-rus-1015-1113-(en).png)
 - Prince Svyatoslav I was famous for crushing the power of the {{Khazars|which people?}} on the Volga; he died on a campaign in the Balkans.
+![Khazars](commons:Chasaren.jpg)
 
 ## Christianity and law
 related: Kyiv, Constantinople

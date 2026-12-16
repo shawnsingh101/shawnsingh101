@@ -17,4 +17,5 @@ related: Pakistan, India
 - A seal showing a horned figure in a seated posture was nicknamed {{Pashupati|what?}}, an epithet of the later god Shiva.
 ![Indus seal with horned figure](commons:Horned deities on an Indus Valley seal with detail.jpg)
 - Some scholars see the many female figurines as evidence of a {{mother goddess|which?}}.
+![Mother goddess](commons:Mother Goddess, Madhya Pradesh or Rajasthan, India, 6th - 7th cents., National Museum of Korea, Seoul (40236606165).jpg)
 - No clearly identified {{temples|what buildings?}} have been found.

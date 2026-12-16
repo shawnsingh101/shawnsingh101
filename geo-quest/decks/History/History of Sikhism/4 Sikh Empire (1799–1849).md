@@ -92,3 +92,4 @@ related: Ferozeshah, Sobraon, Chillianwala, Gujrat, Multan
 ![The Battle of Gujrat](commons:The Battle of Gujrat.jpg)
 - The British annexed the Punjab on 29 March {{1849|when?}}.
 - After annexation the Koh-i-Noor was sent to {{Queen Victoria|whom?}}, and Duleep Singh into exile in Britain.
+![Duleep Singh](commons:Maharajah Duleep Singh dressed for a State function, c. 1875.jpg)

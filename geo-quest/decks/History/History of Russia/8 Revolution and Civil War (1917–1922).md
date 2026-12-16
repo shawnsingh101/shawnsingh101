@@ -9,6 +9,7 @@ related: Saint Petersburg, Petrograd
 - The revolution of 1917 began on 8 March (23 February in the old calendar) when thousands of {{female textile workers|which workers?}} walked out of their factories in Petrograd to protest the lack of food.
 ![The dissolution of the Constituent Assembly](commons:Disolución-asamblea-constituyente--russianbolshevik00rossuoft.png)
 - Soldiers sided with the strikers, and Nicholas II {{abdicated|what did he do?}} on 2 March 1917 (old style).
+![Nicholas II](commons:Nicholas II, Russian Emperor (cropped 2).jpg)
 - After the tsar fell, the Duma declared a {{Provisional Government|what government?}}, headed first by Prince Lvov.
 ![Russian Provisional Government](commons:Russian coa 1917.svg)
 - The workers' and soldiers' councils in Petrograd, the {{soviet|what?}}, pressured the Provisional Government alongside it.
@@ -16,6 +17,7 @@ related: Saint Petersburg, Petrograd
 ![Alexander Kerensky](commons:Alexander Kerensky 1917 Crop.jpg)
 native: Alexander Kerensky = Александр Керенский Aleksandr Kerenskiy (Russian)
 - In April 1917 Germany provided a sealed train to carry {{Vladimir Lenin|who?}} back to Russia from exile in Switzerland.
+![Vladimir Lenin](commons:Lenin in 1920 (cropped).jpg)
 native: Vladimir Lenin = Владимир Ленин Vladimir Lenin (Russian)
 - In November 1917 the soviets seized power in the {{October Revolution|what event?}} and drove Kerensky into exile.
 ![October Revolution](commons:After the capture of the Winter Palace 26 October 1917.jpg)
@@ -32,6 +34,7 @@ related: Russia, Ukraine, Finland, Poland
 ![The Russian Civil War in the west](commons:Russian civil war in the west.svg)
 - Allied powers sent expeditionary armies to support the anti-Communist forces, partly to push Russia to rejoin the {{World War|which war?}}.
 - By 1921 the Bolsheviks had defeated their internal enemies, but Finland, the Baltic States and {{Poland|which country?}}, with which they had fought the Polish–Soviet War, stayed independent.
+![Polish–Soviet War](commons:Polish-soviet war montage.jpg)
 - In the Russian Civil War both sides committed atrocities; the massacres of Jews in Ukraine and southern Russia by Petlyura's and Denikin's forces are now called the {{White Terror|what?}}.
 ![White Terror (Russia)](commons:Rastrel.jpg)
 - The Bolsheviks' own campaign of repression is called the {{Red Terror|what?}}; estimates of the dead range from tens of thousands to more than a million.

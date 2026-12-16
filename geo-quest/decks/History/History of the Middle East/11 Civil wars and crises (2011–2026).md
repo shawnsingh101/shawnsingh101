@@ -9,6 +9,7 @@ related: Syria, Iraq, Turkey
 - In Syria's civil war, al-Assad was supported by Hezbollah, Iran and {{Russia|which country?}}.
 - In 2013 hundreds of civilians in Damascus were killed in a {{chemical|what kind of?}} attack by the Syrian government.
 - In 2014 the Islamic State proclaimed itself a caliphate led by Abu Bakr al-{{Baghdadi|who?}}.
+![Islamic State](commons:Islamic State flag.svg)
 - The U.S. allied with Kurdish-aligned forces such as the Syrian {{Democratic Forces|which group?}}.
 - Islamic State lost three major cities: Aleppo, Raqqa and {{Deir al-Zour|which city?}}.
 - Baghdadi died in {{2019|which year?}} during a U.S. attack.
@@ -28,6 +29,7 @@ as of: December 2026
 - In 2024 Israeli intelligence planted explosives in {{pagers|which devices?}} intended for Hezbollah members, and some civilians were killed.
 as of: December 2026
 - Israel's June 2025 air strikes on Iran began the {{Twelve-Day|how long?}} War, according to Wikipedia.
+![Twelve-Day War](commons:Israeli Air Force fighter jets on their way to attack Iran, June 2025. II.jpg)
 as of: December 2026
 
 ## Syria after Assad, and 2026

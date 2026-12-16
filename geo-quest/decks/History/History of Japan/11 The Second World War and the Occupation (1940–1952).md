@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Japan article. Written from Wikipedia, De
 ## The Pacific War
 related: Japan, United States, Pacific
 - In 1940 Japan joined the {{Tripartite Pact|what?}} with Germany and Italy.
+![Tripartite Pact](commons:Signing ceremony for the Axis Powers Tripartite Pact.jpg)
 - In July 1941 the US, Britain and the Netherlands froze Japanese assets after Japan occupied southern French {{Indochina|which region?}}.
 ![French Indochina in World War II](commons:Flag of Japan (1870–1999).svg)
 - On 7 December 1941 Japan attacked {{Pearl Harbor|which place?}}, bringing the US into the war.
@@ -16,6 +17,7 @@ related: Japan, United States, Pacific
 - The tide turned after the Battle of {{Midway|which battle?}} in June 1942.
 ![Japanese carrier Shōkaku](commons:Carrier shokaku.jpg)
 - In 1944 the navy began deploying {{kamikaze|what?}} pilots who crashed planes into enemy ships.
+![Kamikaze](commons:Kamikaze WW2 USN.gif)
 - After the US captured {{Saipan|which island?}} in 1944, bombing raids began on the Japanese mainland.
 ![Battle of Saipan](commons:Marines and King Kong on Saipan.jpg)
 - The Battle of {{Okinawa|which battle?}} in 1945 left 115,000 soldiers and 150,000 civilians dead.

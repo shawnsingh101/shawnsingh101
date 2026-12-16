@@ -20,6 +20,7 @@ related: Germany, Russia, Armenia
 related: Armenia
 - In 1915 the Ottoman government issued the {{Tehcir|which?}} Law, which began deporting Armenians, especially from provinces near the Russian front.
 - The deportations resulted in what became known as the Armenian {{genocide|what?}}.
+![Armenian genocide](commons:Column of deportees walking through Harput vilayet during the Armenian genocide (cropped).jpg)
 - Estimates of Armenians who perished range from 300,000, the figure of the modern Turkish state, to as many as {{1.5 million|how many?}}, per modern Western and Armenian scholars.
 - Armenians were sent south, toward Syria and {{Mesopotamia|which region?}}, by forced marches.
 
@@ -28,6 +29,7 @@ related: Iraq, Syria, Saudi Arabia, Turkey
 - The {{Arab Revolt|what?}}, which began in 1916, turned the tide against the Ottomans on the Middle Eastern front.
 ![Arab Revolt](commons:030Arab.jpg)
 - The Armistice of {{Mudros|which armistice?}} was signed on 30 October 1918.
+![Armistice of Mudros](commons:Agamemnon at Mudros.jpg)
 - The treaty that solidified the partition of the empire was the Treaty of {{Sèvres|which treaty?}}.
 ![Treaty of Sèvres](commons:Traitedepaix-sevres10081920-webaram.pdf)
 - The former Ottoman territories are now divided among {{39|how many?}} countries, according to Wikipedia.
@@ -36,6 +38,7 @@ related: Iraq, Syria, Saudi Arabia, Turkey
 ## The end
 related: Turkey
 - The Turkish War of Independence (1919–1923) was led by {{Mustafa Kemal Pasha|who?}}.
+![Turkish War of Independence](commons:Türk Kurtuluş Savaşı - kolaj.jpg)
 - The Ottoman sultanate was abolished on {{1 November 1922|what date?}}.
 - The last sultan, {{Mehmed VI|which sultan?}} Vahdettin, left the country on 17 November 1922.
 ![Mehmed VI Vahdettin](commons:Sultanvahideddin.jpg)

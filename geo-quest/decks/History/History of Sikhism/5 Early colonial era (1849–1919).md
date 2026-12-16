@@ -29,6 +29,7 @@ From the 1890s Punjabi Sikhs also began to go abroad: to Malaya and Hong Kong as
 ## The last Maharaja
 - After 1849 Duleep Singh was taken to {{Britain|where?}}, where Queen Victoria made a favorite of him.
 - In 1853 the boy Maharaja Duleep Singh was baptized a {{Christian|what?}}.
+![Duleep Singh](commons:Maharajah Duleep Singh dressed for a State function, c. 1875.jpg)
 - In 1886 Duleep Singh took {{amrit|what?}} and returned to the Sikh faith, and tried, without success, to go back to the Punjab.
 > He died in Paris in 1893.
 
@@ -67,3 +68,4 @@ native: ਸਿੰਘ ਸਭਾ Siṅgh Sabhā (Punjabi)
 - The first gurdwara in North America was built at {{Vancouver|which city?}} in 1908.
 ![Colony of Vancouver Island](commons:Flag of the United Kingdom.svg)
 - The first gurdwara in the United States was built at {{Stockton|which city?}}, California, in 1912.
+![Stockton, California](commons:Aerial view of Stockton, California skyline.jpg)

@@ -13,6 +13,7 @@ related: South Africa, Transkei
 - Four homelands were declared nominally {{independent|which status?}}.
 - The only country that recognized the homelands' independence was {{South Africa|which?}} itself.
 - The first homeland to be declared independent was {{Transkei|which?}}.
+![Transkei](commons:Flag of Transkei.svg)
 
 ## Forced removals
 related: South Africa

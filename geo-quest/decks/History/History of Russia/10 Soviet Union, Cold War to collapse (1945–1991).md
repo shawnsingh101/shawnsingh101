@@ -17,6 +17,7 @@ related: United States, Germany, Eastern Europe
 - In the 1970s the Cold War eased into {{détente|what?}}, producing treaties such as SALT I and the Anti-Ballistic Missile Treaty.
 ![Carter and Brezhnev sign SALT II](commons:Carter Brezhnev sign SALT II.jpg)
 - Relations worsened after the Soviet Union invaded {{Afghanistan|which country?}} in 1979, a war that lasted nine years.
+![Afghanistan](commons:Flag of the Taliban.svg)
 
 ## From Khrushchev to Brezhnev
 related: Moscow
@@ -33,6 +34,7 @@ native: Leonid Brezhnev = Леонид Брежнев Leonid Brezhnev (Russian)
 ## The space race
 related: Kazakhstan
 - The Soviet space program was founded by {{Sergey Korolev|who?}}.
+![Soviet space program](commons:Sputnik-516.jpg)
 - On 4 October 1957 the Soviet Union launched {{Sputnik|which satellite?}}, the first satellite.
 - On 12 April 1961 {{Yuri Gagarin|who?}} became the first human in space, aboard Vostok 1.
 ![Yuri Gagarin](commons:Yuri Gagarin (1961) - Restoration.jpg)

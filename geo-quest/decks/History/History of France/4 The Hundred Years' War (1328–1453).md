@@ -13,6 +13,7 @@ related: France, England, Aquitaine
 - The humiliating French defeats at {{Poitiers|which battle?}} in 1356 and Agincourt in 1415 convinced the nobility that they could not stand as armored knights alone.
 ![The capture of King John II at Poitiers](commons:Capture Jean II.jpg)
 - By the Treaty of Troyes in 1420, the English king {{Henry V|which king?}} was made heir to the French king Charles VI.
+![Treaty of Troyes](commons:Ratification du Traité de Troyes 1 - Archives Nationales - AE-III-254.jpg)
 - The nationalism awakened by the war's hardships is said to be embodied by {{Joan of Arc|who?}}, a peasant girl who led forces against the English.
 ![Joan of Arc (painting)](commons:JoanOfArcLarge.jpeg)
 native: Joan of Arc = Jeanne d'Arc (French)

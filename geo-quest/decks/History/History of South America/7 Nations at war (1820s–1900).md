@@ -25,3 +25,4 @@ related: Chile, Paraguay, Argentina
 - At the start of the 20th century, the major continental powers were Argentina, Brazil and {{Chile|which country?}}.
 ![Chile during the Second World War](commons:Parade and celebration in Santiago as Chile joins the United Nations.ogv)
 - Some countries did not gain independence until the {{20th|which century?}} century.
+![20th century](commons:NASA-Apollo8-Dec24-Earthrise.jpg)

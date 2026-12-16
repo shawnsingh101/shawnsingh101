@@ -9,6 +9,7 @@ related: Iran, Persepolis
 - The Persian Empire was governed from four capital cities: Pasargadae, Babylon, Ecbatana and {{Susa|which city?}}.
 ![Susa](commons:History of Egypt, Chaldea, Syria, Babylonia and Assyria (1903) (14584070300).jpg)
 - The Achaemenids gave regions a degree of autonomy through the system of provinces called {{satrapies|what?}}, whose governor was called a satrap.
+![Satrap](commons:Achaemenid Satrap Asia Minor end of 6th century BCE.jpg)
 native: satrap = خشَثرپاوَن xšaθrapāvā (Old Persian)
 - A satrap had a general to supervise military recruitment and a {{state secretary|what official?}} to keep the records, and both also reported to the central government.
 - At different times the empire had between 20 and 30 satrapies.

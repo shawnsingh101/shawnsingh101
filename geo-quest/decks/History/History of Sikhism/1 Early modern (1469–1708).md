@@ -112,6 +112,7 @@ native: ਹਰਿਮੰਦਰ ਸਾਹਿਬ Harimandar Sāhib (Punjabi)
 - Guru Arjan gave shelter to {{Khusrau|whom?}}, the son of the emperor Jahangir, who had rebelled against his father.
 ![Khusrau Khan](commons:Khusru khilji.jpg)
 - Guru Arjan was put to death under the emperor {{Jahangir|who?}} in 1606, having refused to convert to Islam.
+![Jahangir](commons:Jahangircrop.jpeg)
 > He died at Lahore. He is the first Sikh martyr, remembered as Shaheedan de Sartaj, the crown of martyrs.
 
 ## Guru Hargobind (1595–1644)
@@ -121,6 +122,7 @@ related: Akal Takht, Amritsar, Kiratpur Sahib
 - Guru Hargobind wore {{two|how many?}} swords, one for spiritual and one for worldly authority.
 > Sikhs call them miri (worldly rule) and piri (spiritual rule).
 - Guru Hargobind raised the Akal Sena, the first Sikh {{army|what?}}.
+![Akal Sena](commons:Akal Sena Flag.svg)
 - Across from the Harmandir Sahib stands the throne of temporal authority, the {{Akal Takht|what?}}, associated with Guru Hargobind.
 ![The Akal Takht](commons:AkalTakhtGoldenTempleComplex.jpg)
 native: ਅਕਾਲ ਤਖ਼ਤ Akāl Takhat (Punjabi)
@@ -134,6 +136,7 @@ native: ਅਕਾਲ ਤਖ਼ਤ Akāl Takhat (Punjabi)
 - Guru Har Rai helped {{Dara Shikoh|whom?}}, Shah Jahan's eldest son, escape Aurangzeb's army in the war of succession.
 ![Dara Shikoh](commons:Dara-S.png)
 - Guru Har Rai's son {{Ram Rai|who?}} altered a line of Guru Nanak's to please Aurangzeb, and was disowned.
+![Ram Rai](commons:Detail of Ram Rai from a mural depicting Guru Nanak and Ram Rai listening to hymns together under a tree from the Bhai Bahlo Darwaza of the Darbar of Ram Rai in Dehradun, circa early 18th century.jpg)
 > Ram Rai claimed the word "Mussalman" in the line was a copyist's error. The Guru passed him over for his younger son.
 - Guru Har Rai went hunting but never killed: he caught the animals and kept them in a {{zoo|what?}}.
 

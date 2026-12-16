@@ -10,6 +10,7 @@ related: Iraq, Iran, Egypt, Syria, Lebanon
 - The Anglo-Iraqi War began in {{May 1941|which date?}}, when British forces invaded Iraq.
 - Britain captured Syria and Lebanon from {{Vichy France|which?}}.
 - The Shah of Iran from 1941 was Mohammad Reza {{Pahlavi|which?}}.
+![Mohammad Reza Pahlavi](commons:Mohammad Reza Pahlavi 1973 portrait (4x5 cropped).jpg)
 - Britain's ambassador Miles Lampson forced King {{Farouk|which king?}} in 1942 to appoint a pro-British prime minister, in the Abdeen Palace incident.
 ![Farouk of Egypt](commons:Farouk-King-.jpg)
 - Egypt only declared war on Germany and Japan in {{1945|which year?}}.
@@ -22,6 +23,7 @@ related: Israel, Palestine
 - Jewish leaders accepted the plan, and {{Arab|which?}} leaders rejected it.
 - The State of Israel was declared in May {{1948|which year?}}, when the British Mandate expired.
 - Armies of Egypt, Syria, Transjordan, Lebanon, Iraq and Saudi Arabia intervened in the 1948 Arab–Israeli War and were {{defeated|how?}}, according to Wikipedia.
+![1948 Arab–Israeli War](commons:Tel Aviv-Yafo (997008136796005171).jpg)
 - About {{800,000|how many?}} Palestinians fled from areas annexed by Israel, creating the "Palestinian problem".
 - Wikipedia gives 758,000–866,000 as the number of {{Jews|which people?}} expelled or who fled from Arab lands after 1948.
 
@@ -33,7 +35,9 @@ related: Egypt, Iran
 - Egypt became a republic in June {{1953|which year?}}.
 - Sudan became an independent republic in {{1956|which year?}}.
 - In 1951 {{Mohammad Mosaddegh|who?}} became Iran's prime minister, and its parliament voted to nationalize the oil industry.
+![Mohammad Mosaddegh](commons:Dr Mohammad Mosaddeq.jpg)
 - Britain controlled Iran's oil through the Anglo-Persian {{Oil Company|what?}}.
+![Anglo-Persian Oil Company](commons:Anglo-Persian Oil Company former building in Tehran 2.jpg)
 - The 1953 coup that overthrew Mosaddegh was backed by the CIA and {{MI6|which British agency?}}.
 - Wikipedia says the coup created the conditions for the Iranian {{revolution|what?}} of 1979.
 
@@ -41,4 +45,6 @@ related: Egypt, Iran
 related: Egypt, United Kingdom, France
 - The U.S. and U.K. declined to finance Egypt's {{Aswan Dam|which?}}.
 - In July 1956 Nasser nationalized the {{Suez Canal|what?}}.
+![Suez Canal](commons:Iss016e019375.jpg)
 - The U.K. and France, joined by {{Israel|which country?}}, attacked Egypt in the Suez Crisis.
+![Suez Crisis](commons:Port Said from air.jpg)

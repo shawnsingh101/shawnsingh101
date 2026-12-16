@@ -18,6 +18,7 @@ related: Armenia
 - In response Sultan Abdülhamid II set up the {{Hamidiye|which?}} regiments in eastern Anatolia, mostly irregular Kurdish cavalry.
 ![Ottoman cruiser Hamidiye](commons:Savuranoglu hamidiye.jpg)
 - Between 1894 and 1896, between 100,000 and 300,000 Armenians were killed in the {{Hamidian massacres|what?}}.
+![Hamidian massacres](commons:1895erzurum-victims.jpg)
 - In 1896 Armenian militants seized the headquarters of the {{Ottoman Bank|which institution?}} in Istanbul to draw European attention to the massacres, but failed to gain help.
 
 ## Revolution
@@ -25,6 +26,7 @@ related: Turkey, Bosnia and Herzegovina
 - The {{Young Turk|which?}} Revolution of 3 July 1908 restored the constitution of 1876.
 ![Declaration of the 1908 revolution](commons:Declaration of the 1908 Revolution in Ottoman Empire.png)
 - The Second Constitutional Era was dominated by the Committee of {{Union and Progress|what name?}}.
+![Committee of Union and Progress](commons:İttihat ve Terakki amblemi.jpg)
 - In 1908 Austria-Hungary formally annexed {{Bosnia and Herzegovina|which?}}.
 - In 1911 the CUP splintered with the founding of the opposition Freedom and {{Accord|what word?}} Party.
 - In the 1913 coup the CUP leadership, called the "Three {{Pashas|what?}}", took total control of Ottoman politics until the end of World War I.
@@ -32,8 +34,12 @@ related: Turkey, Bosnia and Herzegovina
 ## War in the Balkans
 related: Greece, Serbia, Bulgaria
 - In the Italo-Turkish War of 1911–12 the empire lost {{Libya|which?}}.
+![Italo-Turkish War](commons:Italo-Turkish war collage.jpg)
 - The {{Balkan League|which alliance?}} declared war on the Ottomans in 1912.
+![Balkan League](commons:Balkans at 1913.jpg)
 - After the Balkan Wars the Ottomans kept in Europe only East Thrace and {{Adrianople|which city?}}.
+![Balkan Wars](commons:Luleburgaz Battle Postcard.jpg)
 - About 400,000 {{Muslims|which?}} left with the retreating Ottoman army, fearing atrocities.
 - A railway to Iraq under German control was proposed, called the {{Baghdad Railway|what?}}.
+![Baghdad](commons:5628442718 b10fc2c47f o.jpg)
 - By 1914 the empire still ruled 28 million people, of whom 17 million lived in modern-day {{Turkey|which country?}}.

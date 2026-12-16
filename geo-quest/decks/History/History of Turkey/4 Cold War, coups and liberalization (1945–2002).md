@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Turkey article. Written from Wikipedia, D
 related: United States, Greece, Soviet Union
 - Soviet demands for military bases in the Turkish {{Straits|what?}} helped prompt the Truman Doctrine in 1947.
 - The Truman Doctrine guaranteed the security of Turkey and {{Greece|which country?}}.
+![Truman Doctrine](commons:Truman initiating Korean involvement.jpg)
 - After taking part in the {{Korean War|which war?}}, Turkey joined NATO in 1952.
 - Turkey is seen as a bulwark against Soviet expansion into the {{Mediterranean|which sea?}}.
 

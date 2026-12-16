@@ -9,6 +9,7 @@ related: Italy, Tunisia
 - {{Justin I|who?}}, a peasant who joined the palace guard, became emperor in 518.
 ![Justin I](commons:Solidus of Justin I (obverse).jpg)
 - Justinian survived the {{Nika|which?}} riots of 532.
+![Nika riots](commons:Turkey-03228 - Hippodrome of Constantinople (11312626353).jpg)
 - Justinian's general who reclaimed North Africa from the Vandals was {{Belisarius|who?}}.
 ![Belisarius](commons:Belisarius mosaic.jpg)
 - The Vandal capital was {{Carthage|which city?}}.
@@ -31,3 +32,4 @@ related: Turkey, Italy
 - Monks sent by Justinian smuggled the eggs of the {{silkworm|what?}} from China.
 - After Justinian, the {{Lombards|which people?}} invaded Italy.
 - The emperor {{Maurice|who?}} was murdered by Phocas in 602.
+![Phocas](commons:Phocas, British Museum.jpg)

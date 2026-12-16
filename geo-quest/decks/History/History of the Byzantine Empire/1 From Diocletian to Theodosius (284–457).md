@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of the Byzantine Empire article. Written fro
 related: Turkey, Italy
 - Diocletian formally divided the empire's administration in {{285|what year?}}.
 - Diocletian's system of four co-rulers is called the {{tetrarchy|what?}}.
+![Tetrarchy](commons:Venice – The Tetrarchs 03.jpg)
 - After the tetrarchy collapsed, {{Constantine I|who?}} replaced it with hereditary succession.
 - Constantine founded a second Rome in 330 on the site of {{Byzantium|which city?}}.
 ![The Baptism of Constantine by Raphael's workshop](commons:Raphael Baptism Constantine.jpg)
@@ -26,6 +27,7 @@ related: Turkey
 - Theodosius II fortified the walls of Constantinople, which were not breached until {{1204|what year?}}.
 - The Huns were led by {{Attila|who?}}.
 - Leo I was the first emperor crowned by the {{Patriarch|which church leader?}} of Constantinople.
+![Leo I (emperor)](commons:Leo I Louvre Ma1012 n2.jpg)
 - Leo I allied with the {{Isaurians|which people?}} against the Alan general Aspar.
 - The Ostrogothic king sent by Zeno to take Italy was {{Theodoric|who?}}.
 - The emperor who perfected Constantine's coinage by fixing the weight of the copper follis was {{Anastasius I|who?}}.

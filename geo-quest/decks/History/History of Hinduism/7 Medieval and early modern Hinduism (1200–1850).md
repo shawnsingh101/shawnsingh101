@@ -19,14 +19,17 @@ related: India
 ## Hindu kingdoms
 related: India, Nepal
 - The Hindu empire founded in 1336 by Harihara I and Bukka Raya I was {{Vijayanagara|which?}}.
+![Bukka Raya I](commons:Bukkaraya I Coin.png)
 - The capital of the Vijayanagara Empire was at {{Hampi|which?}}.
 ![Hampi](commons:Wide angle of Galigopuram of Virupaksha Temple, Hampi (04) (cropped).jpg)
 - Vijayanagara declined after the Battle of {{Talikota|which?}} in 1565.
 - The greatest ruler of the Vijayanagara Empire was {{Krishnadevaraya|who?}}.
 ![Krishnadevaraya](commons:Chinnadevi, Krishnadevaraya, Tirumaladevi statues at Chandragiri Museum.jpg)
 - The Hindu empire led by Shivaji and later the Peshwas was the {{Maratha|which?}} Empire.
+![Shivaji](commons:Shivaji British Museum.jpg)
 - The Maratha Empire lasted from 1674 to {{1818|what year?}}.
 - {{Prithvi Narayan Shah|who?}} unified Nepal and called it the "real land of Hindus."
 ![Prithvi Narayan Shah](commons:King Prithvi Narayan Shah.jpg)
 - The Portuguese Inquisition in {{Goa|which?}} ran from 1560 to 1774 and targeted mainly Hindus and new converts.
 - The Battle of Plassey made {{Britain|which?}} a political power in India.
+![Battle of Plassey](commons:Lord Clive meeting with Mir Jafar after the Battle of Plassey.jpg)

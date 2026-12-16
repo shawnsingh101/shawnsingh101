@@ -39,8 +39,10 @@ related: Saint Petersburg
 - {{Nicholas II|which tsar?}}, who reigned 1894–1917, was the last tsar of Russia.
 ![The coronation of Nicholas II, 1896](commons:Coronation 1896, walking under cover (complete).jpg)
 - The liberal Constitutional Democratic party, founded in 1905, is known as the {{Kadets|which party?}}.
+![Constitutional Democratic Party](commons:Svoboda, Kadet symbol.svg)
 - The Socialist-Revolutionaries, founded in 1901, wanted to distribute land to the {{peasants|whom?}} who worked it.
 - The Marxist party founded in 1898 was the {{Russian Social Democratic Labour Party (RSDLP)|which party?}}.
+![Russian Social Democratic Labour Party](commons:Socialist red flag.svg)
 - In 1903 the RSDLP split into the radical {{Bolsheviks|which faction?}}, led by Vladimir Lenin, and the more moderate Mensheviks, led by Yuli Martov.
 - The Bolsheviks wanted a small elite of professional revolutionaries as the {{vanguard|what?}} of the working class.
 
@@ -56,6 +58,7 @@ related: Saint Petersburg, Japan
 ## World War I
 related: Serbia, Germany, Poland
 - Nicholas II mobilized the Russian army on {{30 July 1914|what date?}} to defend Serbia, and Germany declared war on Russia the next day.
+![Nicholas II](commons:Nicholas II, Russian Emperor (cropped 2).jpg)
 - In 1916 the Russians dealt the Austrians a heavy blow in the {{Brusilov offensive|what offensive?}}.
 ![Russian troops in France, 1916](commons:Les troupes russe défilant devant Gouraud, Mailly oct 1916.JPG)
 - By 1915 morale was falling: many recruits went to the front unarmed, and by mid-1915 food and fuel were short and {{inflation|what?}} was rising.

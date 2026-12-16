@@ -16,10 +16,12 @@ related: Arabia, Yemen, Mecca
 ## The life of Muhammad
 related: Mecca, Medina
 - According to tradition, Muhammad was born in {{Mecca|which city?}}, a caravan trading center, around 570 CE.
+![Muhammad](commons:Al-Masjid AL-Nabawi Door800x600x300.jpg)
 - Muhammad's family belonged to the {{Quraysh|which tribe?}}, the chief tribe of Mecca.
 ![Quraysh](commons:Pre Islamic Arabian Tribes (Harold Dixon).svg)
 - In 610 CE, at the cave of {{Hira|which cave?}}, he began receiving what Muslims regard as divine revelations delivered through the angel Gabriel.
 - Muhammad's revelations later formed the {{Quran|which book?}}.
+![Quran](commons:Birmingham Quran manuscript full.jpg)
 - Muhammad's first followers are called the {{ṣaḥāba|who?}}, "companions."
 - In 622 Muhammad migrated to Yathrib, later called {{Medina|which city?}}.
 - The migration from Mecca to Medina is called the {{hijra|what?}}, and it began the Islamic era.

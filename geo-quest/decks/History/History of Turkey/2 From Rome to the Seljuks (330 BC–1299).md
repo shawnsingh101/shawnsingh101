@@ -30,6 +30,7 @@ related: Mongolia, Kazakhstan
 - The first mention of Turks was in a {{Chinese|which?}} text that mentioned trade of Turk tribes with the Sogdians.
 - It is often suggested that the Xiongnu, mentioned in Han dynasty records, spoke a form of {{Proto-Turkic|what?}}.
 - From 552 to 745 the {{Göktürks|which people?}} united the nomadic Turkic tribes into one empire.
+![Göktürks](commons:Tyurki.jpg)
 - The name Göktürk comes from "gök", meaning "{{blue|what color?}}" or "celestial".
 - The Göktürks were the first Turkic people to write Old Turkic, in the {{Orkhon|which?}} script.
 - The Göktürk khans came from the {{Ashina|which?}} clan.

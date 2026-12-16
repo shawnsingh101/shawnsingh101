@@ -11,6 +11,7 @@ related: Europe, France, England
 ![Late Antique Little Ice Age](commons:2000+ year global temperature including Late Antique Little Ice Age, Medieval Warm Period and Little Ice Age - Ed Hawkins.svg)
 - The Black Death arrived in {{1347|what year?}}.
 - The Black Death killed about {{one-third|what share?}} of Europeans.
+![Black Death](commons:1346-1353 spread of the Black Death in Europe map.svg)
 - After the plague, {{wages|what?}} rose because workers were scarce.
 - Serfdom declined in Western Europe but became {{more common|what happened?}} in Eastern Europe.
 - Jews were expelled from England in {{1290|what year?}}.
@@ -18,6 +19,7 @@ related: Europe, France, England
 - The English won the battles of {{Crécy|which?}} and Poitiers early in the war.
 ![Battle of Crécy](commons:Battle of crecy froissart.jpg)
 - The French peasant revolt of 1358 was called the {{Jacquerie|what?}}.
+![Jacquerie](commons:Jacquerie repression.jpg)
 
 ## The church in trouble
 related: France, Italy, Czechia
@@ -38,6 +40,7 @@ related: Italy, Portugal, Germany
 - The Portuguese prince who sponsored exploration was Henry the {{Navigator|what title?}}.
 - Bartolomeu Dias rounded the Cape of Good Hope in {{1486|what year?}}.
 - {{Vasco da Gama|who?}} sailed around Africa to India in 1498.
+![Vasco da Gama](commons:Ignoto portoghese, ritratto di un cavaliere dell'ordine di cristo, 1525-50 ca. 02.jpg)
 - Plate armor was developed to protect soldiers from crossbows and early {{guns|what?}}.
 - The English used the {{longbow|which weapon?}} with great success.
 - The spinning wheel tripled {{wool|what?}} production.

@@ -17,6 +17,7 @@ related: England, Germany, Spain
 - The Christian push back against Muslim states in Iberia is the {{Reconquista|what?}}.
 ![Reconquista](commons:Cantigas battle.jpg)
 - By about 1150 the Christian north had five kingdoms: León, Castile, Aragon, Navarre and {{Portugal|which?}}.
+![Aragon](commons:Flag of Aragon.svg)
 - In 1031 the Caliphate of Córdoba broke up into petty states called {{taifas|what?}}.
 
 ## Crusades
@@ -30,5 +31,6 @@ related: Israel, Turkey, Syria
 - The Fourth Crusade was diverted to {{Constantinople|which city?}}.
 ![Krak des Chevaliers](commons:Crac des chevaliers syria.jpeg)
 - The crusader castle of Krak des Chevaliers was built for the Knights {{Hospitallers|which?}}.
+![Krak des Chevaliers](commons:KRAK DES CHEVALIERS - GAR - 6-00.jpg)
 - Besides the Holy Land, crusades were also called in Spain, southern France and the {{Baltic|which sea?}} region.
 - Military religious orders include the Templars, the Hospitallers, and the Spanish orders of Calatrava and {{Santiago|which?}}.

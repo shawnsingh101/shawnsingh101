@@ -7,13 +7,16 @@ Chapters follow Wikipedia's History of the Middle East article. Written from Wik
 ## War and promises
 related: Turkey, Saudi Arabia, United Kingdom
 - Enver Pasha's alliance with {{Germany|which country?}} led the Ottomans into the First World War.
+![Enver Pasha](commons:Enver Pasha 1911.jpg)
 - When a direct assault at {{Gallipoli|where?}} failed in 1915, Britain turned to fomenting revolution within Ottoman lands.
 - The British found an ally in Sharif {{Hussein|who?}}, the hereditary ruler of Mecca.
 - The secret treaty in which Britain and France divided the Middle East was the {{Sykes–Picot|which?}} Agreement.
+![Sykes–Picot Agreement](commons:MPK1-426 Sykes Picot Agreement Map signed 8 May 1916.jpg)
 - In 1917 Britain issued the {{Balfour Declaration|which?}}, promising support for a Jewish homeland.
 ![Balfour Declaration](commons:Balfour declaration unmarked.jpg)
 - Arab factions that had fought alongside the Entente did not get what they had {{expected|what?}}.
 - The 1920 treaty that divided the Ottoman Empire was the Treaty of {{Sèvres|which?}}.
+![Treaty of Sèvres](commons:Traitedepaix-sevres10081920-webaram.pdf)
 
 ## Mandates
 related: Syria, Lebanon, Iraq, Jordan

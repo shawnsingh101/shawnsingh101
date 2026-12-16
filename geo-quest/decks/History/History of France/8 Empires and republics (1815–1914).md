@@ -14,6 +14,7 @@ related: France, Paris
 - The radical experiment that arose in 1871 is called the Paris {{Commune|what?}}.
 ![Medieval commune](commons:San Gimignano (1).jpg)
 - The {{Dreyfus affair|what?}} highlighted the nation's divisions, as did laws reducing the Catholic Church's influence.
+![Dreyfus affair](commons:Alfred Dreyfus (1859-1935) - photo originale.jpg)
 - The period of cultural flowering and peace before the First World War is called the {{Belle Époque|what?}}.
 ![The Eiffel Tower under construction](commons:Tour Eiffel, July 1888.jpg)
 native: Belle Époque = Belle Époque (French)

@@ -18,18 +18,21 @@ related: Turkey
 - Anatolia's written records begin with clay tablets of about 2000 BC found at {{Kültepe|where?}}, belonging to an Assyrian trade colony.
 ![Kültepe](commons:KültepeOberstadtPalast.jpg)
 - The Hattian language, native to Anatolia, has no known {{modern-day|what kind of?}} connections.
+![Anatolia](commons:Map of the geographic region of Anatolia.png)
 - The Hittite kingdom had its capital at {{Hattusa|which city?}}.
 ![Hattusa](commons:Lion Gate, Hattusa 13 (cropped).jpg)
 - The Hittite kingdom lasted roughly between 1700 and {{1200 BC|which date?}}.
 - Hittite is called the oldest attested {{Indo-European|which language family?}} language.
 ![Indo-European migrations](commons:Indo-European expansions.jpg)
 - It is not known whether the {{Trojan War|which war?}} is based on historical events.
+![Trojan War](commons:Akhilleus Patroklos Antikensammlung Berlin F2278.jpg)
 
 ## Kingdoms of the Iron Age and the Persian satrapies
 related: Iran, Greece
 - Around 750 BC the kingdom of {{Phrygia|which kingdom?}} was established, with centers at Gordium and Kayseri.
 ![Phrygia](commons:Turkey ancient region map phrygia.gif)
 - Urartu, with its capital around Lake {{Van|which lake?}}, fell to attacks by the Medes and Scythians in the seventh century BC.
+![Urartu](commons:Urartu 743-en.svg)
 - Phrygia fell around 650 BC when the {{Cimmerians|which people?}} attacked.
 - After Phrygia, power passed to the Carians, Lycians and {{Lydians|which people?}}.
 - All of Anatolia was incorporated into the {{Achaemenid|which empire?}} Persian Empire and divided into satrapies.
@@ -42,6 +45,9 @@ related: Bulgaria, Greece
 - Greek colonists from {{Megara|which city?}} founded Byzantium in 657 BC.
 - The Thracians were a group of Indo-European {{tribes|what?}} living in Central and Southeastern Europe.
 - Herodotus called the Thracians the second most numerous people he knew, after the {{Indians|which people?}}.
+![Thracians](commons:National Archaeological Museum Sofia - Bronze Head from the Golyama Kosmatka Tumulus near Shipka.jpg)
 - The Thracian state founded by Teres I was the {{Odrysian|which?}} kingdom.
+![Odrysian kingdom](commons:Odrysian.svg)
 - The only true polis among the Thracians was {{Seuthopolis|which?}}.
 - The light-armed soldier called the {{peltast|what?}} probably originated in Thrace.
+![Peltast](commons:Agrianian3.jpg)

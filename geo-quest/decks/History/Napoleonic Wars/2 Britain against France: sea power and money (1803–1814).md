@@ -12,6 +12,7 @@ related: Britain, France
 - British payments to other states to keep armies in the field were nicknamed the Golden {{Cavalry of St George|what nickname?}}.
 ![Golden Cavalry of St George](commons:1817 Georg III Revers.JPG)
 - Charles James {{Fox|who?}} made the one serious peace attempt in 1806; it failed over Sicily and Hanover.
+![Charles James Fox](commons:Charles James Fox by Karl Anton Hickel.jpg)
 
 ## Trade war
 related: Britain, France
