@@ -2,11 +2,14 @@
 // Suggests a picture for each card in a deck that has none, the way the owner does by hand: find the card's subject on
 // English Wikipedia and take that article's main picture (the one in its box at the top).
 //   node scripts/suggest-pictures.mjs "decks/History/History of Turkey/1 Ancient Anatolia and Thrace (to 330 BC).md"
-// It only PRINTS suggestions (matched article + `![caption](commons:File)` line) for a person to check: a search can land on the
-// wrong article ("Alma" the river vs the battle), so nothing is written to a deck. Paste the lines you accept under the card.
+// By default it only PRINTS suggestions (matched article + `![caption](commons:File)` line) for a person to check: a search can
+// land on the wrong article ("Alma" the river vs the battle). A folder works too (every deck inside it).
+// With --apply it writes the picture line right under the card, but only when the article's title closely matches the answer
+// (same name, or one contains the other), only for proper-name answers (not dates or ideas), and never the same file twice
+// in a deck. Review the diff afterward.
 // Why it is polite: Wikimedia answers 429 to scripts with no descriptive User-Agent or that go too fast. One request per
 // card, one second apart, with a back-off on 429, and answers cached in the scratch folder so a re-run asks for nothing twice.
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'fs';
 import { join } from 'path';
 const UA = 'IntelligenceQuest-picture-suggester/1.0 (flashcard project; https://github.com/shawnsingh101/shawnsingh101)';
 const CACHE = join(process.env.TMPDIR || '/tmp', 'iq-picture-cache.json');
@@ -30,18 +33,33 @@ async function lookup(term, context) {
   cache[key] = hit; writeFileSync(CACHE, JSON.stringify(cache)); await sleep(1000);
   return hit;
 }
-const file = process.argv[2];
-if (!file) { console.error('usage: suggest-pictures.mjs <deck.md>'); process.exit(1); }
-const lines = readFileSync(file, 'utf8').split('\n');
-const context = (/^title:\s*(.*)$/m.exec(lines.join('\n'))?.[1] ?? '').replace(/\(.*?\)/g, '').trim();
-let n = 0;
-for (let i = 0; i < lines.length; i++) {
-  const m = /^- (.*\{\{.*)$/.exec(lines[i]); if (!m) continue;
-  let j = i + 1; while (j < lines.length && /^(native|species|related|also in|>)/.test(lines[j])) j++;
-  if (/^!\[/.test(lines[j] ?? '')) continue; // already has a picture
-  const answers = [...m[1].matchAll(/\{\{(?:c\d+::)?([^}|]+)/g)].map(x => x[1].trim()).filter(a => a.length > 2 && !/^\d+$/.test(a));
-  if (!answers.length) continue;
-  const hit = await lookup(answers[0], context);
-  if (hit) { n++; console.log(`line ${i + 1}: ${m[1].replace(/\{\{([^}|]*)[^}]*\}\}/g, '$1').slice(0, 90)}\n   → ${hit.title}\n   ![${hit.title}](commons:${hit.file})`); }
+const args = process.argv.slice(2), apply = args.includes('--apply'), target = args.find(a => !a.startsWith('--'));
+if (!target) { console.error('usage: suggest-pictures.mjs <deck.md or folder> [--apply]'); process.exit(1); }
+const walk = d => statSync(d).isDirectory() ? readdirSync(d).sort().flatMap(f => walk(join(d, f))) : d.endsWith('.md') ? [d] : [];
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\(.*?\)/g, '').replace(/^(the|a|an) /, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const closeMatch = (answer, title) => { const a = norm(answer), b = norm(title); return a.length > 3 && b.length > 3 && (a === b || a.includes(b) || b.includes(a)); };
+let found = 0, applied = 0;
+for (const file of walk(target)) {
+  const lines = readFileSync(file, 'utf8').split('\n');
+  const context = (/^title:\s*(.*)$/m.exec(lines.join('\n'))?.[1] ?? '').replace(/\(.*?\)/g, '').replace(/[:–—].*$/, '').trim();
+  const used = new Set(lines.filter(l => l.startsWith('![')).map(l => /commons:(.*)\)$/.exec(l)?.[1]));
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    out.push(lines[i]);
+    const m = /^- (.*\{\{.*)$/.exec(lines[i]); if (!m) continue;
+    let j = i + 1; while (j < lines.length && /^(native|species|related|also in|>)/.test(lines[j])) j++;
+    if (/^!\[/.test(lines[j] ?? '')) continue; // already has a picture
+    const answers = [...m[1].matchAll(/\{\{(?:c\d+::)?([^}|]+)/g)].map(x => x[1].trim()).filter(a => a.length > 2 && !/^\d+$/.test(a));
+    if (!answers.length) continue;
+    if (apply && !/^\p{Lu}/u.test(answers[0])) continue; // names only
+    const hit = await lookup(answers[0], context);
+    if (!hit) continue;
+    found++;
+    if (!apply) { console.log(`${file}:${i + 1}: ${answers[0]} → ${hit.title}\n   ![${hit.title}](commons:${hit.file})`); continue; }
+    if (!closeMatch(answers[0], hit.title) || used.has(hit.file) || /\.(ogg|oga|mp3|wav|webm)$/i.test(hit.file)) continue;
+    used.add(hit.file); applied++; out.push(`![${hit.title.replace(/[\[\]]/g, '')}](commons:${hit.file})`);
+  }
+  if (apply && out.length !== lines.length) writeFileSync(file, out.join('\n'));
+  if (apply) console.error(`${file.replace(/^.*decks\//, '')}: ${out.length - lines.length} added`);
 }
-console.error(`${n} suggestions`);
+console.error(`${found} found, ${applied} added`);

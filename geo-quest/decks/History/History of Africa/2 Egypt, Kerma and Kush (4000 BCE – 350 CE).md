@@ -13,6 +13,7 @@ related: Egypt, Sudan
 - The Kingdom of {{Kerma|which kingdom?}} dominated Nubia between the first and fourth cataracts of the Nile.
 ![Ancient city of Kerma](commons:Kerma city.JPG)
 - Around 1700 BCE the {{Hyksos|which people?}} from Palestine conquered Lower Egypt.
+![Hyksos](commons:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos" in hieroglyphs).jpg)
 - In 1550 BCE the 18th dynasty expelled the Hyksos and began the {{New Kingdom|which kingdom?}}.
 - The New Kingdom conquered the {{Levant|which region?}} and destroyed Kerma, bringing Nubia into the empire.
 - The New Kingdom collapsed in {{1069|what year BCE?}} BCE after drought, famine and invasions by seafaring peoples.
@@ -20,6 +21,7 @@ related: Egypt, Sudan
 ## Nubia and the later rulers
 related: Egypt, Sudan
 - The Kingdom of {{Kush|which kingdom?}} in Nubia rose after Egypt's collapse and conquered Lower Egypt in 754 BCE.
+![Kingdom of Kush](commons:Kushite heartland and Kushite Empire of the 25th dynasty circa 700 BCE.jpg)
 - The Kushites revived {{pyramid|what?}} building during their rule of Egypt.
 - The {{Assyrians|which empire?}} drove the Kushites out of Egypt in 663 BCE.
 - The {{Achaemenid|which empire?}} Empire conquered Egypt in 525 BCE.

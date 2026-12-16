@@ -19,13 +19,16 @@ related: Bangladesh, India
 related: Bangladesh, India
 - Muslim rule in Bengal began with the taking of Nadia in {{1202|which year?}}, according to Wikipedia.
 - The first Muslim ruler was the Turko-Afghan Muhammad {{Bakhtiyar|who?}} Khilji.
+![Muhammad Bakhtiyar Khalji](commons:The end of Buddhist Monks, A.D. 1193 (cropped).jpg)
 - Fakhruddin Mubarak Shah ruled an independent kingdom from {{Sonargaon|which capital?}} from 1338 to 1349.
+![Sonargaon](commons:গোয়ালদি মসজিদ 3.jpg)
 - The independent Ilyas Shahi dynasty lasted from 1342 to {{1487|which year?}}.
 - The Ilyas Shahi sultans built India's biggest mosque, the {{Adina|which?}} mosque, at Pandua.
 - Raja {{Ganesha|who?}}, a Hindu feudal lord, seized control of Bengal in 1414.
 - In 1486 an {{Abyssinian|which people?}}, Barbak Shahzada, seized power.
 - The Hussain Shahi dynasty (1494–1538) is considered Bengal's {{golden age|what?}}.
 - The Hussain Shahi sultan Alauddin Hussain Shah extended the sultanate to {{Chittagong|which port?}}, where the first Portuguese merchants arrived.
+![Chittagong](commons:Shah Amanat 763.jpg)
 - Sher Shah Suri defeated the Hussain Shahi ruler in {{1538|which year?}}.
 
 ## Under the Mughals

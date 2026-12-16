@@ -9,6 +9,7 @@ Chapters follow Wikipedia's Crimean War article. Written from Wikipedia, Decembe
 ## The peace treaty
 related: Paris, Russia, Ottoman Empire
 - Peace talks opened in {{Paris|which city?}} in February 1856, and France, which had sent far more soldiers than Britain, wanted the war over.
+![Paris Peace Accords](commons:Vietnam Peace Treaty 1973.jpg)
 - The Treaty of Paris was signed on {{30 March|which date?}} 1856.
 ![The Congress of Paris by Edouard Dubufe, 1856, Palace of Versailles](commons:Edouard Dubufe Congrès de Paris.jpg)
 - Russia returned Kars to the Ottomans and gave Southern {{Bessarabia|which region?}} to Moldavia.
@@ -19,6 +20,7 @@ related: Paris, Russia, Ottoman Empire
 ![Moldavia and Wallachia in 1856-1859](commons:Rom1856-1859.png)
 - The great powers promised to respect the independence and territorial integrity of the {{Ottoman Empire|which state?}}.
 - Russia renounced the Black Sea clauses in October 1870, while France was losing a war to {{Prussia|which country?}}.
+![Kingdom of Prussia](commons:Flag of the Kingdom of Prussia (1803-1892).svg)
 
 ## Long-term effects
 related: Russia, Austria, Ottoman Empire, Europe

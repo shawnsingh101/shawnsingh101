@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Africa article. Written from Wikipedia, D
 related: Kenya, Tanzania, Madagascar
 - The Swahili coast converted to Islam from about {{800|what year?}} and joined Muslim trading networks.
 - Major Swahili city-states included Manda, Shanga, Mombasa and {{Kilwa|which city?}}.
+![Kilwa Sultanate](commons:Flag used in the east coast of Tanzania according to a Portuguese 1576 map.svg)
 - Kilwa took control of the {{Sofala|which port?}} gold trade.
 - Madagascar was settled by {{Austronesians|which people?}} who crossed the Indian Ocean in outrigger canoes.
 - The Portuguese exploited divisions between the coastal {{city-states|what?}} to take control.

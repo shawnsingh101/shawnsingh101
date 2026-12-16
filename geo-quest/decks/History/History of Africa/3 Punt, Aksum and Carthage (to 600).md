@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Africa article. Written from Wikipedia, D
 ## The Horn of Africa
 related: Ethiopia, Somalia, Eritrea
 - The Land of {{Punt|which land?}} was a close trading partner of ancient Egypt in the 3rd and 2nd millennia BCE.
+![Land of Punt](commons:Egypt 1450 BC.svg)
 - Ancient Somali city-states grew rich on the Red Sea trade and had a monopoly on {{cinnamon|what spice?}} from India.
 - In the 1st century CE the Kingdom of {{Aksum|which kingdom?}} rose from a city-state to rule the northern highlands and the port of Adulis.
 - The prophet {{Mani|who?}} called Aksum one of the four great powers of the 3rd century.

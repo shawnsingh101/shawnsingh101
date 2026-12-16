@@ -8,7 +8,9 @@ Chapters follow Wikipedia's History of Bangladesh article. Casualty figures for 
 related: Bangladesh, India, United Kingdom
 - In 1715 the capital of Bengal moved to {{Murshidabad|which city?}}, and Dhaka declined.
 - The nawab who tried to expel foreign traders and was defeated in 1757 was {{Siraj-ud-Daulah|who?}}.
+![Siraj-ud-Daulah](commons:Siraj ud-Daulah.jpg)
 - The battle of 1757 is called {{Plassey|which battle?}} (Polashi).
+![Battle of Plassey](commons:Lord Clive meeting with Mir Jafar after the Battle of Plassey.jpg)
 - In 1765 the Mughal emperor Shah Alam gave the East India Company the {{diwani|what?}}, the right to collect revenue.
 - Job Charnock established {{Calcutta|which city?}} in 1690.
 - The 1793 land taxation framework was called the "{{permanent settlement|what?}}".
@@ -16,13 +18,17 @@ related: Bangladesh, India, United Kingdom
 - Persian ceased to be the official language in the {{1830s|which decade?}}.
 - Haji Shariatullah began the conservative Islamic {{Faraizi|which?}} movement in 1828.
 - Kazi Nazrul Islam is the national poet of {{Bangladesh|which country?}}.
+![Bangladesh](commons:Flag of Bangladesh.svg)
 
 ## Partition and Pakistan
 related: Bangladesh, Pakistan, India
 - The Muslim leaders' 1906 meeting that created a party for Muslims was held in {{Dhaka|which city?}}.
+![Dhaka](commons:Drone view from Kamal Atatürk Avenue.jpg)
 - In the 1946 elections the Muslim League won 110 of the 117 Muslim seats in {{Bengal|which province?}}.
+![History of Bengal](commons:Pope1880BengalPres2.jpg)
 - The Bengal famine of the Second World War killed about {{3.5 million|how many?}} people, according to Wikipedia.
 - On 23 February 1948 the Pakistani government ordained {{Urdu|which language?}} as the sole national language.
+![Urdu](commons:Urdu example.svg)
 - Police opened fire on Dhaka University students on {{21 February 1952|which date?}}, the peak of the language movement.
 - In the 1954 provincial elections the Muslim League won only {{7|how many?}} of 390 seats in East Pakistan.
 - In 1966 Sheikh Mujibur Rahman proclaimed a {{6-point|how many points?}} plan titled "Our Charter of Survival".
@@ -35,6 +41,7 @@ related: Bangladesh, Pakistan, India
 - On {{7 March|which date?}} 1971 Mujib spoke to a huge gathering: "this time the struggle is a struggle for our independence".
 - The Pakistan army's crackdown began in the early hours of {{26 March|which date?}} 1971.
 - The Provisional Government was formed at {{Mujibnagar|which town?}}, near the Indian border.
+![Mujibnagar Memorial](commons:Statue representing the signing of the Pakistani Instrument of Surrender at the Mujibnagar Memorial Monument and Complex.jpg)
 - The freedom fighters were called the {{Mukti Bahini|which?}}.
 - India's military role escalated after Pakistan attacked Indian airfields on 3 {{December|which month?}}.
 - Pakistan's forces in the east surrendered on {{16 December|which date?}} 1971, signed by Lt Gen Niazi.

@@ -22,6 +22,7 @@ related: Caucasus, Turkey, Armenia, Russia
 ## Baltic, White Sea and Pacific
 related: Baltic Sea, Finland, Russia, Britain
 - In the Baltic, the allies had the largest fleet since the {{Napoleonic Wars|which wars?}} but found Kronstadt and Sveaborg too strong.
+![Napoleonic Wars](commons:Napoleonic Wars (revision).jpg)
 - In August 1854 the allies captured {{Bomarsund|which fortress?}} on the Åland Islands.
 ![Battle of Bomarsund](commons:Escadre franco-anglaise devant Bomarsund.jpg)
 - The Baltic fighting around the Finnish coast is known in Finland as the {{Åland War|what?}}.
@@ -30,6 +31,7 @@ related: Baltic Sea, Finland, Russia, Britain
 ![Immanuel Nobel](commons:Immanuel Nobel dy.jpg)
 - British ships bombarded the {{Solovetsky|which monastery?}} Monastery in the White Sea in July 1854 without success.
 - At {{Petropavlovsk|which port?}} on Kamchatka an allied landing was beaten back in September 1854.
+![Russian battleship Petropavlovsk (1911)](commons:Petropavlovsk-Helsingfors.jpg)
 - Britain's {{Great Armament|what?}}, over 350 gunboats and mortar vessels, was built for 1856 but the war ended first.
 
 ## Other countries
