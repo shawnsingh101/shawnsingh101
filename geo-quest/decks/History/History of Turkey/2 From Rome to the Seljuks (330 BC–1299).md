@@ -16,7 +16,9 @@ related: Turkey, Greece
 related: Turkey
 - Saint {{Paul|who?}}'s efforts spread the early church in Anatolia; his letters written there are the oldest Christian literature.
 - The First Council of {{Nicaea|where?}} (Iznik) in 325 produced the first uniform Christian doctrine, the Nicene Creed.
+![Empire of Nicaea](commons:LatinEmpire2.png)
 - Other early church councils held in present-day Turkey were at Constantinople (381), {{Ephesus|which city?}} (431) and Chalcedon (451).
+![Ephesus](commons:Ephesus Celsus Library Façade.jpg)
 - In 324 Constantine I chose {{Byzantium|which city?}} as the new capital and renamed it New Rome.
 - After the death of Theodosius I in 395 the Roman Empire was permanently divided between his {{two sons|whom?}}.
 - Between the 3rd and 7th centuries the Byzantines and the {{Sasanians|which empire?}} often clashed over Anatolia, exhausting both.
@@ -42,3 +44,4 @@ related: Iran, Iraq
 - Culturally the Seljuks were highly {{Persianized|what?}}, and exported Persian culture to Anatolia.
 - The branch of the Seljuks that ruled Anatolia was the Seljuks of {{Rum|which?}}.
 - After the Mongol invasion, the Seljuks of Rum collapsed, paving the way for the Anatolian {{Beyliks|which?}}.
+![Anatolian beyliks](commons:Beylicats d%u2019Anatolie vers 1330-en.svg)

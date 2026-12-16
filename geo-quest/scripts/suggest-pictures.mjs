@@ -37,7 +37,8 @@ const args = process.argv.slice(2), apply = args.includes('--apply'), target = a
 if (!target) { console.error('usage: suggest-pictures.mjs <deck.md or folder> [--apply]'); process.exit(1); }
 const walk = d => statSync(d).isDirectory() ? readdirSync(d).sort().flatMap(f => walk(join(d, f))) : d.endsWith('.md') ? [d] : [];
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\(.*?\)/g, '').replace(/^(the|a|an) /, '').replace(/[^a-z0-9]+/g, ' ').trim();
-const closeMatch = (answer, title) => { const a = norm(answer), b = norm(title); return a.length > 3 && b.length > 3 && (a === b || a.includes(b) || b.includes(a)); };
+const JUNK = /^(list|timeline|outline|index|bibliography|glossary|chronology)\b/i; // overview pages, not the thing itself
+const closeMatch = (answer, title) => { if (JUNK.test(title) && !JUNK.test(answer)) return false; const a = norm(answer), b = norm(title); return a.length > 3 && b.length > 3 && (a === b || a.includes(b) || b.includes(a)); };
 let found = 0, applied = 0;
 for (const file of walk(target)) {
   const lines = readFileSync(file, 'utf8').split('\n');

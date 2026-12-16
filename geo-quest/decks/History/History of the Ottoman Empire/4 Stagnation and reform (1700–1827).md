@@ -27,6 +27,7 @@ related: Greece, Serbia
 - The first major attempt to modernize the army along European lines was by Sultan {{Selim III|who?}} (1789–1807).
 ![Selim III](commons:Ottoman Sultan Selim III (1789).jpg)
 - Selim III's reforms were opposed above all by the {{Janissary|which corps?}} corps, who had become anarchic and ineffectual.
+![Janissary](commons:Lambert Wyts - Agha of the Janissaries and a Bölük of the Janissaries.jpg)
 - Selim's efforts cost him his throne and his life; his successor {{Mahmud II|who?}} eliminated the Janissaries in 1826.
 - The Serbian Revolution (1804–1815) began an era of national awakening in the {{Balkans|which region?}}.
 - In 1821 the {{Greeks|which people?}} declared war on the Sultan.

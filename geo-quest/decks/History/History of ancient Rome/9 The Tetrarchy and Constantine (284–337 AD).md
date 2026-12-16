@@ -9,7 +9,9 @@ related: Rome, Turkey
 - {{Diocletian|which emperor?}} was hailed emperor by the eastern army in 284 and ended the Crisis of the Third Century.
 ![A coin of Diocletian](commons:DiocletianusFollis-transparent.png)
 - Diocletian divided the empire among four rulers in a system called the {{Tetrarchy|what system?}}.
+![Tetrarchy](commons:Venice – The Tetrarchs 03.jpg)
 - The first junior emperors of the Tetrarchy were Galerius in the East and {{Constantius|who?}} in the West.
+![Constantius Chlorus](commons:Constantius Chlorus Ny Carlsberg Glyptotek IN836.jpg)
 - Diocletian made people who came before him {{prostrate|what?}} themselves, a custom borrowed from Eastern monarchs.
 - The tetrarchs set up new capitals such as Nicomedia, Milan and {{Trier|which city?}}, so Rome lost its central importance.
 ![The Aula Palatina in Trier](commons:Trier Konstantinbasilika BW 2017-06-16 14-07-56.jpg)

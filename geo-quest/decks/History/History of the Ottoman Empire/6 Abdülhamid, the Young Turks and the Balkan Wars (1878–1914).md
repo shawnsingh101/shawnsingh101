@@ -16,6 +16,7 @@ related: Egypt, Tunisia, Libya, Algeria
 related: Armenia
 - Armenians pressed for the implementation of Article 61 of the Congress of {{Berlin|which city?}}.
 - In response Sultan Abdülhamid II set up the {{Hamidiye|which?}} regiments in eastern Anatolia, mostly irregular Kurdish cavalry.
+![Ottoman cruiser Hamidiye](commons:Savuranoglu hamidiye.jpg)
 - Between 1894 and 1896, between 100,000 and 300,000 Armenians were killed in the {{Hamidian massacres|what?}}.
 - In 1896 Armenian militants seized the headquarters of the {{Ottoman Bank|which institution?}} in Istanbul to draw European attention to the massacres, but failed to gain help.
 

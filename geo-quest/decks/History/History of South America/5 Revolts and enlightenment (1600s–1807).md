@@ -26,6 +26,8 @@ related: Colombia, Brazil, Peru, Paraguay
 related: Colombia, Argentina
 - The priest and botanist José Celestino {{Mutis|whom?}} led the Royal Botanical Expedition in New Granada.
 - The Prussian scientist {{Alexander von Humboldt|whom?}} met Mutis in 1801.
+![Alexander von Humboldt](commons:Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg)
 - The cold ocean current running up the coast of Peru is named for a scientist who observed it: the {{Humboldt|whose name?}} Current.
 - British forces tried to invade the {{Río de la Plata|which region?}} in 1806–1807 and were repelled.
+![Viceroyalty of the Río de la Plata](commons:Flag of Spain (1785–1873, 1875–1931).svg)
 - The British invasions powerfully affected {{Spanish|whose?}} authority in the region.

@@ -14,7 +14,9 @@ related: Turkey, Italy
 - The gold coin Constantine introduced that stayed stable for centuries was the {{solidus|what?}}.
 - Constantine established that emperors should summon general church {{councils|what?}} to settle doctrine.
 - Christianity became the state religion under {{Theodosius I|who?}}.
+![Theodosius II](commons:Theodosius II Louvre Ma1036.jpg)
 - Theodosius was the last emperor to rule both halves, and left the East to {{Arcadius|which son?}} and the West to Honorius.
+![Arcadius](commons:Arcadius Istanbul Museum.JPG)
 native: Constantinople = Κωνσταντινούπολις Konstantinoupolis (Ancient Greek)
 
 ## The East survives
@@ -27,3 +29,4 @@ related: Turkey
 - Leo I allied with the {{Isaurians|which people?}} against the Alan general Aspar.
 - The Ostrogothic king sent by Zeno to take Italy was {{Theodoric|who?}}.
 - The emperor who perfected Constantine's coinage by fixing the weight of the copper follis was {{Anastasius I|who?}}.
+![Anastasius I Dicorus](commons:Anastasius I. minted 507-518.jpg)

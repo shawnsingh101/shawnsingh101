@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of South America article. Written from Wikip
 - South America and Africa were once joined in a landmass called {{Gondwana|which?}}.
 - South America and Africa began to drift apart about {{110 million|how many?}} years ago, in the Albian.
 - Around 35 million years ago, South America separated from {{Antarctica|which continent?}}, becoming an isolated island-continent for about 30 million years.
+![Antarctica](commons:Antarctica (orthographic projection).svg)
 - The extinction of the dinosaurs 66 million years ago gave rise to rainforests like the {{Amazon|which?}}.
 - About 3 million years ago the continent joined North America when the {{Panamanian|which?}} land bridge formed.
 - The movement of animals between the two Americas is called the Great American {{Interchange|what?}}.
@@ -16,6 +17,7 @@ Chapters follow Wikipedia's History of South America article. Written from Wikip
 ## The first people
 related: Chile
 - The Americas were first inhabited by people from eastern Asia who crossed the {{Bering|which?}} Land Bridge.
+![Bering Strait](commons:Bering Strait.jpeg)
 - One of the oldest signs of people in South America is {{Monte Verde II|which site?}} in Chile, dated to about 14,500 years ago.
 - A projectile point style that spread widely from about 13,000 years ago is called {{Fishtail|which style?}}.
 - The Fishtail style vanished about 11,000 years ago, as South America's {{megafauna|what?}} disappeared.
@@ -30,4 +32,5 @@ related: Peru, Ecuador
 - Cotton was the only major {{fiber|what kind of crop?}} crop.
 - The Huaca Prieta site on the coast of Peru, dated to 4700 BC, is among the earliest permanent {{settlements|what?}}.
 - The Valdivia culture of {{Ecuador|which country?}} dates to 3500 BC.
+![Ecuador](commons:Flag of Ecuador.svg)
 - The three most important peoples to develop sedentary agriculture were the Cañari of Ecuador, the Quechua of Peru and the {{Aymara|which people?}} of Bolivia.

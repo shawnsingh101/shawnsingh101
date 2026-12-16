@@ -11,7 +11,9 @@ related: Italy, Turkey
 - Isaac II Angelos was a member of the {{Angeloi|which dynasty?}} dynasty.
 - The Second Bulgarian Empire began with a rebellion in {{1186|what year?}}.
 - The pope who called the Fourth Crusade was {{Innocent III|who?}}.
+![Pope Innocent III](commons:Pope Innocent III (Monastery of Subiaco).jpg)
 - The blind Venetian doge who steered the crusade was {{Enrico Dandolo|who?}}.
+![Enrico Dandolo](commons:Grosso of Enrico Dandolo.jpg)
 - The crusaders were to be taken to {{Egypt|which country?}}.
 - The deposed emperor's son who offered 200,000 silver marks was {{Alexios Angelos|who?}}.
 - The crusaders took Constantinople on {{13 April|what date?}} 1204.
@@ -21,8 +23,10 @@ related: Italy, Turkey
 ## Exile and return
 related: Turkey, Greece
 - After 1204 the successor states were Nicaea, Epirus and {{Trebizond|which?}}.
+![Empire of Trebizond](commons:Banner of the Empire of Trebizond.svg)
 - The Nicaean dynasty was the {{Laskarid|which?}} dynasty.
 - Constantinople was reclaimed in {{1261|what year?}}.
 - The emperor who reclaimed Constantinople in 1261 was Michael VIII {{Palaiologos|which dynasty?}}.
+![Palaiologos](commons:Byzantine Palaiologos Eagle.svg)
 - To avoid another sack, Michael VIII forced the church to submit to {{Rome|which?}}.
 - The mercenary band that ravaged the countryside under Andronikos II was the {{Catalan Company|what?}}.

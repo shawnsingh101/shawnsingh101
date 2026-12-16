@@ -19,7 +19,9 @@ native: Saint Petersburg = Санкт-Петербург Sankt-Peterburg (Russia
 - Peter replaced the old boyar council with a {{Senate|what body?}} in 1711.
 - Peter's Table of Ranks of 1722 tied rank and status to {{state service|what?}}.
 - Peter abolished the patriarchate and put the Church under a {{Holy Synod|what body?}} led by a government official.
+![Most Holy Synod](commons:Здание Сената и Синода (1).jpg)
 - After Peter's death in 1725 the succession was unsettled, and the throne passed through his wife Catherine I, his grandson Peter II, his niece Anna and finally his daughter {{Elizabeth|who?}}, who ruled 1741–1762.
+![Elizabeth of Russia](commons:Elizabeth of Russia by V.Eriksen.jpg)
 
 ## Catherine the Great
 related: Crimea, Poland, Ukraine
@@ -29,11 +31,14 @@ native: Catherine the Great = Екатерина Великая Yekaterina Velik
 - Catherine supported the ideals of the {{Enlightenment|what movement?}} and is called an enlightened despot, but she allied with the nobility and left serfdom in place.
 - Catherine's Charter to the Gentry freed nobles from {{mandatory state service|what?}}.
 - A huge peasant uprising in 1773 was led by the Cossack {{Yemelyan Pugachev|who?}}, whose cry was "Hang all the landlords!"
+![Yemelyan Pugachev](commons:Yemelyan Pugachev (2).jpg)
 native: Yemelyan Pugachev = Емельян Пугачёв Yemelyan Pugachyov (Russian)
 - Catherine won two wars against the {{Ottoman Empire|which empire?}}, pushing Russia's southern border to the Black Sea.
+![Ottoman Empire](commons:Flag of the Ottoman Empire (1844–1922).svg)
 - Russia annexed {{Crimea|which peninsula?}} in 1783 and created the Black Sea fleet.
 ![Russian Empire in 1792](commons:Russian Empire 1792 Map.jpg)
 - Russia, Austria and Prussia divided the {{Polish–Lithuanian Commonwealth|which state?}} in the Partitions of Poland.
+![Polish–Lithuanian Commonwealth](commons:Chorągiew królewska króla Zygmunta III Wazy.svg)
 - On the lands of the former Zaporozhian Cossacks, Catherine's governors founded new cities such as Kherson and {{Odessa|which port?}}.
 - In the mid-18th century the first major Russian universities opened, in Saint Petersburg and in {{Moscow|which city?}}.
 ![Moscow University](commons:Московский университет и река Неглинная.jpg)
@@ -48,6 +53,7 @@ related: Moscow, France, Finland
 - Napoleon invaded Russia in {{1812|what year?}} with about 450,000 men.
 ![Napoleon's retreat from Moscow](commons:Napoleons retreat from Moscow by Adolph Northen.jpg)
 - The one major battle of Napoleon's campaign, indecisive but very costly, was fought at {{Borodino|where?}}.
+![Battle of Borodino](commons:Battle of Borodino.jpg)
 - The Russians retreated and burned crops and supplies, a {{scorched earth|what?}} policy that destroyed most of Napoleon's army.
 - Russian troops pursued Napoleon across Europe and finally captured {{Paris|which city?}} in 1814.
 ![Russian troops in Paris](commons:Russparis.jpg)

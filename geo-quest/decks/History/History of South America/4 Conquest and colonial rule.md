@@ -23,4 +23,5 @@ related: Portugal, Spain, Brazil
 - Native peoples blended Catholicism with their {{traditional|what kind of?}} beliefs.
 - The missionary work of the Church in Quechua, Nahuatl and {{Guarani|which language?}} helped those languages spread, by giving them writing systems.
 - The intermixing of natives and Spaniards formed a {{Mestizo|which?}} class.
+![Mestizo](commons:Castas 01mestiza max.jpg)
 - Many gold and silver sculptures were {{melted down|what happened?}} before shipment to Europe.

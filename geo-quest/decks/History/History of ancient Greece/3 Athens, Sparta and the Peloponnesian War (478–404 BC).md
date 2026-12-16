@@ -18,9 +18,11 @@ native: Pericles = Περικλῆς Periklês (Ancient Greek)
 ## The long war with Sparta
 related: Greece, Sicily
 - The {{Peloponnesian War|which war?}} began in 431 BC, and Sparta spent the first years on fruitless annual invasions of Attica.
+![History of the Peloponnesian War](commons:Thucydides Manuscript.jpg)
 - Sparta sued for peace after Athenian victories at Pylos and {{Sphakteria|which island?}}, but Athens rejected the offer.
 - The peace of 421 BC was negotiated by the Athenian general {{Nicias|who?}} after the deaths of Cleon and Brasidas, the strongest war supporters on each side.
 - In 415 BC Athens sent an ambitious naval expedition to dominate {{Sicily|which island?}}, which ended in disaster at Syracuse.
 - After Syracuse, Athens' Ionian allies rebelled and {{Persia|which empire?}} returned to Greek affairs on Sparta's side.
 - In 405 BC the Spartan {{Lysander|who?}} destroyed the Athenian fleet at Aegospotami and blockaded Athens.
 - Athens surrendered its fleet, and Sparta installed an oligarchic regime in Athens called the {{Thirty Tyrants|what regime?}}, overthrown after only a year.
+![Thirty Tyrants](commons:Lysander-Sparta.jpg)

@@ -19,12 +19,16 @@ related: India, Pakistan
 ## The second urbanization
 related: India, Nepal
 - The first Upanishads were written between 800 and 200 BCE, and are also known as the {{Vedanta|which?}}.
+![Advaita Vedanta](commons:Raja Ravi Varma - Sankaracharya.jpg)
 - New ascetic movements of the 7th and 6th centuries BCE are called the {{Śramaṇa|which?}} movements.
 - The most prominent figures of the Śramaṇa movement were Gautama Buddha and {{Mahavira|who?}}.
+![Mahavira](commons:Mahavir.jpg)
 - Mahavira was the 24th {{Tirthankara|what?}} of Jainism.
 - Pārśvanātha is accorded the status of the {{23rd|which number?}} Tirthankara.
 - The sixteen powerful kingdoms and republics from about 600 to 300 BCE were the {{Mahājanapadas|which?}}.
+![Mahajanapadas](commons:Mahajanapadas (c. 500 BCE).png)
 - Early republics such as the Shakyas and Licchavis were called {{gaṇasaṅghas|which term?}}.
 - Magadha's capital moved from Rajagriha to {{Pataliputra|which city?}}, modern Patna.
+![Pataliputra](commons:Pataliputra6.jpg)
 - King {{Bimbisara|who?}} of the Haryanka dynasty conquered Anga.
 - The central Ganges Plain was the area of the earliest known cultivation of {{rice|what crop?}} in South Asia.

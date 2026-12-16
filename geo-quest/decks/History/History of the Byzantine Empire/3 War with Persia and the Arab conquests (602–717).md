@@ -12,6 +12,7 @@ related: Iran, Syria, Egypt
 - To heal a doctrinal divide, Heraclius proposed {{monotheletism|what?}}.
 - The text posted at Hagia Sophia in 638 was the {{Ekthesis|which?}}.
 - Syria and Palestine fell to the Arabs, and {{Egypt|which?}} fell by 642.
+![Arab conquest of Egypt](commons:Mohammad adil-Muslim conquest of Egypt.PNG)
 - Monophysite ambivalence toward Byzantine rule may have lessened resistance to the {{Arabs|whom?}}.
 
 ## Shrinking empire

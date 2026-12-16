@@ -33,6 +33,7 @@ native: Draco = Δράκων Drákōn (Ancient Greek)
 - In 594 BC {{Solon|who?}} was given authority to enact reforms that tried to balance the power of the rich and the poor.
 native: Solon = Σόλων Sólōn (Ancient Greek)
 - In the middle of the 6th century {{Pisistratus|who?}} made himself tyrant of Athens, and his son Hippias inherited the position.
+![Pisistratus](commons:Statue of Peisistratos.jpg)
 - After Hippias was overthrown, {{Cleisthenes|who?}} carried out further democratizing reforms.
 native: Cleisthenes = Κλεισθένης Kleisthénēs (Ancient Greek)
 - Sparta's political system had two kings, a council of elders and five {{ephors|what officials?}}.

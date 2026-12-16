@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of India article. Written from Wikipedia, De
 related: India, Afghanistan
 - The Maurya Empire (322–185 BCE) unified most of the subcontinent and was the largest empire to exist in {{South Asia|where?}}.
 - Chandragupta overthrew the {{Nanda|which?}} Empire to found the Maurya Empire.
+![Nanda Empire](commons:Nanda Empire, c.325 BCE.png)
 - The Mauryans defeated {{Seleucus I|who?}}, founder of the Seleucid Empire, and gained land west of the Indus.
 - Chandragupta's son and successor was {{Bindusara|who?}}.
 - Ashoka's campaign against {{Kalinga|which?}} in about 260 BCE caused immense loss of life.
@@ -21,5 +22,6 @@ related: India, Afghanistan
 related: India, Sri Lanka
 - Tamil literature flourished during the {{Sangam|which?}} period, from the 3rd century BCE to the 4th century CE.
 - The Three Crowned Kings of Tamilakam were the Chera, Chola and {{Pandya|which?}} dynasties.
+![Pandya dynasty](commons:Map of Pandya dynasty at its apex.png)
 - Unlike Sanskrit writers, who were mostly Brahmins, Sangam writers were mostly {{non-Brahmins|which group?}}.
 - The earliest grammatical work in Tamil is the {{Tolkāppiyam|which work?}}.

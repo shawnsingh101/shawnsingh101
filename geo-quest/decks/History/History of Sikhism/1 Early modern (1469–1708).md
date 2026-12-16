@@ -32,6 +32,7 @@ related: Nankana Sahib, Sultanpur Lodhi, Kartarpur, Pakistan
 - Guru Nanak was born in 1469 in {{Talwandi|what town?}}, now Nankana Sahib, near Lahore.
 > Today in Pakistan.
 - Guru Nanak's parents were Mehta {{c1::Kalu}} and Mata {{c1::Tripta}}.
+![Hinaleimoana Wong-Kalu](commons:Hinaleimoana Wong-Kalu June 2016.jpg)
 - Guru Nanak's father was a {{patwari, a village land-revenue accountant|what work?}}.
 - Guru Nanak's older sister, Bibi {{Nanki|who?}}, is remembered as his first disciple.
 - As a boy, Guru Nanak refused the {{janeu, the sacred thread|what?}}.
@@ -53,11 +54,14 @@ related: Nankana Sahib, Sultanpur Lodhi, Kartarpur, Pakistan
 related: Khadur Sahib, Harike
 - Guru Angad was born Lehna in 1504 at {{Harike|where?}}, in today's Ferozepur district.
 - Before he met Guru Nanak, Lehna was a worshipper of {{Durga|which goddess?}}, leading pilgrims to her temple at Jwalamukhi.
+![Durga](commons:IMG 1697 Durga Temple.jpg)
 - Guru Angad's wife, Mata {{Khivi|who?}}, ran the langar, which the Granth itself praises.
 - After Guru Nanak's death, Guru Angad moved to {{Khadur Sahib|where?}}, by the river Beas.
 - Guru Angad gave shape to the {{Gurmukhi|which script?}} script, from older Punjabi letters.
+![Gurmukhi](commons:Gurmukhī Varnamala.png)
 native: ਗੁਰਮੁਖੀ Gurmukhī (Punjabi)
 - Guru Angad opened schools and started the Mall {{Akhara|what?}}, for physical as well as spiritual exercise.
+![Akhara](commons:Kumbamella2001.jpg)
 - Guru Angad's bani in the Granth is {{63|how many?}} saloks.
 - Guru Angad chose as his successor not his sons but {{Amar Das|whom?}}.
 
@@ -73,6 +77,7 @@ related: Goindwal
 - Guru Amar Das divided the Sikh community into {{22|how many?}} manjis, preaching districts.
 - Guru Amar Das's rule for visitors: "pehle pangat, phir sangat", first {{the langar|what?}}, then the audience.
 - In 1567 the Mughal emperor {{Akbar|who?}} sat in the langar line and ate before meeting Guru Amar Das.
+![Akbar](commons:Govardhan. Akbar With Lion and Calf ca. 1630, Metmuseum (cropped).jpg)
 - Guru Amar Das spoke against {{sati|what custom?}}, the burning of widows.
 - Guru Amar Das's best-known bani is {{Anand Sahib|which bani?}}.
 - Guru Amar Das chose his son-in-law {{Jetha|whom?}}, husband of Bibi Bhani, as Guru.
@@ -82,11 +87,15 @@ related: Goindwal
 ![Guru Ram Das, a miniature painting](commons:Guru Ram Das miniature painting.jpg)
 related: Amritsar, Lahore, Golden Temple
 - Guru Ram Das was born Jetha in 1534 in {{Lahore|what city?}}.
+![Lahore](commons:Lahore Fort view from Baradari.jpg)
 - Guru Ram Das was of the {{Sodhi|which family?}} family; every Guru after him came from it.
+![Vadbhag Singh Sodhi](commons:Vadbhag Singh.png)
 - Guru Ram Das's wife was Bibi {{Bhani|who?}}, Guru Amar Das's daughter.
 - Guru Ram Das founded the town of Ramdaspur, later {{Amritsar|what city?}}.
+![Amritsar](commons:Golden Temple Amritsar Gurudwara (cropped).jpg)
 - Guru Ram Das wrote the {{Laavan|which hymns?}}, the four hymns of the Sikh wedding.
 - Guru Ram Das's sons were {{c1::Prithi Chand}}, Mahan Dev and {{c2::Arjan}}.
+![Prithi Chand](commons:Fresco artwork of Prithi Chand with attendants and devotees from Pothi-Mala, Guru Harsahai, Punjab.jpg)
 - Guru Ram Das chose his youngest son, {{Arjan|whom?}}, as Guru.
 
 ## Guru Arjan (1563–1606)
@@ -98,8 +107,10 @@ related: Amritsar, Golden Temple, Lahore
 native: ਹਰਿਮੰਦਰ ਸਾਹਿਬ Harimandar Sāhib (Punjabi)
 - Guru Arjan compiled the {{Adi Granth|what?}}, installed in the Harmandir Sahib in 1604.
 - Into the Adi Granth Guru Arjan put the bani of the earlier Gurus and of saints such as Sheikh {{c1::Farid}}, {{c1::Kabir}} and Namdev.
+![Farid al-Atrash](commons:6464hoss.jpg)
 - Guru Arjan wrote more than {{2,000|how many?}} of the Granth's hymns.
 - Guru Arjan gave shelter to {{Khusrau|whom?}}, the son of the emperor Jahangir, who had rebelled against his father.
+![Khusrau Khan](commons:Khusru khilji.jpg)
 - Guru Arjan was put to death under the emperor {{Jahangir|who?}} in 1606, having refused to convert to Islam.
 > He died at Lahore. He is the first Sikh martyr, remembered as Shaheedan de Sartaj, the crown of martyrs.
 
@@ -121,6 +132,7 @@ native: ਅਕਾਲ ਤਖ਼ਤ Akāl Takhat (Punjabi)
 - Guru Har Rai became Guru in 1644, at the age of {{14|how old?}}.
 - Guru Har Rai kept the Sikh warriors but avoided {{war with the Mughals|what?}}.
 - Guru Har Rai helped {{Dara Shikoh|whom?}}, Shah Jahan's eldest son, escape Aurangzeb's army in the war of succession.
+![Dara Shikoh](commons:Dara-S.png)
 - Guru Har Rai's son {{Ram Rai|who?}} altered a line of Guru Nanak's to please Aurangzeb, and was disowned.
 > Ram Rai claimed the word "Mussalman" in the line was a copyist's error. The Guru passed him over for his younger son.
 - Guru Har Rai went hunting but never killed: he caught the animals and kept them in a {{zoo|what?}}.
@@ -140,6 +152,7 @@ related: Kiratpur Sahib, Delhi, Gurdwara Bangla Sahib
 related: Anandpur Sahib, Delhi, Gurdwara Sis Ganj Sahib, Kashmir
 - Guru Tegh Bahadur was the youngest son of {{Guru Hargobind|whom?}}.
 - In 1675 {{Kashmiri Pandits|who?}} came to Guru Tegh Bahadur at Anandpur for help against forced conversion under Aurangzeb.
+![Kashmiri Pandits](commons:KashmirPundit1895BritishLibrary.jpg)
 - Guru Tegh Bahadur was executed in {{Delhi|what city?}} in 1675, on the orders of Aurangzeb.
 - Where Guru Tegh Bahadur was beheaded, in Chandni Chowk, stands Gurdwara {{Sis Ganj Sahib|which gurdwara?}}.
 ![Gurdwara Sis Ganj Sahib, Delhi](commons:Sisganj GUrudwara in Old Delhi.jpg4.jpg)
@@ -152,21 +165,27 @@ related: Anandpur Sahib, Delhi, Gurdwara Sis Ganj Sahib, Kashmir
 ![Guru Gobind Singh, from the Anandpuri Hazuri Bir of the Dasam Granth](commons:Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail).jpg)
 related: Patna, Anandpur Sahib, Paonta Sahib, Sirhind, Nanded, Maharashtra
 - Guru Gobind Singh was born Gobind Rai in 1666 at {{Patna|what city?}}, in Bihar.
+![Patna](commons:Patna high court1.jpg)
 - Guru Gobind Singh became Guru at the age of {{nine|how old?}}, after his father's martyrdom.
 - Guru Gobind Singh lived most of his life at {{Anandpur Sahib|where?}}.
+![Anandpur Sahib](commons:1 Sri Kesgarh Takhat Anandpur Sahib Khalsa birthplace Punjab India.jpg)
 - Allied with Una, Guru Gobind Singh won the Battle of {{Bhangani|which battle?}} against the hill rajas.
 - Guru Gobind Singh founded the {{Khalsa|what?}} at Anandpur on Vaisakhi, 1699.
+![Khalsa](commons:Khanda (Sikh Symbol).svg)
 native: ਖ਼ਾਲਸਾ Khālsā (Punjabi)
 > Vaisakhi 1756 in the Vikram Samvat calendar. The site is Takht Sri Keshgarh Sahib.
 - Guru Gobind Singh's two younger sons, Zorawar Singh and Fateh Singh, were killed at {{Sirhind|where?}} on the orders of Wazir Khan, its governor.
+![Saka Sirhind](commons:Diorama sculptural monument of Mata Gujri and the Chhote Sahibzade in the Thanda Burj at Gurdwara Shaheed Baba Tega Singh Ji, Chand Purana, Bagha Purana tehsil, Moga district, Punjab, India, April 2023.jpg)
 > Separated from their father at the Sirsa river in the retreat from Anandpur, they were bricked in alive after refusing to convert.
 - Guru Gobind Singh's two elder sons, Ajit Singh and Jujhar Singh, died in battle at {{Chamkaur|where?}}.
 - Guru Gobind Singh wrote to Aurangzeb a letter in Persian, the {{Zafarnama|what?}}, "the letter of victory".
+![Garrett Zafarnama](commons:Timur granting audience on the occasion of his accession (right).jpg)
 - After Aurangzeb's death, Guru Gobind Singh sided with {{Bahadur Shah I|whom?}} in the war of succession.
 - Guru Gobind Singh was stabbed by an assassin and died of the wounds in 1708 at {{Nanded|where?}}.
 ![Takht Sri Hazur Sahib, Nanded](commons:Takht Sri Hazur Sahib.jpg)
 > Today in Maharashtra, India; the place is Takht Sri Hazur Sahib.
 - Before his death, Guru Gobind Singh passed the Guruship to the {{Guru Granth Sahib|what?}}, with the Khalsa Panth holding temporal authority.
+![Guru Granth Sahib](commons:Sri Guru Granth Sahib Nishan.jpg)
 
 ## Which Guru?
 - The first Guru, born at Talwandi in 1469: {{Guru Nanak|which Guru?}}.

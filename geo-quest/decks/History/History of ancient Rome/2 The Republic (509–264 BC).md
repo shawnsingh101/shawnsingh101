@@ -19,8 +19,11 @@ native: consul = consul (Latin)
 ## The Gauls and the conquest of Italy
 related: Italy, Rome
 - In 390 BC the Romans were defeated at the Battle of the {{Allia|which battle?}} by a Gallic army under the chieftain Brennus.
+![Battle of the Allia](commons:Servian Wall-Termini Station.jpg)
 - The Gauls looted and burned Rome and besieged the {{Capitoline Hill|which hill?}} for seven months before leaving for a payment of 1,000 pounds of gold.
+![Capitoline Hill](commons:Maquette de Rome (musée de la civilisation romaine, Rome) (5911810278).jpg)
 - In the legend, the Roman general {{Camillus|who?}} said "With iron, not with gold, Rome buys her freedom."
+![Marcus Furius Camillus](commons:Domenico ghirlandaio, affreschi della sala dei gigli 02 furio camillo.jpg)
 - The Romans gradually subdued the other peoples of Italy, including the {{Etruscans|which people?}}.
 - The last threat to Roman power in Italy came when the Greek city of {{Tarentum|which city?}} called in Pyrrhus of Epirus in 281 BC; that effort also failed.
 - The Romans held their conquests by founding {{colonies|what?}} in strategic places.

@@ -22,6 +22,7 @@ related: Rome
 related: Rome, Italy
 - Roman citizenship was wider than the city: the Latin cities had shared rights of marriage and citizenship under the {{Latin Right|what?}} even before the Republic grew.
 - Rome's Italian allies, the *socii*, demanded Roman citizenship and voting rights, and revolted in the {{Social War|which war?}} when the reformer Marcus Livius Drusus was killed.
+![Social War (91–87 BC)](commons:Social war (Roman and insurgent territory).svg)
 - The Gracchi's land reform failed partly because the Senate defended the interests of {{the rich landholders|whom?}}.
 - In AD {{212|what year?}} the Edict of Caracalla gave Roman citizenship to nearly all free men in the empire.
 - The Edict of Caracalla left out the *dediticii* (people who had surrendered to Rome) and {{freed slaves|which group?}}.

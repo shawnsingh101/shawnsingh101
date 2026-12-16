@@ -7,17 +7,22 @@ Chapters follow Wikipedia's Middle Ages article. Written from Wikipedia, Decembe
 ## Ideas
 related: Italy, France
 - The rediscovery of {{Aristotle|who?}} stimulated philosophy in the 11th century.
+![Aristotle](commons:Aristotle Altemps Inv8575.jpg)
 - The scholar who introduced Aristotelian logic into theology and died in 1142 was Peter {{Abelard|who?}}.
+![Peter Abelard](commons:Piotr Abelard (cropped).jpg)
 - Roman law was taught at {{Bologna|which city?}} by 1100.
+![Bologna](commons:Torri di Bologna, Bologna.jpg)
 - The monk Gratian wrote a foundational work of {{canon law|what?}} around 1140.
 - Wandering minstrels in southern France were called {{troubadours|who?}}.
 - Heroic poems such as The Song of Roland are called {{chansons de geste|what?}}.
 - Roman numerals were replaced by the decimal system through {{Islamic|which?}} influence.
+![Islamic State](commons:Islamic State flag.svg)
 - Islamic medicine influenced the school at {{Salerno|which?}}.
 
 ## Cathedrals
 related: France, England
 - The style of stone churches in the 10th and 11th centuries is called {{Romanesque|which style?}}.
+![Romanesque architecture](commons:LessayAbbaye3.JPG)
 - The Gothic style developed in the early 12th century in {{France|which country?}}.
 - Gothic buildings use pointed arches, rib vaults, large windows and {{flying buttresses|what?}}.
 ![Nave of Laon Cathedral](commons:Nef cathédrale Laon.jpg)

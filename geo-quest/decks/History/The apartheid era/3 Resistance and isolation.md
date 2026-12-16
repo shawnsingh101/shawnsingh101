@@ -9,6 +9,7 @@ related: South Africa, Sharpeville, Soweto
 - The ANC Youth League took over the ANC in 1949 and in 1950 launched the {{Programme of Action|what?}}.
 - The group that split from the ANC in 1959 was the {{Pan Africanist Congress|what?}}.
 - On 21 March 1960 police killed 69 people at {{Sharpeville|where?}}.
+![Sharpeville massacre](commons:Sharpeville massacre.jpg)
 - After the Sharpeville massacre more than {{18,000|how many?}} people were arrested and the ANC and PAC were banned.
 - The 1970s movement led by Steve Biko was the {{Black Consciousness|which?}} Movement.
 - The 1976 uprising began when students protested against Afrikaans as the only language of {{instruction|what?}}.
@@ -25,6 +26,7 @@ related: United Kingdom, Zambia
 - The UN Convention on the Crime of Apartheid dates from {{1976|what year?}}.
 - The Commonwealth agreed a tough program of {{sanctions|what?}} in 1986.
 - The 1974 Carnation Revolution led to Portuguese withdrawal from Mozambique and {{Angola|which?}}.
+![Angola](commons:Flag of Angola.svg)
 
 ## A country under martial rule
 related: South Africa

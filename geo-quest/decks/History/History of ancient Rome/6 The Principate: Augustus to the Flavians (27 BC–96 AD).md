@@ -10,11 +10,15 @@ related: Rome
 ![The Augustus of Prima Porta](commons:Augustus of Prima Porta (inv. 2290).jpg)
 native: Augustus = Imperator Caesar Divi filius Augustus (Latin)
 - The two centuries of peace and order under the emperors are called the {{Pax Romana|what?}}.
+![Pax Romana](commons:Roman SPQR banner.svg)
 - Augustus created the {{Praetorian Guard|which unit?}} and a standing army of 28 legions, which ensured his control of the army.
+![Praetorian Guard](commons:Lens - Inauguration du Louvre-Lens le 4 décembre 2012, la Galerie du Temps, n° 058.JPG)
 - Senators lost the right to govern provinces like Egypt, whose governor was nominated directly by the {{emperor|who?}}.
 - The poets Virgil, Horace and {{Ovid|which poet?}} flourished under Augustus in the Golden Age of Latin literature.
+![Ovid](commons:Ovid by an anonymous sculptor.jpg)
 - The month of {{August|which month?}} is named after Augustus.
 - Augustus's generals included {{Marcus Vipsanius Agrippa|who?}}, who earned the respect of the legions and the people.
+![Marcus Vipsanius Agrippa](commons:Agrippa Gabii Louvre Ma1208.jpg)
 
 ## The first dynasty
 related: Rome, United Kingdom, Wales
@@ -24,6 +28,7 @@ related: Rome, United Kingdom, Wales
 - {{Caligula|which emperor?}} was popular in the first half of his reign but became a tyrant, and the Praetorian Guard murdered him.
 - The Praetorian Guard proclaimed Caligula's uncle {{Claudius|who?}} emperor; he began the conquest of Britain.
 - Claudius was poisoned in AD 54 by his wife {{Agrippina the Younger|who?}}, whose son Nero succeeded him.
+![Agrippina the Younger](commons:Rome Agrippina Minor.jpg)
 - In AD 60 the Roman general Suetonius Paulinus massacred the druids on the island of {{Mona (Anglesey)|which island?}}.
 - While Paulinus was away, a revolt in East Anglia led by Queen {{Boudica|who?}} of the Iceni burned Camulodunum, Londinium and Verulamium.
 > The article calls her Boadicea; she killed herself to avoid being paraded in triumph in Rome.
@@ -39,3 +44,4 @@ related: Rome, Israel, Jerusalem
 - The Roman campaign in Judea followed a Jewish uprising in AD {{66|what year?}}.
 - Titus finished the Colosseum with war spoils from the {{First Jewish–Roman War|which war?}} and held victory games that lasted a hundred days.
 - {{Domitian|which emperor?}}, Titus's brother, ruled for fifteen years, promoted himself as a living god and was murdered in a plot within his own household.
+![Domitian](commons:Domiziano da collezione albani, fine del I sec. dc. 02.JPG)

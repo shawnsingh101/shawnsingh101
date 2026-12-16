@@ -8,8 +8,10 @@ Chapters follow Wikipedia's History of the Ottoman Empire article. Written from 
 related: Turkey, Byzantine Empire
 - The Ottoman state was founded around 1299 by the Turkoman chieftain {{Osman I|who?}}, in northwestern Anatolia.
 - The name "Ottoman" comes from {{Osman|which ruler?}}, whose father was Ertuğrul.
+![Osman I](commons:I Osman.jpg)
 - Osman's small principality was one of the many Anatolian {{beyliks|what were they called?}}, left behind when the Seljuk Sultanate of Rum collapsed.
 - By 1300 the weakened Byzantine Empire had lost most of its {{Anatolian|which?}} provinces to Turkish principalities.
+![Anatolian beyliks](commons:Beylicats d%u2019Anatolie vers 1330-en.svg)
 - In the foundation story known as "Osman's {{Dream|what?}}", a great tree grows from his roots and covers the sky, a sign of empire.
 - In that dream four rivers flow from the tree's roots: the Tigris, the Euphrates, the Nile and the {{Danube|which river?}}.
 
@@ -26,7 +28,9 @@ related: Turkey, Bulgaria
 ## Defeat and recovery
 - In 1402 {{Timur|who?}} invaded Anatolia and defeated the Ottomans at the Battle of Ankara.
 - In the Battle of Ankara Timur took Sultan {{Bayezid I|who?}} prisoner.
+![Bayezid I](commons:The accession of Sultan Bayezid I (enthroned). Ahmedî, Iskendername, VBNM, circa 1460., Cod. Or. XC (57), y. 240b.jpg)
 - After Bayezid's capture his sons fought a civil war over the succession, called the {{Interregnum|what?}}, until 1413.
+![Ottoman Interregnum](commons:Ottoman Princes Musa and Suleiman Celebi.jpg)
 - The civil war ended when {{Mehmed I|who?}} emerged as sultan and restored Ottoman power.
 - Murad II defeated the Hungarian, Polish and Wallachian armies of Władysław III and János Hunyadi at the Battle of {{Varna|where?}} in 1444.
 ![Battle of Varna, 1444](commons:Chelebowski_varna.jpg)

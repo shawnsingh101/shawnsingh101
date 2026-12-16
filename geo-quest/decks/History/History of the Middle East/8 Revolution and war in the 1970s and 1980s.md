@@ -14,6 +14,7 @@ related: Iran, United States
 - Shi'ite militants held 66 Americans hostage in the U.S. embassy in {{Tehran|which city?}} from 1979 to 1981.
 - U.S. president Jimmy {{Carter|which president?}} lost the 1980 election amid an oil-related recession.
 - The hostages were freed in 1981 when Ronald {{Reagan|which president?}} took office.
+![Reagan era](commons:President Ronald Reagan and Vice President Bush Speaking to The Press in The Rose Garden - DPLA - f94e088942d7a3230aa209232b218606.jpg)
 
 ## Lebanon and Iraq
 related: Lebanon, Iraq, Iran

@@ -19,8 +19,10 @@ related: Persia, Jerusalem
 ## The Maccabees
 related: Judea, Jerusalem
 - The Maccabean Revolt began in 167 BCE after anti-Jewish decrees by the Seleucid king {{Antiochus IV Epiphanes|who?}}.
+![Antiochus IV Epiphanes](commons:Antiochus IV Epiphanes - Altes Museum - Berlin - Germany 2017.jpg)
 - The revolt was led first by {{Mattathias|who?}} and then by his son Judas Maccabeus.
 - Judas Maccabeus recaptured Jerusalem in 164 BCE and purified the {{Temple|what?}}.
+![Second Temple period](commons:The temple menorah on the Magdala Stone (replica).png)
 - The independent state that resulted was ruled by the {{Hasmonean|which dynasty?}} dynasty.
 - The Hasmoneans first governed as high priests, and later took the title of {{kings|what?}}.
 - Civil war between the sons of Salome Alexandra led to the intervention of the Roman general {{Pompey|who?}} in 63 BCE.

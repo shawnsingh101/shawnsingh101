@@ -10,6 +10,7 @@ related: Syria, Iraq, Libya, Cyprus
 - The Arab Socialist {{Ba'ath|which party?}} Party took power in both Iraq and Syria in the mid-to-late 1960s.
 - Saddam Hussein succeeded Ahmed Hassan al-Bakr as Iraq's ruler in {{1979|which year?}}.
 - Syria was ruled by Hafez al-Assad until 2000, when his son {{Bashar al-Assad|whom?}} succeeded him.
+![Bashar al-Assad](commons:Bashar al-Assad in May 2024 (cropped).png)
 - Cyprus gained independence in {{1960|which year?}}, with Archbishop Makarios III as its first president.
 - The Cyprus dispute between Greek and {{Turkish|which?}} Cypriots remains unresolved.
 
@@ -21,6 +22,7 @@ related: Israel, Egypt, Syria, Jordan
 - The war of limited fighting between Egypt and Israel from 1967 to 1970 is called the War of {{Attrition|which?}}.
 - In October 1973 Egypt and Syria attacked in the {{Yom Kippur|which?}} War.
 - The Israeli prime minister who rejected Sadat's proposal before the 1973 war was {{Golda Meir|who?}}.
+![Golda Meir](commons:Golda Meir (1964) cropped.jpg)
 - The {{PLO|which organization?}} was created in 1964 as an umbrella for Palestinian rebel groups.
 - {{Yasser Arafat|who?}} became the PLO's chairman in 1969.
 - Jordan forced the PLO out in {{1971|which year?}}, and it moved to Lebanon.

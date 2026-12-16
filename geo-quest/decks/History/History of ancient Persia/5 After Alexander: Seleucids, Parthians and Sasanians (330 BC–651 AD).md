@@ -7,6 +7,7 @@ Sources: Wikipedia's History of Iran article (Classical antiquity). Written from
 ## The Seleucids
 related: Iran, Syria
 - After Alexander's death, his general {{Seleucus I Nicator|who?}} took control of Iran and Mesopotamia and founded the Seleucid Empire.
+![Seleucus I Nicator](commons:Seleukos I Nikator Bronze Roman 100BCE-100CE Museo Archeologico Nazionale Naples AN 5590 1.jpg)
 - Seleucus I was killed in 281 BC by {{Ptolemy Keraunos|who?}}.
 
 ## The Parthians
@@ -21,9 +22,12 @@ related: Iran, Iraq
 ## The Sasanians
 related: Iran, Syria, Turkey
 - The first shah of the Sasanian Empire was {{Ardashir I|who?}}, who began economic and military reforms.
+![Ardashir I](commons:Dinar of Ardashir I (cropped).jpg)
 - The Sasanians called their empire {{Erânshahr|what name?}}, "Dominion of the Aryans", meaning Iranians.
 native: Erânshahr = ایران‌شهر Êrânšahr (Persian)
 - The Sasanians defeated the Romans at the Battle of Edessa in 260 and held the emperor {{Valerian|who?}} prisoner for the rest of his life.
+![Valerian (emperor)](commons:Valerianus Ny Carlsberg Glyptotek IN3387.jpg)
 - The long series of wars between Rome (later Byzantium) and Persia ended with the Byzantine–Sasanian War of {{602–628|which years?}}.
 - Exhausted by war, the Persians lost the Battle of {{al-Qādisiyyah|which battle?}} in 632 to the invading Muslim forces.
 - Sasanian culture influenced the Muslim world so strongly that the Islamic conquest of Iran has been called a Persian {{Renaissance|what?}}.
+![Renaissance](commons:Da Vinci Vitruve Luc Viatour.jpg)

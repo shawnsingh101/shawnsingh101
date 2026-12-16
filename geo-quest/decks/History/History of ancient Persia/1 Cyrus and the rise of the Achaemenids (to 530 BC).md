@@ -7,10 +7,13 @@ Sources: Wikipedia's Achaemenid Empire article (History) and History of Iran (Me
 ## Before the empire
 related: Iran, Susa
 - In 646 BC the Assyrian king {{Ashurbanipal|which king?}} sacked Susa, ending Elamite supremacy in the region.
+![Ashurbanipal](commons:AshurbanipalKingOfAssyria.jpg)
 - The Medes, another Iranian people, possibly built a short-lived empire after helping to overthrow the {{Assyrians|which empire?}}.
 - The early Achaemenid kings ruled a city near modern Marvdasht and styled themselves "King of {{Anshan|which city?}}", an adaptation of an older Elamite royal title.
 - The oldest surviving genealogy of the Achaemenids is the {{Cyrus Cylinder|what object?}}, which lists the kings of Anshan: Teispes, Cyrus I, Cambyses I and Cyrus II.
+![Cyrus Cylinder](commons:Cyrus Cylinder front.jpg)
 - Herodotus wrote that Cyrus the Great was the son of Cambyses I and {{Mandane|who?}}, daughter of the Median king Astyages.
+![Mandane of Media](commons:Le songe d'Astyage.jpg)
 
 ## The founder of the empire
 related: Iran, Turkey, Iraq

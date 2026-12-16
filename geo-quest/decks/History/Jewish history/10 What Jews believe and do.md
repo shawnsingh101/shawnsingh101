@@ -14,11 +14,15 @@ related: Judaism
 - The sages' interpretations of Jewish law are called {{halakha|what?}}.
 - The Jewish day of rest is the {{Sabbath|what?}}, or Shabbat.
 - The Jewish festival of lights recalls the purification of the Temple by Judas Maccabeus and is called {{Hanukkah|which holiday?}}.
+![Hanukkah](commons:Hanukkah חג חנוכה.jpg)
 - The Day of Atonement is called {{Yom Kippur|which holy day?}}.
+![Jews Praying in the Synagogue on Yom Kippur](commons:Maurycy Gottlieb - Jews Praying in the Synagogue on Yom Kippur.jpg)
 
 ## Movements
 related: Judaism
 - The mystical movement within Judaism, whose foundational text is the Zohar, is {{Kabbalah|what?}}.
+![Kabbalah](commons:Portae Lucis 1516.jpg)
 - Jews of Spanish and Portuguese origin are called {{Sephardi|which?}} Jews.
 - Jews of Central and Eastern European origin are called {{Ashkenazi|which?}} Jews.
 - The movements that arose from the Haskalah include {{Reform|which?}} and Conservative Judaism.
+![Reform Judaism](commons:Congregation Emanu-El of the City New York.jpg)

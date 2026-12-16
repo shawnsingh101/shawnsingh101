@@ -15,12 +15,15 @@ native: Romulus and Remus = Romulus et Remus (Latin)
 - A rival legend about the founding of Rome, told by Dionysius of Halicarnassus and in Virgil's *Aeneid*, says that Rome was founded by Trojans led by {{Aeneas|who?}}.
 native: Aeneas = Aeneas (Latin)
 - Virgil told the Aeneas legend in his epic poem, the {{Aeneid|which poem?}}.
+![Aeneid](commons:Aeneas' Flight from Troy by Federico Barocci.jpg)
 - In the legend, a woman named {{Roma|who?}} burned the Trojans' ships so they could not leave, and the settlement was named after her.
 
 ## What archaeology shows
 - Archaeological evidence of large-scale organization around Rome begins in the middle of the {{8th century BC|which century?}}, with the first graves on the Esquiline Hill and a wall on the Palatine.
 - The Romans drained the marshy valley between the Capitoline and Palatine Hills, where the {{Roman Forum|what place?}} stands today.
+![Roman Forum](commons:Foro Romano Musei Capitolini Roma.jpg)
 - By the 6th century BC the Romans were building the great {{Temple of Jupiter Optimus Maximus|which temple?}} on the Capitoline Hill.
+![Temple of Jupiter Optimus Maximus](commons:TempleofCapitoliumRome.jpg)
 - The Etruscans, whose painted tombs survive, were the Romans' powerful neighbors to the {{north|which direction?}}.
 ![An Etruscan painting of dancers and musicians](commons:Danseurs et musiciens, tombe des léopards.jpg)
 

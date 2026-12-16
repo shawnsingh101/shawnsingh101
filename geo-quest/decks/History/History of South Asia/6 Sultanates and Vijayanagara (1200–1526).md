@@ -10,10 +10,12 @@ related: India, Pakistan, Afghanistan
 - Wikipedia says the language {{Urdu|which language?}} is surmised to have been born during the Sultanate.
 - The Delhi Sultanate was the only Indo-Islamic state to enthrone one of the few female rulers, {{Razia Sultana|who?}}, according to Wikipedia's reference to this.
 - The Sultanate repelled the {{Mongol|which?}} invasions under Alauddin Khalji.
+![Mongol Empire](commons:Expansion of the Mongol Empire 1206–1294.gif)
 - A major factor was its Turkic {{Mamluk|what kind of?}} slave army, skilled in nomadic cavalry warfare.
 - Timur defeated the Tughlaq sultan's army on 17 December {{1398|which year?}}.
 - After Timur's army sacked it for three days and nights, {{Delhi|which city?}} was left in ruins.
 - The Bahmani Sultanate split in 1518 into the five {{Deccan|which?}} sultanates.
+![Deccan sultanates](commons:Deccan Sultanates in 16th Century.jpg)
 - The wealthy Sultanate of {{Bengal|which?}} lasted over three centuries and was known for religious pluralism.
 
 ## Vijayanagara and others

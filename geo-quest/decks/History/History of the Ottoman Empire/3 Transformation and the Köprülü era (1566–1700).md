@@ -36,6 +36,7 @@ related: Italy, Cyprus, Austria
 ## The grand viziers and Vienna
 related: Austria, Poland, Ukraine, Armenia
 - From 1656 effective power was held by Grand Viziers of the {{Köprülü|which family?}} family.
+![Köprülü Mehmed Pasha](commons:Mehmedpasha.jpg)
 - The first Köprülü grand vizier, {{Köprülü Mehmed Pasha|who?}}, accepted the seals of office in 1656 as an octogenarian.
 - Under Köprülü Fazıl Ahmed the Ottomans completed the conquest of {{Crete|which island?}} in 1669.
 - In 1676 the Ottomans gained Podolia, with the fortresses of Khotyn and Kamianets-Podilskyi, in southern {{Ukraine|which country?}}.

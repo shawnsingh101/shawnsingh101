@@ -9,6 +9,7 @@ related: India, Pakistan
 - The Maratha Empire was founded and consolidated by Chatrapati {{Shivaji|who?}}.
 - Bajirao I was a Peshwa, meaning {{chief minister|what?}}, and may be regarded as the second founder of the empire.
 - The Marathas' northwestern expansion was stopped after the Third Battle of {{Panipat|which battle?}} in 1761.
+![Third Battle of Panipat](commons:The Third battle of Panipat 13 January 1761.jpg)
 - Under Madhavrao I the strongest knights were granted semi-autonomy, forming a {{confederacy|what?}}.
 - The Maratha confederacy included the Gaekwads of Baroda, the Holkars of Indore and the {{Scindias|which family?}} of Gwalior and Ujjain.
 - The war that began in 1817 and ended the confederacy's power to the British was the Third Anglo-{{Maratha|which?}} War.
@@ -23,3 +24,4 @@ related: Pakistan, India
 - The Kingdom of Mysore expanded under Hyder Ali and his son {{Tipu Sultan|who?}}.
 - The Nizam of {{Hyderabad|which state?}} declared himself independent in 1724.
 - On 23 June 1757 the last independent Nawab of Bengal, {{Siraj ud-Daulah|who?}}, was betrayed at the Battle of Plassey.
+![Siraj-ud-Daulah](commons:Siraj ud-Daulah.jpg)

@@ -22,7 +22,9 @@ related: Italy, Belgium
 - The three-field system raised the share of land used each year from one-half to {{two-thirds|what fraction?}}.
 - The invention that let draught horses replace oxen was the {{horse collar|what?}}.
 - A trading league of Baltic cities was the {{Hanseatic League|what?}}.
+![Hanseatic League](commons:Ausbreitung der Hanse um das Jahr 1400-Droysens 28.jpg)
 - Italian maritime republics included Venice, Genoa and {{Pisa|which?}}.
+![Republic of Pisa](commons:Flag of the Republic of Pisa.svg)
 - Great trading fairs flourished in northern {{France|which?}}.
 - Inventions of the 12th and 13th centuries include the {{windmill|what?}} and the first mechanical clocks.
 - Concave spectacles were invented around {{1286|what year?}}.

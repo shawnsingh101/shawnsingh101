@@ -9,6 +9,7 @@ Chapters follow Wikipedia's Napoleonic Wars article. Written from Wikipedia, Dec
 ## The Sixth Coalition
 related: Germany, Spain, France
 - After Russia, Prussia, Sweden and other German states switched sides; Napoleon rebuilt his army and won at {{Lützen|which battle?}} and Bautzen in spring 1813.
+![Battle of Lützen (1813)](commons:Bataille de Lutzen, 2 mai 1813.jpg)
 - Austria's minister Klemens von {{Metternich|who?}} offered Napoleon the Frankfurt proposals in November 1813, which he rejected.
 - Wellington crushed the French at {{Salamanca|which battle?}} in 1812.
 - At {{Vitoria|which battle?}} on 21 June 1813 the Allies broke French power in Spain.
@@ -16,7 +17,9 @@ related: Germany, Spain, France
 - Napoleon won at Dresden, but lost the "Battle of the Nations" at {{Leipzig|which city?}} on 16–19 October 1813.
 - The Allies entered {{Paris|which city?}} on 30 March 1814.
 - Napoleon abdicated on 6 April 1814 and was exiled to {{Elba|which island?}}.
+![Principality of Elba](commons:Bandiera Elba.svg)
 - The Bourbon {{Louis XVIII|who?}} was restored as king of France.
+![Louis XVIII](commons:Gérard - Louis XVIII of France in Coronation Robes.jpg)
 
 ## The Hundred Days
 related: France, Belgium, Britain, Prussia

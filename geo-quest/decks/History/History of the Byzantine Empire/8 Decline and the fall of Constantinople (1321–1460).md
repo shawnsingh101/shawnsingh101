@@ -9,10 +9,12 @@ related: Turkey, Serbia
 - The two big civil wars of the 14th century began in 1321 and {{1341|what year?}}.
 - The Ottoman capital was set up at {{Bursa|which city?}}.
 - The Serbian ruler who made territorial gains in Macedonia and Epirus was {{Stefan Dušan|who?}}.
+![Stefan Dušan](commons:Car Dušan, Manastir Lesnovo, XIV vek, Makedonija.jpg)
 - John Cantacuzenus took Constantinople in {{1347|what year?}}.
 - Turkish mercenaries seized {{Gallipoli|which place?}} in 1354.
 - An earthquake at Gallipoli helped the Turks cross into {{Europe|which continent?}}.
 - The Ottomans dominated much of the Balkans after the Battle of {{Kosovo|which?}}.
+![Kosovo](commons:Flag of Kosovo.svg)
 - The Pope would send aid only in return for {{church union|what?}} with Rome.
 
 ## 1453
@@ -22,9 +24,11 @@ related: Turkey
 - Constantinople's defenders numbered about {{7,000|how many?}}, 2,000 of them foreign.
 - Constantinople fell on {{29 May|what date?}} 1453.
 - The last Byzantine emperor was {{Constantine XI Palaiologos|who?}}.
+![Constantine XI Palaiologos](commons:Konstantinos XI Palaiologos fresco (less edited).jpg)
 - The sultan who conquered the city was {{Mehmed II|who?}}.
 - The Despotate of the Morea fell in {{1460|what year?}}.
 - The last de facto successor state, which had split away in 1204, was the Empire of {{Trebizond|which?}}.
+![Empire of Trebizond](commons:Banner of the Empire of Trebizond.svg)
 - Moscow's grand prince {{Ivan III|who?}} married Sophia Paleologue and claimed the role of Orthodox patron.
 - The idea that Moscow was the heir of Rome and Constantinople is called the {{Third Rome|what?}}.
 ![Deesis mosaic in Hagia Sophia](commons:Deesis mosaic Hagia Sophia.jpg)

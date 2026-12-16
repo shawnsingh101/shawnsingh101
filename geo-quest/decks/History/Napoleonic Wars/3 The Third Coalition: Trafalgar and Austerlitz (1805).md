@@ -21,5 +21,7 @@ related: Austria, Russia
 ![Surrender of Ulm](commons:Charles Thévenin - Reddition de la ville d'Ulm.jpg)
 - Napoleon occupied {{Vienna|which city?}} on 13 November 1805.
 - On 2 December 1805 Napoleon crushed the Austro-Russian army at {{Austerlitz|which battle?}}, usually thought his greatest victory.
+![Battle of Austerlitz](commons:La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg)
 - At Austerlitz the Russian army was led by Mikhail {{Kutuzov|who?}}, with Tsar Alexander I present.
+![Mikhail Kutuzov](commons:Kutuzov by Volkov.jpg)
 - By the Treaty of {{Pressburg|which treaty?}} (26 December 1805), Austria gave up Venetia and the Tyrol.

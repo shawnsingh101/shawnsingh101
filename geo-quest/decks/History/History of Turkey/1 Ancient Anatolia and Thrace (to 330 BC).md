@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Turkey article. The Ottoman period has it
 related: Turkey
 - {{Göbekli Tepe|which site?}}, close to 12,000 years old, is among the world's oldest Neolithic sites.
 - Other important Anatolian Neolithic sites include {{Çatalhöyük|which site?}} and Alaca Höyük.
+![Çatalhöyük](commons:Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 08.jpg)
 - Parts of Anatolia lie in the {{Fertile Crescent|which region?}}, an origin of agriculture.
 - Early Anatolian farmers began migrating into {{Europe|where?}} about 9,000 years ago.
 - The earliest layers of {{Troy|which city?}} go back to around 4500 BC.
@@ -15,15 +16,19 @@ related: Turkey
 
 ## Hittites and their neighbors
 - Anatolia's written records begin with clay tablets of about 2000 BC found at {{Kültepe|where?}}, belonging to an Assyrian trade colony.
+![Kültepe](commons:KültepeOberstadtPalast.jpg)
 - The Hattian language, native to Anatolia, has no known {{modern-day|what kind of?}} connections.
 - The Hittite kingdom had its capital at {{Hattusa|which city?}}.
+![Hattusa](commons:Lion Gate, Hattusa 13 (cropped).jpg)
 - The Hittite kingdom lasted roughly between 1700 and {{1200 BC|which date?}}.
 - Hittite is called the oldest attested {{Indo-European|which language family?}} language.
+![Indo-European migrations](commons:Indo-European expansions.jpg)
 - It is not known whether the {{Trojan War|which war?}} is based on historical events.
 
 ## Kingdoms of the Iron Age and the Persian satrapies
 related: Iran, Greece
 - Around 750 BC the kingdom of {{Phrygia|which kingdom?}} was established, with centers at Gordium and Kayseri.
+![Phrygia](commons:Turkey ancient region map phrygia.gif)
 - Urartu, with its capital around Lake {{Van|which lake?}}, fell to attacks by the Medes and Scythians in the seventh century BC.
 - Phrygia fell around 650 BC when the {{Cimmerians|which people?}} attacked.
 - After Phrygia, power passed to the Carians, Lycians and {{Lydians|which people?}}.

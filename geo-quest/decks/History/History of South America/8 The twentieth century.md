@@ -9,6 +9,7 @@ related: United States, Brazil
 - Theodore Roosevelt's {{Big Stick|which?}} Doctrine modified the older Monroe Doctrine to defend US interests directly.
 - The Great Depression collapsed demand for South American raw materials, so governments turned to import substitution {{industrialization|what?}}.
 - Franklin Roosevelt's policy toward the region was called the {{Good Neighbor|which?}} policy.
+![Good Neighbor policy](commons:Vargas e Roosevelt.jpg)
 - Brazil was strategically important in the Second World War because it has the closest point in the Americas to {{Africa|which continent?}}.
 - Brazil was the only country to send an {{expeditionary|what kind of?}} force to the European theatre.
 - Brazil's President {{Getúlio Vargas|whom?}} met Roosevelt in Natal, in the meeting known as the Potenji River Conference.

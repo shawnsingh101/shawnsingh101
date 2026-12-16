@@ -11,10 +11,13 @@ related: Europe
 - The phrase "Middle Ages" first appears in Latin in {{1469|what year?}}, as media tempestas.
 - The poet {{Petrarch|who?}} called the post-Roman centuries "dark" compared to classical antiquity.
 - The historian {{Leonardo Bruni|who?}} was the first to use a three-part division of history.
+![Leonardo Bruni](commons:Walker Art Gallery, Leonard Bruni.jpg)
 - The most common starting date is around 500, and Bruni used the year {{476|what year?}}.
 - Events sometimes used to end the Middle Ages include the fall of Constantinople in 1453 and Columbus's voyage in {{1492|what year?}}.
 - The three subdivisions are Early, High and {{Late|which?}} Middle Ages.
+![Late Middle Ages](commons:Battle of crecy froissart.jpg)
 - The 19th-century term "Dark Ages" is now limited, if used at all, to the {{Early|which?}} Middle Ages.
+![Early Middle Ages](commons:Codex Aureus Sankt Emmeram.jpg)
 
 ## The end of Rome in the West
 related: Italy, Turkey

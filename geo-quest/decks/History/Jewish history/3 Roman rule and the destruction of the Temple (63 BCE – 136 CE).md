@@ -7,8 +7,11 @@ Chapters follow Wikipedia's Jewish history article. Written from Wikipedia, Dece
 ## Rome in Judea
 related: Judea, Rome
 - The Roman Senate named {{Herod the Great|who?}} "King of the Jews."
+![Herod the Great](commons:HerodtheGreat2.jpg)
 - The Roman province of {{Judaea|which province?}} was formed after the census of Quirinius in 6 CE.
+![Judaea (Roman province)](commons:Roman Empire - Iudaea (125 AD).svg)
 - Jesus of Nazareth was crucified in Jerusalem under the Roman prefect {{Pontius Pilate|who?}}.
+![Pontius Pilate](commons:Ecce homo by Antonio Ciseri (1).jpg)
 - The Great Revolt, the First Jewish–Roman War, began in {{66|what year?}} CE.
 - {{Vespasian|who?}} put down the revolt in Galilee, and his son Titus besieged Jerusalem.
 - Jerusalem fell and the Second Temple was destroyed in {{70|what year?}} CE.
@@ -26,5 +29,7 @@ related: Egypt, Judea
 ![Bar Kokhba tetradrachm](commons:Barkokhba-silver-tetradrachm.jpg)
 - The revolt's leader {{Simon Bar Kokhba|who?}} was styled "prince of Israel."
 - After the revolt, Jews were banned from entering {{Jerusalem|which city?}}.
+![Siege of Jerusalem (70 CE)](commons:(Venice) La distruzione del tempio di Gerusalemme -Francesco Hayez - gallerie Accademia Venice.jpg)
 - The Romans renamed the province {{Syria Palaestina|what?}}.
+![Syria Palaestina](commons:Roman Empire - Syria Palaestina (AD 210).svg)
 - After the Bar Kokhba revolt Jews regarded {{Christianity|which religion?}} as a separate religion, since Christians had refused to join the revolt.

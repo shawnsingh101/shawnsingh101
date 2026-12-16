@@ -17,6 +17,7 @@ related: Russia, Poland
 - A tactical draw at {{Eylau|which battle?}} in February 1807 was followed by a decisive French victory at Friedland on 14 June.
 ![Friedland](commons:Friedland mazurovsky.jpg)
 - After Friedland, Tsar {{Alexander I|who?}} made peace with Napoleon at Tilsit on 7 July 1807.
+![Alexander I of Russia](commons:Alexander I of Russia by G.Dawe (1826, Peterhof)-crop.jpg)
 - Napoleon set up the Grand Duchy of {{Warsaw|which city?}}, a client state built from Austrian and Prussian Polish lands.
 - Napoleon also created the Kingdom of {{Westphalia|which kingdom?}} as a client state in Germany.
 

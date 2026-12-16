@@ -22,6 +22,7 @@ related: Spain, Portugal, Britain
 related: Austria, Britain
 - Austria saw an opening in 1809 while Napoleon was tied down in Spain, and formed the Fifth Coalition with {{Britain|which country?}}.
 - Napoleon's first significant tactical defeat came at {{Aspern–Essling|which battle?}} in May 1809.
+![Battle of Aspern–Essling](commons:Archduke Charles, Duke of Teschen, with his Staff at the Battle of Aspern-Essling, 21–22 May 1809 (by Johann Peter Krafft, 1820).jpg)
 - Archduke {{Charles|who?}} failed to follow up that victory.
 - Napoleon defeated Austria at {{Wagram|which battle?}} on 5–6 July 1809.
 ![Wagram](commons:Wagram-Napoleon and Bessières.jpg)
@@ -33,4 +34,5 @@ related: Austria, Britain
 ## The empire at its height
 related: France, Austria
 - In 1810 the French Empire reached its greatest extent, and Napoleon married the Austrian archduchess {{Marie-Louise|who?}}.
+![Marie Louise, Duchess of Parma](commons:L'impératriceMarie-Louise.jpg)
 - Napoleon's brother {{Jérôme|which brother?}} ruled Westphalia, and his brother-in-law Murat ruled Naples.

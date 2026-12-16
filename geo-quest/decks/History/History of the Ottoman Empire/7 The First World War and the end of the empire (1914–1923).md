@@ -8,10 +8,13 @@ Chapters follow Wikipedia's History of the Ottoman Empire article. Written from 
 related: Germany, Russia, Armenia
 - In August 1914 the Young Turk government made a secret alliance with {{Germany|which country?}}.
 - The Ottoman Empire entered the First World War after two German ships, the *Goeben* and the *{{Breslau|which?}}*, sheltered in Ottoman waters and then attacked the Russian port of Sevastopol.
+![Pursuit of Goeben and Breslau](commons:Battlecruiser SMS Goeben transfered to the Ottoman Empire and renamed the Yavuz 1914 (49911053158).jpg)
 - The Ottoman Empire fought on the side of the {{Central Powers|which alliance?}}.
+![Central Powers](commons:World War I Central Powers children poster.png)
 - Two notable early Ottoman victories were at Gallipoli and the Siege of {{Kut|where?}}.
 - The Caucasus Campaign against {{Russia|which country?}} was a disaster for the Ottomans.
 - The United States never declared war on the {{Ottoman Empire|which country?}}.
+![Ottoman Empire in World War I](commons:Coat of arms of the Ottoman Empire (1882–1922).svg)
 
 ## The deportations of 1915
 related: Armenia
@@ -23,8 +26,10 @@ related: Armenia
 ## Defeat
 related: Iraq, Syria, Saudi Arabia, Turkey
 - The {{Arab Revolt|what?}}, which began in 1916, turned the tide against the Ottomans on the Middle Eastern front.
+![Arab Revolt](commons:030Arab.jpg)
 - The Armistice of {{Mudros|which armistice?}} was signed on 30 October 1918.
 - The treaty that solidified the partition of the empire was the Treaty of {{Sèvres|which treaty?}}.
+![Treaty of Sèvres](commons:Traitedepaix-sevres10081920-webaram.pdf)
 - The former Ottoman territories are now divided among {{39|how many?}} countries, according to Wikipedia.
 - The Allied occupation of Constantinople and of {{İzmir|which city?}} mobilized the Turkish national movement.
 
@@ -35,6 +40,7 @@ related: Turkey
 - The last sultan, {{Mehmed VI|which sultan?}} Vahdettin, left the country on 17 November 1922.
 ![Mehmed VI Vahdettin](commons:Sultanvahideddin.jpg)
 - The Treaty of {{Lausanne|which treaty?}} (24 July 1923) gained international recognition for the new Turkish assembly.
+![Treaty of Lausanne](commons:Turkey-Greece-Bulgaria on Treaty of Lausanne.png)
 - The Republic of Turkey was declared on 29 October {{1923|which year?}}.
 - The Caliphate was abolished in {{1924|which year?}}, on 3 March.
 - In 1974 the Turkish parliament allowed descendants of the dynasty to apply for {{Turkish citizenship|what?}}.

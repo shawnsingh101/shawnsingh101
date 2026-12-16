@@ -16,11 +16,13 @@ related: Iraq, Iran, Egypt
 ## The call to arms
 related: Turkey, Israel, France
 - The Byzantine emperor who appealed to the west for help in 1095 was {{Alexios I Komnenos|who?}}.
+![Alexios I Komnenos](commons:Alexios I Komnenos.jpg)
 - Pope {{Urban II|which pope?}} called for soldiers to retake the "Holy Land" at the Council of Clermont in France.
 - The First Crusade began in {{1096|which year?}}.
 - About {{60,000|how many?}} Christians, including thousands of knights, joined the First Crusade, according to Wikipedia.
 - The Church of the Holy {{Sepulchre|which church?}} was among the Christian sites the Crusaders wanted to protect.
 - The first of the four Crusader armies to reach Constantinople was led by {{Godfrey of Bouillon|who?}}.
+![Godfrey of Bouillon](commons:Godfrey of Bouillon (cropped).jpg)
 - The Norman from Italy who led the second army was {{Bohemond|who?}}.
 - The most prominent crusader at the start of the expedition was Raymond IV, Count of {{Toulouse|which place?}}.
 - The Seljuks had controlled {{Jerusalem|which city?}} since 1087.

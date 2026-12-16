@@ -7,9 +7,12 @@ Chapters follow Wikipedia's Jewish history article. Written from Wikipedia, Dece
 ## The nineteenth century
 related: Europe, United States
 - {{Napoleon|who?}} invited Jews to leave the ghettos and seek equality under his law.
+![Napoleon and the Jews](commons:Napoleon stellt den israelitischen Kult wieder her, 30. Mai 1806.jpg)
 - Mayer Amschel {{Rothschild|which family?}} founded a banking business in Germany in the 1760s that became an international conglomerate.
 - The {{Bund|what?}}, a Jewish labor party, was founded in the Russian Empire in 1897.
+![Bundism](commons:Bundist demonstration.jpg)
 - A new antisemitism based on race rather than religion emerged, most famously in the {{Dreyfus|which?}} Trial in France.
+![Dreyfus affair](commons:Alfred Dreyfus (1859-1935) - photo originale.jpg)
 - Over 2 million Jews arrived in the United States between 1890 and {{1924|what year?}}.
 
 ## Zionism

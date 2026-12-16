@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of South America article. Written from Wikip
 related: Peru
 - The oldest civilization in the Americas is the {{Norte Chico|which?}} civilization of Peru, dating back to about 3500 BC.
 - Norte Chico, also called {{Caral-Supe|which other name?}}, was one of six civilizations to develop independently in the world.
+![Caral–Supe civilization](commons:Peru site locations.png)
 - Norte Chico was roughly contemporary with the Egyptian {{pyramids|what?}}.
 - Norte Chico came about two millennia before the Mesoamerican {{Olmec|which civilization?}}.
 - Norte Chico is believed to be the only civilization that depended on {{fishing|what?}} rather than agriculture.

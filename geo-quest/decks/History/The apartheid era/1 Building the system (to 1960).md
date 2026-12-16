@@ -19,15 +19,18 @@ related: South Africa
 - The prime minister known as the "Architect of Apartheid" was {{Hendrik Verwoerd|who?}}.
 - The "baasskap" ideology meant white {{domination|what?}}, or "boss-hood."
 - Apartheid also existed in {{South West Africa|where?}}, now Namibia.
+![South West Africa](commons:Flag of South Africa (1928–1994, dark colors).svg)
 
 ## The laws
 related: South Africa
 - The Population {{Registration|what?}} Act of 1950 classified every person by race.
 - A 1950 law divided cities into zones where ownership and residence were limited to one race: the Group {{Areas|what?}} Act.
 - The first apartheid law was the Prohibition of Mixed {{Marriages|what?}} Act of 1949.
+![Marriage](commons:Marriage symbol.svg)
 - The Immorality Act of 1950 criminalized {{sexual relations|what?}} between whites and other races.
 - The Reservation of Separate {{Amenities|what?}} Act of 1953 produced "whites only" signs on beaches, buses and benches.
 - The Bantu {{Education|what?}} Act of 1953 set up a separate and unequal school system.
+![Prussian education system](commons:Schulmuseum Reckahn 085.jpg)
 - The 1950 Suppression of {{Communism|what?}} Act banned the Communist Party and defined its aims so sweepingly that most opponents risked the label.
 - Black Africans had to carry {{passes|what?}}, internal identity documents.
 - The segregation of public facilities and social events is called "petty apartheid", while housing and employment segregation is "{{grand|which?}} apartheid."

@@ -11,8 +11,10 @@ related: Iraq, Iran, Egypt, Syria, Lebanon
 - Britain captured Syria and Lebanon from {{Vichy France|which?}}.
 - The Shah of Iran from 1941 was Mohammad Reza {{Pahlavi|which?}}.
 - Britain's ambassador Miles Lampson forced King {{Farouk|which king?}} in 1942 to appoint a pro-British prime minister, in the Abdeen Palace incident.
+![Farouk of Egypt](commons:Farouk-King-.jpg)
 - Egypt only declared war on Germany and Japan in {{1945|which year?}}.
 - After the war, seven Middle Eastern states gained or regained independence, including Lebanon, Syria, Jordan, Iraq, Egypt, Cyprus and {{Israel|which?}}.
+![Israel](commons:Flag of Israel.svg)
 
 ## Israel and Palestine
 related: Israel, Palestine
@@ -27,6 +29,7 @@ related: Israel, Palestine
 related: Egypt, Iran
 - Egyptian King Farouk was overthrown in {{July 1952|which date?}} by the Free Officers.
 - The Free Officers were led by Mohamed Naguib and Gamal Abdel {{Nasser|who?}}.
+![Gamal Abdel Nasser](commons:Stevan Kragujevic, Gamal Abdel Naser u Beogradu, 1962 (cropped).jpg)
 - Egypt became a republic in June {{1953|which year?}}.
 - Sudan became an independent republic in {{1956|which year?}}.
 - In 1951 {{Mohammad Mosaddegh|who?}} became Iran's prime minister, and its parliament voted to nationalize the oil industry.

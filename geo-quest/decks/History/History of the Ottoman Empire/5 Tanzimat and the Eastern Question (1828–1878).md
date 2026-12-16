@@ -12,6 +12,7 @@ related: Turkey, France
 - The first Ottoman paper banknotes and post offices both date from {{1840|which year?}}.
 - The first nationwide Ottoman census, in 1844, counted only {{male|which?}} citizens.
 - Among those educated in Tanzimat-era schools was {{Mustafa Kemal Atatürk|who?}}.
+![Mustafa Kemal Atatürk](commons:Ataturk1930s.jpg)
 - Samuel Morse received his first telegraph patent in 1847 at the Beylerbeyi Palace, issued by Sultan {{Abdülmecid|who?}}.
 ![Sultan Abdülmecid](commons:Sultan Abdülmecid - Google Art Project.jpg)
 - Under the Tanzimat, privileges such as the Armenian National Constitution of 1863 went to the {{Christian|which?}} millets.
