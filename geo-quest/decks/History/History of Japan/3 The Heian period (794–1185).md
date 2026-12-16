@@ -26,6 +26,7 @@ related: Kyoto, Japan
 ## The Genpei War
 related: Japan
 - In 1156 a dispute over the throne led two rival claimants to hire the Taira and {{Minamoto|which clan?}} clans.
+![Minamoto clan](commons:Sasa Rindo.svg)
 - The Taira leader Taira no {{Kiyomori|who?}} won and put his own grandson Antoku on the throne.
 ![While suffering from a fever, Taira no Kiyomori is confronted by a vision of hell and the ghosts of his victims, in an 1883 print by Yoshitoshi.](commons:Yoshitoshi The Fever.jpg)
 - In 1180 Minamoto no {{Yoritomo|who?}}, exiled to Kamakura, led an uprising that began the Genpei War.

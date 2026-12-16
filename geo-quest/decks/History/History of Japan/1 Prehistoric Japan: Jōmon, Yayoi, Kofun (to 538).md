@@ -27,5 +27,6 @@ related: Japan, China, Korea
 - Clay figures of warriors and horses placed around the mounds are called {{haniwa|what?}}.
 ![Haniwa, Kofun period, 500s AD, ceramic. Tokyo National Museum](commons:Haniwa in dancing form, excavated from Nohara Tumulus, Kumagaya-shi, Saitama, Kofun period, 500s AD, ceramic - Tokyo National Museum - Tokyo, Japan - DSC09381.jpg)
 - The center of the early state was {{Yamato|which region?}} in the Kinai region, whose rulers are the ancestors of the world's longest dynasty of emperors.
+![Yamato people](commons:Emperor Naruhito and Empress Masako in formal wedding robes.jpg)
 - Local clans that joined the Yamato state were called {{uji|what?}}.
 - Chinese records name five successive Yamato leaders the "Five Kings of {{Wa|what?}}".

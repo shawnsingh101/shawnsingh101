@@ -7,9 +7,12 @@ Chapters follow Wikipedia's History of Hinduism article. Written from Wikipedia,
 ## The Hindu renaissance
 related: India, Bengal
 - The Brahmo Samaj was founded in 1828 by {{Ram Mohan Roy|who?}}.
+![Raja Ram Mohan Roy](commons:Portrait of Raja Ram Mohun Roy, 1833.jpg)
 - {{Ramakrishna|who?}} and his pupil Vivekananda led reform in the late 19th century.
+![Ramakrishna](commons:Ramakrishna.jpg)
 - The Arya Samaj was founded in 1875 by Swami {{Dayananda|who?}}.
 - Dayananda taught the infallible authority of the {{Vedas|which texts?}}.
+![Vedas](commons:1500-1200 BCE Rigveda, manuscript page sample i, Mandala 1, Hymn 1 (Sukta 1), Adhyaya 1, lines 1.1.1 to 1.1.9, Sanskrit, Devanagari.jpg)
 - Western scholars who studied India included {{Max Müller|who?}}.
 - The Hindu thinkers called "Hindu modernists" include Vivekananda, Aurobindo, Tagore and {{Radhakrishnan|who?}}.
 
@@ -17,11 +20,15 @@ related: India, Bengal
 related: United States, India
 - Vivekananda spoke at the World Parliament of Religions in {{Chicago|which city?}} in 1893.
 - Vivekananda founded the {{Ramakrishna Mission|what?}}.
+![Ramakrishna Mission](commons:Emblem-Ramakrishna-Mission-Transparent.png)
 - Helena Blavatsky's Theosophical Society mixed Western occultism with Hindu {{mysticism|what?}}.
 - The Hare Krishna movement was founded by {{Prabhupada|who?}}.
 - The Transcendental Meditation movement was led by Maharishi {{Mahesh Yogi|who?}}.
+![Maharishi Mahesh Yogi](commons:Maharishi Huntsville Jan 1978A.JPG)
 - Around {{1.1 billion|how many?}} people follow Hinduism in India.
 - Other big populations live in Nepal, Bangladesh and the island of {{Bali|which?}}.
+![Bali](commons:Bali in Indonesia (special marker).svg)
 - The Partition of India in {{1947|what year?}} was along religious lines.
 - The Hindu nationalist organization founded in 1925 is the {{Rashtriya Swayamsevak Sangh|what?}}, or RSS.
 - The ideology of Hindu national identity is called {{Hindutva|what?}}.
+![Hindutva](commons:Swatyantra Vir Savarkar.jpg)

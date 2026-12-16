@@ -10,7 +10,9 @@ related: Iran, Central Asia
 - The Persian Sufi poet {{Rumi|who?}} wrote the Masnavi, which he believed was "sent down" from God.
 - Ibn {{Taymiyya|who?}} called for militant jihad against the Mongols, whose conversion he did not accept.
 - Three of the four main Mongol khanates adopted Islam: the Ilkhanate, the Golden Horde and the {{Chagatai Khanate|which khanate?}}.
+![Chagatai Khanate](commons:Chagatai Khanate map en.svg)
 - {{Timur|who?}}, himself a Muslim, conquered Persia in the 1360s and imitated Chinggis Khan's brutality.
+![Timur](commons:Timur reconstruction03.jpg)
 - The {{Black Death|what?}} may have killed one third of the Middle East's population from 1347.
 - The Maragheh {{observatory|what?}} was built by the Ilkhan Hulegu.
 
