@@ -1,7 +1,7 @@
 ---
 title: The AI race
 follows: AI boom; Artificial intelligence arms race
-checked: 2026-11-24
+checked: 2026-12-16
 ---
 The race to build the most capable AI: between companies, and between the United States and China, for economic and military power. A live topic: every Wednesday the Wikipedia articles it follows are checked, and new cards or updates to the "as of" cards are suggested. Written from Wikipedia, November 2026.
 
