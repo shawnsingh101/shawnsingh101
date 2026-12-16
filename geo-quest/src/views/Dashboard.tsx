@@ -1,22 +1,28 @@
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { CHART_HELP, HELP } from '../dashboardHelp';
 import { dataUrl } from '../data';
 import { Icon } from '../components/Icons';
-import { BarChart, LineChart, RangeToggle, SeriesToggles, StackedBarChart, type Pt, type Range } from '../components/Charts';
+import { BarChart, LineChart, RangeToggle, RANGES, SeriesToggles, StackedBarChart, type Pt, type Range } from '../components/Charts';
 
 // A view-only page of numbers worth knowing, refreshed nightly by scripts/sync-dashboard.mjs.
 type Ch = { d1: number | null; m1: number | null; m3: number | null; ytd: number | null; y1: number | null; y5: number | null };
 type Wb = { value: number; year: string; name?: string } | null;
 interface Row { id: string; name: string; unit?: string; missing?: boolean; value?: number | null; prev?: number | null; asOf?: string; yoy?: number | null; hist?: Pt[];
   d1?: number | null; m1?: number | null; m3?: number | null; ytd?: number | null; y1?: number | null; y5?: number | null;
-  since?: string | null; from?: number | null; avg4?: number; annual?: boolean; growth?: number | null; share?: number | null; year?: string;
+  yearAgo?: number | null; since?: string | null; from?: number | null; avg4?: number; annual?: boolean; growth?: number | null; share?: number | null; year?: string;
   iso3?: string; gdp?: Wb; gdpPerCapita?: Wb; population?: Wb; unemployment?: Wb; externalDebt?: Wb; debtToGdp?: number | null;
   totalDebt?: { quarter: string; government: number; households: number; companies: number; governmentPct: number; householdsPct: number; companiesPct: number } | null }
 interface Partner { name: string; value: number; share: number | null }
-interface TradeCountry { iso3: string; name: string; year?: number; missing?: boolean; note?: string; exports?: Partner[]; imports?: Partner[]; oilFrom?: Partner[]; oilTo?: Partner[] }
-interface Section { id: string; title: string; mode?: 'pct' | 'pp'; kind?: 'yoy' | 'monthly' | 'table' | 'pending' | 'policy' | 'petroleum' | 'trade' | 'population' | 'unemployment' | 'companies'; source: string; note?: string; rows?: Row[];
+interface Part { name: string; value: number; share: number | null; sector?: string; code?: string }
+type Sides = { exports: Part[]; imports: Part[] };
+interface TradeCountry { iso3: string; name: string; year?: number; missing?: boolean; note?: string; totals?: { exports: number; imports: number; balance: number; gdp: number | null };
+  products?: Sides; sectors?: Sides; partners?: Sides; trend?: { year: number; exports: number; imports: number }[]; oilFrom?: Partner[]; oilTo?: Partner[] }
+interface Section { id: string; title: string; mode?: 'pct' | 'pp'; kind?: 'level' | 'yoy' | 'monthly' | 'table' | 'pending' | 'policy' | 'petroleum' | 'trade' | 'population' | 'unemployment' | 'companies'; source: string; note?: string; rows?: Row[];
   world?: { population: Wb; gdp: Wb; usFederal?: { date: string; total: number; public: number; intragov: number; yearAgo: number; yearAgoDate: string } | null } & { value?: number; year?: string; growth?: number | null }; weekly?: Row[]; imports?: { period: string; total: number | null; countries: Partner[] }; exports?: { period: string; total: number | null; countries: Partner[] }; countries?: TradeCountry[] }
+interface Price { symbol: string; currency: string; last: number; hist: Pt[]; intraday: Pt[] }
 interface Company { name: string; country: string | null; values: Record<string, number>; ranks: Record<string, number> }
-interface Dash { updated: string; sections: (Section & { quarters?: string[]; latest?: string; asOf?: string | null; companies?: Company[] })[] }
+interface Dash { updated: string; sections: (Section & { quarters?: string[]; latest?: string; asOf?: string | null; companies?: Company[]; prices?: Record<string, Price> })[] }
 
 const COLS: [keyof Ch, string][] = [['d1', '1D'], ['m1', '1M'], ['m3', '3M'], ['ytd', 'YTD'], ['y1', '1Y'], ['y5', '5Y']];
 const num = (v: number, d = 2) => v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -25,13 +31,15 @@ const day = (iso?: string | null) => (iso ? new Date(iso + 'T12:00:00Z').toLocal
 const big = (v: number) => (v >= 1e12 ? `$${num(v / 1e12, 2)} tn` : `$${num(v / 1e9, 0)} bn`);
 const people = (v: number) => (v >= 1e9 ? `${num(v / 1e9, 2)} bn` : `${num(v / 1e6, 0)} m`);
 const kbd = (v: number) => `${num(v, 0)}k b/d`;
+/** A level in its own unit: %, $ billions (trillions past 1,000), thousands, or a plain index. */
+const lvl = (v: number, unit?: string) => (unit === '%' ? `${num(v, 2)}%` : unit === '$bn' ? (Math.abs(v) >= 1000 ? `$${num(v / 1000, 2)} tn` : `$${num(v, 0)} bn`) : unit === 'k' ? `${num(v, 0)}k` : num(v, Math.abs(v) < 10 ? 2 : 1));
 
 // Which series are switched on at first (the rest are one tap away). Colours follow the series' place in its list.
 const DEFAULT_ON: Record<string, string[]> = {
-  markets: ['SP500', 'DJIA', 'NASDAQCOM'], treasury: ['DGS2', 'DGS10', 'DGS30'], rates: ['DFF', 'ECBDFR', 'MORTGAGE30US'],
-  cbpol: ['US', 'XM', 'GB', 'JP', 'CN', 'IN'], intlInflation: ['USA', 'CHN', 'DEU', 'JPN', 'GBR', 'IND'],
+  markets: ['SP500'], fx: ['DTWEXBGS'], worldstocks: ['N225'], commodities: ['GOLD'], treasury: ['DGS2', 'DGS10', 'DGS30'], rates: ['DFF', 'ECBDFR', 'MORTGAGE30US'],
+  cbpol: ['US', 'XM', 'GB', 'JP', 'CN', 'IN'], intlInflation: ['USA', 'CHN', 'DEU', 'JPN', 'GBR', 'IND'], producer: ['PPIFIS', 'CPIAUCSL'],
 };
-const DEFAULT_RANGE: Record<string, Range> = { intlInflation: '5Y', intlJobs: '5Y', markets: '1Y', oil: '1Y', treasury: '1Y', rates: '5Y', cbpol: '5Y', inflation: '5Y', jobs: '5Y', petroleum: '1Y' };
+const DEFAULT_RANGE: Record<string, Range> = { intlInflation: '5Y', intlJobs: '5Y', markets: '1Y', oil: '1Y', treasury: '1Y', rates: '5Y', cbpol: '5Y', inflation: '5Y', jobs: '5Y', petroleum: '1Y', producer: '5Y', housing: '5Y', growth: '5Y', credit: '5Y', stress: '5Y', liquidity: '5Y', fx: '1Y', worldstocks: '1Y', commodities: '1Y' };
 
 function Change({ v, mode, k }: { v: number | null | undefined; mode: 'pct' | 'pp'; k: string }) {
   if (v == null) return <td className={'ch none c-' + k}>–</td>;
@@ -44,6 +52,8 @@ function SeriesChart({ s, rows, unit = '', indexed, step, refLine, ranges, decim
   const withHist = rows.filter(r => r.hist?.length);
   const [on, setOn] = useState<Set<string>>(() => { const d = DEFAULT_ON[s.id]?.filter(id => withHist.some(r => r.id === id)); return new Set(d?.length ? d : withHist.map(r => r.id)); });
   const [range, setRange] = useState<Range>(DEFAULT_RANGE[s.id] ?? '1Y');
+  const [pct, setPct] = useState(false); // numbers first; "% change" rebases every line to 0 at the start of the range
+  const [zero, setZero] = useState(false);
   if (!withHist.length) return null;
   const colorOf = (id: string) => (withHist.findIndex(r => r.id === id) % 8) + 1;
   const series = withHist.map(r => ({ id: r.id, name: r.name, points: r.hist! }));
@@ -52,8 +62,13 @@ function SeriesChart({ s, rows, unit = '', indexed, step, refLine, ranges, decim
       {series.length > 1 ? <SeriesToggles series={series} on={on} setOn={setOn} colorOf={colorOf} /> : <span />}
       <RangeToggle range={range} setRange={setRange} ranges={ranges} />
     </div>
-    <LineChart series={series.filter(x => on.has(x.id))} colorOf={colorOf} range={range} unit={unit} indexed={indexed} step={step} refLine={refLine} decimals={decimals} />
-    {indexed && <p className="muted tiny">Change since the start of the range, so indexes of very different size share one scale.</p>}
+    <div className="chart-controls">
+      {indexed ? <div className="segmented small"><button className={!pct ? 'on' : ''} onClick={() => setPct(false)}>Value</button><button className={pct ? 'on' : ''} onClick={() => setPct(true)}>% change</button></div> : <span />}
+      {!(indexed && pct) && <button className={'chart-chip' + (zero ? ' on' : '')} aria-pressed={zero} onClick={() => setZero(!zero)} title="Start the vertical axis at zero">Start at 0</button>}
+    </div>
+    <LineChart series={series.filter(x => on.has(x.id))} colorOf={colorOf} range={range} unit={unit} indexed={indexed && pct} zero={zero} step={step} refLine={refLine} decimals={decimals} />
+    {indexed && pct && <p className="muted tiny">Change since the start of the range, so lines of very different size share one scale.</p>}
+    {indexed && !pct && series.filter(x => on.has(x.id)).length > 1 && <p className="muted tiny">Lines of very different size squash each other in Value view; switch to % change to compare them.</p>}
   </>;
 }
 
@@ -130,6 +145,22 @@ function WorldCard({ s }: { s: Section }) {
   </>;
 }
 
+/** Rows in different units (%, $ billions, index): one chart for the row you tap, a table of all of them. */
+function LevelCard({ s }: { s: Section }) {
+  const rows = s.rows!.filter(r => !r.missing);
+  const [sel, setSel] = useState(rows.find(r => r.hist?.length)?.id ?? '');
+  const cur = rows.find(r => r.id === sel);
+  return <>
+    {cur?.hist?.length ? <SeriesChart key={cur.id} s={s} rows={[cur]} unit={cur.unit === '%' ? '%' : ''} ranges={['1Y', '5Y']} decimals={cur.unit === '%' ? 2 : 0} /> : null}
+    <div className="table-scroll"><table>
+      <thead><tr><th>Tap a row to chart it</th><th>Latest</th><th>Before</th><th>Year ago</th><th></th></tr></thead>
+      <tbody>{rows.map(r => <tr key={r.id} className={'lvl-row' + (r.id === sel ? ' on' : '')} onClick={() => r.hist?.length && setSel(r.id)} style={{ cursor: 'pointer', fontWeight: r.id === sel ? 600 : undefined }}>
+        <td>{r.name}</td><td className="big">{lvl(r.value!, r.unit)}</td><td className="muted">{r.prev != null ? lvl(r.prev, r.unit) : '–'}</td><td className="muted">{r.yearAgo != null ? lvl(r.yearAgo, r.unit) : '–'}</td><td className="muted tiny">{day(r.asOf).replace(/, \d{4}$/, '')}</td></tr>)}</tbody>
+    </table></div>
+    {s.rows!.some(r => r.missing) && <p className="muted tiny">Not available today: {s.rows!.filter(r => r.missing).map(r => r.name).join(', ')}.</p>}
+  </>;
+}
+
 function PetroleumCard({ s }: { s: Section }) {
   const [side, setSide] = useState<'imports' | 'exports'>('imports');
   const p = side === 'imports' ? s.imports : s.exports;
@@ -145,7 +176,42 @@ function PetroleumCard({ s }: { s: Section }) {
   </>;
 }
 
-function CompaniesCard({ s }: { s: Section & { quarters?: string[]; latest?: string; asOf?: string | null } }) {
+function CompaniesCard({ s }: { s: Section & { quarters?: string[]; latest?: string; asOf?: string | null; prices?: Record<string, Price> } }) {
+  const [view, setView] = useState<'price' | 'value'>(s.prices && Object.keys(s.prices).length ? 'price' : 'value');
+  return <>
+    <div className="segmented small"><button className={view === 'price' ? 'on' : ''} onClick={() => setView('price')}>Share price</button><button className={view === 'value' ? 'on' : ''} onClick={() => setView('value')}>Market value</button></div>
+    {view === 'price' ? <CompanyPrices s={s} /> : <CompanyValues s={s} />}
+  </>;
+}
+
+/** Share price lines, % change over the range; opens on the last trading day so a dip shows. */
+function CompanyPrices({ s }: { s: Section & { prices?: Record<string, Price> } }) {
+  const all = (s.rows ?? []) as unknown as Company[];
+  const names = all.map(c => c.name).filter(n => s.prices?.[n]);
+  const [on, setOn] = useState<Set<string>>(new Set(names.slice(0, 5)));
+  const [range, setRange] = useState<Range>('1D');
+  const [pct, setPct] = useState(true); // % first here: the companies trade in different currencies
+  const [zero, setZero] = useState(false);
+  const colorOf = (id: string) => (names.indexOf(id) % 8) + 1;
+  const series = names.map(n => ({ id: n, name: n, points: range === '1D' ? s.prices![n].intraday : s.prices![n].hist }));
+  const ch = (n: string) => { const p = s.prices![n]; const pts = p.intraday.length ? p.intraday : p.hist.slice(-2); return pts.length > 1 ? (100 * (pts[pts.length - 1][1] - pts[0][1])) / pts[0][1] : null; };
+  return <>
+    <div className="chart-controls">
+      <SeriesToggles series={series} on={on} setOn={setOn} colorOf={colorOf} />
+      <RangeToggle range={range} setRange={setRange} ranges={RANGES.map(r => r[0])} />
+    </div>
+    <div className="chart-controls">
+      <div className="segmented small"><button className={pct ? 'on' : ''} onClick={() => setPct(true)}>% change</button><button className={!pct ? 'on' : ''} onClick={() => setPct(false)}>Price</button></div>
+      {!pct && <button className={'chart-chip' + (zero ? ' on' : '')} aria-pressed={zero} onClick={() => setZero(!zero)} title="Start the vertical axis at zero">Start at 0</button>}
+    </div>
+    <LineChart series={series.filter(x => on.has(x.id) && x.points.length)} colorOf={colorOf} range={range} indexed={pct} zero={zero} decimals={2} />
+    <table><tbody>{names.map(n => { const c = ch(n); return <tr key={n}><td>{n}</td><td className="big">{num(s.prices![n].last, 2)} <small className="muted">{s.prices![n].currency}</small></td>
+      {c == null ? <td className="muted">–</td> : <td className={'ch ' + (c > 0 ? 'up' : c < 0 ? 'down' : 'flat')}>{c > 0 ? '+' : c < 0 ? '−' : ''}{num(Math.abs(c), 2)}% <small className="muted">last session</small></td>}</tr>; })}</tbody></table>
+    <p className="muted tiny">Price is in each company's own listing currency, so compare companies in % change. 1D is the last trading session in 5-minute steps, measured from the previous close. Updated nightly, so 1D is the most recent full session, not live.</p>
+  </>;
+}
+
+function CompanyValues({ s }: { s: Section & { quarters?: string[]; latest?: string; asOf?: string | null } }) {
   const all = (s.rows ?? []) as unknown as Company[];
   const quarters = s.quarters ?? [];
   const [q, setQ] = useState(s.latest ?? quarters[quarters.length - 1]);
@@ -165,26 +231,76 @@ function CompaniesCard({ s }: { s: Section & { quarters?: string[]; latest?: str
   </>;
 }
 
-const TRADE_VIEWS = [['exports', 'Top exports'], ['imports', 'Top imports'], ['oilFrom', 'Oil bought from'], ['oilTo', 'Oil sold to']] as const;
+const TRADE_VIEWS = [['products', 'Products'], ['sectors', 'Sectors'], ['partners', 'Partners'], ['trend', 'Over time'], ['oil', 'Oil']] as const;
+const signed = (v: number) => `${v < 0 ? '−' : '+'}${big(Math.abs(v))}`;
+function TradeTrend({ c }: { c: TradeCountry }) {
+  const t = c.trend ?? [];
+  const [range, setRange] = useState<Range>('Max');
+  const [on, setOn] = useState<Set<string>>(new Set(['exports', 'imports']));
+  if (t.length < 2) return <p className="muted small">No trade history for this country.</p>;
+  const mk = (id: string, name: string, f: (x: typeof t[number]) => number) => ({ id, name, points: t.map(x => [`${x.year}-07-01`, +(f(x) / 1e9).toFixed(1)] as Pt) });
+  const series = [mk('exports', 'Exports', x => x.exports), mk('imports', 'Imports', x => x.imports), mk('balance', 'Balance', x => x.exports - x.imports)];
+  const colorOf = (id: string) => ({ exports: 2, imports: 1, balance: 3 } as Record<string, number>)[id];
+  return <>
+    <div className="chart-controls"><SeriesToggles series={series} on={on} setOn={setOn} colorOf={colorOf} /><RangeToggle range={range} setRange={setRange} ranges={['5Y']} /></div>
+    <LineChart series={series.filter(x => on.has(x.id))} colorOf={colorOf} range={range} decimals={0} />
+    <p className="muted tiny">US$ billions a year, goods only (World Bank), {t[0].year}–{t[t.length - 1].year}. Balance = exports minus imports; below zero is a deficit.</p>
+  </>;
+}
+
 function TradeCard({ s }: { s: Section }) {
   const list = s.countries ?? [];
   const [iso, setIso] = useState(list[0]?.iso3 ?? '');
-  const [view, setView] = useState<typeof TRADE_VIEWS[number][0]>('exports');
+  const [view, setView] = useState<typeof TRADE_VIEWS[number][0]>('products');
+  const [side, setSide] = useState<'exports' | 'imports'>('exports');
   const c = list.find(x => x.iso3 === iso) ?? list[0];
   if (!c) return <p className="muted">Trade data isn't available yet.</p>;
-  const rows = c.missing ? [] : c[view] ?? [];
-  if (c.missing) return <>
-    <div className="chart-controls"><select value={c.iso3} onChange={e => setIso(e.target.value)} aria-label="Country">{list.map(x => <option key={x.iso3} value={x.iso3}>{x.name}</option>)}</select></div>
+  const picker = <select value={c.iso3} onChange={e => setIso(e.target.value)} aria-label="Country">{list.map(x => <option key={x.iso3} value={x.iso3}>{x.name}</option>)}</select>;
+  if (c.missing || !c.totals) return <>
+    <div className="chart-controls">{picker}</div>
     <p className="muted small"><Icon name="info" size={15} /> {c.note ?? 'No figures for this country.'}</p>
+    {c.trend?.length ? <TradeTrend c={c} /> : null}
   </>;
+  const t = c.totals;
+  const sideToggle = <div className="segmented small"><button className={side === 'exports' ? 'on' : ''} onClick={() => setSide('exports')}>Exports</button><button className={side === 'imports' ? 'on' : ''} onClick={() => setSide('imports')}>Imports</button></div>;
+  const color = side === 'exports' ? 2 : 1;
   return <>
-    <div className="chart-controls">
-      <select value={c.iso3} onChange={e => setIso(e.target.value)} aria-label="Country">{list.map(x => <option key={x.iso3} value={x.iso3}>{x.name}</option>)}</select>
-      <div className="segmented small wrap">{TRADE_VIEWS.map(([k, l]) => <button key={k} className={view === k ? 'on' : ''} onClick={() => setView(k)}>{l}</button>)}</div>
-    </div>
-    {rows.length ? <BarChart items={rows.map(r => ({ label: r.name, value: r.value, note: r.share != null ? `${r.share}%` : undefined }))} format={big} color={view === 'exports' || view === 'oilTo' ? 2 : 1} />
-      : <p className="muted small">No figures for this view.</p>}
-    <p className="muted tiny">{c.name}, {c.year}. Shares are of the country's total {view === 'exports' ? 'exports' : view === 'imports' ? 'imports' : view === 'oilFrom' ? 'petroleum imports' : 'petroleum exports'}.</p>
+    <div className="chart-controls">{picker}<div className="segmented small wrap">{TRADE_VIEWS.map(([k, l]) => <button key={k} className={view === k ? 'on' : ''} onClick={() => setView(k)}>{l}</button>)}</div></div>
+    <p className="small trade-head"><b>{c.name} {c.year}</b> · sold <b>{big(t.exports)}</b> · bought <b>{big(t.imports)}</b> · balance <b className={t.balance < 0 ? 'ch down' : 'ch up'}>{signed(t.balance)}</b>{t.gdp ? <span className="muted"> ({t.balance < 0 ? '−' : '+'}{num(Math.abs(100 * t.balance / t.gdp), 1)}% of GDP)</span> : null} <span className="muted">goods only</span></p>
+    {view === 'products' && <>{sideToggle}
+      <BarChart items={(c.products?.[side] ?? []).map(r => ({ label: r.name, value: r.value, note: `${r.share}%` }))} format={big} color={color} />
+      <p className="muted tiny">Ten largest products (HS 4-digit headings) by value; the percent is the share of all {side}. {side === 'exports' ? 'Sold' : 'Bought'} in {c.year}.</p></>}
+    {view === 'sectors' && <>{sideToggle}
+      <BarChart items={(c.sectors?.[side] ?? []).map(r => ({ label: r.name, value: r.value, note: `${r.share}%` }))} format={big} color={color} />
+      <p className="muted tiny">All {side} grouped into broad sectors; computers sit with electronics, not machinery.</p></>}
+    {view === 'partners' && <>{sideToggle}
+      <BarChart items={(c.partners?.[side] ?? []).map(r => ({ label: r.name, value: r.value, note: r.share != null ? `${r.share}%` : undefined }))} format={big} color={color} />
+      <p className="muted tiny">{side === 'exports' ? 'Top eight buyers' : 'Top eight suppliers'}, as a share of all goods {side}.</p></>}
+    {view === 'trend' && <TradeTrend c={c} />}
+    {view === 'oil' && <>
+      <b className="small">Oil bought from</b>{c.oilFrom?.length ? <BarChart items={c.oilFrom.map(r => ({ label: r.name, value: r.value, note: r.share != null ? `${r.share}%` : undefined }))} format={big} color={1} /> : <p className="muted small">No figures.</p>}
+      <b className="small">Oil sold to</b>{c.oilTo?.length ? <BarChart items={c.oilTo.map(r => ({ label: r.name, value: r.value, note: r.share != null ? `${r.share}%` : undefined }))} format={big} color={2} /> : <p className="muted small">No figures.</p>}
+      <p className="muted tiny">Crude oil and refined petroleum (HS 2709 and 2710), {c.year}.</p></>}
+  </>;
+}
+
+/** The (i) button on a card: opens a pop-up that explains every number on it, spells out the acronyms and says how to read it. */
+function Explainer({ id, title }: { id: string; title: string }) {
+  const [open, setOpen] = useState(false);
+  const h = HELP[id];
+  useEffect(() => { if (!open) return; const k = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false); window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [open]);
+  if (!h) return null;
+  const items = ['world', 'population', 'trade'].includes(id) ? h.items : [...h.items, ...CHART_HELP.map(x => ({ ...x, term: `Chart: ${x.term}` }))];
+  return <>
+    <button className="help-btn" aria-label={`What the numbers on “${title}” mean`} title="What does this mean?" onClick={() => setOpen(true)}>i</button>
+    {open && createPortal(
+      <div className="pop-back" onClick={() => setOpen(false)}>
+        <div className="pop" role="dialog" aria-modal="true" aria-label={title} onClick={e => e.stopPropagation()}>
+          <div className="pop-head"><h3>{title}</h3><button className="pop-x" aria-label="Close" onClick={() => setOpen(false)}>×</button></div>
+          <p className="pop-intro">{h.intro}</p>
+          <dl>{items.map(x => <div key={x.term} className="pop-item"><dt>{x.term}</dt><dd>{x.what}{x.read ? <><br /><span className="muted"><b>How to read it:</b> {x.read}</span></> : null}</dd></div>)}</dl>
+        </div>
+      </div>, document.body)}
   </>;
 }
 
@@ -194,7 +310,7 @@ export function Dashboard() {
   useEffect(() => { fetch(dataUrl('dashboard.json')).then(r => r.json()).then(setD).catch(() => setErr(true)); }, []);
   if (err) return <div className="dashboard"><h1>Dashboard</h1><p className="muted">The dashboard data hasn't been built yet.</p></div>;
   if (!d) return <div className="dashboard"><h1>Dashboard</h1><p className="muted">Loading…</p></div>;
-  const wide = (s: Section) => ['markets', 'oil', 'world', 'trade', 'petroleum', 'cbpol', 'intlInflation', 'intlJobs', 'companies'].includes(s.id);
+  const wide = (s: Section) => ['markets', 'oil', 'world', 'trade', 'petroleum', 'cbpol', 'intlInflation', 'intlJobs', 'companies', 'producer', 'growth', 'credit', 'stress', 'liquidity', 'worldstocks', 'commodities'].includes(s.id);
 
   return (
     <div className="dashboard">
@@ -203,9 +319,10 @@ export function Dashboard() {
       <div className="dash-grid">
         {d.sections.map(s => (
           <section key={s.id} className={'dash-card' + (wide(s) ? ' wide' : '')}>
-            <h2>{s.title}</h2>
+            <h2 className="dash-h"><span>{s.title}</span><Explainer id={s.id} title={s.title} /></h2>
             {s.kind === 'pending' ? <p className="muted"><Icon name="info" size={15} /> {s.note}</p>
             : s.kind === 'table' ? <WorldCard s={s} />
+            : s.kind === 'level' ? <LevelCard s={s} />
             : s.kind === 'trade' ? <TradeCard s={s} />
             : s.kind === 'companies' ? <CompaniesCard s={s} />
             : s.kind === 'petroleum' ? <PetroleumCard s={s} />
@@ -235,7 +352,7 @@ export function Dashboard() {
                 <SeriesChart s={s} rows={s.rows!.filter(r => !r.missing)} unit="%" refLine={s.id === 'inflation' ? { value: 2, label: 'Fed target 2%' } : undefined} ranges={['1Y', '5Y']} decimals={1} />
                 <table>
                   <thead><tr><th></th><th>Year on year</th><th>Month before</th><th></th></tr></thead>
-                  <tbody>{s.rows!.filter(r => !r.missing).map(r => <tr key={r.id}><td>{r.name}</td><td className="big">{r.value != null ? `${num(r.value, 1)}%` : '–'}</td><td className="muted">{r.prev != null ? `${num(r.prev, 1)}%` : '–'}</td><td className="muted tiny">{month(r.asOf)}</td></tr>)}</tbody>
+                  <tbody>{s.rows!.filter(r => !r.missing).map(r => <tr key={r.id}><td>{r.name}</td><td className="big">{r.value != null ? `${num(r.value, 1)}${r.unit === 'pp' ? ' pp' : '%'}` : '–'}</td><td className="muted">{r.prev != null ? `${num(r.prev, 1)}${r.unit === 'pp' ? ' pp' : '%'}` : '–'}</td><td className="muted tiny">{month(r.asOf)}</td></tr>)}</tbody>
                 </table>
               </>
             : s.kind === 'monthly' ? <>
@@ -248,7 +365,7 @@ export function Dashboard() {
                 </table>
               </>
             : <>
-                <SeriesChart s={s} rows={s.rows!} unit={s.mode === 'pp' ? '%' : ''} indexed={s.id === 'markets'} />
+                <SeriesChart s={s} rows={s.rows!} unit={s.mode === 'pp' ? '%' : ''} indexed={['markets', 'fx', 'worldstocks', 'commodities'].includes(s.id)} />
                 <ChangeTable s={s} />
               </>}
             {s.note && s.kind !== 'pending' && <p className="muted tiny">{s.note}</p>}
