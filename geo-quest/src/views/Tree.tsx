@@ -17,7 +17,7 @@ import { GeoTime } from '../components/GeoTime';
 import { BudgetChart } from '../components/Budget';
 import { BlackjackPanel } from '../components/Blackjack';
 import { PolicyMap } from '../components/PolicyMap';
-import { SUBJECTS, isGeography } from '../subjects';
+import { SUBJECTS, DISTRICTS, SHORT, isGeography } from '../subjects';
 import { Search } from '../components/Search';
 import { LessonReader } from '../components/Lesson';
 import { Rich } from '../components/Code';
@@ -277,6 +277,20 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
     return nodes.reduce((a, n) => { const st = nodeStats(ds, p, n); return { known: a.known + st.known, total: a.total + st.total, due: a.due + st.due, learning: a.learning + (p.active.includes(n) ? 1 : 0) }; }, { known: 0, total: 0, due: 0, learning: 0 });
   };
 
+  // The Library's front page: subjects in districts, and the three decks with the most reviews waiting.
+  const [district, setDistrict] = useState('All');
+  const withStats = SUBJECTS.map(sub => ({ sub, st: statsOf(sub.sections()) }));
+  const listed = new Set(DISTRICTS.flatMap(d => d.subjects));
+  const lens = (s: { sub: { name: string } }) => s.sub.name === LIVE || s.sub.name === EQUATIONS;
+  const districts = [...DISTRICTS.map(d => ({ ...d, items: d.subjects.map(n => withStats.find(x => x.sub.name === n)).filter((x): x is (typeof withStats)[number] => !!x && x.st.total > 0) })),
+    { id: 'more', name: 'More', tagline: 'Everything else', hue: '#6b7286', subjects: [] as string[], items: withStats.filter(x => !listed.has(x.sub.name) && !lens(x)) }]
+    .filter(d => d.items.length).map(d => ({ ...d, cards: d.items.reduce((n, x) => n + x.st.total, 0) }));
+  const alwaysOn = withStats.filter(lens);
+  const resume = p.active.map(n => ({ node: n, st: nodeStats(ds, p, n) })).filter(x => x.st.due > 0).sort((a, b) => b.st.due - a.st.due).slice(0, 3).map(({ node, st }) => {
+    const g = groupById(parseNode(node).groupId);
+    return { node, name: g.name, where: sectionChain(g.section).slice(0, 2).join(' › '), due: st.due, pct: Math.round((st.known / Math.max(1, st.total)) * 100) };
+  });
+
   if (!subject) return (
     <div className="tree library">
       <h1>Library</h1>
@@ -285,25 +299,33 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       <div className="row library-actions"><button className="btn small" onClick={() => setBuilder(true)}><Icon name="plus" size={15} /> New cards or deck</button>
         {goBrowse && <button className="btn small" onClick={goBrowse} title="Every deck and card in one place, to look through and fix"><Icon name="pencil" size={15} /> Browse and edit</button>}</div>
       {builder && <Builder onClose={() => setBuilder(false)} />}
-      <div className="subject-cards">
-        {SUBJECTS.map(sub => {
-          const st = statsOf(sub.sections());
-          return (
-            <button key={sub.id} className="subject-card" onClick={() => openSubject(sub.id)}>
-              <span className="node-icon big"><Icon name={sub.icon} size={26} /></span>
-              <b>{sub.name}</b>
-              <small className="muted">{sub.blurb}</small>
-              <span className="subject-stats">{st.known}/{st.total} known{st.learning ? ` · ${st.learning} learning` : ''}{st.due ? ` · ${st.due} due` : ''}</span>
-              <span className="mini-bar"><i style={{ width: `${(st.known / Math.max(1, st.total)) * 100}%` }} /></span>
-            </button>
-          );
-        })}
-        {goDashboard && <button className="subject-card dash" onClick={goDashboard}>
-          <span className="node-icon big"><Icon name="chart" size={26} /></span>
-          <b>Dashboard</b>
-          <small className="muted">Markets, rates, inflation and the world's biggest economies, refreshed every night</small>
-        </button>}
+      {resume.length > 0 && <section className="resume">
+        <h2>Pick up where you left off</h2>
+        <div className="resume-row">{resume.map(r => (
+          <button key={r.node} className="resume-card" onClick={() => setSel(r.node)}>
+            <span className="resume-ring" style={{ background: `conic-gradient(var(--accent) ${r.pct}%, color-mix(in srgb, var(--bg) 25%, transparent) 0)` }}><i>{r.pct}%</i></span>
+            <span className="grow"><b>{r.name}</b><small>{r.where} · {r.due} due</small></span>
+          </button>))}</div>
+      </section>}
+      <div className="district-chips" role="tablist" aria-label="Districts">
+        {['All', ...districts.map(d => d.name)].map(n => <button key={n} role="tab" aria-selected={district === n} className={'chip' + (district === n ? ' on' : '')} onClick={() => setDistrict(n)}>{n}</button>)}
       </div>
+      {districts.filter(d => district === 'All' || district === d.name).map(d => (
+        <section key={d.id} className="district" style={{ ['--d' as string]: d.hue }}>
+          <div className="district-head"><h2>{d.name}</h2><span className="muted small">{d.tagline}</span><span className="muted small count">{d.cards.toLocaleString('en-US')} cards</span></div>
+          <div className="district-tiles">{d.items.map(({ sub, st }) => (
+            <button key={sub.id} className={'dtile' + (st.total >= 1000 ? ' big' : '')} onClick={() => openSubject(sub.id)}>
+              <span className="dtile-top"><span className="dtile-mark"><Icon name={sub.icon} size={18} /></span>{st.due > 0 && <b className="due-pill">{st.due} due</b>}</span>
+              <b className="dtile-name">{sub.name}</b>
+              <small className="dtile-blurb">{SHORT[sub.name] ?? sub.blurb.split(/[:.]/)[0].slice(0, 70)}</small>
+              <span className="dtile-foot"><span className="mini-bar"><i style={{ width: `${(st.known / Math.max(1, st.total)) * 100}%` }} /></span>
+                <small>{st.total.toLocaleString('en-US')} cards{st.known ? ` · ${st.known.toLocaleString('en-US')} known` : ''}{st.learning ? ` · ${st.learning} learning` : ''}</small></span>
+            </button>))}</div>
+        </section>))}
+      {district === 'All' && <section className="always-on"><span className="muted small">Always on</span>
+        {alwaysOn.map(({ sub, st }) => <button key={sub.id} className="chip" onClick={() => openSubject(sub.id)}>{sub.name}{st.due ? ` · ${st.due} due` : ''}</button>)}
+        {goDashboard && <button className="chip" onClick={goDashboard}>Dashboard · markets and rates</button>}
+      </section>}
       <p className="muted small">New subjects come from note decks (plain files in <code>geo-quest/decks/</code>) and collections (lists in <code>geo-quest/collections/</code>); each folder has a README.</p>
       {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
     </div>
