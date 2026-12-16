@@ -28,6 +28,7 @@ related: Congo, Uganda, Rwanda
 - In the Great Lakes, traditions speak of a Kitara Empire ruled by the Tembuzi and the {{Chwezi|which dynasty?}}.
 ![Approximate extent of Kitara under Wamara](commons:Kitara per D. H. Apuuli.svg)
 - Banana cultivation had come to the Great Lakes from {{Southeast Asia|which region?}}.
+![Banana](commons:Bananavarieties.jpg)
 - {{Buganda|which kingdom?}} was traditionally founded by Kintu and rose to dominate the region in the 18th century.
 ![Location of Buganda (red) in Uganda (pink)](commons:Buganda (map).png)
 - The kingdom of {{Rwanda|which country?}} formed toward the end of the 15th century from small clan states under pastoralists.

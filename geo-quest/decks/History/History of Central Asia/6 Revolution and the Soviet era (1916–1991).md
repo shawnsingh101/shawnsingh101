@@ -18,6 +18,7 @@ related: Uzbekistan, Mongolia
 - The Tajik SSR was split from the Uzbek SSR in {{1929|what year?}}.
 - The Kyrgyz SSR was established in {{1936|what year?}}.
 - The Soviets feared pan-Turkism and pan-{{Islamism|what?}}, so they divided the region.
+![Pan-Turkism](commons:Flag of the Organization of Turkic States.svg)
 - New writing systems used the {{Cyrillic|which?}} alphabet, to break links with Turkey and Iran.
 
 ## Collectivization and the war
@@ -27,6 +28,7 @@ related: Kazakhstan, Russia
 - The nuclear test sites and the {{Baikonur|which?}} Cosmodrome were located in Kazakhstan.
 - The Virgin Lands campaign began in {{1954|what year?}}.
 - The Virgin Lands campaign brought more than 300,000 settlers, mostly from {{Ukraine|which?}}, to northern Kazakhstan.
+![Kazakhstan](commons:Flag of Kazakhstan.svg)
 - The Soviet ruler who forced collectivization was {{Stalin|who?}}.
 ![Stalin during the Russian Revolution, Civil War, and Polish–Soviet War](commons:Stalin 1917-1.2.jpg)
 - During World War II, about 12 million Soviets were evacuated in {{1941|what year?}}, many to Central Asia.
@@ -43,3 +45,4 @@ related: China, Xinjiang
 - Both East Turkestan Republics were annexed by the People's Republic of China in {{1949|what year?}}.
 - The body that oversaw cotton and development in Xinjiang was the {{Xinjiang Production and Construction Corps|what?}}.
 - By 2000 about 40% of Xinjiang's people were {{Han|which?}} Chinese.
+![Han Chinese](commons:武官肖像.jpg)

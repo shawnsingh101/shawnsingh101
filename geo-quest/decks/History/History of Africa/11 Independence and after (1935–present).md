@@ -15,6 +15,7 @@ related: Africa, Libya, Algeria, Kenya
 ![Algerian War](commons:National Liberation Army Soldiers (7).jpg)
 - Portugal clung to its colonies; Guinea-Bissau (1974), Mozambique and {{Angola|which country?}} (both 1975) gained independence later.
 - The last to gain independence were Zimbabwe in 1980 and {{Namibia|which country?}} in 1990.
+![Zimbabwe](commons:Flag of Zimbabwe.svg)
 - {{Eritrea|which country?}} split from Ethiopia in 1993.
 ![Eritrean War of Independence](commons:Eritrean Independence War Map.png)
 

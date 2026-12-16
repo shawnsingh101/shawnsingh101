@@ -10,6 +10,7 @@ related: India, Nepal
 - Buddhism's founder, Siddhartha {{Gautama|which family name?}}, was born into the small Shakya republic, in modern Nepal.
 - The Buddha is also called {{Shakyamuni|what title?}}, meaning "the sage of the Shakya clan."
 - Biographies of the Buddha with legendary details were written only after {{200 BCE|when?}}.
+![The Buddha](commons:Buddha in Sarnath Museum (Dhammajak Mutra).jpg)
 - All texts agree the Buddha renounced home life as a {{shramana|what kind of ascetic?}} before attaining awakening through meditation.
 - Awakening is called {{bodhi|what?}}, and the extinguishment of suffering is called nirvana.
 - After his awakening the Buddha spent about {{45|how many?}} years teaching across the Ganges plain.

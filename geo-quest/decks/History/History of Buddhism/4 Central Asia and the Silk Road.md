@@ -13,7 +13,9 @@ related: China, Central Asia
 - The Parthian translator who worked in China around 148 CE was {{An Shigao|who?}}.
 - The Sassanian Empire tolerated Buddhism even though it was {{Zoroastrian|which religion?}}.
 - Buddhism declined in the region after the Arab conquests and the {{Ghaznavid|which?}} Empire.
+![Ghaznavid Empire](commons:Ghaznavids.jpg)
 - Buddhist texts were found at {{Dunhuang|which place?}}.
 ![Dunhuang](commons:Jiucenglou of Mogao Caves.jpg)
 - The last major Buddhist culture in Xinjiang was that of the {{Uyghurs|which people?}}.
+![Uyghurs](commons:Uyghur man in Kashgar.jpg)
 - Buddhism ceased to be a major religion in Xinjiang after its {{Islamicization|what?}}.

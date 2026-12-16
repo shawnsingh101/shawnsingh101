@@ -26,4 +26,5 @@ related: Chad, Nigeria, Sudan
 - Bornu vassalized several {{Hausa|which people?}} kingdoms in the 15th century.
 - {{Amina|who?}}'s Zazzau expanded south in the 16th century.
 - The {{Funj|which sultanate?}} Sultanate came to rule the Sudan and blocked Turco-Egyptian expansion south.
+![Sudan](commons:Flag of Sudan.svg)
 - In the 17th century the sultanates of Bagirmi, Wadai and {{Darfur|which sultanate?}} arose.

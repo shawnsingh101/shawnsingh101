@@ -23,6 +23,7 @@ related: China, Russia, Europe
 - Emperor Wuzong of Tang, who favored {{Taoism|which religion?}}, halted its growth in 845.
 ![Taoism](commons:武当山紫霄宫 (14739990839).jpg)
 - In 800 Pope Leo III crowned {{Charlemagne|who?}} emperor.
+![Pope Leo III](commons:Pope Leo III portrait – Triclinium Leoninum.jpg)
 - The ninth-century saints Cyril and {{Methodius|who?}} brought Byzantine Christianity to Eastern Europe.
 ![Cyril and Methodius](commons:Cyril Metodej.jpg)
 - The brothers devised the {{Glagolitic|which alphabet?}} alphabet to translate the Bible, and their disciples developed the Cyrillic script.

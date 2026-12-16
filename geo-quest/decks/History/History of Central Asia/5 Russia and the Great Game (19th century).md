@@ -14,6 +14,7 @@ related: Russia, Uzbekistan, Kazakhstan
 - In 1867 the governor-generalship of Russian Turkestan was set up at Tashkent, led by General {{von Kaufmann|who?}}.
 - The Transcaspian region was annexed in 1881–1885, with Generals Annenkov and {{Skobelev|who?}}.
 - The Khanates of Bukhara and Khiva remained quasi-independent as {{protectorates|what?}}.
+![Khiva](commons:View from the city walls, Khiva (4934484894).jpg)
 
 ## Rivalry with Britain
 related: Afghanistan, India
@@ -24,6 +25,7 @@ related: Afghanistan, India
 - In 1887 Russia and Britain delineated the northern border of Afghanistan.
 - The American Civil War made {{cotton|which crop?}} expensive and important in the region.
 - The railway from Krasnovodsk to Samarkand and Tashkent was the Trans-{{Caspian|which?}} Railway.
+![Trans-Caspian railway](commons:Transkaspische Eisenbahn.png)
 - Local Muslims were not full Russian citizens, and had no obligation to do {{military service|what?}}.
 
 ## China's side

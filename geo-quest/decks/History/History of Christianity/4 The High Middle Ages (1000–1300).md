@@ -12,6 +12,7 @@ related: Rome, Constantinople, Jerusalem
 - In 1095 {{Urban II|which pope?}} publicly asked European Christians to go to the aid of their brethren.
 - {{Peter the Hermit|who?}} led the disastrous People's Crusade of 1096.
 - A significant effect of the Crusades was the invention of the {{indulgence|what?}}.
+![Indulgence](commons:Apostolic Blessing and Plenary Indulgence Parchment - 1948 Oct 26, Pope Pius XII to Della Mora Antonietta (DSC 2566).jpg)
 - The Northern Crusades targeted the {{Balts|which people?}}, the last major polytheists in Europe.
 ![Dnieper Balts](commons:Baltic cultures 600-200 BC SVG.svg)
 - Pope Gregory VII pressed for an end to {{simony|what?}}, the sale of church offices.
@@ -25,10 +26,12 @@ related: France, Europe
 - Reform spread from Cluny Abbey; the Cistercians after 1098 became skilled with water wheels and {{crop rotation|what farming method?}}.
 - {{Dominic|who?}} founded the Dominican Order in 1216 and opposed Catharism.
 - In 1209 Pope Innocent III and Philip II of France began the {{Albigensian|which crusade?}} Crusade against the Cathars.
+![Albigensian Crusade](commons:Le massacre des Albigeois.jpg)
 - Pope Innocent III began the Medieval {{Inquisition|what?}}, whose most common penalty was penance.
 - The Talmud was put "on trial" in {{1239|what year?}} by Louis IX and Pope Gregory IX.
 - The {{York|which city?}} massacre of Jews in 1190 appears to have been a plot by local leaders to wipe out their debts.
 - Popes reissued the {{Sicut Judaeis|which proclamation?}}, which gave papal protection to Jews.
 - Monks searching Muslim libraries between 1150 and 1200 found the works of {{Aristotle|who?}} and Euclid.
 - Thomas {{Aquinas|who?}} resolved the conflict between faith and reason through scholasticism.
+![Thomas Aquinas](commons:St-thomas-aquinasFXD.jpg)
 - {{Gothic|which style?}} architecture began in the 12th and 13th centuries to inspire contemplation of the divine.

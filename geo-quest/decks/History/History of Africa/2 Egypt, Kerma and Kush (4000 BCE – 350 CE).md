@@ -16,6 +16,7 @@ related: Egypt, Sudan
 ![Hyksos](commons:Painting of foreign delegation in the tomb of Khnumhotep II circa 1900 BCE (Detail mentioning "Abisha the Hyksos" in hieroglyphs).jpg)
 - In 1550 BCE the 18th dynasty expelled the Hyksos and began the {{New Kingdom|which kingdom?}}.
 - The New Kingdom conquered the {{Levant|which region?}} and destroyed Kerma, bringing Nubia into the empire.
+![Nubia](commons:Rulers of Kush, Kerma Museum.jpg)
 - The New Kingdom collapsed in {{1069|what year BCE?}} BCE after drought, famine and invasions by seafaring peoples.
 
 ## Nubia and the later rulers

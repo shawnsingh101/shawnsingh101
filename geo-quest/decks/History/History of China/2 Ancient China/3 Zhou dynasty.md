@@ -6,11 +6,13 @@ Chapters follow Wikipedia's History of China article.
 
 ## Zhou dynasty
 - The Zhou dynasty ruled from {{c1::1046 BC|when?}} to {{c1::256 BC|when?}}.
+![Zhou dynasty](commons:Zhou dynasty 1000 BC.png)
 - The Zhou ruled longer than any other dynasty: about {{790|how many?}} years.
 - The Zhou claimed the {{Mandate of Heaven|what?}}: Heaven gives the right to rule to a just king and takes it from a bad one.
 ![Mandate of Heaven](commons:Dynastic Cycle.svg)
 native: 天命 Tiānmìng (Chinese)
 - The Western Zhou capital was near today's {{Xi'an|what city?}}.
+![Xi'an](commons:City wall of Xi'an 51550-Xian (27959363326).jpg)
 native: 西安 Xī'ān (Chinese)
 - After 771 BC, the Eastern Zhou ruled from {{Luoyang|what city?}}.
 ![Luoyang](commons:China Luoyang.png)

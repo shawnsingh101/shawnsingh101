@@ -19,6 +19,7 @@ related: Mongolia, Uzbekistan
 - Under Timur nomadic steppe culture fused with the settled culture of {{Iran|which?}}.
 - Timur's empire collapsed soon after his {{death|what?}}.
 - Later Central Asia split among khanates such as Khiva, Bukhara, Kokand and {{Kashgar|which?}}.
+![Kashgar](commons:Hëytgah Mosque, Kashi (20230923100109).jpg)
 
 ## The end of nomad power
 related: Central Asia
@@ -29,4 +30,5 @@ related: Central Asia
 ![Qianlong Emperor](commons:乾隆皇帝朝服像轴.png)
 - The founder of the Mughal Empire, {{Babur|who?}}, traced descent to Timur.
 - Babur's original home was the {{Fergana|which?}} Valley.
+![Fergana Valley](commons:ValleDeFerganáTopográfico en.svg)
 - Persia expanded north past the Oxus under {{Nader Shah|who?}}.

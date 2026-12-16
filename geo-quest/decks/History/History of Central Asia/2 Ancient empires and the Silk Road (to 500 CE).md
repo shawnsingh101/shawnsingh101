@@ -17,14 +17,17 @@ related: Mongolia, China, Tajikistan
 - The {{Kushan|which?}} Kingdom thrived from the 2nd century BC to the 4th century AD.
 - The Han dynasty set up the Protectorate of the Western Regions in {{60 BC|what year?}}.
 - The Parthian Empire was of Central Asian origin but adopted {{Persian-Greek|which?}} cultural traditions.
+![Parthian Empire](commons:Map of the Parthian Empire under Mithridates II.svg)
 
 ## Faiths
 related: Central Asia
 - The largest religion of Central Asia before 500 CE was {{Buddhism|which?}}, concentrated in the east.
 - Near Persia the important religion was {{Zoroastrianism|which?}}.
+![Zoroastrianism](commons:Faravahar on Fire Temple, Yazd.jpg)
 - Nestorian Christianity was only ever a {{minority|what?}} faith.
 - Manichaeism became the {{third|which place?}} largest faith.
 - A wall mural at Afrasiab shows envoys at the court of the Sogdian king of {{Samarkand|which city?}}.
 ![The Ambassadors' Painting at Afrasiab](commons:Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG)
 - Turkic expansion began in the {{6th|which?}} century.
 - The Turkic-speaking people who followed Manichaeism, Buddhism and Nestorian Christianity at Turfan were the {{Uyghurs|which people?}}.
+![Manichaeism](commons:Seal of Mani (cleaned up). Seal with figure of Mani, possibly 3rd century CE, possibly Irak. Cabinet des Médailles, Paris.jpg)

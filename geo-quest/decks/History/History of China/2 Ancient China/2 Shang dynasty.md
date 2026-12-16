@@ -6,6 +6,7 @@ Chapters follow Wikipedia's History of China article.
 
 ## Shang dynasty
 - The Shang dynasty ruled from {{c1::c. 1600 BC|when?}} to {{c1::1046 BC|when?}}.
+![Shang dynasty](commons:Shang dynasty.svg)
 - The Shang left the earliest Chinese writing, on {{oracle bones|what?}}.
 ![A Shang oracle bone](commons:Chinese oracle bone (16th-10th C BC) - BL Or. 7694.jpg)
 native: 甲骨文 jiǎgǔwén (Chinese)
