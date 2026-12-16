@@ -19,6 +19,7 @@ native: 蔡伦 Cài Lún (Chinese)
 ![Chang'an (today's Xi'an)](commons:ChinaTrip2005-110.jpg)
 native: 长安 Cháng'ān (Chinese)
 - The Eastern Han ruled from {{Luoyang|what city?}}.
+![Luoyang](commons:Longmen Grottoes 3.jpg)
 native: 洛阳 Luòyáng (Chinese)
 > Wang Mang's Xin dynasty (AD 9–23) split the Han into Western and Eastern. Most Chinese people still call themselves Han.
 
@@ -29,4 +30,5 @@ native: 汉朝 Hàn Cháo (Chinese)
 
 ## In order
 - After the Qin dynasty came the {{Han dynasty|which dynasty?}}.
+![Han dynasty](commons:Han Dynasty 2 BC (cropped).svg)
 native: 汉朝 Hàn Cháo (Chinese)

@@ -14,12 +14,14 @@ related: France, Normandy, Île-de-France
 ## Rise of the monarchy
 related: France, Paris, Cluny
 - In 987 {{Hugh Capet|who?}} became "King of the Franks", founding the Capetian dynasty.
+![Hugh Capet](commons:SceauHuguesCapet (cropped).PNG)
 - Capet had his son {{Robert the Pious|who?}} crowned during his own lifetime to secure the succession.
 ![The abbey of Cluny](commons:Clocher abbaye cluny 2.JPG)
 - Under King Philip I the launch of the {{First Crusade|which crusade?}} began, in 1095.
 ![Godfrey of Bouillon](commons:Godfrey of Bouillon, holding a pollaxe. (Manta Castle, Cuneo, Italy).jpg)
 - From the reign of {{Louis VI|which king?}} (1108–37) royal authority became more accepted, with the help of Abbot Suger.
 - In 1137 Abbot Suger arranged the marriage of Louis VII and {{Eleanor of Aquitaine|who?}}, which made Louis duke of Aquitaine.
+![Eleanor of Aquitaine](commons:Gisant d'Aliénor d'Aquitaine à l'abbaye de Fontevraud.jpg)
 native: Eleanor of Aquitaine = Aliénor d'Aquitaine (French)
 - After the marriage was annulled, Eleanor married Henry Fitzempress, duke of Normandy, who two years later became king of {{England|which kingdom?}}.
 
@@ -31,6 +33,7 @@ related: France, England, Bouvines
 ![The Battle of Bouvines](commons:Bataille de Bouvines gagnee par Philippe Auguste.jpg)
 - The Church called the Albigensian Crusade against heretics in the south, and as a result southern France was largely absorbed into the {{royal domain|what?}}.
 - France became truly centralized under {{Louis IX|which king?}} (1226–70), later called Saint Louis, whose Conseil du Roi was the forerunner of the Parlement.
+![Louis IX of France](commons:Saintlouis (cropped).jpg)
 - Louis IX's two crusades, the Seventh and the Eighth, were both {{failures|what outcome?}}; he died during the Eighth.
 - {{Philip IV|which king?}} the Fair (1285–1314) ended the Knights Templar, established the Parlement of Paris, and was so powerful that he could name popes.
 - During the reign of Philip IV the papacy was moved to {{Avignon|which city?}}, and all the popes of the time were French.

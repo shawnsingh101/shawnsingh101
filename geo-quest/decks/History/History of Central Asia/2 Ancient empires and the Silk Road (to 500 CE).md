@@ -9,9 +9,11 @@ related: Mongolia, China, Tajikistan
 - The first steppe empire, a model for later ones, was the {{Xiongnu|which?}} Empire.
 - Both the Median and {{Achaemenid|which?}} empires ruled parts of Central Asia.
 - Alexander the Great founded {{Alexandria Eschate|which city?}}, "Alexandria the Furthest," in 329 BC in modern Tajikistan.
+![Alexandria Eschate](commons:EuthydemusI.jpg)
 - In 250 BC Bactria seceded from the Seleucids as the {{Greco-Bactrian|which?}} Kingdom.
 ![Tetradrachm of Eucratides](commons:Tetradrachm Eukratides.jpg)
 - The Indo-Greek Kingdom pioneered {{Greco-Buddhism|what?}}.
+![Greco-Buddhism](commons:Gandhara Buddha (tnm).jpeg)
 - The {{Kushan|which?}} Kingdom thrived from the 2nd century BC to the 4th century AD.
 - The Han dynasty set up the Protectorate of the Western Regions in {{60 BC|what year?}}.
 - The Parthian Empire was of Central Asian origin but adopted {{Persian-Greek|which?}} cultural traditions.

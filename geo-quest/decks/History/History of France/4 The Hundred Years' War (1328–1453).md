@@ -14,6 +14,7 @@ related: France, England, Aquitaine
 ![The capture of King John II at Poitiers](commons:Capture Jean II.jpg)
 - By the Treaty of Troyes in 1420, the English king {{Henry V|which king?}} was made heir to the French king Charles VI.
 - The nationalism awakened by the war's hardships is said to be embodied by {{Joan of Arc|who?}}, a peasant girl who led forces against the English.
+![Joan of Arc (painting)](commons:JoanOfArcLarge.jpeg)
 native: Joan of Arc = Jeanne d'Arc (French)
 - Charles VII created the first French {{standing army|what?}} and used cannons to win at Formigny in 1450.
 - The last battle of the war, in 1453, was fought at {{Castillon|where?}}; the English kept only Calais and the Channel Islands.

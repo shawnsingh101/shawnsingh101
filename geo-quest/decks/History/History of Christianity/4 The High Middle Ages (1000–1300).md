@@ -13,6 +13,7 @@ related: Rome, Constantinople, Jerusalem
 - {{Peter the Hermit|who?}} led the disastrous People's Crusade of 1096.
 - A significant effect of the Crusades was the invention of the {{indulgence|what?}}.
 - The Northern Crusades targeted the {{Balts|which people?}}, the last major polytheists in Europe.
+![Dnieper Balts](commons:Baltic cultures 600-200 BC SVG.svg)
 - Pope Gregory VII pressed for an end to {{simony|what?}}, the sale of church offices.
 - The Investiture Controversy pitted Pope Gregory VII against Emperor {{Henry IV|who?}}.
 - A papal bull of 1059 gave the {{College of Cardinals|what?}} the right to elect popes.

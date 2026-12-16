@@ -39,6 +39,7 @@ related: Versailles, France
 ![Louis XIV on horseback](commons:Ruiterportret Lodewijk XIV.jpg)
 native: Louis XIV = Louis XIV (French)
 - In May 1682 the royal court moved to the Palace of {{Versailles|which palace?}}, where Louis made the nobility live and controlled them with pensions and privileges.
+![Royal Opera of Versailles](commons:Opéra du château de Versailles - vue de la salle - DSC 0970.jpg)
 - Louis XIV's Edict of {{Fontainebleau|which edict?}} in 1685 ordered the destruction of all Protestant churches and schools and prompted a large Protestant exodus.
 - In the Franco-Dutch War the Dutch stopped the French invasion by {{flooding|what?}} polders after breaking dykes.
 - The War of the Spanish Succession began in 1701 when Louis's grandson {{Philip of Anjou|who?}} became king of Spain as Philip V.

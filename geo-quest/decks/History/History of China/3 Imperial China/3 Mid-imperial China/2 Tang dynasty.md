@@ -26,4 +26,5 @@ native: 唐朝 Táng Cháo (Chinese)
 
 ## In order
 - After the Sui dynasty came the {{Tang dynasty|which dynasty?}}.
+![Tang Dynasty (band)](commons:Tang Dynasty playing in Xian.JPG)
 native: 唐朝 Táng Cháo (Chinese)

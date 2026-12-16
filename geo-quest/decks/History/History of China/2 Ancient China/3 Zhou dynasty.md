@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of China article.
 - The Zhou dynasty ruled from {{c1::1046 BC|when?}} to {{c1::256 BC|when?}}.
 - The Zhou ruled longer than any other dynasty: about {{790|how many?}} years.
 - The Zhou claimed the {{Mandate of Heaven|what?}}: Heaven gives the right to rule to a just king and takes it from a bad one.
+![Mandate of Heaven](commons:Dynastic Cycle.svg)
 native: 天命 Tiānmìng (Chinese)
 - The Western Zhou capital was near today's {{Xi'an|what city?}}.
 native: 西安 Xī'ān (Chinese)
@@ -48,4 +49,5 @@ native: 秦 Qín (Chinese)
 ![China in the Spring and Autumn period](commons:China 2b.jpg)
 native: 春秋 Chūnqiū (Chinese)
 - In the {{Warring States period|which period?}}, seven states fought until Qin won.
+![Warring States period](commons:EN-WarringStatesAll260BCE.jpg)
 native: 战国 Zhànguó (Chinese)

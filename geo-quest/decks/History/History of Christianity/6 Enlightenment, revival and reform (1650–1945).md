@@ -9,6 +9,7 @@ related: Europe, United States
 - Protestants had argued for religious {{toleration|what?}} for 200 years, and secular thinkers began advocating it by the 1690s.
 - {{Pietism|what movement?}} began within Lutheranism as a reaction to rationalism.
 - The First Great {{Awakening|what?}} was a revival of the 1700s in the Thirteen Colonies.
+![Second Great Awakening](commons:Camp meeting of the Methodists in N. America J. Milbert del M. Dubourg sculp (cropped).jpg)
 - John {{Wesley|who?}}, influenced by Moravians, began open-air preaching that led to the Methodist church.
 - Radical revolutionaries sought the dechristianization of France during the {{French Revolution|what?}}.
 - The Second Great Awakening produced {{Mormonism|which religion?}} and the Holiness movement.
@@ -19,6 +20,7 @@ related: Europe, United States
 related: Europe, Africa, Germany
 - Quakers, Methodists, Presbyterians and Baptists wrote against the {{slave trade|what?}} in the 18th century.
 - The Moravians and the {{Quakers|which group?}} opposed slavery and worked for abolition.
+![Quakers](commons:Religious denominations of the world - comprising a general view of the origin, history, and condition of the various sects of Christians, the Jews, and Mahometans, as well as the pagan forms of (14761837356).jpg)
 - Nineteenth-century missionaries translated the Bible into local languages and produced the first {{grammars|what?}} and dictionaries.
 - Fundamentalist Christianity arose in the early {{1900s|which period?}} as a reaction against modern rationalism.
 - The {{World Council of Churches|what?}} was formed in 1938.

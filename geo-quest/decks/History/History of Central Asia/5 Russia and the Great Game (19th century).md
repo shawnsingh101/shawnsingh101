@@ -18,6 +18,7 @@ related: Russia, Uzbekistan, Kazakhstan
 ## Rivalry with Britain
 related: Afghanistan, India
 - The rivalry between Russia and Britain over Central Asia was called the {{Great Game|what?}}.
+![Great Game](commons:Stanfords Map of Western Asia.jpg)
 - Britain feared Russia would threaten {{British India|which?}}.
 - The rivalry ensured {{Afghanistan|which country?}} stayed independent as a buffer state.
 - In 1887 Russia and Britain delineated the northern border of Afghanistan.

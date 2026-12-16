@@ -13,7 +13,9 @@ related: France, Vietnam, Algeria, Egypt
 - In 1956 France, Britain and Israel attacked Egypt after Nasser nationalized the {{Suez Canal|which canal?}}.
 ![Port Said from the air](commons:Port Said from air.jpg)
 - The Suez Crisis ended when {{Eisenhower|which president?}} forced a ceasefire, and France largely disengaged from the Middle East.
+![Dwight D. Eisenhower](commons:Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg)
 - The Algerian War of Independence ended with the {{Évian Accords|which accords?}} in 1962.
+![Évian Accords](commons:Évian Accords.jpg)
 - The wave of immigration after Algerian independence included both Pieds-Noirs and the {{Harkis|which group?}}, Muslims who had supported France.
 
 ## De Gaulle's Fifth Republic
