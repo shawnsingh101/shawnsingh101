@@ -30,6 +30,7 @@ related: Pretoria, South Africa
 - Musk's mother, Maye, was born in {{Canada|which country?}}, which gave him Canadian citizenship from birth.
 - After his parents divorced, Musk chose to live with his father because the family had an {{encyclopedia|which reference books?}} set and a computer.
 - At ten Musk taught himself to program from the user manual of the {{VIC-20|which computer?}}.
+![Commodore VIC-20](commons:Commodore-VIC-20-FL.jpg)
 - At twelve Musk sold his game {{Blastar|which game?}} to a magazine for about $500.
 - Musk attended {{Pretoria Boys High School|which school?}}, from which he graduated.
 ![Pretoria Boys High School](commons:PBHS-facade.jpg)
@@ -53,11 +54,15 @@ related: Zip2, PayPal, X.com, Peter Thiel
 related: SpaceX, Falcon 1, Starlink, NASA
 - Musk founded {{SpaceX|which company?}} in May 2002 with $100 million of his earnings, and became its CEO and chief engineer.
 - Musk first tried to buy cheap rockets from {{Russian|which country's?}} companies, making two unsuccessful trips to Moscow, before deciding to build his own.
-- After three attempts, the {{Falcon 1|which rocket?}} reached orbit in 2008, after two failures that nearly bankrupted Musk.
+- After three attempts, the {{Falcon 1|which rocket?}} reached orbit in 2008, after three failures that nearly bankrupted Musk.
+![Falcon 1](commons:Falcon 1 Flight.jpg)
 - In 2008 NASA gave SpaceX a $1.6 billion contract to carry cargo to the {{International Space Station|which station?}} with its Falcon 9 and Dragon.
 - In 2015 SpaceX landed the first stage of a Falcon 9 on a land platform, a step toward {{reusable|what kind of?}} rockets.
+![Falcon 9](commons:SpaceX Demo-2 Launch (NHQ202005300044) (cropped).jpg)
 - SpaceX's 2020 Demo-2 flight was the first time a {{private company|what kind of organization?}} put astronauts into orbit and docked a crewed spacecraft with the ISS.
+![Falcon 9 with Endeavour launches](commons:SpaceX Demo-2 Launch (NHQ202005300044).jpg)
 - SpaceX's Falcon Heavy test flight in 2018 carried Musk's personal {{Tesla Roadster|which car?}} as a dummy payload.
+![Falcon Heavy](commons:Roman Space Telescope launch - FH focus.jpg)
 - SpaceX's {{Starlink|which network?}}, begun in 2015, is a constellation of low-orbit satellites for Internet access, and by May 2025 over 7,600 were operating.
 ![Starlink satellites launching](commons:Starlink Mission (47926144123).jpg)
 - During the Russian invasion of Ukraine, Musk provided free Starlink service to Ukraine, but in 2023 refused to activate it over {{Crimea|which region?}} to aid an attack, citing fears of a nuclear response.
@@ -66,6 +71,7 @@ related: SpaceX, Falcon 1, Starlink, NASA
 related: Tesla, Inc., Neuralink, The Boring Company
 - Musk led the 2004 Series A funding round of {{Tesla|which company?}}, founded in 2003 by Martin Eberhard and Marc Tarpenning, and became its CEO in 2008.
 - Tesla's first car, the {{Roadster|which car?}}, delivered from 2008, was the first mass-production all-electric car to use lithium-ion battery cells.
+![Tesla Roadster (2008 - 2012)](commons:Roadster San Diego.jpg)
 - A 2009 settlement with Tesla co-founder Martin {{Eberhard|whom?}} named Musk as a co-founder of Tesla alongside him.
 - In 2016 Tesla bought {{SolarCity|which company?}}, founded by Musk's cousins, for $2 billion; shareholders sued, saying it mainly benefited Musk, and a court ruled in Musk's favor in 2022.
 - In 2016 Musk co-founded {{Neuralink|which company?}}, which aims to connect the human brain to AI with implanted devices, and which has faced claims of animal cruelty over monkey deaths.
@@ -87,6 +93,7 @@ also in: Sam Altman, OpenAI's models
 related: Twitter, X Corp., Parag Agrawal
 - In October 2022 Musk bought {{Twitter|which company?}} for about $44 billion, having first tried to back out of the deal.
 - As soon as he bought Twitter, Musk fired its CEO, {{Parag Agrawal|whom?}}, and became CEO himself.
+![Parag Agrawal](commons:ParagAgrawal.png)
 - Under Musk, Twitter began charging monthly subscriptions for the "blue {{check|what?}}".
 - In 2023 Musk renamed Twitter {{X|what?}}, using the domain he had bought back from PayPal.
 - Critics say that after Musk lessened content moderation, {{hate speech|what?}} and misinformation increased on X.

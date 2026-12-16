@@ -125,7 +125,7 @@ as of: December 2026
 - In July 2025 the US Defense Department gave Google a $200 million contract for military AI, along with Anthropic, OpenAI and {{xAI|which company?}}.
 
 ## Power and data centers
-- In September 2026 Google announced $13 billion of AI investment in {{Finland|which country?}}, where the cool climate lowers the cost of cooling data centers.
+- In September 2026 Google announced $15 billion of AI investment in {{Finland|which country?}}, where the cool climate lowers the cost of cooling data centers.
 as of: December 2026
 - In March 2026 Google signed a White House pledge to pay for the {{new electricity|what?}} needed to power its data centers.
 as of: December 2026
