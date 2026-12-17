@@ -55,6 +55,7 @@ related: Italy, Florence
   listed A to Z; one set of progress).
 - **`shelves: Music, Philosophy`** (front matter): the deck is also listed in those subjects, under "Music: people" (one set of
   progress). Used by People, where each life is filed once but belongs to several subjects.
+- **`after: Deck title`** (front matter): the deck stays locked until half of the deck with that title (same subject) is known. For stages: stage 2 says `after: Stage 1 …`, stage 3 says `after: Stage 2 …`. Without it, `depth: deep` waits on the core deck beside it.
 - **`depth: deep`** (front matter): a deck of deep cuts; it unlocks once half of the deck beside it is known.
 - **Lines before the first heading** are the deck's intro; several lines make a summary page (books you've read).
 - **`also in: Philadelphia, New Jersey`** (right after a card): the card also shows in the decks with those titles (one
