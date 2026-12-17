@@ -185,6 +185,7 @@ Everyone in People: their face, where they were born (with the flag of the time)
 - Q180251 Paddy Chayefsky
 - Q312751 Charlie Kaufman
 - Q53834 Kiyoshi Kurosawa
+- Q8006 Akira Kurosawa
 
 ## Cuban Revolution
 - Q11256 Fidel Castro
