@@ -160,7 +160,7 @@ Never commit copyrighted sources or the owner's notes (the repo is public); writ
 New topics start as a proposal (ROADMAP.md).
 
 1. Work on the development branch; never push to `main`.
-2. Bump the version in `package.json` and add a line at the top of `src/changelog.ts` (what the person will notice).
+2. Bump the version in `package.json` and add a line at the top of `src/changelog.ts` (what the person will notice). Never use an apostrophe inside that line (it is a single-quoted string, and one breaks the build and the deploy); run `npm run build` after editing it.
    That line is the release record; README.md gets no per-version section.
 3. **Check by kind of change:**
    - **Content only** (decks, collections, equations, guides): `npm run audit`. No build, sweep or screenshots.
