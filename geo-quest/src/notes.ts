@@ -81,7 +81,7 @@ export function parseRecall(text: string): Recall {
   return { steps, anyOrder, ...(lang ? { lang, code: LANG_CODE[lang.toLowerCase()] } : {}) };
 }
 export interface Practice { starter: string; cases: { input: string; output: string | null }[]; check: string; solution: string }
-export interface Deck { file: string; id: string; title: string; subject: string; path: string[]; intro: string | null; eras: string[]; schools: string[]; deep: boolean;
+export interface Deck { file: string; id: string; title: string; subject: string; path: string[]; intro: string | null; eras: string[]; schools: string[]; deep: boolean; after: string | null;
   lesson: string | null;                     // a `:::lesson … :::` block: a short read that comes before the cards
   objectives: string[]; chapter: string | null; // Security+ tags (src/secplus.ts): exam objectives, study-guide chapter
   follows: string[]; checked: string | null; // a live topic: the Wikipedia articles the weekly briefing reads, and when it last did
@@ -347,7 +347,7 @@ export function parseDeck(file: string, text: string): Deck {
     });
   }
   // The intro keeps its lines (a book's summary page has paragraphs); `depth: deep` marks a deck of deep cuts.
-  return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, schools, deep: meta.depth === 'deep', lesson,
+  return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, schools, deep: meta.depth === 'deep', after: meta.after?.trim() || null, lesson,
     objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null,
     cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), shownIn: (meta['shown in'] ?? '').split(',').map(s => s.trim()).filter(Boolean),
     anchors: ANCHORS.filter(k => meta[k]).map(k => ({ key: k, value: meta[k] })), ...(meta.icon ? { icon: meta.icon } : {}), cards };
@@ -453,8 +453,8 @@ export function registerNotes(): Place[] {
     const secs = d.subject === 'History' && d.path.length ? [d.subject, ...historyPrefix(d.path[0]), ...d.path] : [d.subject, ...d.path];
     for (const sec of secs) chain.push(claimSection(sec, chain.length ? chain[chain.length - 1] : null));
     const gid = 'n-' + d.id;
-    // Deep cuts unlock once half of the core deck beside them (same folder, not deep) is known.
-    const core = d.deep ? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/') && d.title.startsWith(x.title)) ?? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/')) : undefined;
+    // Deep cuts unlock once half of the core deck beside them (same folder, not deep) is known; `after: Deck title` names the deck to wait for instead (stages: 2 waits for 1, 3 for 2).
+    const core = d.after ? DECKS.find(x => x.title === d.after && x.subject === d.subject) : d.deep ? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/') && d.title.startsWith(x.title)) ?? DECKS.find(x => !x.deep && x.subject === d.subject && x.path.join('/') === d.path.join('/')) : undefined;
     if (!GROUPS.some(g => g.id === gid)) GROUPS.push({ id: gid, section: chain[chain.length - 1], name: d.title, layer: 'note', topics: [{ id: 'notes', name: 'Cards', icon: (d.icon ?? 'book') as IconName }], note: d.intro ?? undefined, ...(d.device ? { device: true } : {}), ...(core ? { requires: `n-${core.id}/notes` } : {}),
       ...(d.lesson ? { lesson: d.lesson } : {}), ...(d.objectives.length || d.chapter ? { secplus: { objectives: d.objectives, chapter: d.chapter } } : {}), ...(d.anchors.length ? { anchors: d.anchors } : {}) });
     for (const { id, card } of d.cards) out.push({ id, layer: 'note', group: gid, name: card.context ?? d.title, capitals: [], capitalAnswer: null, card, deckTitle: d.title, deckPath: [d.subject, ...d.path], native: card.native.length ? card.native : undefined, species: card.species } as unknown as Place);

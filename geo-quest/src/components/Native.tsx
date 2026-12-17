@@ -58,18 +58,32 @@ function speak(text: string, code?: string): boolean {
 /** Says a name in its own language (the device voice only), for cards that speak on flipping. Silent if the device has no voice for it. */
 export const speakNative = (text: string, code?: string) => speak(text, code);
 
+// Autoplay's reading. Three things used to make "the card waits for the voice" unreliable: (1) cancelling the last card's voice
+// fires its end/error event a moment later, which told the new card the voice was done while it was still talking; (2) a
+// browser can drop the utterance object before it ends, so no end event ever comes (the card then waits forever or, with
+// the old code, was cut off); (3) `cancel()` straight before `speak()` can swallow the new utterance. So: only the newest
+// reading may report its end, the utterance is held until it ends, and a timer based on its length is the backstop.
+let reading = 0;
+let held: SpeechSynthesisUtterance | null = null;
 export function speakAnswer(text: string, rate: number, onEnd: () => void): boolean {
   if (!('speechSynthesis' in window) || !text.trim()) return false;
   const v = bestVoice('en-US') ?? bestVoice('en');
   const u = new SpeechSynthesisUtterance(text);
   u.lang = v?.lang ?? 'en-US'; if (v) u.voice = v;
   u.rate = Math.min(2, Math.max(0.8, 0.9 + (rate - 1) * 0.25));
-  u.onend = onEnd; u.onerror = onEnd;
+  const me = ++reading;
+  let over = false, backstop: ReturnType<typeof setTimeout>;
+  const finish = () => { if (over || me !== reading) return; over = true; clearTimeout(backstop); held = null; onEnd(); };
+  u.onend = finish;
+  u.onerror = e => { if (e.error === 'canceled' || e.error === 'interrupted') return; finish(); }; // a cancel is us stopping it, not it finishing
+  held = u;
+  // Longest it could plausibly take: about 8 characters a second at normal rate, plus slack. Past that, move on.
+  backstop = setTimeout(finish, (text.length / (8 * u.rate)) * 1000 + 6000);
   speechSynthesis.cancel();
-  speechSynthesis.speak(u);
+  setTimeout(() => { if (me === reading && !over) speechSynthesis.speak(u); }, 60);
   return true;
 }
-export const stopSpeaking = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); };
+export const stopSpeaking = () => { reading++; held = null; if ('speechSynthesis' in window) speechSynthesis.cancel(); };
 
 function play(urls: string[], fallback: () => void) {
   if (!urls.length) return fallback();
