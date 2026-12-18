@@ -729,33 +729,6 @@
    "admin1": "Tigray Region"
   },
   {
-   "id": "Q178835",
-   "layer": "site",
-   "name": "Baalbek",
-   "group": "u-icons",
-   "lon": 36.209,
-   "lat": 34.006,
-   "image": "Temple of Bacchus.jpg",
-   "wiki": "Baalbek",
-   "whsId": "294",
-   "country": "Q822",
-   "countryName": "Lebanon",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #294 · Baalbek-Hermel Governorate, Lebanon",
-   "native": [
-    {
-     "name": "بعلبك",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q787753"
-   ],
-   "admin1": "Baalbek-Hermel Governorate"
-  },
-  {
    "id": "Q203197",
    "layer": "site",
    "name": "Kandy",
@@ -792,6 +765,33 @@
     "Q190716"
    ],
    "admin1": "Central Province"
+  },
+  {
+   "id": "Q178835",
+   "layer": "site",
+   "name": "Baalbek",
+   "group": "u-icons",
+   "lon": 36.209,
+   "lat": 34.006,
+   "image": "Temple of Bacchus.jpg",
+   "wiki": "Baalbek",
+   "whsId": "294",
+   "country": "Q822",
+   "countryName": "Lebanon",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #294 · Baalbek-Hermel Governorate, Lebanon",
+   "native": [
+    {
+     "name": "بعلبك",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q787753"
+   ],
+   "admin1": "Baalbek-Hermel Governorate"
   },
   {
    "id": "Q62378",
@@ -1094,6 +1094,33 @@
    "admin1": "England"
   },
   {
+   "id": "Q29317",
+   "layer": "site",
+   "name": "Bagan",
+   "group": "u-icons",
+   "lon": 94.86,
+   "lat": 21.172,
+   "image": "Old Bagan, Myanmar, Bagan plains at sunset.jpg",
+   "wiki": "Bagan",
+   "whsId": "1588",
+   "country": "Q836",
+   "countryName": "Myanmar",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1588 · Mandalay Region, Myanmar",
+   "native": [
+    {
+     "name": "ပုဂံ",
+     "lang": "Burmese",
+     "code": "my"
+    }
+   ],
+   "admin1Ids": [
+    "Q119494"
+   ],
+   "admin1": "Mandalay Region"
+  },
+  {
    "id": "Q5724",
    "layer": "site",
    "name": "Anuradhapura",
@@ -1162,7 +1189,7 @@
    "id": "Q200200",
    "layer": "site",
    "name": "Assur",
-   "group": "u-icons",
+   "group": "u-as",
    "lon": 43.263,
    "lat": 35.457,
    "image": "Ashur (Qal'at Sherqat)-115188.jpg",
@@ -1191,31 +1218,24 @@
    "admin1": "Saladin Governorate"
   },
   {
-   "id": "Q29317",
+   "id": "Q214944",
    "layer": "site",
-   "name": "Bagan",
+   "name": "Göbekli Tepe",
    "group": "u-as",
-   "lon": 94.86,
-   "lat": 21.172,
-   "image": "Old Bagan, Myanmar, Bagan plains at sunset.jpg",
-   "wiki": "Bagan",
-   "whsId": "1588",
-   "country": "Q836",
-   "countryName": "Myanmar",
+   "lon": 38.922,
+   "lat": 37.223,
+   "image": "Göbekli Tepe, Urfa.jpg",
+   "wiki": "Göbekli_Tepe",
+   "whsId": "1572",
+   "country": "Q43",
+   "countryName": "Türkiye",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1588 · Mandalay Region, Myanmar",
-   "native": [
-    {
-     "name": "ပုဂံ",
-     "lang": "Burmese",
-     "code": "my"
-    }
-   ],
+   "facts": "UNESCO World Heritage Site #1572 · Şanlıurfa Province, Türkiye",
    "admin1Ids": [
-    "Q119494"
+    "Q388469"
    ],
-   "admin1": "Mandalay Region"
+   "admin1": "Şanlıurfa Province"
   },
   {
    "id": "Q172613",
@@ -1290,26 +1310,6 @@
     "Q241119"
    ],
    "admin1": "Khuzestan Province"
-  },
-  {
-   "id": "Q214944",
-   "layer": "site",
-   "name": "Göbekli Tepe",
-   "group": "u-as",
-   "lon": 38.922,
-   "lat": 37.223,
-   "image": "Göbekli Tepe, Urfa.jpg",
-   "wiki": "Göbekli_Tepe",
-   "whsId": "1572",
-   "country": "Q43",
-   "countryName": "Türkiye",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1572 · Şanlıurfa Province, Türkiye",
-   "admin1Ids": [
-    "Q388469"
-   ],
-   "admin1": "Şanlıurfa Province"
   },
   {
    "id": "Q223589",
@@ -1629,6 +1629,27 @@
    "admin1": "Northern Ireland"
   },
   {
+   "id": "Q47721",
+   "layer": "site",
+   "name": "Prambanan",
+   "group": "u-as",
+   "lon": 110.491,
+   "lat": -7.752,
+   "image": "Prambanan Complex 1.jpg",
+   "wiki": "Prambanan",
+   "whsId": "642",
+   "country": "Q252",
+   "countryName": "Indonesia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #642 · Central Java, Yogyakarta, Indonesia",
+   "admin1Ids": [
+    "Q3557",
+    "Q3741"
+   ],
+   "admin1": "Central Java, Yogyakarta"
+  },
+  {
    "id": "Q179883",
    "layer": "site",
    "name": "Aeolian Islands",
@@ -1654,27 +1675,6 @@
     "Q1460"
    ],
    "admin1": "Sicily"
-  },
-  {
-   "id": "Q47721",
-   "layer": "site",
-   "name": "Prambanan",
-   "group": "u-as",
-   "lon": 110.491,
-   "lat": -7.752,
-   "image": "Prambanan Complex 1.jpg",
-   "wiki": "Prambanan",
-   "whsId": "642",
-   "country": "Q252",
-   "countryName": "Indonesia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #642 · Central Java, Yogyakarta, Indonesia",
-   "admin1Ids": [
-    "Q3557",
-    "Q3741"
-   ],
-   "admin1": "Central Java, Yogyakarta"
   },
   {
    "id": "Q180274",
@@ -2015,6 +2015,34 @@
    "admin1": "Karlovac County, Lika-Senj County"
   },
   {
+   "id": "Q190048",
+   "layer": "site",
+   "name": "Tassili n'Ajjer",
+   "group": "u-af",
+   "lon": 9,
+   "lat": 25.667,
+   "image": "Tassili Desert Algeria.jpg",
+   "wiki": "Tassili_n'Ajjer",
+   "whsId": "179",
+   "country": "Q262",
+   "countryName": "Algeria",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #179 · Illizi Province, Djanet Province, Algeria",
+   "native": [
+    {
+     "name": "طاسيلي ناجر",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q233659",
+    "Q77101547"
+   ],
+   "admin1": "Illizi Province, Djanet Province"
+  },
+  {
    "id": "Q26732",
    "layer": "site",
    "name": "Hampi",
@@ -2095,34 +2123,6 @@
     "Q617375"
    ],
    "admin1": "Hiroshima Prefecture"
-  },
-  {
-   "id": "Q190048",
-   "layer": "site",
-   "name": "Tassili n'Ajjer",
-   "group": "u-af",
-   "lon": 9,
-   "lat": 25.667,
-   "image": "Tassili Desert Algeria.jpg",
-   "wiki": "Tassili_n'Ajjer",
-   "whsId": "179",
-   "country": "Q262",
-   "countryName": "Algeria",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #179 · Illizi Province, Djanet Province, Algeria",
-   "native": [
-    {
-     "name": "طاسيلي ناجر",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q233659",
-    "Q77101547"
-   ],
-   "admin1": "Illizi Province, Djanet Province"
   },
   {
    "id": "Q192518",
@@ -3221,6 +3221,33 @@
    "admin1": "Southern Region"
   },
   {
+   "id": "Q715124",
+   "layer": "site",
+   "name": "Teide National Park",
+   "group": "u-eu",
+   "lon": -16.643,
+   "lat": 28.276,
+   "image": "Roque Cinchado und Teide (Zuschnitt).jpg",
+   "wiki": "Teide_National_Park",
+   "whsId": "1258",
+   "country": "Q29",
+   "countryName": "Spain",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1258 · Canary Islands, Spain",
+   "native": [
+    {
+     "name": "Parque Nacional del Teide",
+     "lang": "Spanish",
+     "code": "es"
+    }
+   ],
+   "admin1Ids": [
+    "Q5813"
+   ],
+   "admin1": "Canary Islands"
+  },
+  {
    "id": "Q273456",
    "layer": "site",
    "name": "Omo River",
@@ -3279,33 +3306,6 @@
     "Q44821"
    ],
    "admin1": "Santa Cruz Province"
-  },
-  {
-   "id": "Q715124",
-   "layer": "site",
-   "name": "Teide National Park",
-   "group": "u-eu",
-   "lon": -16.643,
-   "lat": 28.276,
-   "image": "Roque Cinchado und Teide (Zuschnitt).jpg",
-   "wiki": "Teide_National_Park",
-   "whsId": "1258",
-   "country": "Q29",
-   "countryName": "Spain",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1258 · Canary Islands, Spain",
-   "native": [
-    {
-     "name": "Parque Nacional del Teide",
-     "lang": "Spanish",
-     "code": "es"
-    }
-   ],
-   "admin1Ids": [
-    "Q5813"
-   ],
-   "admin1": "Canary Islands"
   },
   {
    "id": "Q308893",
@@ -4041,6 +4041,33 @@
    "admin1": "Podkarpackie Voivodeship"
   },
   {
+   "id": "Q504315",
+   "layer": "site",
+   "name": "Simien Mountains National Park",
+   "group": "u-af",
+   "lon": 38.067,
+   "lat": 13.183,
+   "image": "Semien Mountains 02.jpg",
+   "wiki": "Simien_Mountains_National_Park",
+   "whsId": "9",
+   "country": "Q115",
+   "countryName": "Ethiopia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #9 · Amhara Region, Ethiopia",
+   "native": [
+    {
+     "name": "ሰሜን ብሄራዊ ፓርክ",
+     "lang": "Amharic",
+     "code": "am"
+    }
+   ],
+   "admin1Ids": [
+    "Q203009"
+   ],
+   "admin1": "Amhara Region"
+  },
+  {
    "id": "Q201428",
    "layer": "site",
    "name": "Palace of Fontainebleau",
@@ -4177,33 +4204,6 @@
     "Q2003"
    ],
    "admin1": "Newfoundland and Labrador"
-  },
-  {
-   "id": "Q504315",
-   "layer": "site",
-   "name": "Simien Mountains National Park",
-   "group": "u-af",
-   "lon": 38.067,
-   "lat": 13.183,
-   "image": "Semien Mountains 02.jpg",
-   "wiki": "Simien_Mountains_National_Park",
-   "whsId": "9",
-   "country": "Q115",
-   "countryName": "Ethiopia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #9 · Amhara Region, Ethiopia",
-   "native": [
-    {
-     "name": "ሰሜን ብሄራዊ ፓርክ",
-     "lang": "Amharic",
-     "code": "am"
-    }
-   ],
-   "admin1Ids": [
-    "Q203009"
-   ],
-   "admin1": "Amhara Region"
   },
   {
    "id": "Q244952",
@@ -4494,6 +4494,34 @@
    "admin1": "Sotavento Islands"
   },
   {
+   "id": "Q328577",
+   "layer": "site",
+   "name": "Taï National Park",
+   "group": "u-af",
+   "lon": -7.12,
+   "lat": 5.75,
+   "image": "Taï National Park (24148248710).jpg",
+   "wiki": "Taï_National_Park",
+   "whsId": "195",
+   "country": "Q1008",
+   "countryName": "Ivory Coast",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #195 · Bas-Sassandra District, Montagnes District, Ivory Coast",
+   "native": [
+    {
+     "name": "parc national de Taï",
+     "lang": "French",
+     "code": "fr"
+    }
+   ],
+   "admin1Ids": [
+    "Q20980352",
+    "Q20980366"
+   ],
+   "admin1": "Bas-Sassandra District, Montagnes District"
+  },
+  {
    "id": "Q391338",
    "layer": "site",
    "name": "Wood Buffalo National Park",
@@ -4636,34 +4664,6 @@
    "capitals": [],
    "capitalAnswer": null,
    "facts": "UNESCO World Heritage Site #185 · Seychelles"
-  },
-  {
-   "id": "Q328577",
-   "layer": "site",
-   "name": "Taï National Park",
-   "group": "u-af",
-   "lon": -7.12,
-   "lat": 5.75,
-   "image": "Taï National Park (24148248710).jpg",
-   "wiki": "Taï_National_Park",
-   "whsId": "195",
-   "country": "Q1008",
-   "countryName": "Ivory Coast",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #195 · Bas-Sassandra District, Montagnes District, Ivory Coast",
-   "native": [
-    {
-     "name": "parc national de Taï",
-     "lang": "French",
-     "code": "fr"
-    }
-   ],
-   "admin1Ids": [
-    "Q20980352",
-    "Q20980366"
-   ],
-   "admin1": "Bas-Sassandra District, Montagnes District"
   },
   {
    "id": "Q464004",
@@ -4902,6 +4902,26 @@
    "admin1": "Jujuy Province"
   },
   {
+   "id": "Q202845",
+   "layer": "site",
+   "name": "Tongariro National Park",
+   "group": "u-oc",
+   "lon": 175.583,
+   "lat": -39.2,
+   "image": "Tongariro Mahuia River n.jpg",
+   "wiki": "Tongariro_National_Park",
+   "whsId": "421",
+   "country": "Q664",
+   "countryName": "New Zealand",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #421 · Manawatū-Whanganui Region, New Zealand",
+   "admin1Ids": [
+    "Q139907"
+   ],
+   "admin1": "Manawatū-Whanganui Region"
+  },
+  {
    "id": "Q679568",
    "layer": "site",
    "name": "Purnululu National Park",
@@ -5015,26 +5035,6 @@
     "Q210896"
    ],
    "admin1": "Cusco Department, Madre de Dios Department"
-  },
-  {
-   "id": "Q202845",
-   "layer": "site",
-   "name": "Tongariro National Park",
-   "group": "u-oc",
-   "lon": 175.583,
-   "lat": -39.2,
-   "image": "Tongariro Mahuia River n.jpg",
-   "wiki": "Tongariro_National_Park",
-   "whsId": "421",
-   "country": "Q664",
-   "countryName": "New Zealand",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #421 · Manawatū-Whanganui Region, New Zealand",
-   "admin1Ids": [
-    "Q139907"
-   ],
-   "admin1": "Manawatū-Whanganui Region"
   },
   {
    "id": "Q752181",

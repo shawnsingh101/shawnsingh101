@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-18",
+  "id": "L-Q907112-president",
+  "name": "President of Transnistria",
+  "field": "name",
+  "from": "Vadim Krasnoselsky",
+  "to": "Vitali Neagu"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "L-Q907112-presidentelect",
+  "name": "Vitali Neagu",
+  "field": "removed",
+  "from": "Vitali Neagu",
+  "to": null
+ },
+ {
+  "date": "2026-12-18",
+  "id": "Q503433",
+  "name": "Toubkal",
+  "field": "name",
+  "from": "Jbel Toubkal",
+  "to": "Toubkal"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "Q215138",
+  "name": "Fitz Roy",
+  "field": "name",
+  "from": "Mount Fitz Roy",
+  "to": "Fitz Roy"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "Q756244",
+  "name": "Tupungato",
+  "field": "name",
+  "from": "Tupungato Volcano",
+  "to": "Tupungato"
+ },
+ {
   "date": "2026-12-16",
   "id": "S-OH-junior",
   "name": "Junior senator from Ohio",

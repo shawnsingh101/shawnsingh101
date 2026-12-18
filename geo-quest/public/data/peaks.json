@@ -404,6 +404,26 @@
    "admin1": "Northern Territory"
   },
   {
+   "id": "Q82613",
+   "layer": "peak",
+   "name": "Krakatoa",
+   "group": "m-icons",
+   "lon": 105.423,
+   "lat": -6.102,
+   "image": "Krakatoa NasaWorldWind 2000.jpg",
+   "wiki": "Krakatoa",
+   "elevation": 813,
+   "country": "Q252",
+   "countryName": "Indonesia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "813 m · Lampung, Indonesia",
+   "admin1Ids": [
+    "Q2110"
+   ],
+   "admin1": "Lampung"
+  },
+  {
    "id": "Q1374",
    "layer": "peak",
    "name": "Matterhorn",
@@ -430,26 +450,6 @@
     "Q1222"
    ],
    "admin1": "Canton of Valais, Aosta Valley"
-  },
-  {
-   "id": "Q82613",
-   "layer": "peak",
-   "name": "Krakatoa",
-   "group": "m-icons",
-   "lon": 105.423,
-   "lat": -6.102,
-   "image": "Krakatoa NasaWorldWind 2000.jpg",
-   "wiki": "Krakatoa",
-   "elevation": 813,
-   "country": "Q252",
-   "countryName": "Indonesia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "813 m · Lampung, Indonesia",
-   "admin1Ids": [
-    "Q2110"
-   ],
-   "admin1": "Lampung"
   },
   {
    "id": "Q229107",
@@ -1697,7 +1697,7 @@
   {
    "id": "Q503433",
    "layer": "peak",
-   "name": "Jbel Toubkal",
+   "name": "Toubkal",
    "group": "m-af",
    "lon": -7.916,
    "lat": 31.062,
@@ -1917,6 +1917,26 @@
    "admin1": "Oruro Department"
   },
   {
+   "id": "Q200935",
+   "layer": "peak",
+   "name": "Huascarán",
+   "group": "m-am",
+   "lon": -77.6,
+   "lat": -9.117,
+   "image": "Huascaran norte.JPG",
+   "wiki": "Huascarán",
+   "elevation": 6768,
+   "country": "Q419",
+   "countryName": "Peru",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "6,768 m · Cordillera Blanca · Áncash Department, Peru",
+   "admin1Ids": [
+    "Q205089"
+   ],
+   "admin1": "Áncash Department"
+  },
+  {
    "id": "Q217142",
    "layer": "peak",
    "name": "Snowdon",
@@ -1986,26 +2006,6 @@
     "han": "五台山",
     "pinyin": "Wǔtái Shān"
    }
-  },
-  {
-   "id": "Q200935",
-   "layer": "peak",
-   "name": "Huascarán",
-   "group": "m-am",
-   "lon": -77.6,
-   "lat": -9.117,
-   "image": "Huascaran norte.JPG",
-   "wiki": "Huascarán",
-   "elevation": 6768,
-   "country": "Q419",
-   "countryName": "Peru",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "6,768 m · Cordillera Blanca · Áncash Department, Peru",
-   "admin1Ids": [
-    "Q205089"
-   ],
-   "admin1": "Áncash Department"
   },
   {
    "id": "Q494645",
@@ -2085,6 +2085,26 @@
    "admin1": "Argeș County"
   },
   {
+   "id": "Q847323",
+   "layer": "peak",
+   "name": "Rinjani",
+   "group": "m-as",
+   "lon": 116.467,
+   "lat": -8.417,
+   "image": "Gunung Rinjani dari Jalur Sembalun.jpg",
+   "wiki": "Mount_Rinjani",
+   "elevation": 3726,
+   "country": "Q252",
+   "countryName": "Indonesia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "3,726 m · West Nusa Tenggara, Indonesia",
+   "admin1Ids": [
+    "Q5062"
+   ],
+   "admin1": "West Nusa Tenggara"
+  },
+  {
    "id": "Q1514176",
    "layer": "peak",
    "name": "Mount Yamantau",
@@ -2161,7 +2181,7 @@
    "countryName": "Colombia",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "4,276 m · Cordillera Central · Nariño Department, Colombia",
+   "facts": "4,276 m · Andes · Nariño Department, Colombia",
    "admin1Ids": [
     "Q230217"
    ],
@@ -2214,26 +2234,6 @@
     "Q2772"
    ],
    "admin1": "Jambi, West Sumatra"
-  },
-  {
-   "id": "Q847323",
-   "layer": "peak",
-   "name": "Rinjani",
-   "group": "m-as",
-   "lon": 116.467,
-   "lat": -8.417,
-   "image": "Gunung Rinjani dari Jalur Sembalun.jpg",
-   "wiki": "Mount_Rinjani",
-   "elevation": 3726,
-   "country": "Q252",
-   "countryName": "Indonesia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "3,726 m · West Nusa Tenggara, Indonesia",
-   "admin1Ids": [
-    "Q5062"
-   ],
-   "admin1": "West Nusa Tenggara"
   },
   {
    "id": "Q123782",
@@ -2362,7 +2362,7 @@
   {
    "id": "Q215138",
    "layer": "peak",
-   "name": "Mount Fitz Roy",
+   "name": "Fitz Roy",
    "group": "m-am",
    "lon": -73.043,
    "lat": -49.271,
@@ -2611,6 +2611,26 @@
    "admin1": "Northern District"
   },
   {
+   "id": "Q578862",
+   "layer": "peak",
+   "name": "Pico Cristóbal Colón",
+   "group": "m-am",
+   "lon": -73.687,
+   "lat": 10.838,
+   "image": "Pico Cristobal Colon.jpg",
+   "wiki": "Pico_Cristóbal_Colón",
+   "elevation": 5775,
+   "country": "Q739",
+   "countryName": "Colombia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "5,775 m · Sierra Nevada de Santa Marta · Magdalena Department, Colombia",
+   "admin1Ids": [
+    "Q199910"
+   ],
+   "admin1": "Magdalena Department"
+  },
+  {
    "id": "Q737859",
    "layer": "peak",
    "name": "Mount Karisimbi",
@@ -2713,26 +2733,6 @@
     "Q272784"
    ],
    "admin1": "La Paz Department"
-  },
-  {
-   "id": "Q578862",
-   "layer": "peak",
-   "name": "Pico Cristóbal Colón",
-   "group": "m-am",
-   "lon": -73.687,
-   "lat": 10.838,
-   "image": "Pico Cristobal Colon.jpg",
-   "wiki": "Pico_Cristóbal_Colón",
-   "elevation": 5775,
-   "country": "Q739",
-   "countryName": "Colombia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "5,775 m · Sierra Nevada de Santa Marta · Magdalena Department, Colombia",
-   "admin1Ids": [
-    "Q199910"
-   ],
-   "admin1": "Magdalena Department"
   },
   {
    "id": "Q1050238",
@@ -2936,7 +2936,7 @@
   {
    "id": "Q756244",
    "layer": "peak",
-   "name": "Tupungato Volcano",
+   "name": "Tupungato",
    "group": "m-am",
    "lon": -69.77,
    "lat": -33.359,

@@ -513,20 +513,6 @@
    ]
   },
   {
-   "id": "Q920070",
-   "layer": "range",
-   "name": "Coast Mountains",
-   "image": "Rannikkovuoret sijainti.png",
-   "lon": -125.258,
-   "lat": 51.375,
-   "wiki": "Coast_Mountains",
-   "group": "m-ranges",
-   "nameThe": "the Coast Mountains",
-   "facts": "Canada",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q929910",
    "layer": "range",
    "name": "Brooks Range",
@@ -537,6 +523,20 @@
    "group": "m-ranges",
    "nameThe": "the Brooks Range",
    "facts": "Canada, United States",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
+   "id": "Q920070",
+   "layer": "range",
+   "name": "Coast Mountains",
+   "image": "Rannikkovuoret sijainti.png",
+   "lon": -125.258,
+   "lat": 51.375,
+   "wiki": "Coast_Mountains",
+   "group": "m-ranges",
+   "nameThe": "the Coast Mountains",
+   "facts": "Canada",
    "capitals": [],
    "capitalAnswer": null
   },
@@ -1091,16 +1091,16 @@
    "capitalAnswer": null
   },
   {
-   "id": "Q1132302",
+   "id": "Q143014",
    "layer": "range",
-   "name": "Cordillera Real",
-   "image": "Cordillera Real e Isla de la Luna en el Lago Titicaca - La Paz - Bolivia.jpg",
-   "lon": -67.167,
-   "lat": -17,
-   "wiki": "Cordillera_Real_(Bolivia)",
+   "name": "Cordillera Oriental (Colombia)",
+   "image": "Vallecojines.jpg",
+   "lon": -73,
+   "lat": 6,
+   "wiki": "Cordillera_Oriental_(Colombia)",
    "group": "m-ranges2",
-   "nameThe": "the Cordillera Real",
-   "facts": "Bolivia",
+   "nameThe": "the Cordillera Oriental (Colombia)",
+   "facts": "Colombia",
    "capitals": [],
    "capitalAnswer": null
   },
@@ -1115,6 +1115,20 @@
    "group": "m-ranges2",
    "nameThe": "the Mackenzie Mountains",
    "facts": "Canada",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
+   "id": "Q1132302",
+   "layer": "range",
+   "name": "Cordillera Real",
+   "image": "Cordillera Real e Isla de la Luna en el Lago Titicaca - La Paz - Bolivia.jpg",
+   "lon": -67.167,
+   "lat": -17,
+   "wiki": "Cordillera_Real_(Bolivia)",
+   "group": "m-ranges2",
+   "nameThe": "the Cordillera Real",
+   "facts": "Bolivia",
    "capitals": [],
    "capitalAnswer": null
   },
@@ -1147,20 +1161,6 @@
     "han": "塔尔巴哈台山",
     "pinyin": "Tǎ'ěrbāhātái Shān"
    }
-  },
-  {
-   "id": "Q143014",
-   "layer": "range",
-   "name": "Cordillera Oriental (Colombia)",
-   "image": "Vallecojines.jpg",
-   "lon": -73,
-   "lat": 6,
-   "wiki": "Cordillera_Oriental_(Colombia)",
-   "group": "m-ranges2",
-   "nameThe": "the Cordillera Oriental (Colombia)",
-   "facts": "Colombia",
-   "capitals": [],
-   "capitalAnswer": null
   },
   {
    "id": "Q1195285",
@@ -1255,20 +1255,6 @@
    ]
   },
   {
-   "id": "Q4794486",
-   "layer": "range",
-   "name": "Cordillera Oriental (Peru)",
-   "image": "Andes del Perú.png",
-   "lon": -74.517,
-   "lat": -10.433,
-   "wiki": "Cordillera_Oriental_(Peru)",
-   "group": "m-ranges2",
-   "nameThe": "the Cordillera Oriental (Peru)",
-   "facts": "Peru",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q8463325",
    "layer": "range",
    "name": "Cordillera Occidental",
@@ -1278,6 +1264,20 @@
    "wiki": "Cordillera_Occidental_(Peru)",
    "group": "m-ranges2",
    "nameThe": "the Cordillera Occidental",
+   "facts": "Peru",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
+   "id": "Q4794486",
+   "layer": "range",
+   "name": "Cordillera Oriental (Peru)",
+   "image": "Andes del Perú.png",
+   "lon": -74.517,
+   "lat": -10.433,
+   "wiki": "Cordillera_Oriental_(Peru)",
+   "group": "m-ranges2",
+   "nameThe": "the Cordillera Oriental (Peru)",
    "facts": "Peru",
    "capitals": [],
    "capitalAnswer": null
@@ -1339,6 +1339,27 @@
    ]
   },
   {
+   "id": "Q26955",
+   "layer": "range",
+   "name": "Sierra Nevada (Spain)",
+   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
+   "lon": -3.311,
+   "lat": 37.053,
+   "wiki": "Sierra_Nevada_(Spain)",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Nevada (Spain)",
+   "facts": "Spain",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "Sierra Nevada",
+     "lang": "Spanish",
+     "code": "es"
+    }
+   ]
+  },
+  {
    "id": "Q216593",
    "layer": "range",
    "name": "Lesser Caucasus",
@@ -1366,27 +1387,6 @@
      "name": "Փոքր Կովկաս",
      "lang": "Armenian",
      "code": "hy"
-    }
-   ]
-  },
-  {
-   "id": "Q26955",
-   "layer": "range",
-   "name": "Sierra Nevada (Spain)",
-   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
-   "lon": -3.311,
-   "lat": 37.053,
-   "wiki": "Sierra_Nevada_(Spain)",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Nevada (Spain)",
-   "facts": "Spain",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "Sierra Nevada",
-     "lang": "Spanish",
-     "code": "es"
     }
    ]
   },
