@@ -23,7 +23,7 @@ import { LessonReader } from '../components/Lesson';
 import { StudyBar, HowItWorks } from './Home';
 import { DISTRICT_BANNERS } from '../banners';
 import { commonsUrl } from '../data';
-import { ArtHeader } from '../components/ArtHeader';
+import { Cover } from '../components/Cover';
 import { SkillTree, thinkerSummary } from '../components/SkillTree';
 import { ThinkerPhoto } from '../components/ThinkerPhoto';
 import { faceTitle, thinkerOfDeck } from '../philosophyTree';
@@ -333,9 +333,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       </div>
       {districts.filter(d => district === 'All' || district === d.name).map(d => (
         <section key={d.id} className="district" style={{ ['--d' as string]: d.hue }}>
-          {DISTRICT_BANNERS[d.id]
-            ? <ArtHeader art={DISTRICT_BANNERS[d.id]} color={d.hue}><h2>{d.name}</h2><span className="tagline">{d.tagline}</span><span className="count">{d.cards.toLocaleString('en-US')} cards</span></ArtHeader>
-            : <div className="district-head"><h2>{d.name}</h2><span className="tagline">{d.tagline}</span><span className="count">{d.cards.toLocaleString('en-US')} cards</span></div>}
+          <Cover id={d.id} def={DISTRICT_BANNERS[d.id]} color={d.hue}><h2>{d.name}</h2><span className="tagline">{d.tagline}</span><span className="count">{d.cards.toLocaleString('en-US')} cards</span></Cover>
           <div className="district-tiles">{d.items.map(({ sub, st }) => (
             <button key={sub.id} className={'dtile' + (st.total >= 1000 ? ' big' : '')} onClick={() => openSubject(sub.id)}>
               <span className="dtile-top"><span className="dtile-mark"><Icon name={sub.icon} size={18} /></span>{st.due > 0 && <b className="due-pill">{st.due} due</b>}</span>
