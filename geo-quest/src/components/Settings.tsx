@@ -88,24 +88,6 @@ export function Settings() {
   return (
     <div className="menu settings">
       <div className="set-list">
-        <Switch k="sound" icon="sound" label="Sound effects" />
-        <Switch k="music" icon="music" label="Music" />
-        {s.music && <Switch k="musicFolk" icon="music" label="Folk music for Russian and Chinese" hint="While you study Russian or Chinese (words or poems), the music is a soft folk-style piece in plucked strings, made as it plays and never the same twice" />}
-        <Switch k="speakLang" icon="sound" label="Say language words when a card flips" hint="In Languages decks, the device's voice says the word as soon as you flip the card (if it has a voice for that language)" />
-        <Switch k="gamify" icon="star" label="XP, levels & streaks" />
-        <Switch k="pictures" icon="image" label="Pictures" />
-        <Switch k="locks" icon="lock" label="Skill locks" hint="Deeper decks open once you know half the basics" />
-        <Switch k="nativeNames" icon="globe" label="Names in their own language" hint="Deutschland, 日本, Ελλάδα after each answer" />
-        <Switch k="targetBox" icon="target" label="Target brackets on the map" hint="With ✓ / ✗ after map answers" />
-      </div>
-      <div className="set-list">
-        <Opener icon="theme" label="Theme" value={label(THEMES, s.theme)} onClick={() => setPop('theme')} />
-        <Opener icon="plus" label="New cards per day" value={String(s.newPerDay)} onClick={() => setPop('new')} />
-        <Opener icon="map" label="“Find it on the map” questions" value={label(MAP_MODES, s.mapMode)} onClick={() => setPop('map')} />
-        <Opener icon="play" label="Autoplay" value={`${s.autoSpeed.toFixed(2).replace(/0$/, '')}×`} onClick={() => setPop('auto')} />
-        <Opener icon="sliders" label="Question types" value={s.kindsOff.length ? `${s.kindsOff.length} off` : 'All on'} onClick={() => setPop('types')} />
-        <Opener icon="music" label="Sound lab" value={labCount ? `${labCount} changed` : 'Defaults'} onClick={() => setPop('lab')} />
-        <Opener icon="pencil" label="Editing on GitHub" value={getToken() ? 'Set up' : 'Not set up'} onClick={() => setPop('github')} />
         <div className="set-drop">
           <button className="set-row" aria-haspopup="menu" aria-expanded={backup} onClick={() => setBackup(!backup)}>
             <Icon name="save" size={18} />
@@ -124,6 +106,26 @@ export function Settings() {
             e.target.value = '';
           }} />
         </div>
+      </div>
+      <div className="set-list">
+        <Switch k="sound" icon="sound" label="Sound effects" />
+        <Switch k="music" icon="music" label="Music" />
+        {s.music && <Switch k="musicFolk" icon="music" label="Folk music for Russian and Chinese" hint="While you study Russian or Chinese (words or poems), the music is a soft folk-style piece in plucked strings, made as it plays and never the same twice" />}
+        <Switch k="speakLang" icon="sound" label="Say language words when a card flips" hint="In Languages decks, the device's voice says the word as soon as you flip the card (if it has a voice for that language)" />
+        <Switch k="gamify" icon="star" label="XP, levels & streaks" />
+        <Switch k="pictures" icon="image" label="Pictures" />
+        <Switch k="locks" icon="lock" label="Skill locks" hint="Deeper decks open once you know half the basics" />
+        <Switch k="nativeNames" icon="globe" label="Names in their own language" hint="Deutschland, 日本, Ελλάδα after each answer" />
+        <Switch k="targetBox" icon="target" label="Target brackets on the map" hint="With ✓ / ✗ after map answers" />
+      </div>
+      <div className="set-list">
+        <Opener icon="theme" label="Theme" value={label(THEMES, s.theme)} onClick={() => setPop('theme')} />
+        <Opener icon="plus" label="New cards per day" value={String(s.newPerDay)} onClick={() => setPop('new')} />
+        <Opener icon="map" label="“Find it on the map” questions" value={label(MAP_MODES, s.mapMode)} onClick={() => setPop('map')} />
+        <Opener icon="play" label="Autoplay" value={`${s.autoSpeed.toFixed(2).replace(/0$/, '')}×`} onClick={() => setPop('auto')} />
+        <Opener icon="sliders" label="Question types" value={s.kindsOff.length ? `${s.kindsOff.length} off` : 'All on'} onClick={() => setPop('types')} />
+        <Opener icon="music" label="Sound lab" value={labCount ? `${labCount} changed` : 'Defaults'} onClick={() => setPop('lab')} />
+        <Opener icon="pencil" label="Editing on GitHub" value={getToken() ? 'Set up' : 'Not set up'} onClick={() => setPop('github')} />
       </div>
       <p className="muted small">Intelligence Quest v{VERSION.version} · build {VERSION.commit} · Facts: <a href="https://www.wikidata.org" target="_blank" rel="noreferrer">Wikidata</a> (CC0) · Photos & flags: Wikimedia Commons · Map & Interstates: Natural Earth · Sounds: <a href="https://kenney.nl" target="_blank" rel="noreferrer">Kenney</a> (CC0) · Gurbani recordings: Sehaj Path readers, from the <a href="https://huggingface.co/datasets/Gurbani-AI-sevadaar/gurbani-sehaj-path-v3-pangati" target="_blank" rel="noreferrer">Gurbani-AI-sevadaar dataset</a> (CC BY-NC-SA 4.0, non-commercial)</p>
 

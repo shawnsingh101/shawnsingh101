@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { BRANCH, BRANCHES, ERA_BANNERS, THINKERS, faceTitle, thinkerOfDeck, type Thinker } from '../philosophyTree';
 import { commonsUrl } from '../data';
 import { DECKS } from '../notes';
-import { DISTRICT_BANNERS, SUBJECT_BANNERS, type Banner } from '../banners';
+import { BAND_BANNERS, DISTRICT_BANNERS, SUBJECT_BANNERS, type Banner } from '../banners';
 import { DISTRICTS, SUBJECTS } from '../subjects';
 import { cardsForNode, groupById, groupsShownIn, nodeId, sectionAndDescendants, sectionChain, shuffle } from '../cards';
 import { getProgress, isUnlocked, nodeStats, skipped, update, useProgress } from '../srs';
@@ -75,7 +75,7 @@ function people(): N[] {
 
 const PHILO = 'Philosophy';
 /** Subjects shown as a tree (with a Skill tree | List switch). */
-export const TREE_SUBJECTS = [PHILO, 'Art', 'Music', 'Literature', 'Critical theory', 'International relations', 'Psychology', 'Sociology', 'Political thought', 'Government', 'Science'];
+export const TREE_SUBJECTS = [PHILO, 'Art', 'Music', 'Literature', 'Critical theory', 'International relations', 'Psychology', 'Sociology', 'Political thought', 'Government', 'Science', 'History', 'Math', 'Games', 'Film', 'Religion', 'Economics', 'Anthropology', 'Poetry', 'Architecture', 'Computer science', 'Artificial intelligence', 'Cybersecurity', 'Home systems', 'Food & drink', 'Books', 'Life', 'Policy', 'Foreign Service'];
 const PALETTE = ['#c4684a', '#4a86c5', '#8a5bc8', '#d9a441', '#3f9a8c', '#5b6f8f', '#b5527a', '#6f9a3f'];
 
 function philosophySpec(): Spec {
@@ -121,7 +121,7 @@ function genericSpec(subject: string): Spec {
   for (const g of groups.values()) { const k = key(g.band); if (!g.mine && g.person && (sizes.get(k) ?? 0) < 3 && [...groups.values()].filter(x => key(x.band) === k).every(x => !x.mine)) g.band = 'More people'; else g.band = display.get(k)!; }
   const bands = [...new Set([...groups.values()].map(g => g.band))];
   const base = SUBJECT_BANNERS[subject] ?? DISTRICT_BANNERS[DISTRICTS.find(x => x.subjects.includes(subject))?.id ?? ''];
-  const eras = bands.map((name, i) => ({ name, span: '', hue: PALETTE[i % PALETTE.length], banner: base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }, cover: `band-${subject}-${name}` }));
+  const eras = bands.map((name, i) => ({ name, span: '', hue: PALETTE[i % PALETTE.length], banner: BAND_BANNERS[subject + '/' + name] ?? (base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }), cover: `band-${subject}-${name}` }));
   const nodes: N[] = [...groups.values()].map(g => ({ id: subject + ':' + g.label, label: g.label, wiki: g.person ? g.label : '', person: g.person, icon: g.icon, parent: null, also: [], color: eras[bands.indexOf(g.band)].hue, branch: g.band, era: bands.indexOf(g.band), decks: g.decks.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })), x: 0, y: 0 }));
   eras.forEach((e, i) => { const n = nodes.filter(x => x.era === i).length; const ps = nodes.filter(x => x.era === i && x.person).length; e.span = ps === n ? `${n} ${n === 1 ? 'person' : 'people'}` : ps === 0 ? `${n} ${n === 1 ? 'topic' : 'topics'}` : `${n} people and topics`; });
   return { subject, links: false, nodes, eras, branches: eras.map(e => ({ id: e.name, name: e.name, color: e.hue })) };

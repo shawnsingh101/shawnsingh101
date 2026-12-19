@@ -1688,3 +1688,20 @@ body { overflow-x: clip; }
 .cover-wrap.bleed .cover-text h2 { font-size: 2.1rem; }
 .cover-wrap.bleed .cover-btn { right: max(.7rem, calc((100vw - 1100px) / 2 + .7rem)); }
 @media (min-width: 900px) { .cover-wrap.bleed .cover { min-height: 300px; } }
+
+/* Me: the wheel (one wedge per subject, grouped by district). */
+.me-wheel { padding: .4rem .2rem; }
+.me-wheel svg { max-width: 640px; display: block; margin: 0 auto; }
+.me-wheel .ring { fill: none; stroke: var(--line); stroke-dasharray: 2 4; }
+.me-wheel .track { fill: color-mix(in srgb, var(--line) 55%, transparent); }
+.me-wheel .bar { opacity: .85; }
+.me-wheel .memtick { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+.me-wheel .dist { fill: none; stroke-width: 5; stroke-linecap: butt; opacity: .9; }
+.me-wheel .wedge { cursor: pointer; }
+.me-wheel .wedge:hover .track, .me-wheel .wedge.on .track { fill: color-mix(in srgb, var(--line) 100%, transparent); }
+.me-wheel .wedge.on .bar { opacity: 1; }
+.me-wheel .wicon { overflow: visible; pointer-events: none; }
+.me-wheel .wicon svg { display: block; margin: 0; }
+.me-wheel .cn { font-size: 11.5px; font-weight: 700; fill: var(--ink); font-family: Georgia, serif; }
+.me-wheel .cv { font-size: 30px; font-weight: 700; fill: var(--ink); }
+.me-wheel .cs { font-size: 11px; fill: var(--muted); }

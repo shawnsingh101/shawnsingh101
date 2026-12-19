@@ -62,6 +62,27 @@ Alexander Wendt (done), John Mearsheimer (done), James Fearon (done), Stephen Wa
 From Betts's course (ROADMAP *War, Peace, and Strategy*, plan B): Richard K. Betts, Robert Jervis, Michael Walzer, Robert Gilpin,
 Michael Doyle, John Mueller, Scott Sagan, Robert Pape, Martha Crenshaw, Stephen Biddle (all todo)
 
+### 12b Syllabus thinkers (from Betts's GU4895 syllabus, read from the owner's Drive 2026-12-19; built in this order)
+About 170 authors appear; these are the ones worth a person deck. The rest stay book cards. Each batch is 4-5 people (Life in
+`decks/People/12 International relations scholars/`, Ideas in `decks/International relations/1 Major thinkers/`). Skipped here
+because they are built or queued elsewhere: Machiavelli, Hobbes, Kant, Lenin, Marx, Weber, Fukuyama, Mead (other tracks).
+- **S1** Robert Jervis, Richard K. Betts, Michael Walzer, Robert Gilpin, Michael Doyle (todo)
+- **S2** John Mueller, Scott Sagan, Robert Pape, Martha Crenshaw, Stephen Biddle (todo)
+- **S3** Bernard Brodie, Herman Kahn, Daniel Ellsberg, Henry Kissinger, Lawrence Freedman (todo)
+- **S4** Colin Gray, Barry Posen, Stephen Van Evera, Jack Snyder, Jack Levy (todo)
+- **S5** Graham Allison, Eliot Cohen, Geoffrey Blainey, Richard Ned Lebow, Norman Angell (todo)
+- **S6** Steven Pinker, Erica Chenoweth, Gene Sharp, Reinhold Niebuhr, Joshua Goldstein (todo)
+- **S7** Strategists: Thucydides, Sun Tzu, Clausewitz, Mahan, Julian Corbett (todo; replaces the group below)
+- **S8** Roberta Wohlstetter, Fred Iklé, Andrew Krepinevich, Stephen Rosen, Caitlin Talmadge (todo)
+- **S9** Martin van Creveld, John Keegan, Michael Howard, Cathal Nolan, Barbara Tuchman (todo)
+- **S10** Rose McDermott, Jon Western, Benjamin Valentino, Chaim Kaufmann, Radha Kumar (todo)
+- **S11** Robert Kagan, Robert D. Kaplan, Michael Beckley, Yan Xuetong, Keren Yarhi-Milo (todo)
+- **S12** Kenneth Pollack, Dale Copeland, Colin Kahl, Elizabeth Kier, Erik Gartzke (todo)
+- **S13** Stanley Hoffmann, Inis Claude, Klaus Knorr, Glenn Snyder, Stanislav Andreski (todo)
+- **S14** Edward Mansfield, Dani Rodrik, Henry Farrell, Ethan Kapstein, Anne-Marie Slaughter (todo)
+- **S15** Matthew Kroenig, Vipin Narang, Michael Krepon, Bruce Blair, Fred Kaplan (todo)
+- **S16** David Galula, John Nagl, Carter Malkasian, Douglas Porch, Andrew Mack (todo)
+
 ### 13 Strategists (new group, from Betts's course)
 Thucydides, Sun Tzu, Carl von Clausewitz, Alfred Thayer Mahan (all todo)
 
