@@ -23,7 +23,8 @@ import { LessonReader } from '../components/Lesson';
 import { StudyBar, HowItWorks } from './Home';
 import { DISTRICT_BANNERS } from '../banners';
 import { commonsUrl } from '../data';
-import { SkillTree } from '../components/SkillTree';
+import { ArtHeader } from '../components/ArtHeader';
+import { SkillTree, thinkerSummary } from '../components/SkillTree';
 import { ThinkerPhoto } from '../components/ThinkerPhoto';
 import { faceTitle, thinkerOfDeck } from '../philosophyTree';
 import { Rich } from '../components/Code';
@@ -36,7 +37,7 @@ const DECK_BY_GROUP = new Map(DECKS.map(d => ['n-' + d.id, d]));
 function philosopherOf(groupId: string) { const d = DECK_BY_GROUP.get(groupId); if (!d || (d.subject !== 'Philosophy' && !d.shelves.includes('Philosophy'))) return null; const t = thinkerOfDeck(d.title, d.path); return t ? { wiki: faceTitle(t), name: t.label } : null; }
 
 type StartAuto = (spec: { nodes?: string[]; cards?: CardRef[]; quiz?: QuizSpec }) => void;
-function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto }: { ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto }) {
+function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto, onSwitch }: { onSwitch?: (n: string) => void; ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto }) {
   const p = useProgress();
   const { groupId, topic } = parseNode(node);
   const g = groupById(groupId);
@@ -48,6 +49,7 @@ function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto }: { ds
   const [building, setBuilding] = useState(false);
   const [publishing, setPublishing] = useState(false);
   const deck = groupId.startsWith('n-') ? DECKS.find(d => 'n-' + d.id === groupId) : undefined;
+  const who = deck && deck.shelves && (deck.subject === 'Philosophy' || deck.shelves.includes('Philosophy')) ? thinkerSummary(deck.title, deck.path) : null;
   const toggle = () => {
     update(x => { x.active = x.active.includes(node) ? x.active.filter(a => a !== node) : [...x.active, node]; });
     if (p.settings.sound && !active) sounds.level();
@@ -57,7 +59,12 @@ function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto }: { ds
     <div className="sheet" role="dialog">
       {reading && g.lesson && <LessonReader title={g.name} text={g.lesson} secplus={g.secplus} anchors={g.anchors} onClose={() => setReading(false)} onStudy={unlocked ? study : undefined} />}
       <button className="btn ghost close icon-btn" onClick={onClose} aria-label="Close"><Icon name="x" /></button>
-      <div className="node-head"><span className="node-icon"><Icon name={slot.icon} size={22} /></span><div><h2>{g.name}</h2><p className="muted">{slot.name}</p></div></div>
+      {who ? <>
+        <div className="node-head"><ThinkerPhoto wiki={who.wiki} name={who.label} size={72} className="st-card-photo" /><div><h2>{g.name}</h2><p className="muted">{slot.name}</p>
+          <div className="node-sub"><span className="st-pill" style={{ background: who.color }}>{who.branch}</span><span className="muted small">{who.era}</span></div></div></div>
+        {(who.from || who.also.length > 0) && <p className="muted small">{who.from && <>Came from {who.from}. </>}{who.also.length > 0 && <>Also shaped by {who.also.join(', ')}.</>}</p>}
+        {who.decks.length > 1 && onSwitch && <div className="node-sibs">{who.decks.map(d => <button key={d.node} className={'chip' + (d.node === node ? ' on' : '')} onClick={() => onSwitch(d.node)}>{d.title.replace(/^[^:]*:\s*/, '')}</button>)}</div>}
+      </> : <div className="node-head"><span className="node-icon"><Icon name={slot.icon} size={22} /></span><div><h2>{g.name}</h2><p className="muted">{slot.name}</p></div></div>}
       <div className="node-stats">
         <div><b>{s.started}</b><span>started</span></div>
         <div><b>{s.known}</b><span>known</span></div>
@@ -326,8 +333,9 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       </div>
       {districts.filter(d => district === 'All' || district === d.name).map(d => (
         <section key={d.id} className="district" style={{ ['--d' as string]: d.hue }}>
-          <div className={'district-head' + (DISTRICT_BANNERS[d.id] ? ' with-banner' : '')} style={DISTRICT_BANNERS[d.id] ? { backgroundImage: `url("${commonsUrl(DISTRICT_BANNERS[d.id].file, 1400)}")`, backgroundPosition: `center ${DISTRICT_BANNERS[d.id].focus * 100}%` } : undefined} title={DISTRICT_BANNERS[d.id]?.title}>
-            <h2>{d.name}</h2><span className="tagline">{d.tagline}</span><span className="count">{d.cards.toLocaleString('en-US')} cards</span></div>
+          {DISTRICT_BANNERS[d.id]
+            ? <ArtHeader art={DISTRICT_BANNERS[d.id]} color={d.hue}><h2>{d.name}</h2><span className="tagline">{d.tagline}</span><span className="count">{d.cards.toLocaleString('en-US')} cards</span></ArtHeader>
+            : <div className="district-head"><h2>{d.name}</h2><span className="tagline">{d.tagline}</span><span className="count">{d.cards.toLocaleString('en-US')} cards</span></div>}
           <div className="district-tiles">{d.items.map(({ sub, st }) => (
             <button key={sub.id} className={'dtile' + (st.total >= 1000 ? ' big' : '')} onClick={() => openSubject(sub.id)}>
               <span className="dtile-top"><span className="dtile-mark"><Icon name={sub.icon} size={18} /></span>{st.due > 0 && <b className="due-pill">{st.due} due</b>}</span>
@@ -342,7 +350,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
         {goDashboard && <button className="chip" onClick={goDashboard}>Dashboard · markets and rates</button>}
       </section>}
       <p className="muted small">New subjects come from note decks (plain files in <code>geo-quest/decks/</code>) and collections (lists in <code>geo-quest/collections/</code>); each folder has a README.</p>
-      {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
+      {sel && <NodeSheet ds={ds} node={sel} onSwitch={setSel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
     </div>
   );
 
@@ -369,7 +377,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}
       {!treeView && top.map(sec => section(sec, 0))}
-      {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
+      {sel && <NodeSheet ds={ds} node={sel} onSwitch={setSel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
     </div>
   );
 }
