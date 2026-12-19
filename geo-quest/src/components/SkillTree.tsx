@@ -23,7 +23,7 @@ type Era = { name: string; span: string; hue: string; banner?: Banner; cover: st
 /** `shelves` (History) are bigger bands that hold several of the eras as inner bands, the way the list nests History of Japan under Asian history. */
 interface Spec { subject: string; eras: Era[]; shelves?: Era[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
-const COL = 88, ROW = 96, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 100, INSET = 12;
+const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 120, INSET = 12;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today', 'Movements and big questions'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f', '#8a8a96'];
@@ -143,10 +143,10 @@ const SPECS = new Map<string, Spec>();
 export function specFor(subject: string): Spec { let s = SPECS.get(subject); if (!s) { s = subject === PHILO ? philosophySpec() : genericSpec(subject); SPECS.set(subject, s); } return s; }
 
 /** Era bands, each a grid of `per` across, grouped by branch so every colour sits together. */
-function layout(spec: Spec, per: number) {
+function layout(spec: Spec, per: number, closed: Set<number> = new Set()) {
   const all = spec.nodes, order = new Map(spec.branches.map((b, i) => [b.id, i]));
   type B = { name: string; y: number; h: number; era: number; kind: 'top' | 'shelf' | 'sub'; shelf?: number };
-  const bands: B[] = [];
+  const bands: B[] = [], hidden = new Set<number>();
   const idx = (id: string) => all.findIndex(t => t.id === id);
   const inset = spec.shelves ? INSET : 0, width = RAIL + per * COL + 2 * inset;
   let y = 0;
@@ -163,7 +163,8 @@ function layout(spec: Spec, per: number) {
   (spec.shelves ?? []).forEach((sh, si) => {
     const inner = spec.eras.map((_, e) => e).filter(e => shelfOf(e) === si).sort((a, b) => (spec.eras[a].rank ?? 0) - (spec.eras[b].rank ?? 0));
     const top = y, subs: B[] = []; let yy = top + SHELF_HEAD + 8;
-    for (const e of inner) { const h = grid(e, yy, SUB_HEAD); if (h < 0) continue; subs.push({ name: spec.eras[e].name, y: yy, h, era: e, kind: 'sub', shelf: si }); yy += h + 10; }
+    if (closed.has(si)) { inner.forEach(e => hidden.add(e)); if (all.some(n => inner.includes(n.era))) { bands.push({ name: sh.name, y: top, h: SHELF_HEAD - 4, era: -1, kind: 'shelf', shelf: si }); y = top + SHELF_HEAD + 14; } return; }
+    for (const e of inner) { const h = grid(e, yy, SUB_HEAD); if (h < 0) continue; subs.push({ name: spec.eras[e].name, y: yy, h, era: e, kind: 'sub', shelf: si }); yy += h + 16; }
     if (!subs.length) return;
     bands.push({ name: sh.name, y: top, h: yy - top + 4, era: -1, kind: 'shelf', shelf: si }, ...subs); y = yy + 18;
   });
@@ -172,11 +173,11 @@ function layout(spec: Spec, per: number) {
     const h = grid(e, y, HEAD); if (h < 0) return;
     bands.push({ name, y, h, era: e, kind: 'top' }); y += h + 18;
   });
-  return { bands, width, height: y };
+  return { bands, width, height: y, hidden };
 }
 
 /** A bubble's name over up to three short lines, ending in … if it still doesn't fit. */
-function wrapLabel(label: string, width = 14, lines = 3): string[] {
+function wrapLabel(label: string, width = 13, lines = 3): string[] {
   const out: string[] = []; let cur = '';
   for (const w of label.split(' ')) {
     if (cur && (cur + ' ' + w).length > width) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w;
@@ -207,7 +208,10 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
     const fit = () => setPer(Math.max(4, Math.min(10, Math.floor(el.clientWidth / COL))));
     fit(); const ro = new ResizeObserver(fit); ro.observe(el); return () => ro.disconnect();
   }, []);
-  const { bands, width, height } = useMemo(() => layout(spec, per), [spec, per]);
+  // Shelves (History) start closed so the tree isn't crowded; tap a shelf's cover to open it.
+  const [closed, setClosed] = useState<Set<number>>(() => new Set((specFor(subject).shelves ?? []).map((_, i) => i)));
+  const toggleShelf = (i: number) => setClosed(c => { const n = new Set(c); if (n.has(i)) n.delete(i); else n.add(i); return n; });
+  const { bands, width, height, hidden } = useMemo(() => layout(spec, per, closed), [spec, per, closed]);
   const byId = useMemo(() => new Map(nodes.map(n => [n.id, n])), [nodes]);
   const stats = new Map<string, { f: number; known: number; total: number; due: number; mastered: number; open: boolean }>();
   for (const n of nodes) {
@@ -221,7 +225,10 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
   const nextUp = () => {
     const cand = nodes.filter(n => n.decks.length && stats.get(n.id)!.f < 0.5 && (stats.get(n.id)!.known > 0 || !n.parent || (stats.get(n.parent)?.f ?? 1) >= 0.5));
     const t = cand.sort((a, b) => stats.get(b.id)!.known - stats.get(a.id)!.known || a.era - b.era)[0];
-    if (t) document.getElementById('st-' + t.id.replace(/\W/g, '_'))?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (!t) return;
+    const sh = spec.eras[t.era].shelf;
+    if (sh !== undefined && closed.has(sh)) { toggleShelf(sh); setTimeout(() => document.getElementById('st-' + t.id.replace(/\W/g, '_'))?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80); return; }
+    document.getElementById('st-' + t.id.replace(/\W/g, '_'))?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
   const edge = (a: N, b: N) => { const my = (a.y + b.y) / 2; return `M${a.x},${a.y + R} C${a.x},${my} ${b.x},${my} ${b.x},${b.y - R}`; };
   const cs = card ? stats.get(card.id)! : null;
@@ -249,6 +256,10 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
               <div style={{ height: ch }}><Cover id={era.cover} def={era.banner} color={era.hue} compact><h2>{b.name}</h2><span className="tagline">{era.span}</span></Cover></div>
             </foreignObject>
             {!sub && <circle cx={RAIL / 2} cy={b.y + 36} r={6} className="st-raildot" />}
+            {b.kind === 'shelf' && <g className="st-shelf-toggle" role="button" tabIndex={0} aria-expanded={!closed.has(b.shelf!)} aria-label={`${b.name}: ${closed.has(b.shelf!) ? 'open' : 'close'}`} onClick={() => toggleShelf(b.shelf!)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') toggleShelf(b.shelf!); }}>
+              <rect x={x + 8} y={b.y + 12 + 46} width={w - 16} height={64} fill="transparent" />
+              <g transform={`translate(${x + w - 30},${b.y + 12 + 92})`} pointerEvents="none"><circle r="11" className="st-chev-bg" /><path d="M-4,-2 L0,3 L4,-2" className="st-chev" transform={closed.has(b.shelf!) ? '' : 'rotate(180)'} /></g>
+            </g>}
           </g>;
         })}
         {nodes.filter(n => n.parent && byId.has(n.parent)).map(n => {
@@ -257,7 +268,7 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
           return <path key={'e' + n.id} d={edge(u, n)} className={'st-edge' + (lit ? ' lit' : '') + (hot ? ' hot' : '')} style={{ stroke: n.color }} />;
         })}
         {nodes.filter(n => n.id === focus).flatMap(n => n.also.filter(a => byId.has(a)).map(a => <path key={'a' + n.id + a} d={edge(byId.get(a)!, n)} className="st-also" style={{ stroke: n.color }} />))}
-        {nodes.map((n, i) => {
+        {nodes.filter(n => !hidden.has(n.era)).map((n, i) => {
           const s = stats.get(n.id)!, C = 2 * Math.PI * (R + 1.5), done = s.total > 0 && s.mastered === s.total, locked = !s.open;
           const ready = !locked && s.known === 0 && n.decks.length > 0 && (n.parent === null || (stats.get(n.parent)?.f ?? 0) >= 0.5);
           return (

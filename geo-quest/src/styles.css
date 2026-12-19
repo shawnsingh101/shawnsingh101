@@ -1714,3 +1714,6 @@ body { overflow-x: clip; }
 
 /* Skill tree: an inner band (a folder on a shelf) sits inside its shelf band, a shade lighter. */
 .st-band.sub { fill: color-mix(in srgb, var(--era) 12%, var(--surface)); }
+.st-shelf-toggle { cursor: pointer; outline: none; }
+.st-chev-bg { fill: rgba(0,0,0,.45); }
+.st-chev { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
