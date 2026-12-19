@@ -7,8 +7,8 @@ import { BRANCH, BRANCHES, ERA_BANNERS, THINKERS, faceTitle, thinkerOfDeck, type
 import { commonsUrl } from '../data';
 import { DECKS } from '../notes';
 import { DISTRICT_BANNERS, SUBJECT_BANNERS, type Banner } from '../banners';
-import { DISTRICTS } from '../subjects';
-import { cardsForNode, groupById, nodeId, shuffle } from '../cards';
+import { DISTRICTS, SUBJECTS } from '../subjects';
+import { cardsForNode, groupById, groupsShownIn, nodeId, sectionAndDescendants, sectionChain, shuffle } from '../cards';
 import { getProgress, isUnlocked, nodeStats, skipped, update, useProgress } from '../srs';
 import { Icon, type IconName } from './Icons';
 import { AutoButton } from './AutoButton';
@@ -22,26 +22,28 @@ interface N { id: string; label: string; wiki: string; parent: string | null; al
 interface Spec { subject: string; eras: { name: string; span: string; hue: string; banner?: Banner; cover: string }[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
 const COL = 88, ROW = 96, R = 24, HEAD = 164, RAIL = 26;
-const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today'];
+const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today', 'Movements and big questions'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
-const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f'];
-const ERA_SPAN = ['about 600 to 400 BCE', 'about 470 BCE to 200 CE', 'about 200 to 1500', 'about 1500 to 1790', 'about 1790 to 1900', '1900 to today'];
+const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f', '#8a8a96'];
+const ERA_SPAN = ['about 600 to 400 BCE', 'about 470 BCE to 200 CE', 'about 200 to 1500', 'about 1500 to 1790', 'about 1790 to 1900', '1900 to today', 'ideas more than people'];
 const NINETEENTH = new Set(['Fichte', 'Schelling', 'Hegel', 'Schopenhauer', 'Kierkegaard', 'Marx', 'Nietzsche', 'Bergson', 'Bentham', 'Mill', 'Peirce', 'James', 'Dewey']);
 
 /** The thinkers with their decks and colours. Built once. */
 function people(): N[] {
   const list: Thinker[] = [...THINKERS];
   const gid = (d: (typeof DECKS)[number]) => { const g = groupById('n-' + d.id); return g ? nodeId(g.id, g.topics[0].id) : null; };
-  const strays = new Map<string, Thinker>();
+  const strays = new Map<string, Thinker>(), ideas = new Set<string>(), ideaIcon = new Map<string, IconName>();
   const decksFor = new Map<string, { title: string; node: string }[]>();
   for (const d of DECKS) {
     if (d.subject !== 'Philosophy' && !d.shelves.includes('Philosophy')) continue;
     const t = thinkerOfDeck(d.title, d.path);
     let key = t?.id;
     if (!t) {
-      if (d.subject !== 'Philosophy' || ['Movements', 'Big questions'].includes(d.path[0]) || d.title === 'Ancient Greek thinkers') continue;
-      key = d.title.split(':')[0].trim();
-      if (!strays.has(key)) strays.set(key, { id: key, label: key, from: null, branch: 'more' });
+      // Not on the family tree: a movement or big question is an idea bubble; any other thinker lands under "More thinkers".
+      const idea = d.subject === 'Philosophy' && (['Movements', 'Big questions'].includes(d.path[0]) || d.title === 'Ancient Greek thinkers');
+      const pre = d.title.split(':')[0].trim(), full = idea ? undefined : DECKS.find(x => x.subject === 'People' && !x.title.includes(':') && (norm(x.title) === norm(pre) || norm(x.title).endsWith(' ' + norm(pre))))?.title;
+      key = full ?? pre;
+      if (!strays.has(key)) { strays.set(key, { id: key, label: key, from: null, branch: 'more' }); if (idea) { ideas.add(key); ideaIcon.set(key, (groupById('n-' + d.id)?.topics[0].icon ?? 'book') as IconName); } }
     }
     const node = gid(d); if (!node || !key) continue;
     decksFor.set(key, [...(decksFor.get(key) ?? []), { title: d.title, node }]);
@@ -55,7 +57,7 @@ function people(): N[] {
   const idx = (id: string) => THINKERS.findIndex(t => t.id === id);
   const eraOf = (id: string): number => {
     const i = idx(id);
-    if (i < 0) return ERA_NAMES.length - 1;
+    if (i < 0) return 5;
     if (i < idx('Socrates')) return 0;
     if (i < idx('Plotinus')) return 1;
     if (i < idx('Machiavelli')) return 2;
@@ -65,7 +67,8 @@ function people(): N[] {
   return list.map(t => {
     const [color, branch] = colorOf(t);
     const decks = (decksFor.get(t.id) ?? []).sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true }));
-    return { id: t.id, label: t.label, wiki: faceTitle(t), parent: t.from, also: t.also ?? [], color, branch, era: eraOf(t.id), decks, x: 0, y: 0 };
+    const idea = ideas.has(t.id);
+    return { id: t.id, label: t.label, wiki: idea ? '' : faceTitle(t), icon: idea ? ideaIcon.get(t.id) : undefined, parent: t.from, also: t.also ?? [], color, branch, era: idea ? 6 : eraOf(t.id), decks, x: 0, y: 0 };
   });
 }
 
@@ -90,16 +93,32 @@ function genericSpec(subject: string): Spec {
   const people = decks.filter(d => d.subject === 'People' && !d.title.includes(':')).map(d => d.title);
   const gid = (d: (typeof DECKS)[number]) => { const g = groupById('n-' + d.id); return g ? { node: nodeId(g.id, g.topics[0].id), icon: g.topics[0].icon as IconName } : null; };
   const bandOf = (d: (typeof DECKS)[number]) => own(d) ? (subject === 'Government' ? d.path[d.path.length - 1] : d.path[0]) ?? subject : d.path[0] ?? subject;
-  const groups = new Map<string, { label: string; person: boolean; band: string; icon?: IconName; decks: { title: string; node: string }[] }>();
+  type Grp = { label: string; person: boolean; band: string; mine: boolean; icon?: IconName; decks: { title: string; node: string }[] };
+  const groups = new Map<string, Grp>();
+  const add = (label: string, person: boolean, band: string, mine: boolean, title: string, node: string, icon: IconName) => {
+    const e = groups.get(label) ?? { label, person, band, mine, icon, decks: [] };
+    e.person ||= person; e.mine ||= mine; e.decks.push({ title, node }); groups.set(label, e);
+  };
   for (const d of decks) {
     const g = gid(d); if (!g) continue;
     const colon = d.title.includes(':'), prefix = d.title.split(':')[0].trim();
     const full = people.find(n => norm(n) === norm(prefix) || norm(n).endsWith(' ' + norm(prefix)));
-    const label = full ?? (colon ? prefix : d.title);
-    const person = !!full || (own(d) && colon && /^(ideas|works)\b/i.test(d.title.split(':')[1].trim()));
-    const e = groups.get(label) ?? { label, person, band: bandOf(d), icon: g.icon, decks: [] };
-    e.person ||= person; e.decks.push({ title: d.title, node: g.node }); groups.set(label, e);
+    add(full ?? (colon ? prefix : d.title), !!full || (own(d) && colon && /^(ideas|works)\b/i.test(d.title.split(':')[1].trim())), bandOf(d), own(d), d.title, g.node, g.icon);
   }
+  // Everything else the subject's list shows: collections (works by period and country, composers, scenes, books).
+  const secs = (SUBJECTS.find(x => x.name === subject)?.sections() ?? []).flatMap(sectionAndDescendants);
+  for (const g of new Set(secs.flatMap(x => groupsShownIn(x)))) {
+    if (g.id.startsWith('n-')) continue;
+    const chain = sectionChain(g.section), band = chain[0] === subject ? (chain[1] ?? 'Collections') : chain[0];
+    const composer = g.id.startsWith('cc-');
+    add(composer ? g.name : g.name, composer, band === subject ? 'Collections' : band, false, g.name, nodeId(g.id, g.topics[0].id), g.topics[0].icon as IconName);
+  }
+  // "Composers" (People shelf) and "By composer" (collection) are one band; a band with only one or two shelved people folds into "More people".
+  const key = (b: string) => norm(b).replace(/^by /, '').replace(/s$/, '');
+  const display = new Map<string, string>();
+  for (const g of groups.values()) { const k = key(g.band); if (!display.has(k)) display.set(k, g.band); }
+  const sizes = new Map<string, number>(); for (const g of groups.values()) sizes.set(key(g.band), (sizes.get(key(g.band)) ?? 0) + 1);
+  for (const g of groups.values()) { const k = key(g.band); if (!g.mine && g.person && (sizes.get(k) ?? 0) < 3 && [...groups.values()].filter(x => key(x.band) === k).every(x => !x.mine)) g.band = 'More people'; else g.band = display.get(k)!; }
   const bands = [...new Set([...groups.values()].map(g => g.band))];
   const base = SUBJECT_BANNERS[subject] ?? DISTRICT_BANNERS[DISTRICTS.find(x => x.subjects.includes(subject))?.id ?? ''];
   const eras = bands.map((name, i) => ({ name, span: '', hue: PALETTE[i % PALETTE.length], banner: base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }, cover: `band-${subject}-${name}` }));
