@@ -845,7 +845,7 @@ main.tab-map { max-width: none; padding: 0; position: relative; }
 .me-totals div { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: .7rem .9rem; display: grid; }
 .me-totals b { font-size: 1.5rem; font-family: var(--serif); }
 .me-totals small { color: var(--muted); font-size: .78rem; }
-.me-grid { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 1.2rem; align-items: start; }
+.me-grid { display: grid; grid-template-columns: 1fr; gap: 1.2rem; align-items: start; }
 .me-radar { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: .6rem; }
 .me-radar svg { width: 100%; height: auto; overflow: visible; }
 .me-radar .ring { fill: none; stroke: var(--line); }
@@ -1690,8 +1690,8 @@ body { overflow-x: clip; }
 @media (min-width: 900px) { .cover-wrap.bleed .cover { min-height: 300px; } }
 
 /* Me: the wheel (one wedge per subject, grouped by district). */
-.me-wheel { padding: .4rem .2rem; }
-.me-wheel svg { max-width: 640px; display: block; margin: 0 auto; }
+.me-wheel { padding: .2rem 0; border: 0; background: transparent; }
+.me-wheel svg { width: 100%; max-width: min(100%, 90vh); display: block; margin: 0 auto; }
 .me-wheel .ring { fill: none; stroke: var(--line); stroke-dasharray: 2 4; }
 .me-wheel .track { fill: color-mix(in srgb, var(--line) 55%, transparent); }
 .me-wheel .bar { opacity: .85; }
