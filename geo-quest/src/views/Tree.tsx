@@ -20,6 +20,7 @@ import { PolicyMap } from '../components/PolicyMap';
 import { SUBJECTS, DISTRICTS, SHORT, isGeography } from '../subjects';
 import { Search } from '../components/Search';
 import { LessonReader } from '../components/Lesson';
+import { SkillTree } from '../components/SkillTree';
 import { Rich } from '../components/Code';
 import { EquationPanel } from '../components/EquationDef';
 import { equationDef } from '../equations';
@@ -128,6 +129,8 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
   const p = useProgress();
   const [builder, setBuilder] = useState(false);
   const [sel, setSel] = useState<string | null>(null);
+  const [philoView, setPhiloView] = useState<'tree' | 'list'>(() => { try { return localStorage.getItem('geoquest:philoview') === 'list' ? 'list' : 'tree'; } catch { return 'tree'; } });
+  const setPhiloViewSaved = (v: 'tree' | 'list') => { setPhiloView(v); try { localStorage.setItem('geoquest:philoview', v); } catch { /* ignore */ } };
   // Library → subject: which subject's tree is open (remembered per device; none = the Library itself).
   const [subjectId, setSubjectId] = useState<string | null>(() => { try { return localStorage.getItem(SUBJECT_KEY); } catch { return null; } });
   const openSubject = (id: string | null) => { setSubjectId(id); try { if (id) localStorage.setItem(SUBJECT_KEY, id); else localStorage.removeItem(SUBJECT_KEY); } catch { /* ignore */ } window.scrollTo({ top: 0 }); };
@@ -332,6 +335,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
   );
 
   const top = subject.sections();
+  const treeView = subject.name === 'Philosophy' && philoView === 'tree';
   const isGeo = subject.id === 'geography';
   return (
     <div className="tree">
@@ -344,10 +348,14 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       {subject.name === 'Games' && <BlackjackPanel />}
       {subject.name === 'Policy' && <PolicyMap onDeck={id => { const g = groupById('n-' + id); if (g) setSel(nodeId(g.id, g.topics[0].id)); }} />}
       {(subject.name === 'Policy' || subject.name === 'Economics') && <BudgetChart />}
-      {top.length > 1 && <nav className="jumpbar">
+      {subject.name === 'Philosophy' && <div className="view-toggle" role="tablist" aria-label="How to show Philosophy">
+        {(['tree', 'list'] as const).map(v => <button key={v} role="tab" aria-selected={philoView === v} className={'chip' + (philoView === v ? ' on' : '')} onClick={() => setPhiloViewSaved(v)}>{v === 'tree' ? 'Skill tree' : 'List'}</button>)}
+      </div>}
+      {treeView && <SkillTree ds={ds} onOpen={setSel} />}
+      {!treeView && top.length > 1 && <nav className="jumpbar">
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}
-      {top.map(sec => section(sec, 0))}
+      {!treeView && top.map(sec => section(sec, 0))}
       {sel && <NodeSheet ds={ds} node={sel} onClose={() => setSel(null)} startQuiz={q => { setSel(null); startQuiz(q); }} startStudy={n => { setSel(null); startStudy(n); }} startAuto={x => { setSel(null); startAuto(x); }} />}
     </div>
   );
