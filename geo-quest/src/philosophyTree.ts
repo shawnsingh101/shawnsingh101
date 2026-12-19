@@ -73,7 +73,7 @@ const ROWS: Row[] = [
   ['Machiavelli', 'Machiavelli', 'Ockham', 'society', 'Niccolò Machiavelli'],
   ['Erasmus', 'Erasmus', 'Ockham', 'society', 'Desiderius Erasmus'],
   ['More', 'Thomas More', 'Erasmus'],
-  ['Bacon', 'Francis Bacon', 'Ockham', 'empirical'],
+  ['Bacon', 'Francis Bacon', 'Ockham', 'empirical', 'Francis Bacon'],
   ['Hobbes', 'Hobbes', 'Bacon', 'society', 'Thomas Hobbes'],
   ['Descartes', 'Descartes', 'Aquinas', 'rational', 'René Descartes'],
   ['Pascal', 'Pascal', 'Descartes', 'rational', 'Blaise Pascal'],

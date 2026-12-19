@@ -1,4 +1,4 @@
-// Philosophy as a skill tree (prototype). One node per thinker, in era bands, grouped by branch colour. It sits in the page like
+// A subject as a skill tree (Philosophy first; other subjects build theirs from their decks, see genericSpec). One node per thinker, in era bands, grouped by branch colour. It sits in the page like
 // any other content, so a thumb or a two-finger scroll moves the page and never gets caught by the tree. A thinker's photo
 // takes on colour as you learn their cards; the line to the thinker they came from lights up once you've started. Tap a
 // thinker for their card: a photo, how they connect, their decks, and one button to study all their decks together.
@@ -6,16 +6,20 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { BRANCH, BRANCHES, ERA_BANNERS, THINKERS, faceTitle, thinkerOfDeck, type Thinker } from '../philosophyTree';
 import { commonsUrl } from '../data';
 import { DECKS } from '../notes';
+import { DISTRICT_BANNERS, SUBJECT_BANNERS, type Banner } from '../banners';
+import { DISTRICTS } from '../subjects';
 import { cardsForNode, groupById, nodeId, shuffle } from '../cards';
 import { getProgress, isUnlocked, nodeStats, skipped, update, useProgress } from '../srs';
-import { Icon } from './Icons';
+import { Icon, type IconName } from './Icons';
 import { AutoButton } from './AutoButton';
 import type { QuizSpec } from './Study';
 import { ThinkerPhoto, initialsOf, useThinkerPhoto } from './ThinkerPhoto';
 import { Cover } from './Cover';
 import type { Dataset } from '../types';
 
-interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; decks: { title: string; node: string }[]; x: number; y: number }
+interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; icon?: IconName; person?: boolean; decks: { title: string; node: string }[]; x: number; y: number }
+/** A tree: its bands (eras in Philosophy, folders elsewhere), its bubbles and how they are coloured. */
+interface Spec { subject: string; eras: { name: string; span: string; hue: string; banner?: Banner; cover: string }[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
 const COL = 88, ROW = 96, R = 24, HEAD = 164, RAIL = 26;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today'];
@@ -65,13 +69,55 @@ function people(): N[] {
   });
 }
 
+
+const PHILO = 'Philosophy';
+/** Subjects shown as a tree (with a Skill tree | List switch). */
+export const TREE_SUBJECTS = [PHILO, 'Art', 'Music', 'Literature', 'Critical theory', 'International relations', 'Psychology', 'Sociology', 'Political thought', 'Government', 'Science'];
+const PALETTE = ['#c4684a', '#4a86c5', '#8a5bc8', '#d9a441', '#3f9a8c', '#5b6f8f', '#b5527a', '#6f9a3f'];
+
+function philosophySpec(): Spec {
+  return { subject: PHILO, links: true, nodes: people(), branches: BRANCHES, eras: ERA_NAMES.map((name, i) => ({ name, span: ERA_SPAN[i], hue: ERA_HUE[i], banner: ERA_BANNERS[i], cover: 'era-' + i })) };
+}
+
+const norm = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+/**
+ * Any other subject: its decks grouped into bubbles. A person's decks ("Monet: paintings by period" + the People deck "Claude Monet")
+ * make one bubble with their photo; a topic's decks make one bubble with the deck icon. A band is the deck's folder.
+ */
+function genericSpec(subject: string): Spec {
+  const own = (d: (typeof DECKS)[number]) => d.subject === subject;
+  const decks = DECKS.filter(d => own(d) || d.shelves.includes(subject)).sort((a, b) => +own(b) - +own(a));
+  const people = decks.filter(d => d.subject === 'People' && !d.title.includes(':')).map(d => d.title);
+  const gid = (d: (typeof DECKS)[number]) => { const g = groupById('n-' + d.id); return g ? { node: nodeId(g.id, g.topics[0].id), icon: g.topics[0].icon as IconName } : null; };
+  const bandOf = (d: (typeof DECKS)[number]) => own(d) ? (subject === 'Government' ? d.path[d.path.length - 1] : d.path[0]) ?? subject : d.path[0] ?? subject;
+  const groups = new Map<string, { label: string; person: boolean; band: string; icon?: IconName; decks: { title: string; node: string }[] }>();
+  for (const d of decks) {
+    const g = gid(d); if (!g) continue;
+    const colon = d.title.includes(':'), prefix = d.title.split(':')[0].trim();
+    const full = people.find(n => norm(n) === norm(prefix) || norm(n).endsWith(' ' + norm(prefix)));
+    const label = full ?? (colon ? prefix : d.title);
+    const person = !!full || (own(d) && colon && /^(ideas|works)\b/i.test(d.title.split(':')[1].trim()));
+    const e = groups.get(label) ?? { label, person, band: bandOf(d), icon: g.icon, decks: [] };
+    e.person ||= person; e.decks.push({ title: d.title, node: g.node }); groups.set(label, e);
+  }
+  const bands = [...new Set([...groups.values()].map(g => g.band))];
+  const base = SUBJECT_BANNERS[subject] ?? DISTRICT_BANNERS[DISTRICTS.find(x => x.subjects.includes(subject))?.id ?? ''];
+  const eras = bands.map((name, i) => ({ name, span: '', hue: PALETTE[i % PALETTE.length], banner: base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }, cover: `band-${subject}-${name}` }));
+  const nodes: N[] = [...groups.values()].map(g => ({ id: subject + ':' + g.label, label: g.label, wiki: g.person ? g.label : '', person: g.person, icon: g.icon, parent: null, also: [], color: eras[bands.indexOf(g.band)].hue, branch: g.band, era: bands.indexOf(g.band), decks: g.decks.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })), x: 0, y: 0 }));
+  eras.forEach((e, i) => { const n = nodes.filter(x => x.era === i).length; const ps = nodes.filter(x => x.era === i && x.person).length; e.span = ps === n ? `${n} ${n === 1 ? 'person' : 'people'}` : ps === 0 ? `${n} ${n === 1 ? 'topic' : 'topics'}` : `${n} people and topics`; });
+  return { subject, links: false, nodes, eras, branches: eras.map(e => ({ id: e.name, name: e.name, color: e.hue })) };
+}
+
+const SPECS = new Map<string, Spec>();
+export function specFor(subject: string): Spec { let s = SPECS.get(subject); if (!s) { s = subject === PHILO ? philosophySpec() : genericSpec(subject); SPECS.set(subject, s); } return s; }
+
 /** Era bands, each a grid of `per` across, grouped by branch so every colour sits together. */
-function layout(all: N[], per: number) {
-  const order = new Map(BRANCHES.map((b, i) => [b.id, i]));
+function layout(spec: Spec, per: number) {
+  const all = spec.nodes, order = new Map(spec.branches.map((b, i) => [b.id, i]));
   const bands: { name: string; y: number; h: number; era: number }[] = [];
-  const idx = (id: string) => THINKERS.findIndex(t => t.id === id);
+  const idx = (id: string) => all.findIndex(t => t.id === id);
   let y = 0;
-  ERA_NAMES.forEach((name, e) => {
+  spec.eras.forEach(({ name }, e) => {
     const inEra = all.filter(n => n.era === e).sort((a, b) => (order.get(a.branch) ?? 99) - (order.get(b.branch) ?? 99) || idx(a.id) - idx(b.id));
     if (!inEra.length) return;
     const rows = Math.ceil(inEra.length / per);
@@ -81,19 +127,30 @@ function layout(all: N[], per: number) {
   return { bands, width: RAIL + per * COL, height: y };
 }
 
+/** A bubble's name over up to three short lines, ending in … if it still doesn't fit. */
+function wrapLabel(label: string, width = 14, lines = 3): string[] {
+  const out: string[] = []; let cur = '';
+  for (const w of label.split(' ')) {
+    if (cur && (cur + ' ' + w).length > width) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w;
+  }
+  if (cur) out.push(cur);
+  const cut = out.map(l => l.length > width + 2 ? l.slice(0, width) + '…' : l);
+  return cut.length > lines ? [...cut.slice(0, lines - 1), cut.slice(lines - 1).join(' ').slice(0, width) + '…'] : cut;
+}
+
 function Face({ n, delay }: { n: N; delay: number }) {
   const src = useThinkerPhoto(n.wiki, delay);
   return (
     <g>
       <circle r={R - 3} fill={n.color} opacity={0.35} />
-      {src ? <image href={src} x={-(R - 3)} y={-(R - 3)} width={(R - 3) * 2} height={(R - 3) * 2} preserveAspectRatio="xMidYMid slice" clipPath="url(#face-clip)" /> : <text className="st-initials" textAnchor="middle" dy=".35em">{initialsOf(n.label)}</text>}
+      {!n.wiki && n.icon ? <g transform="translate(-10,-10)" className="st-icon"><Icon name={n.icon} size={20} /></g> : src ? <image href={src} x={-(R - 3)} y={-(R - 3)} width={(R - 3) * 2} height={(R - 3) * 2} preserveAspectRatio="xMidYMid slice" clipPath="url(#face-clip)" /> : <text className="st-initials" textAnchor="middle" dy=".35em">{initialsOf(n.label)}</text>}
     </g>
   );
 }
 
-export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds: Dataset; onOpen: (node: string) => void; startStudy: (nodes?: string[]) => void; startQuiz: (q: QuizSpec) => void; startAuto: (spec: { nodes?: string[] }) => void }) {
+export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAuto }: { subject: string; ds: Dataset; onOpen: (node: string) => void; startStudy: (nodes?: string[]) => void; startQuiz: (q: QuizSpec) => void; startAuto: (spec: { nodes?: string[] }) => void }) {
   const p = useProgress();
-  const nodes = useMemo(people, []);
+  const spec = useMemo(() => specFor(subject), [subject]), nodes = spec.nodes;
   const wrap = useRef<HTMLDivElement>(null);
   // How many thinkers fit across: 4 on a phone (labels stay readable at full size), more on a wider screen.
   const [per, setPer] = useState(4);
@@ -102,7 +159,7 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
     const fit = () => setPer(Math.max(4, Math.min(10, Math.floor(el.clientWidth / COL))));
     fit(); const ro = new ResizeObserver(fit); ro.observe(el); return () => ro.disconnect();
   }, []);
-  const { bands, width, height } = useMemo(() => layout(nodes, per), [nodes, per]);
+  const { bands, width, height } = useMemo(() => layout(spec, per), [spec, per]);
   const byId = useMemo(() => new Map(nodes.map(n => [n.id, n])), [nodes]);
   const stats = new Map<string, { f: number; known: number; total: number; due: number; mastered: number; open: boolean }>();
   for (const n of nodes) {
@@ -130,19 +187,19 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
     <div className="skilltree" ref={wrap}>
       <div className="st-bar">
         <button className="btn small" onClick={nextUp}><Icon name="play" size={14} /> Next up</button>
-        <span className="muted small">Tap a thinker for their decks. Lines show who came from whom.</span>
+        <span className="muted small">{spec.links ? 'Tap a thinker for their decks. Lines show who came from whom.' : 'Tap a person or topic for its decks.'}</span>
       </div>
-      <svg viewBox={`0 0 ${width} ${height}`} width="100%" role="group" aria-label="Philosophy skill tree: thinkers in eras, joined to the thinkers they came from">
+      <svg viewBox={`0 0 ${width} ${height}`} width="100%" role="group" aria-label={`${subject} skill tree`}>
         <defs><clipPath id="face-clip"><circle r={R - 3} /></clipPath></defs>
         <line x1={RAIL / 2} x2={RAIL / 2} y1={bands[0].y + 36} y2={bands[bands.length - 1].y + 36} className="st-rail" />
-        {bands.map(b => <g key={b.name} style={{ ['--era' as string]: ERA_HUE[b.era] }}>
+        {bands.map(b => { const era = spec.eras[b.era]; return <g key={b.name} style={{ ['--era' as string]: era.hue }}>
           <rect x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={b.h} rx={14} className="st-band" />
           <rect x={RAIL} y={b.y + 4} width={5} height={b.h} rx={2.5} className="st-bandbar" />
           <foreignObject x={RAIL + 8} y={b.y + 12} width={width - RAIL - 20} height={110}>
-            <div style={{ height: 110 }}><Cover id={'era-' + b.era} def={ERA_BANNERS[b.era]} color={ERA_HUE[b.era]} compact><h2>{b.name}</h2><span className="tagline">{ERA_SPAN[b.era]}</span></Cover></div>
+            <div style={{ height: 110 }}><Cover id={era.cover} def={era.banner} color={era.hue} compact><h2>{b.name}</h2><span className="tagline">{era.span}</span></Cover></div>
           </foreignObject>
           <circle cx={RAIL / 2} cy={b.y + 36} r={6} className="st-raildot" />
-        </g>)}
+        </g>; })}
         {nodes.filter(n => n.parent && byId.has(n.parent)).map(n => {
           const u = byId.get(n.parent!)!, s = stats.get(n.id)!, lit = s.known > 0, hot = n.id === focus;
           if (!lit && !hot) return null;
@@ -162,25 +219,25 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
               {locked && <g className="st-lock" transform={`translate(${R - 6},${R - 6})`}><circle r="9" /><path d="M-3,-1.5 v-2 a3,3 0 0 1 6,0 v2 M-4,-1.5 h8 v6 h-8 z" /></g>}
               {done && <circle className="st-gem" cx={R - 3} cy={-(R - 3)} r="6" />}
               {s.due > 0 && <g transform={`translate(${-(R - 2)},${-(R - 2)})`}><circle r="8" className="st-due" /><text textAnchor="middle" dy=".35em" className="st-duen">{s.due > 99 ? '99+' : s.due}</text></g>}
-              <text className="st-label" y={R + 15} textAnchor="middle">{n.label.length > 14 ? <><tspan x="0">{n.label.slice(0, n.label.lastIndexOf(' ', 14) > 0 ? n.label.lastIndexOf(' ', 14) : 14)}</tspan><tspan x="0" dy="1.05em">{n.label.slice(n.label.lastIndexOf(' ', 14) > 0 ? n.label.lastIndexOf(' ', 14) + 1 : 14)}</tspan></> : n.label}</text>
+              <text className="st-label" y={R + 15} textAnchor="middle">{wrapLabel(n.label).map((l, k) => <tspan key={k} x="0" dy={k ? '1.05em' : 0}>{l}</tspan>)}</text>
             </g>
           );
         })}
       </svg>
       <div className="st-legend">
-        {BRANCHES.filter(b => b.id !== 'more' || nodes.some(n => n.branch === 'more')).map(b => <span key={b.id}><i style={{ background: b.color }} />{b.name}</span>)}
-        <span className="muted st-credits">Banners from Wikimedia Commons: {ERA_BANNERS.map((b, i) => <span key={b.file}>{i ? '; ' : ''}<a href={'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(b.file.replace(/ /g, '_'))} target="_blank" rel="noreferrer">{b.title}</a></span>)}.</span>
-        <span className="muted">The ring around a face fills as you learn that thinker's cards; a gold dot means all mastered.</span>
+        {spec.links && BRANCHES.filter(b => b.id !== 'more' || nodes.some(n => n.branch === 'more')).map(b => <span key={b.id}><i style={{ background: b.color }} />{b.name}</span>)}
+        <span className="muted st-credits">Banners from Wikimedia Commons: {[...new Map(spec.eras.flatMap(e => e.banner ? [e.banner] : []).map(b => [b.file, b])).values()].map((b, i) => <span key={b.file}>{i ? '; ' : ''}<a href={'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(b.file.replace(/ /g, '_'))} target="_blank" rel="noreferrer">{b.title}</a></span>)}.</span>
+        <span className="muted">The ring around a bubble fills as you learn its cards; a gold dot means all mastered.</span>
       </div>
       {card && cs && (
         <div className="sheet st-card" role="dialog" aria-label={card.label}>
           <button className="btn ghost close icon-btn" onClick={() => setCard(null)} aria-label="Close"><Icon name="x" /></button>
           <div className="st-card-head">
-            <ThinkerPhoto wiki={card.wiki} name={card.label} size={96} className="st-card-photo" />
+            <ThinkerPhoto wiki={card.wiki} name={card.label} size={96} className="st-card-photo" icon={card.icon} />
             <div>
               <h2>{card.label}</h2>
-              <span className="st-pill" style={{ background: card.color }}>{BRANCH.get(card.branch)!.name}</span>
-              <p className="muted small">{ERA_NAMES[card.era]}</p>
+              <span className="st-pill" style={{ background: card.color }}>{spec.branches.find(b => b.id === card.branch)?.name ?? card.branch}</span>
+              {spec.links && <p className="muted small">{spec.eras[card.era].name}</p>}
             </div>
           </div>
           <div className="mini-bar"><i style={{ width: `${cs.f * 100}%` }} /></div>
@@ -205,12 +262,12 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
   );
 }
 
-let PEOPLE: N[] | null = null;
-/** What the deck sheet shows about the thinker a deck belongs to. */
-export function thinkerSummary(title: string, path: string[]) {
-  const t = thinkerOfDeck(title, path); if (!t) return null;
-  PEOPLE ??= people();
-  const n = PEOPLE.find(x => x.id === t.id); if (!n) return null;
-  const name = (id: string | null) => PEOPLE!.find(x => x.id === id)?.label;
-  return { label: n.label, wiki: n.wiki, color: n.color, branch: BRANCH.get(n.branch)?.name ?? '', era: ERA_NAMES[n.era], from: name(n.parent), also: n.also.map(name).filter(Boolean) as string[], decks: n.decks };
+/** What a deck's sheet shows about the person or topic bubble it belongs to (searches every tree). */
+export function thinkerSummary(node: string) {
+  for (const subject of TREE_SUBJECTS) {
+    const spec = specFor(subject), n = spec.nodes.find(x => x.decks.some(d => d.node === node)); if (!n) continue;
+    const name = (id: string | null) => spec.nodes.find(x => x.id === id)?.label;
+    return { label: n.label, wiki: n.wiki, icon: n.icon, color: n.color, branch: spec.branches.find(b => b.id === n.branch)?.name ?? '', era: spec.links ? spec.eras[n.era].name : '', from: name(n.parent), also: n.also.map(name).filter(Boolean) as string[], decks: n.decks };
+  }
+  return null;
 }
