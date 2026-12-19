@@ -20,11 +20,18 @@ import { PolicyMap } from '../components/PolicyMap';
 import { SUBJECTS, DISTRICTS, SHORT, isGeography } from '../subjects';
 import { Search } from '../components/Search';
 import { LessonReader } from '../components/Lesson';
+import { StudyBar, HowItWorks } from './Home';
 import { SkillTree } from '../components/SkillTree';
+import { ThinkerPhoto } from '../components/ThinkerPhoto';
+import { faceTitle, thinkerOfDeck } from '../philosophyTree';
 import { Rich } from '../components/Code';
 import { EquationPanel } from '../components/EquationDef';
 import { equationDef } from '../equations';
 import type { CardRef } from '../cards';
+
+/** A philosopher's deck shows its thinker's photo in the Library instead of an icon. */
+const DECK_BY_GROUP = new Map(DECKS.map(d => ['n-' + d.id, d]));
+function philosopherOf(groupId: string) { const d = DECK_BY_GROUP.get(groupId); if (!d || (d.subject !== 'Philosophy' && !d.shelves.includes('Philosophy'))) return null; const t = thinkerOfDeck(d.title, d.path); return t ? { wiki: faceTitle(t), name: t.label } : null; }
 
 type StartAuto = (spec: { nodes?: string[]; cards?: CardRef[]; quiz?: QuizSpec }) => void;
 function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto }: { ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto }) {
@@ -174,14 +181,14 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
 
   /** A deck with one skill (every note deck and collection): one row, not a box with a single button inside. */
   const deckRow = (g: (typeof GROUPS)[number], sec: string, from?: string) => {
-    const id = nodeId(g.id, g.topics[0].id), st = nodeStats(ds, p, id), active = p.active.includes(id), locked = !isUnlocked(ds, p, id);
+    const id = nodeId(g.id, g.topics[0].id), st = nodeStats(ds, p, id), active = p.active.includes(id), locked = !isUnlocked(ds, p, id), face = g.layer === 'note' ? philosopherOf(g.id) : null;
     // Where else this deck lives. In History, name the country or topic ("History of Japan"), not its shelf ("Asian history").
     const chain = sectionChain(g.section), elsewhere = from ?? (g.section !== sec ? (HISTORY_SHELF_NAMES.has(chain[1]) ? chain[2] : chain[1]) ?? g.section : null);
     return (
       <button key={g.id} className={'deck-row' + (active ? ' active' : '') + (locked ? ' locked' : '')} onClick={() => setSel(id)} title={locked ? 'Unlocks once you know half of the deck before it' : undefined}>
         <span className="ring-wrap">
           <svg viewBox="0 0 36 36" className="ring"><circle cx="18" cy="18" r="15" className="track" /><circle cx="18" cy="18" r="15" className="val" style={{ strokeDasharray: `${(st.total ? st.known / st.total : 0) * 94.2} 94.2` }} /></svg>
-          <Icon name={locked ? 'lock' : g.topics[0].icon} size={15} />
+          {face && !locked ? <ThinkerPhoto wiki={face.wiki} name={face.name} size={20} className="row-face" /> : <Icon name={locked ? 'lock' : g.topics[0].icon} size={15} />}
         </span>
         <span className="grow"><b>{g.name}</b>{elsewhere && <small className="muted from">{elsewhere}</small>}</span>
         <span className="skill-meta">
@@ -297,7 +304,9 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
   if (!subject) return (
     <div className="tree library">
       <h1>Library</h1>
-      <p className="muted">Everything you're learning, by subject. Reviews from all of them come together on <b>Today</b>.</p>
+      <StudyBar ds={ds} onStudy={() => startStudy()} />
+      <HowItWorks />
+      <p className="muted">Everything you're learning, by subject. Reviews from all of them come together under <b>Start studying</b> above.</p>
       <Search ds={ds} startCards={startCards} startQuiz={startQuiz} />
       <div className="row library-actions"><button className="btn small" onClick={() => setBuilder(true)}><Icon name="plus" size={15} /> New cards or deck</button>
         {goBrowse && <button className="btn small" onClick={goBrowse} title="Every deck and card in one place, to look through and fix"><Icon name="pencil" size={15} /> Browse and edit</button>}</div>
@@ -341,6 +350,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
     <div className="tree">
       <button className="crumb back" onClick={() => openSubject(null)}>‹ Library</button>
       <h1>{subject.name}</h1>
+      <StudyBar ds={ds} onStudy={() => startStudy()} />
       {isGeo
         ? <p className="muted">Tap a skill to study or quiz it, or <b>Study</b> a whole region at once. <b>Capitals</b> and <b>Flags</b> unlock once you know half of a region's places{p.settings.locks ? '' : ' (locks are currently off)'}. Countries and states you can study in depth sit inside their continent, under <b>In depth</b>.</p>
         : <p className="muted">Tap a deck, or <b>Study</b> a whole section at once. {subject.name === EQUATIONS ? <>Every equation from every course, each gathering its cards from wherever they are: how it's derived, the formula, what moves it, its graph. Open one to see what every symbol means and a worked example.</> : subject.name === 'Cybersecurity' ? <>Every deck starts with a short <b>lesson</b>: open a deck and tap <b>Read the lesson</b>, then study its cards. Diagrams step through who sends what to whom. Also listed by Security+ exam objective and by chapter of the study guide.</> : subject.name === 'Government' ? <>Organized by country, starting with the United States. Most decks open with a short <b>lesson</b>. New kinds of cards here: <b>parts</b> cards, where you recall a short list or process one part at a time and get partial credit; maps that ask which State Department bureau covers a country or light up an alliance's members; and org charts with one box to fill in. Cards marked “as of” are checked every Wednesday.</> : subject.name === LIVE ? <>Ongoing stories, each filed in its own subject too. Every Wednesday the Wikipedia articles they follow are checked: up to two new cards a week, and updates to the cards marked “as of”, arrive as a pull request for you to approve.</> : subject.name === 'Policy' ? <>What governments decide, filed in one set of buckets that works for any country (the map below). Each topic goes country by country, then federal, state and local. Cards marked “as of” are checked every Wednesday.</> : subject.name === 'Religion' ? <>Sikhism follows the Guru Granth Sahib in its own order, starting with how it is built and Japji Sahib. Every quoted line comes in three lines: the <b>Gurmukhi</b>, a <b>transliteration</b> and the <b>English</b>, with its ang; lines from the Dasam Granth, a separate book, are shown in purple. Open a deck and tap <b>Read the lesson</b> first.</> : subject.name === 'Games' ? <>Blackjack starts with the strategy chart: practice it with <b>Deal me a hand</b> below, then study the cards. Craps opens with a lesson on how a round works.</> : subject.name === 'Earth history' ? <>The cards are made from the same data as the chart (<code>src/geotime.ts</code>), so they always agree.</> : COLLECTION_SUBJECTS.includes(subject.name) && NOTE_SUBJECTS.includes(subject.name) ? <>Lists of buildings or works come from <code>geo-quest/collections/{subject.name}/</code> (facts and pictures from Wikidata); the other decks from <code>geo-quest/decks/{subject.name}/</code>.</> : COLLECTION_SUBJECTS.includes(subject.name) ? <>Each deck is a list in <code>geo-quest/collections/{subject.name}/</code>; add a work by its Wikipedia title and the facts and picture are filled in from Wikidata.</> : <>These cards come from the note files in <code>geo-quest/decks/{subject.name}/</code>.</>}</p>}
@@ -351,7 +361,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       {subject.name === 'Philosophy' && <div className="view-toggle" role="tablist" aria-label="How to show Philosophy">
         {(['tree', 'list'] as const).map(v => <button key={v} role="tab" aria-selected={philoView === v} className={'chip' + (philoView === v ? ' on' : '')} onClick={() => setPhiloViewSaved(v)}>{v === 'tree' ? 'Skill tree' : 'List'}</button>)}
       </div>}
-      {treeView && <SkillTree ds={ds} onOpen={setSel} />}
+      {treeView && <SkillTree ds={ds} onOpen={setSel} startStudy={startStudy} />}
       {!treeView && top.length > 1 && <nav className="jumpbar">
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}

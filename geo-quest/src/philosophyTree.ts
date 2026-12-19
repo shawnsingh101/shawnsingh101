@@ -167,3 +167,15 @@ const ROWS: Row[] = [
 ];
 
 export const THINKERS: Thinker[] = ROWS.map(([id, label, from, branch, wiki, also]) => ({ id, label, from, branch, wiki, also }));
+
+// ---- Finding a thinker from a deck -------------------------------------------------------------------------------
+const plain = (s: string) => s.replace(/\s*\(.*\)$/, '');
+const BY_NAME = new Map<string, Thinker>();
+for (const t of THINKERS) for (const n of [t.id, t.label, plain(t.wiki ?? t.id)]) if (!BY_NAME.has(n)) BY_NAME.set(n, t);
+/** The thinker a deck is about: "Aristotle: logic", "Thomas Hobbes" (a Life deck) or Nietzsche's folder of books. */
+export function thinkerOfDeck(title: string, path: string[]): Thinker | undefined {
+  if (path[0] === 'Friedrich Nietzsche') return BY_NAME.get('Nietzsche');
+  return BY_NAME.get(title.split(':')[0].trim());
+}
+/** The Wikipedia article that carries the thinker's portrait. */
+export const faceTitle = (t: Thinker) => t.wiki ?? t.id;
