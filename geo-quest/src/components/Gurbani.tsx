@@ -4,10 +4,12 @@
 import { type ReactNode } from 'react';
 import { Rich } from './Code';
 import { Say } from './Native';
+import { hasPunjabiClip, useClipsReady } from '../punjabiVoice';
 import { parseGurbani, SGGS } from '../gurbani';
 
 export function Gurbani({ text, blank }: { text: string; blank?: ReactNode }) {
   const g = parseGurbani(text);
+  useClipsReady();
   const dasam = g.granth !== SGGS;
   const show = (s: string) => { const [a, b] = s.split('\u0000'); return b === undefined ? <Rich before={a} /> : <Rich before={a} blank={blank} after={b} />; };
   return (
@@ -18,7 +20,7 @@ export function Gurbani({ text, blank }: { text: string; blank?: ReactNode }) {
       </figcaption>
       {g.verses.map((v, i) => (
         <div key={i} className="gb-verse">
-          <p className="gb-gm" lang="pa"><bdi>{v.gurmukhi.replace(/ (?=॥)/g, '\u00a0')}</bdi><Say text={v.gurmukhi.replace(/[॥੦-੯;,]/g, ' ')} code="pa" label="A machine voice reads modern Punjabi (the device's Hindi voice if there is no clip yet), not Gurbani recitation: follow the transliteration" /><small className="gb-voice">machine voice, not Gurbani recitation</small></p>
+          <p className="gb-gm" lang="pa"><bdi>{v.gurmukhi.replace(/ (?=॥)/g, '\u00a0')}</bdi><Say text={v.gurmukhi.replace(/[॥੦-੯;,]/g, ' ')} code="pa" label="No recording of this line yet: the device's Hindi voice reads it, not Gurbani pronunciation. Follow the transliteration" /><small className="gb-voice">{hasPunjabiClip(v.gurmukhi) ? 'recording of a Sehaj Path reader' : 'device voice, not Gurbani pronunciation'}</small></p>
           <p className="gb-roman">{show(v.roman)}</p>
           <p className="gb-en">{show(v.english)}</p>
         </div>

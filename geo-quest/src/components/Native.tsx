@@ -3,7 +3,7 @@ import { useProgress } from '../srs';
 import { useState } from 'react';
 import { Icon } from './Icons';
 import { gurmukhiToDevanagari } from '../gurmukhi';
-import { hasPunjabiClip, playPunjabi, stopPunjabi, warmPunjabiVoice } from '../punjabiVoice';
+import { hasPunjabiClip, playPunjabi, stopPunjabi, useClipsReady } from '../punjabiVoice';
 
 const GURMUKHI = /[\u0A00-\u0A7F]/;
 
@@ -103,11 +103,11 @@ export function Say({ text, code, audio, label }: { text: string; code?: string;
   const urls = audio && base ? Object.entries(audio).find(([k]) => k.split('-')[0] === base)?.[1] ?? [] : [];
   const [none, setNone] = useState(false);
   const punjabi = code?.split('-')[0] === 'pa' || GURMUKHI.test(text);
-  if (punjabi) warmPunjabiVoice();
-  const title = urls.length ? 'Recording by a native speaker' : punjabi && hasPunjabiClip(text) ? 'Machine voice (Meta MMS Punjabi), not a person' : label ?? 'Device voice';
+  useClipsReady();
+  const title = urls.length ? 'Recording by a native speaker' : punjabi && hasPunjabiClip(text) ? 'Recording of a Sehaj Path reader (Gurbani-AI-sevadaar dataset)' : label ?? 'Device voice';
   return (
     <span className="say-wrap">
-      <button className={'say' + (urls.length ? ' rec' : '')} aria-label={`Pronounce ${text}`} title={title}
+      <button className={'say' + (urls.length || (punjabi && hasPunjabiClip(text)) ? ' rec' : '')} aria-label={`Pronounce ${text}`} title={title}
         onClick={e => { e.stopPropagation(); play(urls, () => { if (!speak(text, code)) { setNone(true); setTimeout(() => setNone(false), 3500); } }); }}>
         <Icon name="sound" size={14} />
       </button>

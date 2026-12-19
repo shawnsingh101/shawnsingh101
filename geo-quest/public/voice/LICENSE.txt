@@ -1,5 +1,8 @@
-Punjabi voice clips in pa/ were made by scripts/gen-punjabi-voice.py with Meta's Massively Multilingual Speech (MMS)
-text-to-speech model facebook/mms-tts-pan (https://huggingface.co/facebook/mms-tts-pan), licensed CC BY-NC 4.0
-(https://creativecommons.org/licenses/by-nc/4.0/): attribution required, non-commercial use only. The clips are
-machine speech, not a person and not Gurbani recitation. If Intelligence Quest ever earns money, remake them with a
-voice whose license allows it (scripts/gen-punjabi-voice.py --redo).
+Recordings in pa/ are clips of Sehaj Path readings (a reading of the Guru Granth Sahib in order), one clip per line, from the
+dataset Gurbani-AI-sevadaar/gurbani-sehaj-path-v3-pangati (https://huggingface.co/datasets/Gurbani-AI-sevadaar/gurbani-sehaj-path-v3-pangati),
+which re-cuts the recordings of gurbani-sehaj-path-v3 and labels each clip with its line from the STTM database.
+
+License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): attribution to Gurbani-AI-sevadaar and the original
+recorders, non-commercial use only, and anything made from these clips must carry the same license. The dataset says the source audio
+belongs to its original recorders and is shared for research, education and sewa. These clips are converted to small mono MP3 and
+loudness-matched; nothing else is changed. Made by scripts/gurbani-audio.py. If Intelligence Quest ever earns money, remove these clips.

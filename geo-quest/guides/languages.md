@@ -19,4 +19,4 @@ Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, t
 
 ## Punjabi voice
 
-Punjabi has no device voice on most phones, so the speaker plays a ready-made clip (Meta MMS, machine voice, `public/voice/pa/`). After adding Gurmukhi text anywhere, run `python3 scripts/gen-punjabi-voice.py` (or the manual workflow *GeoQuest Punjabi voice*) and commit the new clips; a text with no clip falls back to the Hindi voice. Details in ROADMAP.md.
+Punjabi has no device voice on most phones. Scripture lines play real recordings of Sehaj Path readers (`public/voice/pa/`, CC BY-NC-SA 4.0, non-commercial, credited). After adding verse lines, run `python3 -I scripts/gurbani-audio.py` (needs the Hugging Face token; see the script header) and commit the new clips; a line with no clip falls back to the Hindi device voice. The old machine-voice generator (`scripts/gen-punjabi-voice.py`) is obsolete. Details in ROADMAP.md.
