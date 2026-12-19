@@ -31,7 +31,7 @@ def collect() -> set:
     for pat in ['decks/**/*.md', 'collections/**/*.md', 'public/data/**/*.json', 'src/*.ts', 'src/**/*.tsx']:
         files += glob.glob(os.path.join(ROOT, pat), recursive=True)
     for f in glob.glob(os.path.join(ROOT, 'data/*.json')):
-        if os.path.basename(f) not in ('gurbani-checked.json', 'audio-cache.json'):  # the checked database is for the audit
+        if os.path.basename(f) not in ('gurbani-checked.json', 'audio-cache.json', 'punjabi-voice-respell.json'):  # the checked database is for the audit
             files.append(f)
     block = re.compile(r'```gurbani\n(.*?)```', re.S)
     run = re.compile(rf'[{GM}]+(?:[ \u00a0][{GM}]+)*')
@@ -55,11 +55,30 @@ def collect() -> set:
     return {k for k in keys if re.search('[\u0a05-\u0a39\u0a74]', k) and len(re.sub(r'\s', '', k)) >= 2}  # needs a real letter
 
 
+# Word-by-word fixes from a Punjabi speaker's ear: {"ਸਚੁ": "ਸਚੁਉ"} says the word as the second spelling. Edit
+# data/punjabi-voice-respell.json, then run this script with --redo (or just the affected words are remade if you delete their clips).
+_RESPELL = os.path.join(ROOT, 'data/punjabi-voice-respell.json')
+RESPELL = json.load(open(_RESPELL, encoding='utf-8')) if os.path.exists(_RESPELL) else {}
+LETTER = re.compile('[\u0a15-\u0a39\u0a59-\u0a5e]')
+
+
+def final_vowel(word: str) -> str:
+    """Word endings, from the Gurbani Foundation's pronunciation guide (https://gurbanifoundation.com/pronouncing-gurbani/,
+    after Prof. Sahib Singh's Gurbani grammar). A final sihari or aunkar is NOT sounded as a vowel when it only marks what
+    kind of word it is (ਗਤਿ gat, ਕਰਿ kar, ਬਿਖੁ bikh); it is heard as a light -e on a case ending (ਹੁਕਮਿ hukam-e, "by the Hukam")
+    and a final ਹੁ is a light -o (ਮਨਹੁ man-o, "from the mind"). Which sihari is a case ending depends on the word's grammar,
+    which a program cannot tell, so only the ਹੁ rule is automatic; case endings go in data/punjabi-voice-respell.json."""
+    if word.endswith('ਹੁ') and len(LETTER.findall(word)) >= 3:
+        return word[:-1] + 'ੋ'
+    return word
+
+
 def for_voice(text: str) -> str:
     """The model's alphabet has no ੴ ੲ ੳ ੵ ਁ: say them as the letters they stand for."""
     t = re.sub('ਮਃ', 'ਮਹਲਾ', text.replace('ੴ', 'ਇਕ ਓਅੰਕਾਰ '))  # ਮਃ is the scripture's short for ਮਹਲਾ (Mahala)
     t = re.sub('ੲ([ਿੀੇ])?', lambda m: {'ਿ': 'ਇ', 'ੀ': 'ਈ', 'ੇ': 'ਏ', None: 'ਇ'}[m.group(1)], t)
     t = re.sub('ੳ([ੁੂੋ])?', lambda m: {'ੁ': 'ਉ', 'ੂ': 'ਊ', 'ੋ': 'ਓ', None: 'ਉ'}[m.group(1)], t)
+    t = ' '.join(RESPELL.get(w) or final_vowel(w) for w in t.split(' '))  # a hand respelling wins over the rules
     return t.replace('ੵ', '੍ਯ').replace('ਁ', 'ਂ').replace('ਃ', '')
 
 

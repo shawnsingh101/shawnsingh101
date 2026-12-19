@@ -1,0 +1,4 @@
+{
+  "_readme": "Word-by-word respellings for the Punjabi voice (scripts/gen-punjabi-voice.py). Key: a Gurmukhi word as written in the app. Value: how to spell it so the voice says it right. Use it for a sihari that is a case ending and should be heard (ਹੁਕਮਿ is said hukam-e), or any word the voice gets wrong. After editing, delete that word's clips from public/voice/pa/index.json (or run the script with --redo) and run the script.",
+  "ਹੁਕਮਿ": "ਹੁਕਮੇ"
+}
