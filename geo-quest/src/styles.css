@@ -1679,3 +1679,12 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .node-head .thinker-photo { flex: none; }
 .node-sub { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-top: .3rem; }
 .node-sibs { display: flex; flex-wrap: wrap; gap: .35rem; margin: .5rem 0 0; }
+
+/* A subject page's cover runs edge to edge across the whole page */
+body { overflow-x: clip; }
+.cover-wrap.bleed { width: 100vw; margin-left: calc(50% - 50vw); margin-bottom: 1rem; }
+.cover-wrap.bleed .cover { min-height: 230px; border-radius: 0; }
+.cover-wrap.bleed .cover-text { padding: 1rem max(1rem, calc((100vw - 1100px) / 2 + 1rem)); }
+.cover-wrap.bleed .cover-text h2 { font-size: 2.1rem; }
+.cover-wrap.bleed .cover-btn { right: max(.7rem, calc((100vw - 1100px) / 2 + .7rem)); }
+@media (min-width: 900px) { .cover-wrap.bleed .cover { min-height: 300px; } }
