@@ -125,7 +125,7 @@ export function Settings() {
           }} />
         </div>
       </div>
-      <p className="muted small">Intelligence Quest v{VERSION.version} · build {VERSION.commit} · Facts: <a href="https://www.wikidata.org" target="_blank" rel="noreferrer">Wikidata</a> (CC0) · Photos & flags: Wikimedia Commons · Map & Interstates: Natural Earth · Sounds: <a href="https://kenney.nl" target="_blank" rel="noreferrer">Kenney</a> (CC0)</p>
+      <p className="muted small">Intelligence Quest v{VERSION.version} · build {VERSION.commit} · Facts: <a href="https://www.wikidata.org" target="_blank" rel="noreferrer">Wikidata</a> (CC0) · Photos & flags: Wikimedia Commons · Map & Interstates: Natural Earth · Sounds: <a href="https://kenney.nl" target="_blank" rel="noreferrer">Kenney</a> (CC0) · Gurbani recordings: Sehaj Path readers, from the <a href="https://huggingface.co/datasets/Gurbani-AI-sevadaar/gurbani-sehaj-path-v3-pangati" target="_blank" rel="noreferrer">Gurbani-AI-sevadaar dataset</a> (CC BY-NC-SA 4.0, non-commercial)</p>
 
       {pop === 'theme' && <Popup title="Theme" onClose={close}><Choice value={s.theme} options={THEMES} onPick={v => { set('theme', v); close(); }} /></Popup>}
       {pop === 'new' && (

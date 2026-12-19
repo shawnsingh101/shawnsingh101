@@ -16,3 +16,7 @@ Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, t
 - **Sources**: written from the author's knowledge; stress, plurals and verb forms should be checked against a dictionary
   (OpenRussian.org, Wiktionary; neither is reachable from the build sandbox) before a tier is called done.
 - **Music**: Settings → Music, then "Folk music for Russian and Chinese" (default on): while the card on screen is in Languages or Poetry and the folder starts with Russian or Chinese, the music is folk-style plucked strings made in the browser (`startFolk` in `src/sound.ts`), otherwise the usual calm music. Not recordings and not one named song: it is composed as it plays from A minor (Russian) or the D pentatonic scale (Chinese), so it loops with no seam. To use a real recording later, it must be CC0 or public domain, credited in `public/sfx/LICENSE.txt`.
+
+## Punjabi voice
+
+Punjabi has no device voice on most phones. Scripture lines play real recordings of Sehaj Path readers (`public/voice/pa/`, CC BY-NC-SA 4.0, non-commercial, credited). After adding verse lines, run `python3 -I scripts/gurbani-audio.py` (needs the Hugging Face token; see the script header) and commit the new clips; a line with no clip falls back to the Hindi device voice. The old machine-voice generator (`scripts/gen-punjabi-voice.py`) is obsolete. Details in ROADMAP.md.

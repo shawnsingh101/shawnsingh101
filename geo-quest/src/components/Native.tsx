@@ -3,6 +3,7 @@ import { useProgress } from '../srs';
 import { useState } from 'react';
 import { Icon } from './Icons';
 import { gurmukhiToDevanagari } from '../gurmukhi';
+import { hasPunjabiClip, playPunjabi, stopPunjabi, useClipsReady } from '../punjabiVoice';
 
 const GURMUKHI = /[\u0A00-\u0A7F]/;
 
@@ -31,10 +32,13 @@ function bestVoice(lang: string): SpeechSynthesisVoice | undefined {
   return [...pool].sort((a, b) => score(b) - score(a))[0];
 }
 
-/** Says the text; returns false when the device has no voice that can read it. Punjabi: most devices have no
- *  Punjabi voice (none on iPhone, iPad, Mac or Windows), and asking for one is silent; Gurmukhi is then written in
- *  Devanagari (src/gurmukhi.ts) and read by the Hindi voice, which says Punjabi words closely. */
+/** Says the text; returns false when the device has no voice that can read it. Punjabi: first a ready-made clip in the
+ *  MMS Punjabi voice (src/punjabiVoice.ts). Without one, most devices have no Punjabi voice (none on iPhone, iPad, Mac
+ *  or Windows), and asking for one is silent; Gurmukhi is then written in Devanagari (src/gurmukhi.ts) and read by the
+ *  Hindi voice, which says Punjabi words only roughly. */
 function speak(text: string, code?: string): boolean {
+  stopPunjabi();
+  if ((code?.split('-')[0] === 'pa' || GURMUKHI.test(text)) && playPunjabi(text)) { if ('speechSynthesis' in window) speechSynthesis.cancel(); return true; }
   if (!('speechSynthesis' in window)) return false;
   let lang = bcp47(code), say = text.replace(/\u0301/g, ''); // a stress mark (кни́га) is for the reader; voices read it badly
   let v = lang ? bestVoice(lang) : undefined;
@@ -83,7 +87,7 @@ export function speakAnswer(text: string, rate: number, onEnd: () => void): bool
   setTimeout(() => { if (me === reading && !over) speechSynthesis.speak(u); }, 60);
   return true;
 }
-export const stopSpeaking = () => { reading++; held = null; if ('speechSynthesis' in window) speechSynthesis.cancel(); };
+export const stopSpeaking = () => { reading++; held = null; stopPunjabi(); if ('speechSynthesis' in window) speechSynthesis.cancel(); };
 
 function play(urls: string[], fallback: () => void) {
   if (!urls.length) return fallback();
@@ -98,10 +102,12 @@ export function Say({ text, code, audio, label }: { text: string; code?: string;
   const base = code?.split('-')[0];
   const urls = audio && base ? Object.entries(audio).find(([k]) => k.split('-')[0] === base)?.[1] ?? [] : [];
   const [none, setNone] = useState(false);
-  const title = urls.length ? 'Recording by a native speaker' : label ?? 'Device voice';
+  const punjabi = code?.split('-')[0] === 'pa' || GURMUKHI.test(text);
+  useClipsReady();
+  const title = urls.length ? 'Recording by a native speaker' : punjabi && hasPunjabiClip(text) ? 'Recording of a Sehaj Path reader (Gurbani-AI-sevadaar dataset)' : label ?? 'Device voice';
   return (
     <span className="say-wrap">
-      <button className={'say' + (urls.length ? ' rec' : '')} aria-label={`Pronounce ${text}`} title={title}
+      <button className={'say' + (urls.length || (punjabi && hasPunjabiClip(text)) ? ' rec' : '')} aria-label={`Pronounce ${text}`} title={title}
         onClick={e => { e.stopPropagation(); play(urls, () => { if (!speak(text, code)) { setNone(true); setTimeout(() => setNone(false), 3500); } }); }}>
         <Icon name="sound" size={14} />
       </button>
