@@ -1661,8 +1661,8 @@ button.link:disabled { color: var(--ink); cursor: default; }
 
 /* Framed paintings: shown whole, never cropped */
 .art-head { display: flex; align-items: center; gap: .9rem; padding: .7rem .9rem; margin-bottom: .6rem; border-radius: 14px; border-left: 5px solid var(--ah); background: color-mix(in srgb, var(--ah) 11%, var(--bg)); box-sizing: border-box; height: 100%; }
-.art-frame { flex: none; padding: 4px; border: 0; border-radius: 3px; background: #f7f1e4; box-shadow: 0 0 0 1px rgba(0,0,0,.18), 0 3px 10px rgba(0,0,0,.28); cursor: zoom-in; display: block; box-sizing: border-box; }
-.art-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.art-frame { flex: none; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: none; box-shadow: none; cursor: zoom-in; display: block; box-sizing: border-box; }
+.art-frame img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
 .art-text { display: grid; gap: .1rem; min-width: 0; }
 .art-text h2 { margin: 0; font: 600 1.45rem var(--serif); color: color-mix(in srgb, var(--ah) 70%, var(--ink)); }
 .art-text .tagline { font-size: .85rem; color: var(--muted); }
