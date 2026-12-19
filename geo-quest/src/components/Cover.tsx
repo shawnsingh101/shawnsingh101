@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { commonsUrl } from '../data';
-import { Icon } from './Icons';
+import { createPortal } from 'react-dom';
 import type { Banner } from '../banners';
 
 /** A Notion-style cover: a wide picture you can change (paste a Wikimedia Commons link, or upload a photo) and slide up or down. */
@@ -31,7 +31,7 @@ function shrink(file: File): Promise<string> {
   });
 }
 
-export function Cover({ id, def, color, children }: { id: string; def?: Banner; color: string; children: ReactNode }) {
+export function Cover({ id, def, color, compact, children }: { id: string; def?: Banner; color: string; compact?: boolean; children: ReactNode }) {
   const [saved, setSaved] = useState<Saved | undefined>(() => load()[id]);
   const [mode, setMode] = useState<'view' | 'menu' | 'move'>('view');
   const [link, setLink] = useState(''), [err, setErr] = useState('');
@@ -46,23 +46,25 @@ export function Cover({ id, def, color, children }: { id: string; def?: Banner; 
     setErr(''); setLink(''); store({ file: f, focus: 0.5 }); setMode('move');
   };
   const upload = async (f?: File) => { if (!f) return; try { store({ data: await shrink(f), focus: 0.5 }); setErr(''); setMode('move'); } catch (e) { setErr((e as Error).message); } };
-  const down = (e: React.PointerEvent) => { if (mode !== 'move') return; (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId); drag.current = { y: e.clientY, f: focus }; };
+  const down = (e: React.PointerEvent) => { if (mode !== 'move' || (e.target as HTMLElement).closest('button')) return; (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId); drag.current = { y: e.clientY, f: focus }; };
   const move = (e: React.PointerEvent) => {
     const d = drag.current, el = box.current; if (!d || !el) return;
+    const k = el.getBoundingClientRect().height / el.clientHeight || 1; // the picture may sit inside a scaled SVG
     const over = el.clientWidth / ratio - el.clientHeight; if (over <= 0) return;
-    store({ ...(saved ?? {}), file: saved?.file ?? (saved?.data ? undefined : def?.file), focus: Math.max(0, Math.min(1, d.f - (e.clientY - d.y) / over)) });
+    store({ ...(saved ?? {}), file: saved?.file ?? (saved?.data ? undefined : def?.file), focus: Math.max(0, Math.min(1, d.f - (e.clientY - d.y) / k / over)) });
   };
   return (
-    <div className="cover-wrap">
-      <div ref={box} className={'cover' + (src ? ' has-img' : '') + (mode === 'move' ? ' moving' : '')} style={{ ['--d' as string]: color, backgroundImage: src ? `url("${src}")` : undefined, backgroundPosition: `center ${focus * 100}%` }}
+    <div className={'cover-wrap' + (compact ? ' fill' : '')}>
+      <div ref={box} className={'cover' + (compact ? ' compact' : '') + (src ? ' has-img' : '') + (mode === 'move' ? ' moving' : '')} style={{ ['--d' as string]: color, backgroundImage: src ? `url("${src}")` : undefined, backgroundPosition: `center ${focus * 100}%` }}
         title={mode === 'move' ? 'Drag the picture up or down' : def?.title} onPointerDown={down} onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }}>
         <div className="cover-text">{children}</div>
         {mode === 'move'
-          ? <><span className="cover-hint">Drag to reposition</span><button className="cover-btn" onClick={() => setMode('view')}>Done</button></>
-          : <button className="cover-btn" onClick={() => setMode(mode === 'menu' ? 'view' : 'menu')} aria-label="Change cover"><Icon name="image" size={14} /> Change cover</button>}
+          ? <><span className="cover-hint">Drag to reposition</span><button className="cover-btn solid" onClick={() => setMode('view')}>Done</button></>
+          : <button className="cover-btn" onClick={() => setMode(mode === 'menu' ? 'view' : 'menu')} aria-label="Change cover">Change cover</button>}
       </div>
-      {mode === 'menu' && (
-        <div className="cover-menu">
+      {mode === 'menu' && createPortal(
+        <div className="cover-back" onClick={() => setMode('view')}><div className="cover-menu" onClick={e => e.stopPropagation()}>
+          <b>Change cover</b>
           <label className="small muted">Paste a Wikimedia Commons link</label>
           <div className="cover-row"><input value={link} onChange={e => setLink(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') useLink(); }} placeholder="https://commons.wikimedia.org/wiki/File:…" /><button className="btn small primary" onClick={useLink}>Use</button></div>
           <div className="cover-row">
@@ -71,8 +73,7 @@ export function Cover({ id, def, color, children }: { id: string; def?: Banner; 
             {saved && <button className="btn small ghost" onClick={() => { store(undefined); setMode('view'); }}>Reset</button>}
           </div>
           {err && <p className="small" style={{ color: 'var(--bad, #b3261e)' }}>{err}</p>}
-        </div>
-      )}
+        </div></div>, document.body)}
     </div>
   );
 }
