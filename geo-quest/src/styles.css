@@ -1652,6 +1652,7 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .sb-stats span { color: var(--muted); font-size: .72rem; }
 .sb-go { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
 .intro { margin: .4rem 0 1.2rem; }
-.st-patt { fill: none; stroke: var(--era); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: .75; }
-.st-banner { opacity: .9; }
-.st-era-photo { fill: #fff; font-size: 16px; } .st-span-photo { fill: rgba(255,255,255,.88); }
+.st-era-photo { fill: #fff; font-family: var(--serif); font-size: 17px; letter-spacing: .01em; filter: drop-shadow(0 1px 3px rgba(0,0,0,.7)); }
+.st-span-photo { fill: rgba(255,255,255,.9); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; filter: drop-shadow(0 1px 2px rgba(0,0,0,.7)); }
+.st-credits { flex-basis: 100%; font-size: .7rem; }
+.st-credits a { color: inherit; }
