@@ -1658,10 +1658,21 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .st-credits a { color: inherit; }
 
 /* A painting banner across the top of each Library section */
-.district-head.with-banner { position: relative; display: grid; align-content: end; gap: .1rem; min-height: 92px; padding: .7rem 1rem; border-radius: 16px; overflow: hidden; background-size: cover; background-color: var(--d); box-shadow: 0 1px 0 rgba(0,0,0,.05); }
-.district-head.with-banner::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.02) 0%, rgba(0,0,0,.22) 45%, rgba(0,0,0,.74) 100%); }
-.district-head.with-banner::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--d); }
-.district-head.with-banner > * { position: relative; z-index: 1; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
-.district-head.with-banner h2 { color: #fff; font-size: 1.7rem; letter-spacing: .005em; }
-.district-head.with-banner .tagline { font-size: .86rem; opacity: .92; }
-.district-head.with-banner .count { margin: 0; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+
+/* Framed paintings: shown whole, never cropped */
+.art-head { display: flex; align-items: center; gap: .9rem; padding: .7rem .9rem; margin-bottom: .6rem; border-radius: 14px; border-left: 5px solid var(--ah); background: color-mix(in srgb, var(--ah) 11%, var(--bg)); box-sizing: border-box; height: 100%; }
+.art-frame { flex: none; padding: 4px; border: 0; border-radius: 3px; background: #f7f1e4; box-shadow: 0 0 0 1px rgba(0,0,0,.18), 0 3px 10px rgba(0,0,0,.28); cursor: zoom-in; display: block; box-sizing: border-box; }
+.art-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.art-text { display: grid; gap: .1rem; min-width: 0; }
+.art-text h2 { margin: 0; font: 600 1.45rem var(--serif); color: color-mix(in srgb, var(--ah) 70%, var(--ink)); }
+.art-text .tagline { font-size: .85rem; color: var(--muted); }
+.art-text .count { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.st-era-h { font: 700 1.05rem var(--serif); color: color-mix(in srgb, var(--ah) 65%, var(--ink)); }
+.st-span-h { font-size: .78rem; color: var(--muted); }
+.art-head { font-family: inherit; }
+.art-lightbox { position: fixed; inset: 0; z-index: 400; background: rgba(8,6,4,.94); display: grid; place-items: center; align-content: center; gap: .8rem; padding: 1rem; cursor: zoom-out; }
+.art-lightbox img { max-width: 94vw; max-height: 80vh; object-fit: contain; box-shadow: 0 8px 40px rgba(0,0,0,.6); }
+.art-lightbox p { margin: 0; color: #e8e0d0; font-size: .85rem; text-align: center; } .art-lightbox a { color: #f0d9a0; }
+.node-head .thinker-photo { flex: none; }
+.node-sub { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-top: .3rem; }
+.node-sibs { display: flex; flex-wrap: wrap; gap: .35rem; margin: .5rem 0 0; }

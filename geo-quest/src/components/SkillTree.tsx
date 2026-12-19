@@ -12,11 +12,12 @@ import { Icon } from './Icons';
 import { AutoButton } from './AutoButton';
 import type { QuizSpec } from './Study';
 import { ThinkerPhoto, initialsOf, useThinkerPhoto } from './ThinkerPhoto';
+import { ArtHeader } from './ArtHeader';
 import type { Dataset } from '../types';
 
 interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; decks: { title: string; node: string }[]; x: number; y: number }
 
-const COL = 88, ROW = 96, R = 24, HEAD = 104, RAIL = 26;
+const COL = 88, ROW = 96, R = 24, HEAD = 114, RAIL = 26;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f'];
@@ -80,25 +81,6 @@ function layout(all: N[], per: number) {
   return { bands, width: RAIL + per * COL, height: y };
 }
 
-const BANNER_H = 64;
-/** The era's banner: a wide picture across the top of the band, fading dark at the bottom so the title reads. */
-function Banner({ era, x, y, w }: { era: number; x: number; y: number; w: number }) {
-  const b = ERA_BANNERS[era], h = BANNER_H, ih = w / b.aspect, top = y - Math.max(0, ih - h) * b.focus;
-  return (
-    <g>
-      <defs>
-        <clipPath id={`st-bandclip-${era}`}><path d={`M${x},${y + h} V${y + 14} a14,14 0 0 1 14,-14 H${x + w - 14} a14,14 0 0 1 14,14 V${y + h} Z`} /></clipPath>
-        <linearGradient id={`st-fade-${era}`} x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity=".0" /><stop offset=".45" stopColor="#000" stopOpacity=".26" /><stop offset="1" stopColor="#000" stopOpacity=".78" /></linearGradient>
-      </defs>
-      <g clipPath={`url(#st-bandclip-${era})`}>
-        <rect x={x} y={y} width={w} height={h} fill={ERA_HUE[era]} opacity=".55" />
-        <image href={commonsUrl(b.file, 1400)} x={x} y={top} width={w} height={ih} preserveAspectRatio="none" />
-        <rect x={x} y={y} width={w} height={h} fill={`url(#st-fade-${era})`} />
-      </g>
-    </g>
-  );
-}
-
 function Face({ n, delay }: { n: N; delay: number }) {
   const src = useThinkerPhoto(n.wiki, delay);
   return (
@@ -155,11 +137,10 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
         <line x1={RAIL / 2} x2={RAIL / 2} y1={bands[0].y + 36} y2={bands[bands.length - 1].y + 36} className="st-rail" />
         {bands.map(b => <g key={b.name} style={{ ['--era' as string]: ERA_HUE[b.era] }}>
           <rect x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={HEAD + b.rows * ROW - 4} rx={14} className="st-band" />
-          <rect x={RAIL} y={b.y + 4 + BANNER_H} width={5} height={HEAD + b.rows * ROW - 4 - BANNER_H} rx={2.5} className="st-bandbar" />
-          <Banner era={b.era} x={RAIL} y={b.y + 4} w={width - RAIL - 4} />
+          <foreignObject x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={HEAD - 30}>
+            <ArtHeader art={ERA_BANNERS[b.era]} color={ERA_HUE[b.era]} h={62}><b className="st-era-h">{b.name}</b><span className="st-span-h">{ERA_SPAN[b.era]}</span></ArtHeader>
+          </foreignObject>
           <circle cx={RAIL / 2} cy={b.y + 36} r={6} className="st-raildot" />
-          <text x={RAIL + 16} y={b.y + 40} className="st-era st-era-photo">{b.name}</text>
-          <text x={RAIL + 16} y={b.y + 58} className="st-span st-span-photo">{ERA_SPAN[b.era]}</text>
         </g>)}
         {nodes.filter(n => n.parent && byId.has(n.parent)).map(n => {
           const u = byId.get(n.parent!)!, s = stats.get(n.id)!, lit = s.known > 0, hot = n.id === focus;
@@ -221,4 +202,14 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
       )}
     </div>
   );
+}
+
+let PEOPLE: N[] | null = null;
+/** What the deck sheet shows about the thinker a deck belongs to. */
+export function thinkerSummary(title: string, path: string[]) {
+  const t = thinkerOfDeck(title, path); if (!t) return null;
+  PEOPLE ??= people();
+  const n = PEOPLE.find(x => x.id === t.id); if (!n) return null;
+  const name = (id: string | null) => PEOPLE!.find(x => x.id === id)?.label;
+  return { label: n.label, wiki: n.wiki, color: n.color, branch: BRANCH.get(n.branch)?.name ?? '', era: ERA_NAMES[n.era], from: name(n.parent), also: n.also.map(name).filter(Boolean) as string[], decks: n.decks };
 }
