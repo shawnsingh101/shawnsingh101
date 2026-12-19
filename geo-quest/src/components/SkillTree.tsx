@@ -5,7 +5,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BRANCH, BRANCHES, ERA_BANNERS, THINKERS, faceTitle, thinkerOfDeck, type Thinker } from '../philosophyTree';
 import { commonsUrl } from '../data';
-import { DECKS } from '../notes';
+import { DECKS, HISTORY_SHELVES } from '../notes';
 import { BAND_BANNERS, DISTRICT_BANNERS, SUBJECT_BANNERS, type Banner } from '../banners';
 import { DISTRICTS, SUBJECTS } from '../subjects';
 import { cardsForNode, groupById, groupsShownIn, nodeId, sectionAndDescendants, sectionChain, shuffle } from '../cards';
@@ -19,9 +19,11 @@ import type { Dataset } from '../types';
 
 interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; icon?: IconName; person?: boolean; decks: { title: string; node: string }[]; x: number; y: number }
 /** A tree: its bands (eras in Philosophy, folders elsewhere), its bubbles and how they are coloured. */
-interface Spec { subject: string; eras: { name: string; span: string; hue: string; banner?: Banner; cover: string }[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
+type Era = { name: string; span: string; hue: string; banner?: Banner; cover: string; shelf?: number; rank?: number };
+/** `shelves` (History) are bigger bands that hold several of the eras as inner bands, the way the list nests History of Japan under Asian history. */
+interface Spec { subject: string; eras: Era[]; shelves?: Era[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
-const COL = 88, ROW = 96, R = 24, HEAD = 164, RAIL = 26;
+const COL = 88, ROW = 96, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 100, INSET = 12;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today', 'Movements and big questions'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f', '#8a8a96'];
@@ -121,10 +123,20 @@ function genericSpec(subject: string): Spec {
   for (const g of groups.values()) { const k = key(g.band); if (!g.mine && g.person && (sizes.get(k) ?? 0) < 3 && [...groups.values()].filter(x => key(x.band) === k).every(x => !x.mine)) g.band = 'More people'; else g.band = display.get(k)!; }
   const bands = [...new Set([...groups.values()].map(g => g.band))];
   const base = SUBJECT_BANNERS[subject] ?? DISTRICT_BANNERS[DISTRICTS.find(x => x.subjects.includes(subject))?.id ?? ''];
-  const eras = bands.map((name, i) => ({ name, span: '', hue: PALETTE[i % PALETTE.length], banner: BAND_BANNERS[subject + '/' + name] ?? (base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }), cover: `band-${subject}-${name}` }));
+  const eras: Era[] = bands.map((name, i) => ({ name, span: '', hue: PALETTE[i % PALETTE.length], banner: BAND_BANNERS[subject + '/' + name] ?? (base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }), cover: `band-${subject}-${name}` }));
   const nodes: N[] = [...groups.values()].map(g => ({ id: subject + ':' + g.label, label: g.label, wiki: g.person ? g.label : '', person: g.person, icon: g.icon, parent: null, also: [], color: eras[bands.indexOf(g.band)].hue, branch: g.band, era: bands.indexOf(g.band), decks: g.decks.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })), x: 0, y: 0 }));
   eras.forEach((e, i) => { const n = nodes.filter(x => x.era === i).length; const ps = nodes.filter(x => x.era === i && x.person).length; e.span = ps === n ? `${n} ${n === 1 ? 'person' : 'people'}` : ps === 0 ? `${n} ${n === 1 ? 'topic' : 'topics'}` : `${n} people and topics`; });
-  return { subject, links: false, nodes, eras, branches: eras.map(e => ({ id: e.name, name: e.name, color: e.hue })) };
+  // History: the list nests folders on shelves (Asian history › History of Japan); the tree does the same, a bigger band per shelf with an inner band per folder.
+  let shelves: Era[] | undefined;
+  if (subject === 'History') {
+    const used = HISTORY_SHELVES.map((sh, si) => ({ sh, si })).filter(({ sh }) => sh.folders.some(f => bands.includes(f.name)));
+    shelves = used.map(({ sh, si }, k) => {
+      const inner = eras.filter(e => sh.folders.some(f => f.name === e.name)), count = nodes.filter(n => inner.some(e => eras.indexOf(e) === n.era)).length;
+      return { name: sh.shelf, span: `${inner.length} ${inner.length === 1 ? 'history' : 'histories'}, ${count} topics`, hue: PALETTE[(si + 3) % PALETTE.length], banner: BAND_BANNERS[subject + '/' + sh.shelf] ?? base, cover: `shelf-${subject}-${sh.shelf}` };
+    });
+    eras.forEach(e => { const k = used.findIndex(({ sh }) => sh.folders.some(f => f.name === e.name)); if (k >= 0) { e.shelf = k; e.rank = used[k].sh.folders.findIndex(f => f.name === e.name); } });
+  }
+  return { subject, links: false, nodes, eras, shelves, branches: eras.map(e => ({ id: e.name, name: e.name, color: e.hue })) };
 }
 
 const SPECS = new Map<string, Spec>();
@@ -133,17 +145,34 @@ export function specFor(subject: string): Spec { let s = SPECS.get(subject); if 
 /** Era bands, each a grid of `per` across, grouped by branch so every colour sits together. */
 function layout(spec: Spec, per: number) {
   const all = spec.nodes, order = new Map(spec.branches.map((b, i) => [b.id, i]));
-  const bands: { name: string; y: number; h: number; era: number }[] = [];
+  type B = { name: string; y: number; h: number; era: number; kind: 'top' | 'shelf' | 'sub'; shelf?: number };
+  const bands: B[] = [];
   const idx = (id: string) => all.findIndex(t => t.id === id);
+  const inset = spec.shelves ? INSET : 0, width = RAIL + per * COL + 2 * inset;
   let y = 0;
-  spec.eras.forEach(({ name }, e) => {
+  /** Lay out one era's bubbles starting at y (after a header of headH); returns the band's height. */
+  const grid = (e: number, y0: number, headH: number) => {
     const inEra = all.filter(n => n.era === e).sort((a, b) => (order.get(a.branch) ?? 99) - (order.get(b.branch) ?? 99) || idx(a.id) - idx(b.id));
-    if (!inEra.length) return;
+    if (!inEra.length) return -1;
     const rows = Math.ceil(inEra.length / per);
-    inEra.forEach((n, i) => { const c = i % per, r = Math.floor(i / per), inRow = Math.min(per, inEra.length - r * per); n.x = RAIL + (c + (per - inRow) / 2 + 0.5) * COL; n.y = y + HEAD + r * ROW; });
-    const h = HEAD + rows * ROW - 4; bands.push({ name, y, h, era: e }); y += h + 18;
+    inEra.forEach((n, i) => { const c = i % per, r = Math.floor(i / per), inRow = Math.min(per, inEra.length - r * per); n.x = RAIL + inset + (c + (per - inRow) / 2 + 0.5) * COL; n.y = y0 + headH + r * ROW; });
+    return headH + rows * ROW - 4;
+  };
+  const shelfOf = (e: number) => spec.eras[e].shelf;
+  // Shelves first (in their order, each holding its folders), then any band that has no shelf.
+  (spec.shelves ?? []).forEach((sh, si) => {
+    const inner = spec.eras.map((_, e) => e).filter(e => shelfOf(e) === si).sort((a, b) => (spec.eras[a].rank ?? 0) - (spec.eras[b].rank ?? 0));
+    const top = y, subs: B[] = []; let yy = top + SHELF_HEAD + 8;
+    for (const e of inner) { const h = grid(e, yy, SUB_HEAD); if (h < 0) continue; subs.push({ name: spec.eras[e].name, y: yy, h, era: e, kind: 'sub', shelf: si }); yy += h + 10; }
+    if (!subs.length) return;
+    bands.push({ name: sh.name, y: top, h: yy - top + 4, era: -1, kind: 'shelf', shelf: si }, ...subs); y = yy + 18;
   });
-  return { bands, width: RAIL + per * COL, height: y };
+  spec.eras.forEach(({ name }, e) => {
+    if (shelfOf(e) !== undefined) return;
+    const h = grid(e, y, HEAD); if (h < 0) return;
+    bands.push({ name, y, h, era: e, kind: 'top' }); y += h + 18;
+  });
+  return { bands, width, height: y };
 }
 
 /** A bubble's name over up to three short lines, ending in … if it still doesn't fit. */
@@ -211,14 +240,17 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
       <svg viewBox={`0 0 ${width} ${height}`} width="100%" role="group" aria-label={`${subject} skill tree`}>
         <defs><clipPath id="face-clip"><circle r={R - 3} /></clipPath></defs>
         <line x1={RAIL / 2} x2={RAIL / 2} y1={bands[0].y + 36} y2={bands[bands.length - 1].y + 36} className="st-rail" />
-        {bands.map(b => { const era = spec.eras[b.era]; return <g key={b.name} style={{ ['--era' as string]: era.hue }}>
-          <rect x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={b.h} rx={14} className="st-band" />
-          <rect x={RAIL} y={b.y + 4} width={5} height={b.h} rx={2.5} className="st-bandbar" />
-          <foreignObject x={RAIL + 8} y={b.y + 12} width={width - RAIL - 20} height={110}>
-            <div style={{ height: 110 }}><Cover id={era.cover} def={era.banner} color={era.hue} compact><h2>{b.name}</h2><span className="tagline">{era.span}</span></Cover></div>
-          </foreignObject>
-          <circle cx={RAIL / 2} cy={b.y + 36} r={6} className="st-raildot" />
-        </g>; })}
+        {bands.map(b => {
+          const era = b.kind === 'shelf' ? spec.shelves![b.shelf!] : spec.eras[b.era], sub = b.kind === 'sub', x = RAIL + (sub ? INSET - 4 : 0), w = width - x - 4 - (sub ? INSET - 4 : 0), ch = sub ? 72 : b.kind === 'shelf' ? 110 : 110;
+          return <g key={b.kind + b.name} style={{ ['--era' as string]: era.hue }}>
+            <rect x={x} y={b.y + 4} width={w} height={b.h} rx={14} className={'st-band' + (sub ? ' sub' : '')} />
+            <rect x={x} y={b.y + 4} width={5} height={b.h} rx={2.5} className="st-bandbar" />
+            <foreignObject x={x + 8} y={b.y + 12} width={w - 16} height={ch}>
+              <div style={{ height: ch }}><Cover id={era.cover} def={era.banner} color={era.hue} compact><h2>{b.name}</h2><span className="tagline">{era.span}</span></Cover></div>
+            </foreignObject>
+            {!sub && <circle cx={RAIL / 2} cy={b.y + 36} r={6} className="st-raildot" />}
+          </g>;
+        })}
         {nodes.filter(n => n.parent && byId.has(n.parent)).map(n => {
           const u = byId.get(n.parent!)!, s = stats.get(n.id)!, lit = s.known > 0, hot = n.id === focus;
           if (!lit && !hot) return null;

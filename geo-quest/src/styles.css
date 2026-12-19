@@ -1711,3 +1711,6 @@ body { overflow-x: clip; }
 .me-top .level { margin: 0; flex: 0 1 520px; }
 .me-top .me-days { flex: 1 1 320px; min-width: 0; }
 .me-top .me-days h2 { margin: 0 0 .4rem; font-size: 1rem; }
+
+/* Skill tree: an inner band (a folder on a shelf) sits inside its shelf band, a shade lighter. */
+.st-band.sub { fill: color-mix(in srgb, var(--era) 12%, var(--surface)); }

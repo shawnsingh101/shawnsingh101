@@ -49,6 +49,13 @@ export const SUBJECT_BANNERS: Record<string, Banner> = {
 // One picture for a band (a folder or section) of a subject's skill tree, keyed 'Subject/Band name'. A band not listed here
 // borrows its subject's picture (see genericSpec in components/SkillTree.tsx). Free pictures from Wikimedia Commons that show the band's topic.
 export const BAND_BANNERS: Record<string, Banner> = {
+  'History/Ancient history': { file: 'Jacques-Louis David - Leonidas at Thermopylae - WGA6095.jpg', title: 'David, Leonidas at Thermopylae', aspect: 1.36, focus: 0.5 },
+  'History/European history': { file: 'Jacques Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg', title: 'David, Bonaparte Crossing the Alps', aspect: 0.85, focus: 0.5 },
+  'History/Middle Eastern history': { file: 'Dome of the Rock Jerusalem.jpg', title: 'The Dome of the Rock, Jerusalem', aspect: 1.33, focus: 0.5 },
+  'History/Asian history': { file: 'Great Wall of China July 2006.JPG', title: 'The Great Wall of China', aspect: 1.34, focus: 0.5 },
+  'History/African history': { file: 'Great Zimbabwe.jpg', title: 'Great Zimbabwe', aspect: 1.5, focus: 0.5 },
+  'History/American history': { file: 'Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg', title: 'Leutze, Washington Crossing the Delaware', aspect: 1.56, focus: 0.5 },
+  'History/Religious history': { file: 'Last Supper by Leonardo da Vinci.jpg', title: 'Leonardo da Vinci, The Last Supper', aspect: 1.8, focus: 0.5 },
   'History/Crimean War': { file: 'Valley of the Shadow of Death.jpg', title: 'Fenton, The Valley of the Shadow of Death (1855)', aspect: 1.26, focus: 0.5 },
   'History/Napoleonic Wars': { file: 'Jacques Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg', title: 'David, Bonaparte Crossing the Alps', aspect: 0.85, focus: 0.3 },
   'History/Middle Ages': { file: 'Bayeux Tapestry scene57 Harold death.jpg', title: 'Bayeux Tapestry, the death of Harold', aspect: 1.15, focus: 0.5 },
