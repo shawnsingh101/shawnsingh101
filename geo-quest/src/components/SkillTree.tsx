@@ -12,12 +12,12 @@ import { Icon } from './Icons';
 import { AutoButton } from './AutoButton';
 import type { QuizSpec } from './Study';
 import { ThinkerPhoto, initialsOf, useThinkerPhoto } from './ThinkerPhoto';
-import { ArtHeader } from './ArtHeader';
+import { Plate } from './ArtHeader';
 import type { Dataset } from '../types';
 
 interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; decks: { title: string; node: string }[]; x: number; y: number }
 
-const COL = 88, ROW = 96, R = 24, HEAD = 114, RAIL = 26;
+const COL = 88, ROW = 96, R = 24, HEAD = 40, RAIL = 26;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f'];
@@ -65,20 +65,22 @@ function people(): N[] {
   });
 }
 
+/** Height of the left column: the whole painting at its own shape, then the era's name and dates. */
+const artH = (era: number, aw: number) => 20 + (aw - 20) / ERA_BANNERS[era].aspect + 64;
 /** Era bands, each a grid of `per` across, grouped by branch so every colour sits together. */
-function layout(all: N[], per: number) {
+function layout(all: N[], per: number, aw: number) {
   const order = new Map(BRANCHES.map((b, i) => [b.id, i]));
-  const bands: { name: string; y: number; rows: number; era: number }[] = [];
+  const bands: { name: string; y: number; h: number; era: number }[] = [];
   const idx = (id: string) => THINKERS.findIndex(t => t.id === id);
   let y = 0;
   ERA_NAMES.forEach((name, e) => {
     const inEra = all.filter(n => n.era === e).sort((a, b) => (order.get(a.branch) ?? 99) - (order.get(b.branch) ?? 99) || idx(a.id) - idx(b.id));
     if (!inEra.length) return;
     const rows = Math.ceil(inEra.length / per);
-    inEra.forEach((n, i) => { const c = i % per, r = Math.floor(i / per), inRow = Math.min(per, inEra.length - r * per); n.x = RAIL + (c + (per - inRow) / 2 + 0.5) * COL; n.y = y + HEAD + r * ROW; });
-    bands.push({ name, y, rows, era: e }); y += HEAD + rows * ROW + 14;
+    inEra.forEach((n, i) => { const c = i % per, r = Math.floor(i / per), inRow = Math.min(per, inEra.length - r * per); n.x = RAIL + aw + (c + (per - inRow) / 2 + 0.5) * COL; n.y = y + HEAD + r * ROW; });
+    const h = Math.max(HEAD + rows * ROW - 4, artH(e, aw)); bands.push({ name, y, h, era: e }); y += h + 18;
   });
-  return { bands, width: RAIL + per * COL, height: y };
+  return { bands, width: RAIL + aw + per * COL, height: y };
 }
 
 function Face({ n, delay }: { n: N; delay: number }) {
@@ -96,13 +98,13 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
   const nodes = useMemo(people, []);
   const wrap = useRef<HTMLDivElement>(null);
   // How many thinkers fit across: 4 on a phone (labels stay readable at full size), more on a wider screen.
-  const [per, setPer] = useState(4);
+  const [per, setPer] = useState(3), [aw, setAw] = useState(104);
   useEffect(() => {
     const el = wrap.current; if (!el) return;
-    const fit = () => setPer(Math.max(4, Math.min(10, Math.floor(el.clientWidth / COL))));
+    const fit = () => { const a = el.clientWidth >= 700 ? 156 : 104; setAw(a); setPer(Math.max(3, Math.min(10, Math.floor((el.clientWidth - a) / COL)))); };
     fit(); const ro = new ResizeObserver(fit); ro.observe(el); return () => ro.disconnect();
   }, []);
-  const { bands, width, height } = useMemo(() => layout(nodes, per), [nodes, per]);
+  const { bands, width, height } = useMemo(() => layout(nodes, per, aw), [nodes, per, aw]);
   const byId = useMemo(() => new Map(nodes.map(n => [n.id, n])), [nodes]);
   const stats = new Map<string, { f: number; known: number; total: number; due: number; mastered: number; open: boolean }>();
   for (const n of nodes) {
@@ -136,9 +138,10 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
         <defs><clipPath id="face-clip"><circle r={R - 3} /></clipPath></defs>
         <line x1={RAIL / 2} x2={RAIL / 2} y1={bands[0].y + 36} y2={bands[bands.length - 1].y + 36} className="st-rail" />
         {bands.map(b => <g key={b.name} style={{ ['--era' as string]: ERA_HUE[b.era] }}>
-          <rect x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={HEAD + b.rows * ROW - 4} rx={14} className="st-band" />
-          <foreignObject x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={HEAD - 30}>
-            <ArtHeader art={ERA_BANNERS[b.era]} color={ERA_HUE[b.era]} h={62}><b className="st-era-h">{b.name}</b><span className="st-span-h">{ERA_SPAN[b.era]}</span></ArtHeader>
+          <rect x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={b.h} rx={14} className="st-band" />
+          <rect x={RAIL} y={b.y + 4} width={5} height={b.h} rx={2.5} className="st-bandbar" />
+          <foreignObject x={RAIL + 10} y={b.y + 4} width={aw - 14} height={b.h}>
+            <div className="st-side" style={{ ['--ah' as string]: ERA_HUE[b.era] }}><Plate art={ERA_BANNERS[b.era]} /><b className="st-era-h">{b.name}</b><span className="st-span-h">{ERA_SPAN[b.era]}</span></div>
           </foreignObject>
           <circle cx={RAIL / 2} cy={b.y + 36} r={6} className="st-raildot" />
         </g>)}
