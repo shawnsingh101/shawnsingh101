@@ -5,7 +5,7 @@ Source: Hugging Face dataset Gurbani-AI-sevadaar/gurbani-sehaj-path-v3-pangati (
 Gurbani-AI-sevadaar and the original recorders): Sehaj Path readings cut into one clip per line of the Guru Granth Sahib, labeled with the
 STTM text. The dataset is gated: accept its terms on your Hugging Face account and have a token (HF_TOKEN) with access.
 
-For every ```gurbani line in decks/ (Guru Granth Sahib only; the Dasam Granth is not in the dataset) it picks the clearest good clip,
+For every ```gurbani line in decks/ (Guru Granth Sahib only; the Dasam Granth is not in the dataset) it picks the clearest clip (weaker ones only when no clean one exists),
 saves it as a small MP3 and writes public/voice/pa/index.json (key -> file). The key must match punjabiKey() in src/punjabiVoice.ts.
 Only missing clips are made, so running it again after adding decks is quick.
 
@@ -40,6 +40,11 @@ def our_lines() -> dict:
     return out
 
 
+def rank(r):
+    """Clean clips first, then ones with a flagged word, then ones marked 'check' (owner: a weaker real recording beats the Hindi voice)."""
+    return (r['status'] == 'good', r['weak_words'] == 0, r['mean_logp'])
+
+
 def scan(targets: dict) -> dict:
     """Best clean clip per target line, from the text columns only (no audio is downloaded)."""
     import pyarrow.parquet as pq
@@ -52,8 +57,8 @@ def scan(targets: dict) -> dict:
             rows = pq.ParquetFile(f).read(columns=cols).to_pylist()
         for j, r in enumerate(rows):
             k = squash(r['text'])
-            if k in targets and r['status'] == 'good' and r['weak_words'] == 0 and 1.0 <= r['duration_s'] <= 16:
-                if k not in best or r['mean_logp'] > best[k]['mean_logp']:
+            if k in targets and 1.0 <= r['duration_s'] <= 16:
+                if k not in best or rank(r) > rank(best[k]):
                     best[k] = {**{c: r[c] for c in cols if c != 'text'}, 'shard': os.path.basename(name), 'row': j}
         print('scanned', os.path.basename(name), len(best), flush=True)
     return best
@@ -69,7 +74,7 @@ def main():
     idx_path = os.path.join(OUT, 'index.json')
     index = json.load(open(idx_path, encoding='utf-8')) if os.path.exists(idx_path) else {}
     todo = [k for k in sel if k in targets and not (key(targets[k]) in index and os.path.exists(os.path.join(OUT, index[key(targets[k])])))]
-    print(f'{len(targets)} lines in the decks, {len(sel)} with a clean recording, {len(todo)} clips to make', flush=True)
+    print(f'{len(targets)} lines in the decks, {len(sel)} with a recording, {len(todo)} clips to make', flush=True)
     import pyarrow.parquet as pq
     from huggingface_hub import HfFileSystem
     fs = HfFileSystem(); files = {}
