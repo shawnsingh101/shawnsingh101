@@ -359,7 +359,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
     <div className="tree">
       <button className="crumb back" onClick={() => openSubject(null)}>‹ Library</button>
       {(() => { const dist = DISTRICTS.find(d => d.subjects.includes(subject.name)); const def = SUBJECT_BANNERS[subject.name] ?? (dist ? DISTRICT_BANNERS[dist.id] : undefined);
-        return <Cover id={'subj-' + subject.name} def={def} color={dist?.hue ?? '#6b4fd0'}><h2>{subject.name}</h2>{SHORT[subject.name] && <span className="tagline">{SHORT[subject.name]}</span>}</Cover>; })()}
+        return <Cover id={'subj-' + subject.name} def={def} color={dist?.hue ?? '#6b4fd0'} bleed><h2>{subject.name}</h2>{SHORT[subject.name] && <span className="tagline">{SHORT[subject.name]}</span>}</Cover>; })()}
       <StudyBar ds={ds} onStudy={() => startStudy()} />
       {isGeo
         ? <p className="muted">Tap a skill to study or quiz it, or <b>Study</b> a whole region at once. <b>Capitals</b> and <b>Flags</b> unlock once you know half of a region's places{p.settings.locks ? '' : ' (locks are currently off)'}. Countries and states you can study in depth sit inside their continent, under <b>In depth</b>.</p>
