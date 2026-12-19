@@ -45,3 +45,37 @@ export const SUBJECT_BANNERS: Record<string, Banner> = {
   Games: { file: 'Pieter Bruegel the Elder - Children’s Games - Google Art Project.jpg', title: 'Bruegel, Children\'s Games', aspect: 1.38, focus: 0.5 },
   Cybersecurity: { file: 'Bodiam-castle-10My8-1197.jpg', title: 'Bodiam Castle', aspect: 1.5, focus: 0.5 },
 };
+
+// One picture for a band (a folder or section) of a subject's skill tree, keyed 'Subject/Band name'. A band not listed here
+// borrows its subject's picture (see genericSpec in components/SkillTree.tsx). Free pictures from Wikimedia Commons that show the band's topic.
+export const BAND_BANNERS: Record<string, Banner> = {
+  'History/Crimean War': { file: 'Valley of the Shadow of Death.jpg', title: 'Fenton, The Valley of the Shadow of Death (1855)', aspect: 1.26, focus: 0.5 },
+  'History/Napoleonic Wars': { file: 'Jacques Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg', title: 'David, Bonaparte Crossing the Alps', aspect: 0.85, focus: 0.3 },
+  'History/Middle Ages': { file: 'Bayeux Tapestry scene57 Harold death.jpg', title: 'Bayeux Tapestry, the death of Harold', aspect: 1.15, focus: 0.5 },
+  'History/History of ancient Greece': { file: 'Jacques-Louis David - Leonidas at Thermopylae - WGA6095.jpg', title: 'David, Leonidas at Thermopylae', aspect: 1.36, focus: 0.5 },
+  'History/History of the Byzantine Empire': { file: 'Hagia Sophia Mars 2013.jpg', title: 'Hagia Sophia, Istanbul', aspect: 1.5, focus: 0.5 },
+  'History/History of the Ottoman Empire': { file: 'Topkapı Palace.jpg', title: 'Topkapı Palace, Istanbul', aspect: 1.33, focus: 0.5 },
+  'History/History of the United States': { file: 'Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg', title: 'Leutze, Washington Crossing the Delaware', aspect: 1.56, focus: 0.5 },
+  'History/History of France': { file: 'Prise de la Bastille.jpg', title: 'The Storming of the Bastille', aspect: 1.32, focus: 0.5 },
+  'History/History of Ukraine': { file: 'Repin Cossacks.jpg', title: 'Repin, Reply of the Zaporozhian Cossacks', aspect: 1.69, focus: 0.5 },
+  'History/History of China': { file: 'Great Wall of China July 2006.JPG', title: 'The Great Wall of China', aspect: 1.34, focus: 0.5 },
+  'History/History of Japan': { file: 'Himeji Castle, November 2016 -02.jpg', title: 'Himeji Castle', aspect: 1.93, focus: 0.5 },
+  'History/History of South America': { file: 'Machu Picchu, Peru.jpg', title: 'Machu Picchu, Peru', aspect: 1.5, focus: 0.5 },
+  'History/History of Sri Lanka': { file: 'Sigiriya.jpg', title: 'Sigiriya, Sri Lanka', aspect: 1.33, focus: 0.5 },
+  'History/History of the Middle East': { file: 'Dome of the Rock Jerusalem.jpg', title: 'The Dome of the Rock, Jerusalem', aspect: 1.33, focus: 0.5 },
+  'History/Jewish history': { file: 'Western Wall Jerusalem.jpg', title: 'The Western Wall, Jerusalem', aspect: 0.75, focus: 0.5 },
+  'History/History of Nepal': { file: 'Boudhanath Stupa.jpg', title: 'Boudhanath Stupa, Kathmandu', aspect: 1.86, focus: 0.5 },
+  'History/History of Central Asia': { file: 'Registan Samarkand.jpg', title: 'The Registan, Samarkand', aspect: 1.33, focus: 0.5 },
+  'History/History of Africa': { file: 'Great Zimbabwe.jpg', title: 'Great Zimbabwe', aspect: 1.5, focus: 0.5 },
+  'History/History of Hinduism': { file: 'Kailasa temple Ellora.jpg', title: 'Kailasa Temple, Ellora', aspect: 1.33, focus: 0.5 },
+  'History/History of Christianity': { file: 'Last Supper by Leonardo da Vinci.jpg', title: 'Leonardo da Vinci, The Last Supper', aspect: 1.8, focus: 0.5 },
+  'History/History of Islam': { file: 'Great Mosque of Mecca.jpg', title: 'The Great Mosque of Mecca', aspect: 1.54, focus: 0.5 },
+  'History/History of Buddhism': { file: 'Mahabodhi Temple.jpg', title: 'Mahabodhi Temple, Bodh Gaya', aspect: 0.67, focus: 0.35 },
+  'History/History of Sikhism': { file: 'Harmandir Sahib Amritsar.jpg', title: 'Harmandir Sahib, Amritsar', aspect: 1.33, focus: 0.5 },
+  'Religion/Sikhism': { file: 'Harmandir Sahib Amritsar.jpg', title: 'Harmandir Sahib, Amritsar', aspect: 1.33, focus: 0.5 },
+  'History/History of South Asia': { file: 'Taj Mahal (Edited).jpeg', title: 'The Taj Mahal', aspect: 1.52, focus: 0.5 },
+  'History/History of Bangladesh': { file: 'Paharpur Buddhist Vihara.jpg', title: 'Paharpur Buddhist Vihara', aspect: 1.5, focus: 0.5 },
+  'History/The apartheid era': { file: 'Nelson Mandela 1994.jpg', title: 'Nelson Mandela, 1994', aspect: 0.77, focus: 0.3 },
+  'Film/American cinema': { file: 'Hollywood Sign (Zuschnitt).jpg', title: 'The Hollywood Sign', aspect: 1.6, focus: 0.5 },
+  'Poetry/American poetry': { file: 'Walt Whitman - George Collins Cox.jpg', title: 'Walt Whitman, photographed by George C. Cox', aspect: 0.81, focus: 0.3 },
+};
