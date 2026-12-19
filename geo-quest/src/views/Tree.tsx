@@ -21,10 +21,16 @@ import { SUBJECTS, DISTRICTS, SHORT, isGeography } from '../subjects';
 import { Search } from '../components/Search';
 import { LessonReader } from '../components/Lesson';
 import { SkillTree } from '../components/SkillTree';
+import { ThinkerPhoto } from '../components/ThinkerPhoto';
+import { faceTitle, thinkerOfDeck } from '../philosophyTree';
 import { Rich } from '../components/Code';
 import { EquationPanel } from '../components/EquationDef';
 import { equationDef } from '../equations';
 import type { CardRef } from '../cards';
+
+/** A philosopher's deck shows its thinker's photo in the Library instead of an icon. */
+const DECK_BY_GROUP = new Map(DECKS.map(d => ['n-' + d.id, d]));
+function philosopherOf(groupId: string) { const d = DECK_BY_GROUP.get(groupId); if (!d || (d.subject !== 'Philosophy' && !d.shelves.includes('Philosophy'))) return null; const t = thinkerOfDeck(d.title, d.path); return t ? { wiki: faceTitle(t), name: t.label } : null; }
 
 type StartAuto = (spec: { nodes?: string[]; cards?: CardRef[]; quiz?: QuizSpec }) => void;
 function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto }: { ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto }) {
@@ -174,14 +180,14 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
 
   /** A deck with one skill (every note deck and collection): one row, not a box with a single button inside. */
   const deckRow = (g: (typeof GROUPS)[number], sec: string, from?: string) => {
-    const id = nodeId(g.id, g.topics[0].id), st = nodeStats(ds, p, id), active = p.active.includes(id), locked = !isUnlocked(ds, p, id);
+    const id = nodeId(g.id, g.topics[0].id), st = nodeStats(ds, p, id), active = p.active.includes(id), locked = !isUnlocked(ds, p, id), face = g.layer === 'note' ? philosopherOf(g.id) : null;
     // Where else this deck lives. In History, name the country or topic ("History of Japan"), not its shelf ("Asian history").
     const chain = sectionChain(g.section), elsewhere = from ?? (g.section !== sec ? (HISTORY_SHELF_NAMES.has(chain[1]) ? chain[2] : chain[1]) ?? g.section : null);
     return (
       <button key={g.id} className={'deck-row' + (active ? ' active' : '') + (locked ? ' locked' : '')} onClick={() => setSel(id)} title={locked ? 'Unlocks once you know half of the deck before it' : undefined}>
         <span className="ring-wrap">
           <svg viewBox="0 0 36 36" className="ring"><circle cx="18" cy="18" r="15" className="track" /><circle cx="18" cy="18" r="15" className="val" style={{ strokeDasharray: `${(st.total ? st.known / st.total : 0) * 94.2} 94.2` }} /></svg>
-          <Icon name={locked ? 'lock' : g.topics[0].icon} size={15} />
+          {face && !locked ? <ThinkerPhoto wiki={face.wiki} name={face.name} size={20} className="row-face" /> : <Icon name={locked ? 'lock' : g.topics[0].icon} size={15} />}
         </span>
         <span className="grow"><b>{g.name}</b>{elsewhere && <small className="muted from">{elsewhere}</small>}</span>
         <span className="skill-meta">
@@ -351,7 +357,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       {subject.name === 'Philosophy' && <div className="view-toggle" role="tablist" aria-label="How to show Philosophy">
         {(['tree', 'list'] as const).map(v => <button key={v} role="tab" aria-selected={philoView === v} className={'chip' + (philoView === v ? ' on' : '')} onClick={() => setPhiloViewSaved(v)}>{v === 'tree' ? 'Skill tree' : 'List'}</button>)}
       </div>}
-      {treeView && <SkillTree ds={ds} onOpen={setSel} />}
+      {treeView && <SkillTree ds={ds} onOpen={setSel} startStudy={startStudy} />}
       {!treeView && top.length > 1 && <nav className="jumpbar">
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}
