@@ -1599,3 +1599,34 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .trade-head { margin: .6rem 0 .3rem; }
 .dash-card tr.lvl-row.on td { background: color-mix(in srgb, var(--ink) 7%, transparent); }
 @media (max-width: 760px) { .dash-card .bar-label { white-space: normal; line-height: 1.15; } } /* long product names wrap instead of being cut off */
+
+/* Philosophy skill tree */
+.view-toggle { display: inline-flex; gap: .25rem; margin: .2rem 0 .6rem; }
+.skilltree { margin: .4rem 0 1rem; }
+.st-bar { display: flex; gap: .4rem; margin-bottom: .5rem; flex-wrap: wrap; }
+.st-canvas { height: 68vh; min-height: 380px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: color-mix(in srgb, var(--bg) 92%, #d9c9a3); touch-action: none; cursor: grab; }
+.st-canvas:active { cursor: grabbing; }
+.st-edge { fill: none; stroke: color-mix(in srgb, var(--ink) 20%, transparent); stroke-width: 3; }
+.st-edge.lit { stroke-width: 5; }
+.st-also { fill: none; stroke: color-mix(in srgb, var(--ink) 28%, transparent); stroke-width: 2; stroke-dasharray: 2 6; stroke-linecap: round; }
+.st-node { cursor: pointer; outline: none; }
+.st-node.empty { cursor: default; }
+.st-track { fill: var(--bg); stroke: color-mix(in srgb, var(--ink) 18%, transparent); stroke-width: 3; }
+.st-ring { fill: none; stroke-width: 4; stroke-linecap: round; }
+.st-node.locked .st-track { stroke-dasharray: 4 4; }
+.st-node.locked image { opacity: .45; }
+.st-node.ready .st-track { stroke: var(--accent); stroke-width: 3.5; }
+.st-node:focus-visible .st-track { stroke: var(--accent); stroke-width: 4; }
+.st-label { font-size: 11.5px; fill: var(--ink); font-weight: 600; paint-order: stroke; stroke: color-mix(in srgb, var(--bg) 92%, #d9c9a3); stroke-width: 3px; }
+.st-initials { font-size: 14px; fill: #6b665d; font-weight: 700; }
+.st-lock circle { fill: var(--bg); stroke: color-mix(in srgb, var(--ink) 30%, transparent); }
+.st-lock path { fill: none; stroke: var(--ink); stroke-width: 1.4; opacity: .7; }
+.st-gem { fill: #f0b429; stroke: var(--bg); stroke-width: 2; }
+.st-due { fill: var(--accent); } .st-duen { font-size: 9px; fill: #fff; font-weight: 700; }
+.st-legend { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin-top: .5rem; font-size: .78rem; }
+.st-legend i { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .3rem; vertical-align: -1px; }
+.st-pick h2 { margin-top: 0; } .st-decks { display: flex; flex-direction: column; gap: .3rem; max-height: 55vh; overflow: auto; }
+.st-band { fill: color-mix(in srgb, var(--ink) 4%, transparent); }
+.st-era { font-size: 15px; font-weight: 700; fill: color-mix(in srgb, var(--ink) 70%, transparent); letter-spacing: .02em; }
+.st-edge.hot { stroke-width: 4; stroke-dasharray: none; opacity: .9; }
+.st-edge:not(.lit) { opacity: .55; stroke-dasharray: 5 5; }
