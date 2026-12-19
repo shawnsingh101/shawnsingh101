@@ -15,7 +15,7 @@ import type { Dataset } from '../types';
 
 interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; decks: { title: string; node: string }[]; x: number; y: number }
 
-const COL = 88, ROW = 96, R = 24, HEAD = 78, RAIL = 26;
+const COL = 88, ROW = 96, R = 24, HEAD = 98, RAIL = 26;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f'];
@@ -79,6 +79,23 @@ function layout(all: N[], per: number) {
   return { bands, width: RAIL + per * COL, height: y };
 }
 
+// A picture that stands for each era (Wikipedia's lead image of the article), for the photo-banner preview: add ?bands=photo to the address.
+const ERA_PICTURE = ['Miletus', 'Parthenon', 'Hagia Sophia', 'Age of Enlightenment', 'Industrial Revolution', 'Earthrise'];
+const BAND_PHOTO = typeof location !== 'undefined' && new URLSearchParams(location.search).get('bands') === 'photo';
+function BandPhoto({ era, x, y, w, h }: { era: number; x: number; y: number; w: number; h: number }) {
+  const raw = useThinkerPhoto(ERA_PICTURE[era]);
+  const src = raw?.replace(/\/\d+px-/, '/900px-') ?? null;
+  return (
+    <g clipPath={`url(#st-bandclip-${era})`}>
+      <defs><clipPath id={`st-bandclip-${era}`}><rect x={x} y={y} width={w} height={h} rx={14} /></clipPath>
+        <linearGradient id={`st-fade-${era}`} x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity=".05" /><stop offset="1" stopColor="#000" stopOpacity=".62" /></linearGradient></defs>
+      <rect x={x} y={y} width={w} height={h} fill={ERA_HUE[era]} opacity=".5" />
+      {src && <image href={src} x={x} y={y} width={w} height={h} preserveAspectRatio="xMidYMid slice" />}
+      <rect x={x} y={y} width={w} height={h} fill={`url(#st-fade-${era})`} />
+    </g>
+  );
+}
+
 function Face({ n, delay }: { n: N; delay: number }) {
   const src = useThinkerPhoto(n.wiki, delay);
   return (
@@ -132,13 +149,28 @@ export function SkillTree({ ds, onOpen, startStudy, startQuiz, startAuto }: { ds
       </div>
       <svg viewBox={`0 0 ${width} ${height}`} width="100%" role="group" aria-label="Philosophy skill tree: thinkers in eras, joined to the thinkers they came from">
         <defs><clipPath id="face-clip"><circle r={R - 3} /></clipPath></defs>
-        <line x1={RAIL / 2} x2={RAIL / 2} y1={bands[0].y + 28} y2={bands[bands.length - 1].y + 28} className="st-rail" />
+        <line x1={RAIL / 2} x2={RAIL / 2} y1={bands[0].y + 46} y2={bands[bands.length - 1].y + 46} className="st-rail" />
         {bands.map(b => <g key={b.name} style={{ ['--era' as string]: ERA_HUE[b.era] }}>
+          <defs>
+            {/* A banner pattern for the first two eras: waves for the Ionian sea, a Greek key for Athens. */}
+            <pattern id={'st-wave-' + b.era} width="30" height="14" patternUnits="userSpaceOnUse"><path d="M0,5 Q7.5,-1 15,5 T30,5 M0,11 Q7.5,5 15,11 T30,11" className="st-patt" /></pattern>
+            <pattern id={'st-key-' + b.era} width="18" height="14" patternUnits="userSpaceOnUse"><path d="M0,13 V1 H13 V10 H5 V5 H9 M13,13 H18" className="st-patt" /></pattern>
+          </defs>
           <rect x={RAIL} y={b.y + 4} width={width - RAIL - 4} height={HEAD + b.rows * ROW - 4} rx={14} className="st-band" />
           <rect x={RAIL} y={b.y + 4} width={5} height={HEAD + b.rows * ROW - 4} rx={2.5} className="st-bandbar" />
-          <circle cx={RAIL / 2} cy={b.y + 28} r={6} className="st-raildot" />
-          <text x={RAIL + 16} y={b.y + 30} className="st-era">{b.name}</text>
-          <text x={RAIL + 16} y={b.y + 48} className="st-span">{ERA_SPAN[b.era]}</text>
+          {BAND_PHOTO
+            ? <>
+                <BandPhoto era={b.era} x={RAIL} y={b.y + 4} w={width - RAIL - 4} h={64} />
+                <circle cx={RAIL / 2} cy={b.y + 46} r={6} className="st-raildot" />
+                <text x={RAIL + 16} y={b.y + 44} className="st-era st-era-photo">{b.name}</text>
+                <text x={RAIL + 16} y={b.y + 60} className="st-span st-span-photo">{ERA_SPAN[b.era]}</text>
+              </>
+            : <>
+                {(b.era === 0 || b.era === 1) && <rect x={RAIL + 16} y={b.y + 14} width={width - RAIL - 34} height={14} fill={b.era === 0 ? `url(#st-wave-${b.era})` : `url(#st-key-${b.era})`} className="st-banner" />}
+                <circle cx={RAIL / 2} cy={b.y + 46} r={6} className="st-raildot" />
+                <text x={RAIL + 16} y={b.y + 50} className="st-era">{b.name}</text>
+                <text x={RAIL + 16} y={b.y + 68} className="st-span">{ERA_SPAN[b.era]}</text>
+              </>}
         </g>)}
         {nodes.filter(n => n.parent && byId.has(n.parent)).map(n => {
           const u = byId.get(n.parent!)!, s = stats.get(n.id)!, lit = s.known > 0, hot = n.id === focus;
