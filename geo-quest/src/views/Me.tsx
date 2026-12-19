@@ -81,7 +81,10 @@ export function Me({ ds, startStudy }: { ds: Dataset; startStudy: (nodes?: strin
         <div><b>{last30.toLocaleString('en-US')}</b><small>cards in 30 days</small></div>
         {p.settings.gamify && <div><b>{p.xp.toLocaleString('en-US')}</b><small>XP</small></div>}
       </div>
-      {p.settings.gamify && <LevelProgress />}
+      <div className="me-top">
+        {p.settings.gamify && <LevelProgress />}
+        <section className="me-days"><h2>Study days</h2><Calendar p={p} /></section>
+      </div>
       <div className="me-grid">
         <Radar total={data.all.known} selected={open} onPick={id => setOpen(open === id ? null : id)} items={[...data.subjects].sort((x, y) => { const k = (n: string) => { const i = DISTRICTS.findIndex(d => d.subjects.includes(n)); return i < 0 ? 99 : i * 100 + DISTRICTS[i].subjects.indexOf(n); }; return k(x.sub.name) - k(y.sub.name); }).map(x => ({ id: x.sub.id, name: x.sub.name, icon: x.sub.icon, a: covered(x.s), b: memory(x.s), started: x.s.started > 0, known: x.s.known, cards: x.s.total }))} />
         <div className="me-subjects">
@@ -113,10 +116,6 @@ export function Me({ ds, startStudy }: { ds: Dataset; startStudy: (nodes?: strin
           ))}
         </div>
       </section>}
-      <section>
-        <h2>Study days</h2>
-        <Calendar p={p} />
-      </section>
       </>}
     </div>
   );

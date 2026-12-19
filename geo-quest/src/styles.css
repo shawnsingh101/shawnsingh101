@@ -1705,3 +1705,9 @@ body { overflow-x: clip; }
 .me-wheel .cn { font-size: 11.5px; font-weight: 700; fill: var(--ink); font-family: Georgia, serif; }
 .me-wheel .cv { font-size: 30px; font-weight: 700; fill: var(--ink); }
 .me-wheel .cs { font-size: 11px; fill: var(--muted); }
+
+/* Me: the level card with Study days to its right (stacked on a phone). */
+.me-top { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: flex-start; margin-bottom: 1rem; }
+.me-top .level { margin: 0; flex: 0 1 520px; }
+.me-top .me-days { flex: 1 1 320px; min-width: 0; }
+.me-top .me-days h2 { margin: 0 0 .4rem; font-size: 1rem; }
