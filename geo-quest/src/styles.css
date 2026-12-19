@@ -1605,8 +1605,12 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .skilltree { margin: .4rem 0 1rem; }
 .st-bar { display: flex; gap: .6rem; align-items: center; margin-bottom: .5rem; flex-wrap: wrap; }
 .skilltree svg { display: block; touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none; }
-.st-band { fill: color-mix(in srgb, var(--ink) 4%, transparent); }
-.st-era { font-size: 15px; font-weight: 700; fill: color-mix(in srgb, var(--ink) 70%, transparent); letter-spacing: .02em; }
+.st-band { fill: color-mix(in srgb, var(--era) 11%, var(--bg)); }
+.st-bandbar { fill: var(--era); opacity: .85; }
+.st-rail { stroke: color-mix(in srgb, var(--ink) 22%, transparent); stroke-width: 3; stroke-linecap: round; }
+.st-raildot { fill: var(--era); stroke: var(--bg); stroke-width: 2.5; }
+.st-era { font-size: 15px; font-weight: 700; fill: color-mix(in srgb, var(--era) 55%, var(--ink)); letter-spacing: .02em; }
+.st-span { font-size: 11px; fill: color-mix(in srgb, var(--ink) 55%, transparent); }
 .st-edge { fill: none; stroke-width: 3; stroke-dasharray: 5 5; opacity: .55; }
 .st-edge.lit { stroke-width: 5; stroke-dasharray: none; opacity: 1; }
 .st-edge.hot { stroke-width: 4; stroke-dasharray: none; opacity: .9; }
@@ -1616,10 +1620,10 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .st-track { fill: var(--bg); stroke: color-mix(in srgb, var(--ink) 16%, transparent); stroke-width: 3; }
 .st-ring { fill: none; stroke: color-mix(in srgb, var(--ink) 42%, transparent); stroke-width: 4; stroke-linecap: round; } /* the ring stays grey: colour lives in the photo */
 .st-node.locked .st-track { stroke-dasharray: 4 4; }
-.st-node.locked image { opacity: .45; }
+.st-node.locked image { opacity: .5; }
 .st-node.ready .st-track { stroke: color-mix(in srgb, var(--ink) 50%, transparent); stroke-dasharray: 5 3; }
 .st-node:focus-visible .st-track { stroke: var(--ink); stroke-width: 4; }
-.st-label { font-size: 11.5px; fill: var(--ink); font-weight: 600; paint-order: stroke; stroke: color-mix(in srgb, var(--bg) 92%, #d9c9a3); stroke-width: 3px; }
+.st-label { font-size: 11.5px; fill: var(--ink); font-weight: 600; }
 .st-initials { font-size: 14px; fill: #6b665d; font-weight: 700; }
 .st-lock circle { fill: var(--bg); stroke: color-mix(in srgb, var(--ink) 30%, transparent); }
 .st-lock path { fill: none; stroke: var(--ink); stroke-width: 1.4; opacity: .7; }

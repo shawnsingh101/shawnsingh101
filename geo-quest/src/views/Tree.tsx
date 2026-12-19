@@ -361,7 +361,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       {subject.name === 'Philosophy' && <div className="view-toggle" role="tablist" aria-label="How to show Philosophy">
         {(['tree', 'list'] as const).map(v => <button key={v} role="tab" aria-selected={philoView === v} className={'chip' + (philoView === v ? ' on' : '')} onClick={() => setPhiloViewSaved(v)}>{v === 'tree' ? 'Skill tree' : 'List'}</button>)}
       </div>}
-      {treeView && <SkillTree ds={ds} onOpen={setSel} startStudy={startStudy} />}
+      {treeView && <SkillTree ds={ds} onOpen={setSel} startStudy={startStudy} startQuiz={startQuiz} startAuto={startAuto} />}
       {!treeView && top.length > 1 && <nav className="jumpbar">
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}
