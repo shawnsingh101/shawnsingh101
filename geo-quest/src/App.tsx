@@ -10,7 +10,6 @@ import type { Dataset } from './types';
 import type { CardRef } from './cards';
 import { Ribbon, type Tab } from './components/Ribbon';
 import { Study } from './components/Study';
-import { Home } from './views/Home';
 import { Tree } from './views/Tree';
 import { MapView } from './views/MapView';
 import { Atlas } from './views/Atlas';
@@ -21,7 +20,7 @@ import { Browse } from './views/Browse';
 export function App() {
   const [ds, setDs] = useState<Dataset | null>(null);
   const [err, setErr] = useState<string | null>(null);
-  const [tab, setTab] = useState<Tab>(() => (location.hash.slice(1) as Tab) || 'home');
+  const [tab, setTab] = useState<Tab>(() => ((location.hash.slice(1) === 'home' ? 'tree' : location.hash.slice(1)) as Tab) || 'tree');
   // The title screen shows every time the app opens, except when the app restarted itself (after saving a device deck).
   const [landing, setLanding] = useState(() => { try { if (sessionStorage.getItem('geoquest:skipTitle')) { sessionStorage.removeItem('geoquest:skipTitle'); return false; } } catch { /* ignore */ } return true; });
   const [leaving, setLeaving] = useState(false); // the title screen fading out after Start
@@ -85,7 +84,6 @@ export function App() {
     <div className="app app-enter">
       <Ribbon tab={tab} setTab={t => { if (t === 'tree') { try { localStorage.removeItem('geoquest:subject'); } catch { /* ignore */ } setTreeKey(k => k + 1); window.scrollTo({ top: 0 }); } setTab(t); }} menu={menu} setMenu={setMenu} goHome={() => setLanding(true)} />
       <main className={'tab-' + tab}>
-        {tab === 'home' && <Home ds={ds} onStudy={() => startStudy()} goTree={() => setTab('tree')} goQuiz={() => setTab('quiz')} />}
         {tab === 'tree' && <Tree key={treeKey} ds={ds} startQuiz={startQuiz} startStudy={startStudy} startAuto={startAuto} startCards={startCards} goDashboard={() => setTab('dash')} goBrowse={() => setTab('browse')} />}
         {tab === 'quiz' && <Quiz ds={ds} start={startQuiz} startAuto={startAuto} />}
         {tab === 'map' && <MapView ds={ds} switcher={switcher} />}

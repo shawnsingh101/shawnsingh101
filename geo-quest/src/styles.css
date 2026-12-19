@@ -1639,3 +1639,12 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .thinker-photo.initials { display: inline-flex; align-items: center; justify-content: center; color: #6b665d; font-weight: 700; }
 .st-card-photo { width: 96px; height: 96px; flex: none; box-shadow: 0 2px 10px rgba(0,0,0,.18); }
 .ring-wrap .row-face { position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; transform: translate(-50%, -50%); font-size: 8px !important; }
+
+/* The slim study bar at the top of the Library (what Today used to be) */
+.studybar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1rem; margin: .4rem 0 1rem; padding: .6rem .8rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.sb-stats { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
+.sb-stats div { display: flex; flex-direction: column; line-height: 1.15; }
+.sb-stats b { font-size: 1.25rem; font-family: var(--serif); }
+.sb-stats span { color: var(--muted); font-size: .72rem; }
+.sb-go { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.intro { margin: .4rem 0 1.2rem; }
