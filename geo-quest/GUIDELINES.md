@@ -153,6 +153,19 @@ Never commit copyrighted sources or the owner's notes (the repo is public); writ
   one. The top bar holds only Settings. One row per deck; a folder with one or two small decks (under 30
   cards) is listed in its parent. A subject's top level is all folds or all rows. Ask "what can this replace?" first.
 - **Diagram look** (stacks, flows, org charts, lineage, time scale): soft pastel fills, no heavy outlines, thin arrows, small labels.
+- **Covers and skill trees** (the look the owner chose, 2026-12). Every page that opens into a category starts with a
+  **cover**: a classic painting (or period picture) behind a white serif title and one-line subtitle, with a plain
+  *Change cover* button at the top right (no icon). Subject pages run edge to edge and are tall (about 230 px on a phone);
+  Library sections and tree bands are rounded and shorter. The owner can paste a Wikimedia Commons link or upload a
+  photo, then drag to reposition (Notion style); it is saved on the device. Defaults live in `src/banners.ts`
+  (`DISTRICT_BANNERS`, `SUBJECT_BANNERS`): free pictures from Commons, one that fits the subject, preferably wide;
+  the file page names the author, so the credit is a link. The change-cover pop-up opens centered, never at the bottom.
+  A subject with people or topic bubbles shows a **skill tree** (*Skill tree | List* switch, tree is the default): bands
+  (folders; eras in Philosophy) each with a cover, bubbles in a grid, a photo for a person and the deck icon for a
+  topic, a grey ring that fills with progress, tap for a card with the decks and Study / Quiz / Autoplay for all of
+  them. Philosophy also draws influence lines; the other trees come from the decks themselves (`genericSpec` in
+  `src/components/SkillTree.tsx`; add a subject to `TREE_SUBJECTS`). The tree scrolls with the page, never traps the
+  thumb. A person's photo is their Wikipedia lead image: set `wiki` when the name alone is ambiguous (Francis Bacon, not bacon).
 - Plain English, short, **American spelling**. Code comments explain the *why* where it isn't obvious.
 
 ## 9. How changes are made

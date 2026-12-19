@@ -24,7 +24,7 @@ import { StudyBar, HowItWorks } from './Home';
 import { DISTRICT_BANNERS, SUBJECT_BANNERS } from '../banners';
 import { commonsUrl } from '../data';
 import { Cover } from '../components/Cover';
-import { SkillTree, thinkerSummary } from '../components/SkillTree';
+import { SkillTree, thinkerSummary, TREE_SUBJECTS } from '../components/SkillTree';
 import { ThinkerPhoto } from '../components/ThinkerPhoto';
 import { faceTitle, thinkerOfDeck } from '../philosophyTree';
 import { Rich } from '../components/Code';
@@ -49,7 +49,7 @@ function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto, onSwit
   const [building, setBuilding] = useState(false);
   const [publishing, setPublishing] = useState(false);
   const deck = groupId.startsWith('n-') ? DECKS.find(d => 'n-' + d.id === groupId) : undefined;
-  const who = deck && deck.shelves && (deck.subject === 'Philosophy' || deck.shelves.includes('Philosophy')) ? thinkerSummary(deck.title, deck.path) : null;
+  const who = deck ? thinkerSummary(node) : null;
   const toggle = () => {
     update(x => { x.active = x.active.includes(node) ? x.active.filter(a => a !== node) : [...x.active, node]; });
     if (p.settings.sound && !active) sounds.level();
@@ -60,7 +60,7 @@ function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto, onSwit
       {reading && g.lesson && <LessonReader title={g.name} text={g.lesson} secplus={g.secplus} anchors={g.anchors} onClose={() => setReading(false)} onStudy={unlocked ? study : undefined} />}
       <button className="btn ghost close icon-btn" onClick={onClose} aria-label="Close"><Icon name="x" /></button>
       {who ? <>
-        <div className="node-head"><ThinkerPhoto wiki={who.wiki} name={who.label} size={72} className="st-card-photo" /><div><h2>{g.name}</h2><p className="muted">{slot.name}</p>
+        <div className="node-head"><ThinkerPhoto wiki={who.wiki} name={who.label} size={72} className="st-card-photo" icon={who.icon} /><div><h2>{g.name}</h2><p className="muted">{slot.name}</p>
           <div className="node-sub"><span className="st-pill" style={{ background: who.color }}>{who.branch}</span><span className="muted small">{who.era}</span></div></div></div>
         {(who.from || who.also.length > 0) && <p className="muted small">{who.from && <>Came from {who.from}. </>}{who.also.length > 0 && <>Also shaped by {who.also.join(', ')}.</>}</p>}
         {who.decks.length > 1 && onSwitch && <div className="node-sibs">{who.decks.map(d => <button key={d.node} className={'chip' + (d.node === node ? ' on' : '')} onClick={() => onSwitch(d.node)}>{d.title.replace(/^[^:]*:\s*/, '')}</button>)}</div>}
@@ -353,7 +353,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
   );
 
   const top = subject.sections();
-  const treeView = subject.name === 'Philosophy' && philoView === 'tree';
+  const hasTree = TREE_SUBJECTS.includes(subject.name), treeView = hasTree && philoView === 'tree';
   const isGeo = subject.id === 'geography';
   return (
     <div className="tree">
@@ -368,10 +368,10 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
       {subject.name === 'Games' && <BlackjackPanel />}
       {subject.name === 'Policy' && <PolicyMap onDeck={id => { const g = groupById('n-' + id); if (g) setSel(nodeId(g.id, g.topics[0].id)); }} />}
       {(subject.name === 'Policy' || subject.name === 'Economics') && <BudgetChart />}
-      {subject.name === 'Philosophy' && <div className="view-toggle" role="tablist" aria-label="How to show Philosophy">
+      {hasTree && <div className="view-toggle" role="tablist" aria-label={`How to show ${subject.name}`}>
         {(['tree', 'list'] as const).map(v => <button key={v} role="tab" aria-selected={philoView === v} className={'chip' + (philoView === v ? ' on' : '')} onClick={() => setPhiloViewSaved(v)}>{v === 'tree' ? 'Skill tree' : 'List'}</button>)}
       </div>}
-      {treeView && <SkillTree ds={ds} onOpen={setSel} startStudy={startStudy} startQuiz={startQuiz} startAuto={startAuto} />}
+      {treeView && <SkillTree subject={subject.name} ds={ds} onOpen={setSel} startStudy={startStudy} startQuiz={startQuiz} startAuto={startAuto} />}
       {!treeView && top.length > 1 && <nav className="jumpbar">
         {top.map(sec => <button key={sec} className={'pick' + (open.has(sec) ? ' on' : '')} onClick={() => jump(sec)}><Icon name={SECTION_ICON[sec] ?? 'globe'} size={14} />{sec}</button>)}
       </nav>}
