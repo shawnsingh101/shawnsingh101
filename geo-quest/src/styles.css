@@ -1656,3 +1656,12 @@ button.link:disabled { color: var(--ink); cursor: default; }
 .st-span-photo { fill: rgba(255,255,255,.9); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; filter: drop-shadow(0 1px 2px rgba(0,0,0,.7)); }
 .st-credits { flex-basis: 100%; font-size: .7rem; }
 .st-credits a { color: inherit; }
+
+/* A painting banner across the top of each Library section */
+.district-head.with-banner { position: relative; display: grid; align-content: end; gap: .1rem; min-height: 92px; padding: .7rem 1rem; border-radius: 16px; overflow: hidden; background-size: cover; background-color: var(--d); box-shadow: 0 1px 0 rgba(0,0,0,.05); }
+.district-head.with-banner::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.02) 0%, rgba(0,0,0,.22) 45%, rgba(0,0,0,.74) 100%); }
+.district-head.with-banner::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--d); }
+.district-head.with-banner > * { position: relative; z-index: 1; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+.district-head.with-banner h2 { color: #fff; font-size: 1.7rem; letter-spacing: .005em; }
+.district-head.with-banner .tagline { font-size: .86rem; opacity: .92; }
+.district-head.with-banner .count { margin: 0; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
