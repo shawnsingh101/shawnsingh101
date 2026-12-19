@@ -179,3 +179,17 @@ export function thinkerOfDeck(title: string, path: string[]): Thinker | undefine
 }
 /** The Wikipedia article that carries the thinker's portrait. */
 export const faceTitle = (t: Thinker) => t.wiki ?? t.id;
+
+// ---- Era banners ---------------------------------------------------------------------------------------------------
+// A wide picture across the top of each era's band, like a banner on a profile page. Paintings that show the era where a
+// free one could be found, otherwise a landscape photo. All from Wikimedia Commons (public domain or freely licensed; the
+// file page names the author). `aspect` is width over height, `focus` is how far down the picture the banner should look.
+export interface EraBanner { file: string; title: string; aspect: number; focus: number }
+export const ERA_BANNERS: EraBanner[] = [
+  { file: 'Santorini panorama.jpg', title: 'The Aegean from Santorini (photo)', aspect: 2.56, focus: 0.42 },
+  { file: 'Sanzio 01.jpg', title: 'Raphael, The School of Athens', aspect: 1.29, focus: 0.55 },
+  { file: 'Panorama of Prague.jpg', title: 'Prague (photo)', aspect: 4.35, focus: 0.5 },
+  { file: 'Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg', title: 'Bruegel, Hunters in the Snow', aspect: 1.4, focus: 0.45 },
+  { file: 'Caspar David Friedrich - Wanderer above the sea of fog.jpg', title: 'Friedrich, Wanderer above the Sea of Fog', aspect: 0.78, focus: 0.42 },
+  { file: 'Hong Kong Skyline Restitch - Dec 2007.jpg', title: 'Hong Kong (photo)', aspect: 2.3, focus: 0.62 },
+];
