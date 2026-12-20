@@ -23,7 +23,7 @@ type Era = { key?: string; name: string; span: string; hue: string; banner?: Ban
 /** `shelves` (History) are bigger bands that hold several of the eras as inner bands, the way the list nests History of Japan under Asian history. */
 interface Spec { subject: string; eras: Era[]; shelves?: Era[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
-const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 120, INSET = 12, TILE_ROW = 76;
+const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 134, INSET = 12, TILE_ROW = 76;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today', 'Movements and big questions'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f', '#8a8a96'];
