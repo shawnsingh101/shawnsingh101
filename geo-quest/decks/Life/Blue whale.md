@@ -1,7 +1,8 @@
 ---
 title: Blue whale
 subject: Life
-path: Eukaryotes / Animals / Mammals
+path: Eukaryotes / Kingdom Animalia / Class Mammalia
+idpath: Eukaryotes / Animals / Mammals
 icon: wave
 ---
 A deep dive on one species: the largest animal that has ever lived. Its name, its size, how it feeds and dives, its voice, its subspecies, and how whaling brought it to the edge. Written from the Wikipedia article [Blue whale](https://en.wikipedia.org/wiki/Blue_whale), with the cards from *Spying on Whales* that are about blue whales shown here too.

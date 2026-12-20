@@ -1,5 +1,6 @@
 ---
 title: New Jersey
+idpath: History of the United States / By place
 ---
 New Jersey through American history. Cards tagged "also in: New Jersey" in the period decks appear here too.
 

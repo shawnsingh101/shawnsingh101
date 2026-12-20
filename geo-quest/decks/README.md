@@ -19,6 +19,7 @@ decks/
 title: Classic cocktails          (optional: defaults to the file name)
 subject: Food & drink             (optional: defaults to the folder)
 path: Cocktails / Stirred         (optional: sections inside the subject)
+idpath: Cocktails / Old name      (optional: the old path, when a folder is renamed or moved, so the deck keeps its id and progress)
 ---
 A line before the first heading is the deck's description.
 

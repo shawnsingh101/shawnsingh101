@@ -199,7 +199,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
           <svg viewBox="0 0 36 36" className="ring"><circle cx="18" cy="18" r="15" className="track" /><circle cx="18" cy="18" r="15" className="val" style={{ strokeDasharray: `${(st.total ? st.known / st.total : 0) * 94.2} 94.2` }} /></svg>
           {face && !locked ? <ThinkerPhoto wiki={face.wiki} name={face.name} size={20} className="row-face" /> : <Icon name={locked ? 'lock' : g.topics[0].icon} size={15} />}
         </span>
-        <span className="grow"><b>{g.name}</b>{elsewhere && <small className="muted from">{elsewhere}</small>}</span>
+        <span className="grow"><b>{g.name}</b>{(g.sub || elsewhere) && <small className="muted from">{g.sub ?? elsewhere}</small>}</span>
         <span className="skill-meta">
           {active && <i className="learning-dot" title="Learning" />}
           {st.due > 0 && <b className="due-pill">{st.due} due</b>}

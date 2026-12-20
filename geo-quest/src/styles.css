@@ -1725,3 +1725,8 @@ body { overflow-x: clip; }
 .st-label.tile { font-size: 11px; text-anchor: start; }
 .st-dates { font-weight: 500; fill: var(--muted); font-size: 10px; }
 .skilltree svg text { text-rendering: geometricPrecision; }
+.photo-editor { display: grid; gap: .55rem; justify-items: start; margin: .5rem 0; padding: .7rem; border-radius: 12px; background: rgba(127,127,127,.1); }
+.pe-circle { position: relative; overflow: hidden; border-radius: 50%; background: #c9c5bd; touch-action: none; cursor: grab; box-shadow: 0 2px 10px rgba(0,0,0,.18); align-self: center; justify-self: center; }
+.pe-circle img { position: absolute; max-width: none; user-select: none; -webkit-user-drag: none; }
+.pe-sliders { display: grid; gap: .3rem; width: 100%; } .pe-sliders label { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; font-size: .85rem; }
+.st-card-head .thinker-photo.mine { object-fit: cover; }

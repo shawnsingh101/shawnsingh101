@@ -32,7 +32,7 @@ instrument. Fix instruments and birthplaces in `data/collection-fixes.json` (`pe
 
 ## Animals and plants
 
-A list with `kind: taxon`, filed by the tree (`Life/3 Eukaryotes/Animals/1 Mammals/…`): `## Rorquals | Balaenopteridae`
+A list with `kind: taxon`, filed by the tree (`Life/3 Eukaryotes/Kingdom Animalia/1 Class Mammalia/…`): `## Rorquals | Balaenopteridae`
 (the heading names its branch of the tree, `src/tree.ts`), then `- Blue whale | in every ocean…` (Wikipedia title, then
 where it lives). A dinosaur's line ends with when it lived:
 `- Tyrannosaurus | in western North America | Late Cretaceous (Maastrichtian)`. That's the fallback: the sync reads the
