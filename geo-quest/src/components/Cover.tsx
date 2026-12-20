@@ -4,7 +4,7 @@ import { createPortal } from 'react-dom';
 import type { Banner } from '../banners';
 
 /** A Notion-style cover: a wide picture you can change (paste a Wikimedia Commons link, or upload a photo) and slide up or down. */
-interface Saved { file?: string; data?: string; focus: number }
+interface Saved { file?: string; data?: string; focus: number; h?: number }
 const KEY = 'geoquest:covers';
 const load = (): Record<string, Saved> => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
 
@@ -40,6 +40,8 @@ export function Cover({ id, def, color, compact, bleed, onTap, children }: { id:
   const store = (s: Saved | undefined) => { setSaved(s); const all = load(); if (s) all[id] = s; else delete all[id]; try { localStorage.setItem(KEY, JSON.stringify(all)); } catch { setErr('Not enough room to save that picture.'); } };
   const src = saved?.data ?? (saved?.file ? commonsUrl(saved.file, 1400) : def ? commonsUrl(def.file, 1400) : undefined);
   const focus = saved?.focus ?? def?.focus ?? 0.5;
+  const hk = saved?.h ?? 1;   // this banner's height, as a multiple of the original (top banners only)
+  const setHeight = (h: number) => store({ ...(saved ?? { focus }), h: Math.abs(h - 1) < 0.01 ? undefined : h });
   useEffect(() => { if (!src) return; const i = new Image(); i.onload = () => setRatio(i.width / i.height); i.src = src; }, [src]);
   const useLink = () => {
     const f = commonsName(link); if (!f) { setErr('Paste the address of a Wikimedia Commons file page (it has “File:” in it), or the file name.'); return; }
@@ -55,7 +57,7 @@ export function Cover({ id, def, color, compact, bleed, onTap, children }: { id:
   };
   return (
     <div className={'cover-wrap' + (compact ? ' fill' : '') + (bleed ? ' bleed' : '')}>
-      <div ref={box} className={'cover' + (compact ? ' compact' : '') + (src ? ' has-img' : '') + (mode === 'move' ? ' moving' : '')} style={{ ['--d' as string]: color, backgroundImage: src ? `url("${src}")` : undefined, backgroundPosition: `center ${focus * 100}%` }}
+      <div ref={box} className={'cover' + (compact ? ' compact' : '') + (src ? ' has-img' : '') + (mode === 'move' ? ' moving' : '')} style={{ ['--d' as string]: color, ['--hk' as string]: compact ? undefined : hk, backgroundImage: src ? `url("${src}")` : undefined, backgroundPosition: `center ${focus * 100}%` }}
         title={mode === 'move' ? 'Drag the picture up or down' : def?.title} onClick={e => { if (onTap && mode === 'view' && !(e.target as HTMLElement).closest('button')) onTap(); }} onPointerDown={down} onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }}>
         <div className="cover-text">{children}</div>
         {mode === 'move'
@@ -72,6 +74,7 @@ export function Cover({ id, def, color, compact, bleed, onTap, children }: { id:
             {src && <button className="btn small" onClick={() => setMode('move')}>Reposition</button>}
             {saved && <button className="btn small ghost" onClick={() => { store(undefined); setMode('view'); }}>Reset</button>}
           </div>
+          {!compact && <div className="cover-row" style={{ alignItems: 'center' }}><label className="small muted" htmlFor={'ch-' + id}>Banner height</label><input id={'ch-' + id} type="range" min="0.6" max="2.5" step="0.1" value={hk} onChange={e => setHeight(+e.target.value)} style={{ flex: 1 }} /><span className="small">{hk === 1 ? 'Original' : hk.toFixed(1) + '×'}</span>{hk !== 1 && <button className="btn small ghost" onClick={() => setHeight(1)}>Original</button>}</div>}
           {err && <p className="small" style={{ color: 'var(--bad, #b3261e)' }}>{err}</p>}
         </div></div>, document.body)}
     </div>

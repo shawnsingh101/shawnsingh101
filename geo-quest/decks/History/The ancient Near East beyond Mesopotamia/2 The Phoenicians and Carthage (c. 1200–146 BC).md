@@ -1,5 +1,6 @@
 ---
 title: The Phoenicians and Carthage (c. 1200–146 BC)
+photo: Stele with palm and Tanit sign-MBA Lyon 1969-86-IMG 0548.jpg
 era: Ancient
 ---
 Sources: Wikipedia's Phoenicia, Carthage, Tyre and Phoenician alphabet articles. Written from Wikipedia, December 2026.

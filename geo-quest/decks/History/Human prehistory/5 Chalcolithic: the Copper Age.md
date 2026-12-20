@@ -1,5 +1,6 @@
 ---
 title: "Chalcolithic: the Copper Age"
+photo: Or de Varna - Bijoux.jpg
 era: Prehistory
 ---
 The bridge between stone and bronze. Follows the Chalcolithic section of Wikipedia's Prehistory article. Written from Wikipedia, December 2026.

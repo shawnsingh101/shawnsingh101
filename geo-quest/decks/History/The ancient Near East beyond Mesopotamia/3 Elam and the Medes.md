@@ -1,5 +1,6 @@
 ---
 title: Elam and the Medes
+photo: Proto-Elamite kneeling bull holding a spouted vessel.jpg
 era: Ancient
 ---
 Sources: Wikipedia's Elam, Susa, Chogha Zanbil and Medes articles. Written from Wikipedia, December 2026.

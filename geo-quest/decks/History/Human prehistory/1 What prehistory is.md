@@ -1,5 +1,6 @@
 ---
 title: What prehistory is
+photo: Lascaux painting.jpg
 era: Prehistory
 ---
 The bridge between Life (the story before humans) and Ancient history (the story once people wrote). Outline follows Wikipedia's Prehistory article. Written from Wikipedia, December 2026.

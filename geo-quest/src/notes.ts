@@ -92,6 +92,7 @@ export interface Deck { file: string; id: string; title: string; subject: string
   icon?: string;                             // `icon: star` (front matter): the deck's icon in the Library (an IconName)
   band?: string;                             // `band: Directors` (front matter): in the skill tree, sit in this sibling folder's band instead of the deck's own folder
   person?: string;                           // `person: Alexander Pushkin` (front matter): the deck is about one person (their Wikipedia title, for the photo); the skill tree draws a circle. `person: yes` uses the deck's title.
+  photo?: string;                            // `photo: File name.jpg` (front matter): a Wikimedia Commons file for the deck's round photo in the skill tree (else one of its card pictures is picked)
   device?: boolean;                          // made in the app and kept on this device only (Progress.myDecks)
   cards: { id: string; card: NoteCard }[] }
 
@@ -353,7 +354,7 @@ export function parseDeck(file: string, text: string): Deck {
   return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, schools, deep: meta.depth === 'deep', after: meta.after?.trim() || null, lesson,
     objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null,
     cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), shownIn: (meta['shown in'] ?? '').split(',').map(s => s.trim()).filter(Boolean),
-    anchors: ANCHORS.filter(k => meta[k]).map(k => ({ key: k, value: meta[k] })), ...(meta.icon ? { icon: meta.icon } : {}), ...(meta.band ? { band: meta.band } : {}), ...(meta.person ? { person: /^(yes|true)$/i.test(meta.person) ? title : meta.person } : {}), cards };
+    anchors: ANCHORS.filter(k => meta[k]).map(k => ({ key: k, value: meta[k] })), ...(meta.icon ? { icon: meta.icon } : {}), ...(meta.band ? { band: meta.band } : {}), ...(meta.photo ? { photo: meta.photo.replace(/^File:/i, '').replace(/_/g, ' ') } : {}), ...(meta.person ? { person: /^(yes|true)$/i.test(meta.person) ? title : meta.person } : {}), cards };
 }
 
 // Every deck file under geo-quest/decks (bundled at build time; README files are documentation, not decks).
@@ -438,6 +439,8 @@ export const HISTORY_SHELVES: { shelf: string; folders: { name: string; inside?:
   { shelf: 'Religious history', folders: [{ name: 'History of Christianity' }, { name: 'History of Islam' }, { name: 'History of Hinduism' }, { name: 'History of Buddhism' }, { name: 'History of Sikhism' }] },
 ];
 export const HISTORY_SHELF_NAMES = new Set(HISTORY_SHELVES.map(s => s.shelf));
+/** The History shelf a folder sits on ("History of China" → "Asian history"), if any. */
+export const shelfOfHistoryFolder = (folder: string): string | undefined => HISTORY_SHELVES.find(sh => sh.folders.some(f => f.name === folder))?.shelf;
 /** The sections between History and a folder: its shelf, and the folder it sits inside, if any. */
 const historyPrefix = (folder: string): string[] => {
   for (const s of HISTORY_SHELVES) { const f = s.folders.find(x => x.name === folder); if (f) return f.inside ? [s.shelf, f.inside] : [s.shelf]; }

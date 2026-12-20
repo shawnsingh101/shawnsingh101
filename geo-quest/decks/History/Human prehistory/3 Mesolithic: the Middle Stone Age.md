@@ -1,5 +1,6 @@
 ---
 title: "Mesolithic: the Middle Stone Age"
+photo: Star Carr headdress.jpg
 era: Prehistory
 ---
 Hunter-gatherers after the ice age and before farming. Follows the Mesolithic section of Wikipedia's Prehistory article. Written from Wikipedia, December 2026.

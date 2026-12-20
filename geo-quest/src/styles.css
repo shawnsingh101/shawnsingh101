@@ -1661,7 +1661,7 @@ button.link:disabled { color: var(--ink); cursor: default; }
 
 /* Framed paintings: shown whole, never cropped */
 .cover-wrap { margin-bottom: .6rem; }
-.cover { user-select: none; -webkit-user-select: none; position: relative; display: flex; align-items: flex-end; min-height: calc(150px * var(--cover-k, 1)); border-radius: 14px; overflow: hidden; background: color-mix(in srgb, var(--d) 18%, var(--bg)) center / cover no-repeat; touch-action: pan-y; }
+.cover { user-select: none; -webkit-user-select: none; position: relative; display: flex; align-items: flex-end; min-height: calc(150px * var(--hk, 1)); border-radius: 14px; overflow: hidden; background: color-mix(in srgb, var(--d) 18%, var(--bg)) center / cover no-repeat; touch-action: pan-y; }
 .cover.moving { cursor: ns-resize; touch-action: none; outline: 2px solid var(--d); }
 .cover.has-img::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.72) 100%); pointer-events: none; }
 .cover-text { position: relative; display: grid; gap: .05rem; padding: .7rem 1rem; pointer-events: none; }
@@ -1683,11 +1683,11 @@ button.link:disabled { color: var(--ink); cursor: default; }
 /* A subject page's cover runs edge to edge across the whole page */
 body { overflow-x: clip; }
 .cover-wrap.bleed { width: 100vw; margin-left: calc(50% - 50vw); margin-bottom: 1rem; }
-.cover-wrap.bleed .cover { min-height: calc(230px * var(--cover-k, 1)); border-radius: 0; }
+.cover-wrap.bleed .cover { min-height: calc(230px * var(--hk, 1)); border-radius: 0; }
 .cover-wrap.bleed .cover-text { padding: 1rem max(1rem, calc((100vw - 1100px) / 2 + 1rem)); }
 .cover-wrap.bleed .cover-text h2 { font-size: 2.1rem; }
 .cover-wrap.bleed .cover-btn { right: max(.7rem, calc((100vw - 1100px) / 2 + .7rem)); }
-@media (min-width: 900px) { .cover-wrap.bleed .cover { min-height: calc(300px * var(--cover-k, 1)); } }
+@media (min-width: 900px) { .cover-wrap.bleed .cover { min-height: calc(300px * var(--hk, 1)); } }
 
 /* Me: the wheel (one wedge per subject, grouped by district). */
 .me-wheel { padding: .2rem 0; border: 0; background: transparent; }

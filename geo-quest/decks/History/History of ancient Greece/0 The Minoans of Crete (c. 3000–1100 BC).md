@@ -1,5 +1,6 @@
 ---
 title: The Minoans of Crete (c. 3000–1100 BC)
+photo: Knossos bull leaping fresco.jpg
 era: Ancient
 ---
 Sources: Wikipedia's Minoan civilization, Knossos and Akrotiri articles. Written from Wikipedia, December 2026.
