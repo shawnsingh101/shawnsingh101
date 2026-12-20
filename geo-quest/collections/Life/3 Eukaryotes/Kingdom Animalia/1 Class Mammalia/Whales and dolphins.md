@@ -1,6 +1,7 @@
 ---
 title: Whales and dolphins
 kind: taxon
+idpath: Eukaryotes / Animals / Mammals
 ---
 The whales and dolphins worth knowing on sight, by family. Each card shows a photo: name the animal. The back gives its scientific name (read aloud), its place in the tree of life from the top down, and where it lives, with a range map.
 

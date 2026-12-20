@@ -75,6 +75,7 @@ export function legacyFingerprints(kind: Kind, c: Place): string[] {
 export interface TopicSlot { id: Topic; name: string; icon: IconName; requires?: Topic }
 export interface Group {
   id: string; section: string; name: string; layer: Place['layer'];
+  sub?: string;        // a line under the name in the list (a museum's "Paris, France")
   subregions?: string[]; topics: TopicSlot[]; note?: string;
   lesson?: string;     // a note deck's lesson: a short read before its cards (components/Lesson.tsx)
   anchors?: { key: string; value: string }[]; // a Gurbani deck's angs, raag, author, form, ghar (shown atop its lesson)

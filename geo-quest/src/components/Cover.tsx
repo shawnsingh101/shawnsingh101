@@ -18,11 +18,11 @@ export function commonsName(input: string): string | null {
 }
 
 /** Shrink an uploaded photo so it fits comfortably in localStorage. */
-function shrink(file: File): Promise<string> {
+export function shrink(file: File, max = 1400): Promise<string> {
   return new Promise((res, rej) => {
     const url = URL.createObjectURL(file), img = new Image();
     img.onload = () => {
-      const k = Math.min(1, 1400 / img.width), c = document.createElement('canvas');
+      const k = Math.min(1, max / Math.max(img.width, img.height)), c = document.createElement('canvas');
       c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
       c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL('image/jpeg', 0.82));
     };

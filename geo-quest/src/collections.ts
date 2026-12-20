@@ -53,7 +53,8 @@ export function parseList(file: string, text: string): CollectionList {
     if (clip && entries.length) { const last = entries[entries.length - 1]; (last.clips ??= []).push({ label: clip[1].trim() || null, file: clip[2].trim(), start: +(clip[3] ?? 0) }); continue; }
     if (line && !heading && !line.startsWith('-') && !line.startsWith('#')) intro.push(line);
   }
-  return { file, id: 'c-' + slug([subject, ...path, title].join(' ')), building: meta.kind === 'building', book: meta.kind === 'book', music: meta.kind === 'music', person: meta.kind === 'person', taxon: meta.kind === 'taxon', deep: meta.depth === 'deep', title, subject, path, intro: intro.join(' ') || null, entries };
+  const idPath = meta.idpath ? meta.idpath.split('/').map(x => x.trim()).filter(Boolean) : path; // `idpath:` keeps the id (and progress) when a folder is renamed
+  return { file, id: 'c-' + slug([subject, ...idPath, title].join(' ')), building: meta.kind === 'building', book: meta.kind === 'book', music: meta.kind === 'music', person: meta.kind === 'person', taxon: meta.kind === 'taxon', deep: meta.depth === 'deep', title, subject, path, intro: intro.join(' ') || null, entries };
 }
 
 let files: Record<string, string> = {};
@@ -190,16 +191,34 @@ export function registerCollections(facts: Record<string, ArtFacts>, countryName
   // "Where to see it", made from the facts: subject › Where to see it › continent › country › one deck per museum (or site).
   // Every work with a known place lands here by itself; nothing to file by hand. Names are prefixed ("Art in France") so
   // they never clash with the geography sections of the same name.
+  // One museum is one deck even when Wikidata names it two ways ("Louvre" and "Louvre Museum"): works are matched by the
+  // museum's Wikipedia page, and the deck takes the name that matches that page (else the most common one).
+  const museumKey = (p: Place, subject: string) => slug(`${subject} ${p.country} ${p.museumWiki ?? p.museumName}`);
+  const names = new Map<string, Map<string, number>>(), cities = new Map<string, Map<string, number>>();
+  const bump = (m: Map<string, Map<string, number>>, k: string, v: string) => { const c = m.get(k) ?? new Map<string, number>(); c.set(v, (c.get(v) ?? 0) + 1); m.set(k, c); };
+  const subjectOf = (p: Place) => sectionChain(GROUPS.find(g => g.id === p.group)!.section)[0];
   for (const p of out.values()) {
-    const subject = sectionChain(GROUPS.find(g => g.id === p.group)!.section)[0];
+    if (p.book || !p.country || !p.museumName) continue;
+    bump(names, museumKey(p, subjectOf(p)), p.museumName);
+    if (p.city) bump(cities, museumKey(p, subjectOf(p)), p.city);
+  }
+  const top = (m: Map<string, number> | undefined) => [...(m ?? [])].sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0]?.[0];
+  const museumName = (p: Place, subject: string) => {
+    const k = museumKey(p, subject), wiki = p.museumWiki?.replace(/_/g, ' ').toLowerCase(), all = names.get(k);
+    return (wiki && [...(all?.keys() ?? [])].find(n => n.toLowerCase() === wiki)) ?? top(all) ?? p.museumName!;
+  };
+  for (const p of out.values()) {
+    const subject = subjectOf(p);
     if (p.book || !p.country || !p.museumName) continue; // books are read, not visited
     const cont = regionOf(p.country), cname = countryName(p.country) ?? p.countryName;
     if (!cont || !cname) continue;
     const the = /^(United States|United Kingdom|Netherlands|Philippines|Czech Republic)$/.test(cname) ? `the ${cname}` : cname;
-    const top = 'Where to see it', contSec = `${subject} in ${cont === 'Americas' ? 'the Americas' : cont}`, countrySec = `${subject} in ${the}`;
-    const topS = claimSection(top, subject), contS = claimSection(contSec, topS), countryS = claimSection(countrySec, contS);
-    const gid = 'cw-' + slug(`${subject} ${cname} ${p.museumName}`);
-    if (!GROUPS.some(g => g.id === gid)) GROUPS.push({ id: gid, section: countryS, name: p.museumName.replace(/^the /i, ''), layer: 'art', nouns: 'works', topics: [{ id: 'art', name: 'Works', icon: 'image' }] });
+    const top1 = 'Where to see it', contSec = `${subject} in ${cont === 'Americas' ? 'the Americas' : cont}`, countrySec = `${subject} in ${the}`;
+    const topS = claimSection(top1, subject), contS = claimSection(contSec, topS), countryS = claimSection(countrySec, contS);
+    const mname = museumName(p, subject), gid = 'cw-' + slug(`${subject} ${cname} ${mname}`);
+    // The line under the deck's name: where the museum is ("Paris, France").
+    const city = top(cities.get(museumKey(p, subject)));
+    if (!GROUPS.some(g => g.id === gid)) GROUPS.push({ id: gid, section: countryS, name: mname.replace(/^the /i, ''), sub: [city, cname].filter((x, i, a) => x && a.indexOf(x) === i).join(', '), layer: 'art', nouns: 'works', topics: [{ id: 'art', name: 'Works', icon: 'image' }] });
     if (p.group !== gid) p.alsoIn = [...(p.alsoIn ?? []), gid];
   }
   return [...out.values()];

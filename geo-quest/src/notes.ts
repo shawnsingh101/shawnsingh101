@@ -120,7 +120,8 @@ export function parseDeck(file: string, text: string): Deck {
   const subject = meta.subject || parts[0];
   const path = meta.path ? meta.path.split('/').map(s => s.trim()).filter(Boolean) : parts.slice(1, -1);
   const title = meta.title || parts[parts.length - 1].replace(/[-_]/g, ' ');
-  const id = slug([subject, ...path, title].join(' '));
+  // `idpath:` keeps a deck's id (and so its progress) when its folder is renamed or moved: it names the old path.
+  const id = slug([subject, ...(meta.idpath ? meta.idpath.split('/').map(x => x.trim()).filter(Boolean) : path), title].join(' '));
   // era: Prehistory, Ancient… (front matter): files the deck under its subject's "By era" lens as well.
   const eras = (meta.era ?? '').split(',').map(s => s.trim()).filter(Boolean);
   // school: Functionalism, Sociology of religion (front matter, an Ideas deck): the schools of thought the ideas belong to.

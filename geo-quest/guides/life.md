@@ -1,7 +1,7 @@
 # Life (animals and plants)
 
 - **The tree of life organizes; it isn't memorized** (`src/tree.ts`). No "name the branches" cards. It files Life's
-  sections (Bacteria · Archaea · Eukaryotes › Animals › Mammals…), every group of species names its branch, and book
+  sections (Bacteria · Archaea · Eukaryotes › Kingdom Animalia › Class Mammalia…), every group of species names its branch, and book
   decks about an animal feed it too.
 - **One question, a rich answer.** An animal's card is its photo → its name. The back shows the scientific name (Latin
   speaker), its lineage as blocks from domain to species (`Lineage`), where it lives with a range map. Never ask what
