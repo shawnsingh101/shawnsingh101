@@ -1,4 +1,5 @@
 ---
+band: Directors
 title: Kiyoshi Kurosawa: the 2010s and after
 icon: film
 ---

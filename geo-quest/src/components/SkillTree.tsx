@@ -102,7 +102,7 @@ function genericSpec(subject: string): Spec {
     if (!own(d)) return d.path[0] ?? subject;
     if (subject === 'Government') return d.path[d.path.length - 1] ?? subject;
     const top = d.path[0] ?? subject;
-    return (subsOf.get(top)?.size ?? 0) >= 2 ? top + SEP + (d.path[1] ?? 'Overview') : top;
+    return (subsOf.get(top)?.size ?? 0) >= 2 ? top + SEP + (d.band && subsOf.get(top)!.has(d.band) ? d.band : d.path[1] ?? 'Overview') : top;
   };
   type Grp = { label: string; person: boolean; band: string; mine: boolean; icon?: IconName; decks: { title: string; node: string }[] };
   const groups = new Map<string, Grp>();

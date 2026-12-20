@@ -90,6 +90,7 @@ export interface Deck { file: string; id: string; title: string; subject: string
   shownIn: string[];                         // `shown in: Taxes` (front matter): also listed in those sections, by name (the IRS, filed under Treasury, shown in Taxes)
   anchors: { key: string; value: string }[]; // Gurbani decks: `angs:`, `raag:`, `author:`, `form:`, `ghar:`, `granth:` (front matter), shown atop the lesson
   icon?: string;                             // `icon: star` (front matter): the deck's icon in the Library (an IconName)
+  band?: string;                             // `band: Directors` (front matter): in the skill tree, sit in this sibling folder's band instead of the deck's own folder
   person?: string;                           // `person: Alexander Pushkin` (front matter): the deck is about one person (their Wikipedia title, for the photo); the skill tree draws a circle. `person: yes` uses the deck's title.
   device?: boolean;                          // made in the app and kept on this device only (Progress.myDecks)
   cards: { id: string; card: NoteCard }[] }
@@ -351,7 +352,7 @@ export function parseDeck(file: string, text: string): Deck {
   return { file, id, title, subject, path, intro: intro.join('\n') || null, eras, schools, deep: meta.depth === 'deep', after: meta.after?.trim() || null, lesson,
     objectives: (meta.objectives ?? '').split(',').map(s => s.trim()).filter(Boolean), chapter: meta.chapter || null, follows: (meta.follows ?? '').split(';').map(s => s.trim()).filter(Boolean), checked: meta.checked || null,
     cap: (meta.cap ?? '').split(',').map(s => Number(s.trim())).filter(Boolean), crs: (meta.crs ?? '').split(';').map(s => s.trim()).filter(Boolean), shelves: (meta.shelves ?? '').split(',').map(s => s.trim()).filter(Boolean), shownIn: (meta['shown in'] ?? '').split(',').map(s => s.trim()).filter(Boolean),
-    anchors: ANCHORS.filter(k => meta[k]).map(k => ({ key: k, value: meta[k] })), ...(meta.icon ? { icon: meta.icon } : {}), ...(meta.person ? { person: /^(yes|true)$/i.test(meta.person) ? title : meta.person } : {}), cards };
+    anchors: ANCHORS.filter(k => meta[k]).map(k => ({ key: k, value: meta[k] })), ...(meta.icon ? { icon: meta.icon } : {}), ...(meta.band ? { band: meta.band } : {}), ...(meta.person ? { person: /^(yes|true)$/i.test(meta.person) ? title : meta.person } : {}), cards };
 }
 
 // Every deck file under geo-quest/decks (bundled at build time; README files are documentation, not decks).
