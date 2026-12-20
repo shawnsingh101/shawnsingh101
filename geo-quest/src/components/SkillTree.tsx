@@ -114,7 +114,7 @@ function genericSpec(subject: string): Spec {
     const g = gid(d); if (!g) continue;
     const colon = d.title.includes(':'), prefix = d.title.split(':')[0].trim();
     const full = people.find(n => norm(n) === norm(prefix) || norm(n).endsWith(' ' + norm(prefix)));
-    add(full ?? (colon ? prefix : d.title), !!full || (own(d) && colon && /^(ideas|works)\b/i.test(d.title.split(':')[1].trim())), bandOf(d), own(d), d.title, g.node, g.icon);
+    add(d.person ?? full ?? (colon ? prefix : d.title), !!d.person || !!full || (own(d) && colon && /^(ideas|works)\b/i.test(d.title.split(':')[1].trim())), bandOf(d), own(d), d.title, g.node, g.icon);
   }
   // Everything else the subject's list shows: collections (works by period and country, composers, scenes, books).
   const secs = (SUBJECTS.find(x => x.name === subject)?.sections() ?? []).flatMap(sectionAndDescendants);

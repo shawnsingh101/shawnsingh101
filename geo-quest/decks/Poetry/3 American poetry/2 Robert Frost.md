@@ -1,4 +1,5 @@
 ---
+person: Robert Frost
 title: Robert Frost
 ---
 The poet of New England: his life and two poems to say line by line.

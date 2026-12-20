@@ -1,4 +1,5 @@
 ---
+person: Seijun Suzuki
 title: Seijun Suzuki
 icon: film
 ---

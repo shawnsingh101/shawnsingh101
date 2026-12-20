@@ -1,4 +1,5 @@
 ---
+person: Masaki Kobayashi
 title: Masaki Kobayashi
 icon: film
 ---

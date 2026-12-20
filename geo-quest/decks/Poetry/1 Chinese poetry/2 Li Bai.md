@@ -1,4 +1,5 @@
 ---
+person: Li Bai
 title: Li Bai
 ---
 The Poet Immortal: who he was, and four of his best-known poems to say line by line.

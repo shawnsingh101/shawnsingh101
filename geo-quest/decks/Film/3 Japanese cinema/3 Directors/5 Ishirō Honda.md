@@ -1,4 +1,5 @@
 ---
+person: Ishirō Honda
 title: Ishirō Honda
 icon: film
 ---

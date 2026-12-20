@@ -1,4 +1,5 @@
 ---
+person: Ryusuke Hamaguchi
 title: Ryusuke Hamaguchi
 icon: film
 ---
