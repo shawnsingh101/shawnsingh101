@@ -1734,3 +1734,10 @@ body { overflow-x: clip; }
 /* A mastered deck (every card mastered) takes its band's color: the whole tile background, or the circle's outline. */
 .st-tile.done .st-tilebg { fill: color-mix(in srgb, var(--mastered) 24%, var(--surface)); stroke: var(--mastered); stroke-width: 2; }
 .st-node.done:not(.st-tile) .st-track, .st-node.done:not(.st-tile) .st-ring { stroke: var(--mastered); stroke-width: 4.5; }
+
+/* After a session: the next deck and its banner's other decks, drawn as in the skill tree */
+.study-next { margin-top: 1.2rem; display: grid; gap: 1rem; justify-items: center; width: 100%; }
+.band-mates, .band-next-wrap { display: grid; gap: .5rem; justify-items: center; width: 100%; }
+.band-mates-row { display: flex; flex-wrap: wrap; gap: .5rem .6rem; justify-content: center; }
+.band-mate svg, .band-next-wrap svg { overflow: visible; display: block; }
+.band-pick { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; align-items: center; }

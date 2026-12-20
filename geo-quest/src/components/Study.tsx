@@ -32,7 +32,7 @@ import type { Dataset } from '../types';
 import { WorldMap, type MapHit, type Tone } from './WorldMap';
 import { Flag, Picture } from './Picture';
 import { LevelProgress } from './Level';
-import { nextDeck } from './SkillTree';
+import { nextDeck, BandMates, NodeTile } from './SkillTree';
 import { EditCard } from './EditCard';
 import { cardSource } from '../notes';
 import { Icon } from './Icons';
@@ -69,7 +69,7 @@ function autoItems(ds: Dataset, nodes?: string[], cards?: CardRef[], quiz?: Quiz
   return refs.map(ref => ({ ref, isNew: isNewCard(pr, ref) }));
 }
 
-export function Study({ ds, onExit: exit, quiz, goQuiz, goNext, nodes, cards, auto = false }: { ds: Dataset; onExit: () => void; quiz?: QuizSpec; goQuiz?: () => void; goNext?: (node: string) => void; nodes?: string[]; cards?: CardRef[]; auto?: boolean }) {
+export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, auto = false }: { ds: Dataset; onExit: () => void; quiz?: QuizSpec; goQuiz?: () => void; goOpen?: (node: string) => void; nodes?: string[]; cards?: CardRef[]; auto?: boolean }) {
   const p = useProgress();
   const s = p.settings;
   const onExit = () => { if (s.sound) sounds.back(); exit(); };
@@ -325,9 +325,15 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goNext, nodes, cards, au
 
   // "Next deck": the deck after this one in the skill tree (or the first of the next banner), offered when a session of one deck ends.
   const thisDeck = nodes?.length === 1 ? nodes[0] : quiz?.key.startsWith('grp:') ? quiz.key.slice(4) + '/notes' : null;
-  const nx = goNext && thisDeck && !cards ? nextDeck(thisDeck) : null;
-  const mates = nx && goNext && nx.mates.length ? <details className="more-decks"><summary>More in {nx.here} ({nx.mates.length})</summary><div className="row" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>{nx.mates.map(m => <button key={m.node} className="btn small" onClick={() => goNext(m.node)}>{m.title}</button>)}</div></details> : null;
-  const nextBtn = nx && goNext && nx.node ? <button className="btn" onClick={() => goNext(nx.node)}><Icon name="play" /> {nx.band ? `Next banner: ${nx.band} · ` : 'Next: '}{nx.title}</button> : null;
+  const nx = goOpen && thisDeck && !cards ? nextDeck(thisDeck) : null;
+  const [pick, setPick] = useState<{ label: string; decks: { title: string; node: string }[] } | null>(null);
+  const choose = (n: { label: string; decks: { title: string; node: string }[] }) => { if (n.decks.length === 1) goOpen?.(n.decks[0].node); else setPick(n); };
+  // The next deck and the rest of its banner, drawn as they are in the tree; tapping one opens its sheet (study, quiz, autoplay…).
+  const mates = nx && goOpen && thisDeck ? <div className="study-next">
+    {nx.node && <div className="band-next-wrap"><b>{nx.band ? `Next banner: ${nx.band}` : 'Next'}</b><NodeTile node={nx.node} ds={ds} onPick={choose} /></div>}
+    <BandMates node={thisDeck} ds={ds} onPick={choose} skip={nx.node || undefined} />
+    {pick && <div className="band-pick"><b>{pick.label}</b>{pick.decks.map(d => <button key={d.node} className="btn small" onClick={() => goOpen(d.node)}>{d.title}</button>)}</div>}
+  </div> : null;
   if (!item || !f || !c) {
     if (auto) return (
       <div className="study-done">
@@ -362,7 +368,6 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goNext, nodes, cards, au
           )}
           <div className="row">
             <button className="btn" onClick={() => restart(quiz.draw().map(ref => ({ ref, isNew: false })))}>Try again</button>
-            {nextBtn}
             <button className="btn primary" onClick={onExit}>Done</button>
           </div>
           {mates}
@@ -380,7 +385,6 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goNext, nodes, cards, au
         <div className="row">
           {more > 0 && <button className="btn primary" onClick={() => { if (!cards) learnMore(10); restart(srsQueue(ds, nodes, cards)); }}><Icon name="plus" /> Learn {Math.min(cards ? 20 : 10, more)} more</button>}
           {goQuiz && <button className="btn" onClick={goQuiz}><Icon name="target" /> Practice quiz</button>}
-          {nextBtn}
           <button className="btn" onClick={onExit}>Back</button>
         </div>
         {mates}
