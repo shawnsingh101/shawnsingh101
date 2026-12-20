@@ -17,10 +17,11 @@ import { ThinkerPhoto, initialsOf, useThinkerPhoto } from './ThinkerPhoto';
 import { Cover } from './Cover';
 import { COVER_K } from '../coverScale';
 import { MyPhoto, PhotoEditor, SvgPhoto } from './PhotoEditor';
-import { useNodePhoto } from '../nodePhotos';
+import { useNodePhoto, type NodePhoto } from '../nodePhotos';
+import { photoOf } from '../deckPhoto';
 import type { Dataset } from '../types';
 
-interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; icon?: IconName; person?: boolean; decks: { title: string; node: string }[]; x: number; y: number; tw?: number }
+interface N { photo?: string; id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; icon?: IconName; person?: boolean; decks: { title: string; node: string }[]; x: number; y: number; tw?: number }
 /** A tree: its bands (eras in Philosophy, folders elsewhere), its bubbles and how they are coloured. */
 type Era = { key?: string; crumb?: string[]; parent?: number; name: string; span: string; hue: string; banner?: Banner; cover: string; shelf?: number; rank?: number };
 /** `shelves` (History) are bigger bands that hold several of the eras as inner bands, the way the list nests History of Japan under Asian history. */
@@ -113,17 +114,19 @@ function genericSpec(subject: string): Spec {
     }
     return d.path.length ? d.path.join(SEP) : subject;
   };
-  type Grp = { label: string; person: boolean; band: string; mine: boolean; icon?: IconName; decks: { title: string; node: string }[] };
+  type Grp = { label: string; person: boolean; band: string; mine: boolean; icon?: IconName; photo?: string; decks: { title: string; node: string }[] };
   const groups = new Map<string, Grp>();
   const add = (label: string, person: boolean, band: string, mine: boolean, title: string, node: string, icon: IconName) => {
     const e = groups.get(label) ?? { label, person, band, mine, icon, decks: [] };
     e.person ||= person; e.mine ||= mine; e.decks.push({ title, node }); groups.set(label, e);
+    return e;
   };
   for (const d of decks) {
     const g = gid(d); if (!g) continue;
     const colon = d.title.includes(':'), prefix = d.title.split(':')[0].trim();
     const full = people.find(n => norm(n) === norm(prefix) || norm(n).endsWith(' ' + norm(prefix)));
-    add(d.person ?? full ?? (colon ? prefix : d.title), !!d.person || !!full || (own(d) && colon && /^(ideas|works)\b/i.test(d.title.split(':')[1].trim())), bandOf(d), own(d), d.title, g.node, g.icon);
+    const grp = add(d.person ?? full ?? (colon ? prefix : d.title), !!d.person || !!full || (own(d) && colon && /^(ideas|works)\b/i.test(d.title.split(':')[1].trim())), bandOf(d), own(d), d.title, g.node, g.icon);
+    if (!grp.photo && !grp.person) grp.photo = photoOf(d);
   }
   // Everything else the subject's list shows: collections (works by period and country, composers, scenes, books).
   const secs = (SUBJECTS.find(x => x.name === subject)?.sections() ?? []).flatMap(sectionAndDescendants);
@@ -164,7 +167,7 @@ function genericSpec(subject: string): Spec {
   const coverKey = (k: string) => { const c = chainOf(k); return (subject === 'History' && c.length > 1 && HISTORY_SHELVES.some(sh => sh.shelf === c[0]) ? c.slice(1) : c).join('-'); };
   const eras: Era[] = eraKeys.map((key, i) => ({ key, name: chainOf(key).pop()!, span: '', hue: PALETTE[i % PALETTE.length], banner: lookupBanner(key) ?? (base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }), cover: `band-${subject}-${coverKey(key)}`, crumb: crumbs(key) }));
   const eraOfKey = (k: string) => eraKeys.indexOf(k);
-  const nodes: N[] = [...groups.values()].map(g => ({ id: subject + ':' + g.label, label: g.label, wiki: g.person ? g.label : '', person: g.person, icon: g.icon, parent: null, also: [], color: eras[eraOfKey(g.band)].hue, branch: g.band, era: eraOfKey(g.band), decks: g.decks.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })), x: 0, y: 0 }));
+  const nodes: N[] = [...groups.values()].map(g => ({ photo: g.person ? undefined : g.photo, id: subject + ':' + g.label, label: g.label, wiki: g.person ? g.label : '', person: g.person, icon: g.icon, parent: null, also: [], color: eras[eraOfKey(g.band)].hue, branch: g.band, era: eraOfKey(g.band), decks: g.decks.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })), x: 0, y: 0 }));
   const noun = (n: number, ps: number) => ps === n ? `${n} ${n === 1 ? 'person' : 'people'}` : ps === 0 ? `${n} ${n === 1 ? 'topic' : 'topics'}` : `${n} people and topics`;
   eras.forEach((e, i) => { const n = nodes.filter(x => x.era === i).length, ps = nodes.filter(x => x.era === i && x.person).length; e.span = [...e.crumb ?? [], ...(n ? [noun(n, ps)] : [`${eras.filter(x => shown(x.key!) === e.key).length} parts`])].join(' · '); });
   // Shelves (the bigger bands) and which one each band sits in; parent = the band it sits directly inside, if it is not the shelf itself.
@@ -258,14 +261,20 @@ function wrapLabel(label: string, width = 13, lines = 3): string[] {
   return cut.length > lines ? [...cut.slice(0, lines - 1), cut.slice(lines - 1).join(' ').slice(0, width) + '…'] : cut;
 }
 
+/** The photo shown for a bubble: the owner's own, else the deck's default (front matter or best card picture). */
+function useShownPhoto(n: N): NodePhoto | undefined {
+  const mine = useNodePhoto(n.id);
+  return mine ?? (n.photo ? { file: n.photo, x: 0.5, y: 0.5, zoom: 1 } : undefined);
+}
+
 /** A tile's round badge: the owner's own photo if they set one, else the deck icon. */
 function TileIcon({ n }: { n: N }) {
-  const mine = useNodePhoto(n.id);
+  const mine = useShownPhoto(n);
   return mine ? <SvgPhoto p={mine} r={15} clip="tile-clip" /> : n.icon ? <g transform="translate(-9,-9)" className="st-icon"><Icon name={n.icon} size={18} /></g> : null;
 }
 
 function Face({ n, delay }: { n: N; delay: number }) {
-  const src = useThinkerPhoto(n.wiki, delay), mine = useNodePhoto(n.id);
+  const src = useThinkerPhoto(n.wiki, delay), mine = useShownPhoto(n);
   return (
     <g>
       <circle r={R - 3} fill={n.color} opacity={0.35} />
@@ -300,7 +309,7 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
     stats.set(n.id, { f: total ? known / total : 0, known, total, due, mastered, open });
   }
   const [card, setCard] = useState<N | null>(null), [editPhoto, setEditPhoto] = useState(false);
-  const myCard = useNodePhoto(card?.id ?? '');
+  const myCard = useNodePhoto(card?.id ?? ''), shownCard: NodePhoto | undefined = myCard ?? (card?.photo ? { file: card.photo, x: 0.5, y: 0.5, zoom: 1 } : undefined);
   // Study a whole band (a shelf, a folder): the play button on its cover opens this sheet.
   const [bandSheet, setBandSheet] = useState<{ name: string; nodes: string[] } | null>(null);
   const within = (e: number): number[] => [e, ...spec.eras.map((_, i) => i).filter(i => spec.eras[i].parent === e).flatMap(within)];
@@ -421,14 +430,14 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
         <div className="sheet st-card" role="dialog" aria-label={card.label}>
           <button className="btn ghost close icon-btn" onClick={() => setCard(null)} aria-label="Close"><Icon name="x" /></button>
           <div className="st-card-head">
-            {myCard ? <MyPhoto p={myCard} size={96} className="st-card-photo" /> : <ThinkerPhoto wiki={card.wiki} name={card.label} size={96} className="st-card-photo" icon={card.icon} />}
+            {shownCard ? <MyPhoto p={shownCard} size={96} className="st-card-photo" /> : <ThinkerPhoto wiki={card.wiki} name={card.label} size={96} className="st-card-photo" icon={card.icon} />}
             <div>
               <h2>{card.label}</h2>
               <span className="st-pill" style={{ background: card.color }}>{spec.branches.find(b => b.id === card.branch)?.name ?? card.branch}</span>
               {spec.links && <p className="muted small">{spec.eras[card.era].name}</p>}
             </div>
           </div>
-          {editPhoto ? <PhotoEditor id={card.id} label={card.label} onClose={() => setEditPhoto(false)} /> : <button className="btn small ghost" onClick={() => setEditPhoto(true)}><Icon name="image" size={14} /> {myCard || card.wiki ? 'Change photo' : 'Add a photo'}</button>}
+          {editPhoto ? <PhotoEditor id={card.id} label={card.label} onClose={() => setEditPhoto(false)} /> : <button className="btn small ghost" onClick={() => setEditPhoto(true)}><Icon name="image" size={14} /> {shownCard || card.wiki ? 'Change photo' : 'Add a photo'}</button>}
           <div className="mini-bar"><i style={{ width: `${cs.f * 100}%` }} /></div>
           <p className="muted small">{cs.known} of {cs.total} cards known{cs.due ? ` · ${cs.due} due` : ''} · {card.decks.length} deck{card.decks.length === 1 ? '' : 's'}</p>
           {(up || alsoOf.length > 0) && <p className="st-links small">

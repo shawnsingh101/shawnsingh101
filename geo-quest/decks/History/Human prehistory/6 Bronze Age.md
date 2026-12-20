@@ -1,5 +1,6 @@
 ---
 title: Bronze Age
+photo: Nebra disc 1.jpg
 era: Prehistory
 ---
 Where prehistory starts to end. Follows the Bronze Age section of Wikipedia's Prehistory article. Written from Wikipedia, December 2026.

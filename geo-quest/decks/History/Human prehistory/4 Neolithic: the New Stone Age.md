@@ -1,5 +1,6 @@
 ---
 title: "Neolithic: the New Stone Age"
+photo: Jomon Flame Style Pottery, 3000 BC.jpg
 era: Prehistory
 ---
 The farming revolution and the first villages. Follows the Neolithic section of Wikipedia's Prehistory article. Written from Wikipedia, December 2026.

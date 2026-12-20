@@ -1,5 +1,6 @@
 ---
 title: "Palaeolithic: the Old Stone Age"
+photo: Venus von Willendorf 01.jpg
 era: Prehistory
 ---
 From the first stone tools to the end of the last ice age. Outline follows the Palaeolithic section of Wikipedia's Prehistory article, with its timeline. Written from Wikipedia, December 2026.

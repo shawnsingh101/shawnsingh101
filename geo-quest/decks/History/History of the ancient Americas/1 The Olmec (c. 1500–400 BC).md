@@ -1,5 +1,6 @@
 ---
 title: The Olmec (c. 1500–400 BC)
+photo: San Lorenzo Colossal Head 2, from Veracruz.jpg
 era: Ancient
 ---
 Sources: Wikipedia's Olmecs and Olmec colossal heads articles. Written from Wikipedia, December 2026.

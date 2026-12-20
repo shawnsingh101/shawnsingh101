@@ -25,7 +25,8 @@ const latin = (x: string) => /^[\p{Script=Latin}\p{N}\p{P}\p{Zs}]+$/u.test(x);
 import { face, groupOf, placesIn, GROUPS, KIND_LABEL, LAYER_NOUN, layerFor, sectionChain, type CardRef } from '../cards';
 const m0Layer = (c: { layer: string }) => c.layer;
 import { answer, buildQueue, queueForCards, getProgress, update, learnMore, previews, Rating, recordQuiz, logQuizAnswer, restoreProgress, State, unseenCount, useProgress, type Grade, type Progress } from '../srs';
-import { setMusicStyle, sounds } from '../sound';
+import { setMusicStyle, sounds, type MusicStyle } from '../sound';
+import { shelfOfHistoryFolder } from '../notes';
 import { autoCards, isNewCard, playable, shortDuration, stepsFor, totalSeconds, SPEED_MAX, SPEED_MIN } from '../autoplay';
 import type { Dataset } from '../types';
 import { WorldMap, type MapHit, type Tone } from './WorldMap';
@@ -106,8 +107,11 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goNext, nodes, cards, au
   const flipped = !!rawFace && rawFace.mode === 'tap' && (auto || s.mapMode !== 'tap');
   const f = rawFace && flipped ? { ...rawFace, mode: 'reveal' as const, blank: rawFace.blank.startsWith('where?') ? 'where?' : rawFace.blank.replace(/^tap the /, 'which ') + '?', answer: rawFace.answer === 'right here' ? 'here' : rawFace.answer } : rawFace;
   const c = item?.ref.country;
-  // Music: folk-style while the card in front of you is Russian or Chinese (Languages › Russian, Poetry › Chinese…), the usual music otherwise.
-  const folk = c?.deckPath && ['Languages', 'Poetry'].includes(c.deckPath[0]) ? (/^Russian/.test(c.deckPath[1] ?? '') ? 'russian' : /^Chinese/.test(c.deckPath[1] ?? '') ? 'chinese' : 'calm') : 'calm';
+  // Music that fits what you study: folk-style for Russian or Chinese words and poems, and a period sound for each History shelf (Prehistory,
+  // Ancient, European…); the usual calm music otherwise (people, ideas and the religious histories have none of their own).
+  const dp = c?.deckPath, shelf = dp && dp[0] === 'History' ? shelfOfHistoryFolder(dp[1] ?? '') : undefined;
+  const HISTORY_STYLE: Record<string, MusicStyle> = { Prehistory: 'prehistory', 'Ancient history': 'ancient', 'European history': 'medieval', 'Middle Eastern history': 'maqam', 'Asian history': 'chinese', 'African history': 'african', 'American history': 'american' };
+  const folk: MusicStyle = dp && ['Languages', 'Poetry'].includes(dp[0]) ? (/^Russian/.test(dp[1] ?? '') ? 'russian' : /^Chinese/.test(dp[1] ?? '') ? 'chinese' : 'calm') : shelf ? HISTORY_STYLE[shelf] ?? 'calm' : 'calm';
   useEffect(() => { setMusicStyle(s.musicFolk ? folk : 'calm'); }, [folk, s.musicFolk]);
   useEffect(() => () => setMusicStyle('calm'), []);
   // Language cards say the word when they flip (Settings → "Say language words…"). Autoplay has its own reading, so it keeps quiet here.

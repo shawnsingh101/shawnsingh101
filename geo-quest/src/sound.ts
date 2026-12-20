@@ -143,7 +143,8 @@ const BELLS = [587.3, 659.3, 740, 880, 987.8, 1174.7, 1318.5];
 // composed as it plays from the scales those traditions use, so it never repeats exactly and loops forever without a
 // seam or a file. Russian: balalaika-like tremolo over a guitar-like bass, in A minor. Chinese: a guzheng-like pluck
 // with ringing runs, on the pentatonic scale. Anything else keeps the calm music.
-type Style = 'calm' | 'russian' | 'chinese';
+type Style = 'calm' | 'russian' | 'chinese' | 'prehistory' | 'ancient' | 'medieval' | 'maqam' | 'african' | 'american';
+export type MusicStyle = Style;
 let style: Style = 'calm';
 /** Switch the music's character (while studying Russian or Chinese); restarts it only if it is playing. */
 export function setMusicStyle(s: Style) { if (s === style) return; style = s; if (music) { stopMusic(); startMusic(); } }
@@ -158,13 +159,39 @@ const FOLK = {
     beat: 0.75, home: [0, 5, 8],
     bass: [[73.4, 110], [73.4, 110], [110, 146.8], [73.4, 110]],
   },
+  // History's shelves, each as a pastiche in the right scale (made as it plays, never a recording).
+  prehistory: { // a sparse bone-flute line over slow low thumps, on a minor pentatonic
+    scale: [110, 130.8, 146.8, 164.8, 196, 220, 261.6, 293.7, 329.6, 392, 440, 523.3], beat: 0.9, home: [0, 3, 5], wave: 'sine', ring: 3.2, thump: true,
+    bass: [[55, 82.4], [55, 82.4], [65.4, 98], [55, 82.4]],
+  },
+  ancient: { // a lyre in D Phrygian (the flat second gives the old, bare sound)
+    scale: [146.8, 155.6, 174.6, 196, 220, 233.1, 261.6, 293.7, 311.1, 349.2, 392, 440, 466.2], beat: 0.7, home: [0, 4, 7], ring: 1.8,
+    bass: [[73.4, 110], [73.4, 110], [87.3, 130.8], [73.4, 110]],
+  },
+  medieval: { // a lute in D Dorian, steady and plain
+    scale: [146.8, 164.8, 174.6, 196, 220, 246.9, 261.6, 293.7, 329.6, 349.2, 392, 440, 493.9], beat: 0.55, home: [0, 4, 7], ring: 1.2,
+    bass: [[73.4, 110], [98, 146.8], [87.3, 130.8], [73.4, 110]],
+  },
+  maqam: { // an oud in maqam hijaz: the augmented second (Eb to F#) is its sound
+    scale: [146.8, 155.6, 185, 196, 220, 233.1, 293.7, 311.1, 370, 392, 440, 466.2, 587.3], beat: 0.65, home: [0, 3, 7], ring: 1.6, drone: true,
+    bass: [[73.4, 110], [73.4, 110], [73.4, 110], [73.4, 110]],
+  },
+  african: { // a kalimba-like thumb piano: bright, short, in a major pentatonic, with a quick pulse
+    scale: [196, 220, 246.9, 293.7, 329.6, 392, 440, 493.9, 587.3, 659.3, 784], beat: 0.4, home: [0, 3, 5], ring: 1.1, bright: true,
+    bass: [[98, 147], [110, 165], [98, 147], [73.4, 110]],
+  },
+  american: { // an open-air flute-and-guitar feel on a major pentatonic (C D E G A), unhurried
+    scale: [130.8, 146.8, 164.8, 196, 220, 261.6, 293.7, 329.6, 392, 440, 523.3, 587.3], beat: 0.8, home: [0, 3, 5], wave: 'sine', ring: 2.4,
+    bass: [[65.4, 98], [98, 130.8], [110, 164.8], [65.4, 98]],
+  },
 } as const;
-function startFolk(c: AudioContext, bus: GainNode, lp: BiquadFilterNode, kind: 'russian' | 'chinese') {
-  const F = FOLK[kind], rus = kind === 'russian';
+type FolkDef = { scale: readonly number[]; beat: number; home: readonly number[]; bass: readonly (readonly number[])[]; wave?: 'sine'; ring?: number; thump?: boolean; drone?: boolean; bright?: boolean };
+function startFolk(c: AudioContext, bus: GainNode, lp: BiquadFilterNode, kind: Exclude<Style, 'calm'>) {
+  const F: FolkDef = FOLK[kind], rus = kind === 'russian', pent = kind === 'chinese', ring = F.ring ?? (rus ? 0.5 : 2.6);
   let alive = true, timer: ReturnType<typeof setTimeout>, pos: number = F.home[1], bar = 0;
   const pluck = (f: number, at: number, level: number, ring: number, bend = false, rich = true) => {
     for (const [mult, lvl, type] of ([[1, 1, 'triangle'], [2.003, 0.25, 'sine'], [3.01, 0.08, 'sine']] as const).slice(0, rich ? 3 : 2)) {
-      const o = c.createOscillator(), g = c.createGain(); o.type = type; o.frequency.setValueAtTime(f * mult * (bend ? 0.985 : 1), at);
+      const o = c.createOscillator(), g = c.createGain(); o.type = F.wave ?? type; o.frequency.setValueAtTime(f * mult * (F.bright ? 2 : 1) * (bend ? 0.985 : 1), at);
       if (bend) o.frequency.exponentialRampToValueAtTime(f * mult, at + 0.08);
       g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(level * lvl, at + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, at + ring);
       o.connect(g).connect(lp); o.start(at); o.stop(at + ring + 0.05);
@@ -173,7 +200,7 @@ function startFolk(c: AudioContext, bus: GainNode, lp: BiquadFilterNode, kind: '
   // A held note: the balalaika repeats it quickly (a tremolo); the guzheng lets it ring.
   const note = (f: number, at: number, len: number) => {
     if (rus && len > 0.45) { for (let t = 0, v = 0.045; t < len; t += 0.11, v *= 0.94) pluck(f, at + t, v, 0.4, false, false); }
-    else pluck(f, at, rus ? 0.05 : 0.06, rus ? 0.5 : 2.6, !rus && Math.random() < 0.3);
+    else pluck(f, at, rus ? 0.05 : 0.06, ring, pent && Math.random() < 0.3);
   };
   const phrase = () => {
     if (!alive) return;
@@ -181,7 +208,7 @@ function startFolk(c: AudioContext, bus: GainNode, lp: BiquadFilterNode, kind: '
     const bass = F.bass[bar++ % 4];
     // melody: a walk along the scale that favors steps, ends long on a home note
     const n = 7 + Math.floor(Math.random() * 3);
-    if (!rus && Math.random() < 0.5) { for (let k = 0; k < 6; k++) pluck(sc[Math.max(0, pos - 5 + k)], t + k * 0.11, 0.035, 2.2); t += 0.9; } // a run up the strings
+    if (pent && Math.random() < 0.5) { for (let k = 0; k < 6; k++) pluck(sc[Math.max(0, pos - 5 + k)], t + k * 0.11, 0.035, 2.2); t += 0.9; } // a run up the strings
     for (let k = 0; k < n; k++) {
       const last = k === n - 1;
       if (last) pos = F.home[Math.floor(Math.random() * 3)];
@@ -192,6 +219,8 @@ function startFolk(c: AudioContext, bus: GainNode, lp: BiquadFilterNode, kind: '
     // accompaniment: Russian guitar-like bass on the beat, Chinese a soft low note per phrase
     if (rus) for (let at = start; at < t; at += beat * 2) { pluck(bass[0], at, 0.05, 1.2); pluck(bass[1], at + beat, 0.035, 0.9); }
     else { pluck(bass[0], start, 0.05, 4); pluck(bass[1], start + beat * 2, 0.03, 4); }
+    if (F.thump) for (let at = start; at < t; at += beat * 2) pluck(55, at, 0.07, 0.5, true, false); // slow low drum-like thumps
+    if (F.drone) pluck(bass[0], start + beat, 0.03, 5, false, false);
     timer = setTimeout(phrase, Math.max(500, (t - c.currentTime + 1.2 + Math.random() * 1.5) * 1000));
   };
   phrase();

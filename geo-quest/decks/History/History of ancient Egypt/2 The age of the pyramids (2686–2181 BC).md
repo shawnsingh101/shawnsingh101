@@ -1,5 +1,6 @@
 ---
 title: The age of the pyramids (2686–2181 BC)
+photo: Khafre statue.jpg
 era: Ancient
 shown in: History of Africa
 ---

@@ -1,4 +1,4 @@
-// How tall every cover banner is, as a multiple of the original size. Normally 1. To try a taller look, open the app with
+// How tall the banners of the skill tree (its bands) are, as a multiple of the original size. Normally 1. To try a taller look, open the app with
 // `?cover=1.5` (kept on this device until you open it with `?cover=1`): the pictures show more of themselves.
 const read = () => {
   try {

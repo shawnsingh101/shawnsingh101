@@ -1,5 +1,6 @@
 ---
 title: The Mycenaeans (c. 1600–1100 BC)
+photo: Athens — Mask of Agamemnon.jpg
 era: Ancient
 ---
 Sources: Wikipedia's Mycenaean Greece, Mycenae, Linear B and Late Bronze Age collapse articles. Written from Wikipedia, December 2026.

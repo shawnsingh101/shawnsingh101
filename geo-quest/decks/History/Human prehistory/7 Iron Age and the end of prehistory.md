@@ -1,5 +1,6 @@
 ---
 title: Iron Age and the end of prehistory
+photo: Kultwagen Strettweg.jpg
 era: Prehistory, Ancient
 ---
 How prehistory ends, and where Ancient history takes over. Follows the Iron Age section of Wikipedia's Prehistory article. Written from Wikipedia, December 2026.

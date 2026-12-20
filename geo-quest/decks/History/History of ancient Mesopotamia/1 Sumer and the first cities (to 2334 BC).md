@@ -1,5 +1,6 @@
 ---
 title: Sumer and the first cities (to 2334 BC)
+photo: Warka vase (background retouched).jpg
 era: Ancient
 ---
 Sources: Wikipedia's Sumer, Uruk, Third Dynasty of Ur and History of Mesopotamia articles. Written from Wikipedia, December 2026.
