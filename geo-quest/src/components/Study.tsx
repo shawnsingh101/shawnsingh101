@@ -31,6 +31,7 @@ import type { Dataset } from '../types';
 import { WorldMap, type MapHit, type Tone } from './WorldMap';
 import { Flag, Picture } from './Picture';
 import { LevelProgress } from './Level';
+import { nextDeck } from './SkillTree';
 import { EditCard } from './EditCard';
 import { cardSource } from '../notes';
 import { Icon } from './Icons';
@@ -67,7 +68,7 @@ function autoItems(ds: Dataset, nodes?: string[], cards?: CardRef[], quiz?: Quiz
   return refs.map(ref => ({ ref, isNew: isNewCard(pr, ref) }));
 }
 
-export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = false }: { ds: Dataset; onExit: () => void; quiz?: QuizSpec; goQuiz?: () => void; nodes?: string[]; cards?: CardRef[]; auto?: boolean }) {
+export function Study({ ds, onExit: exit, quiz, goQuiz, goNext, nodes, cards, auto = false }: { ds: Dataset; onExit: () => void; quiz?: QuizSpec; goQuiz?: () => void; goNext?: (node: string) => void; nodes?: string[]; cards?: CardRef[]; auto?: boolean }) {
   const p = useProgress();
   const s = p.settings;
   const onExit = () => { if (s.sound) sounds.back(); exit(); };
@@ -318,6 +319,11 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
     }
   }, [quiz, auto, item, results, saved, s.sound]);
 
+  // "Next deck": the deck after this one in the skill tree (or the first of the next banner), offered when a session of one deck ends.
+  const thisDeck = nodes?.length === 1 ? nodes[0] : quiz?.key.startsWith('grp:') ? quiz.key.slice(4) + '/notes' : null;
+  const nx = goNext && thisDeck && !cards ? nextDeck(thisDeck) : null;
+  const mates = nx && goNext && nx.mates.length ? <details className="more-decks"><summary>More in {nx.here} ({nx.mates.length})</summary><div className="row" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>{nx.mates.map(m => <button key={m.node} className="btn small" onClick={() => goNext(m.node)}>{m.title}</button>)}</div></details> : null;
+  const nextBtn = nx && goNext && nx.node ? <button className="btn" onClick={() => goNext(nx.node)}><Icon name="play" /> {nx.band ? `Next banner: ${nx.band} · ` : 'Next: '}{nx.title}</button> : null;
   if (!item || !f || !c) {
     if (auto) return (
       <div className="study-done">
@@ -352,8 +358,10 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
           )}
           <div className="row">
             <button className="btn" onClick={() => restart(quiz.draw().map(ref => ({ ref, isNew: false })))}>Try again</button>
+            {nextBtn}
             <button className="btn primary" onClick={onExit}>Done</button>
           </div>
+          {mates}
           <p className="muted small">Quizzes don't add new cards to your schedule; answers on cards you're already learning count as reviews.</p>
         </div>
       );
@@ -368,8 +376,10 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, nodes, cards, auto = fal
         <div className="row">
           {more > 0 && <button className="btn primary" onClick={() => { if (!cards) learnMore(10); restart(srsQueue(ds, nodes, cards)); }}><Icon name="plus" /> Learn {Math.min(cards ? 20 : 10, more)} more</button>}
           {goQuiz && <button className="btn" onClick={goQuiz}><Icon name="target" /> Practice quiz</button>}
+          {nextBtn}
           <button className="btn" onClick={onExit}>Back</button>
         </div>
+        {mates}
       </div>
     );
   }

@@ -81,3 +81,5 @@ stated as history, with scholarly dates; no ranking of religions; the same care 
 - Nelson Mandela and Pushkin already have decks (Life, Literature, poems). Which deeper deck do you want first: Mandela
   and the anti-apartheid struggle; Pushkin's *Eugene Onegin*?
 - For each religion, one deck on beliefs and practice (not only history)? Assumed yes, short.
+
+| - | Ancient and prehistory batch | built v1.183.0: Mesopotamia 6, Egypt 8, Minoans, Mycenaeans, Indus 2, Hittites, Phoenicians/Carthage, Elam/Medes, Olmec, Maya, Mesoamerica highlands/Aztecs, Gobekli Tepe/Catalhoyuk, Pacific/Australia |

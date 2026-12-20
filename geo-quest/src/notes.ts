@@ -96,7 +96,7 @@ export interface Deck { file: string; id: string; title: string; subject: string
   cards: { id: string; card: NoteCard }[] }
 
 // Language names a deck can use → codes for the device voice.
-const LANG_CODE: Record<string, string> = { english: 'en', maori: 'mi', bengali: 'bn', pashto: 'ps', dari: 'fa', chechen: 'ce', kinyarwanda: 'rw', latvian: 'lv', samoan: 'sm', filipino: 'fil', 'māori': 'mi', catalan: 'ca', croatian: 'hr', czech: 'cs', danish: 'da', swedish: 'sv', arabic: 'ar', punjabi: 'pa', hebrew: 'he', italian: 'it', hindi: 'hi', greek: 'el', latin: 'it', sanskrit: 'hi', marathi: 'mr', rajasthani: 'hi', braj: 'hi', japanese: 'ja', chinese: 'zh', mandarin: 'zh', spanish: 'es', french: 'fr', german: 'de', persian: 'fa', portuguese: 'pt', russian: 'ru', korean: 'ko', turkish: 'tr', urdu: 'ur', polish: 'pl', hungarian: 'hu', vietnamese: 'vi', swahili: 'sw', amharic: 'am', armenian: 'hy', georgian: 'ka', tibetan: 'bo', thai: 'th', dutch: 'nl', bulgarian: 'bg', finnish: 'fi', norwegian: 'nb', icelandic: 'is', ukrainian: 'uk', romanian: 'ro', indonesian: 'id', malay: 'ms' };
+const LANG_CODE: Record<string, string> = { akkadian: 'akk', sumerian: 'sux', egyptian: 'egy', hittite: 'hit', phoenician: 'phn', english: 'en', maori: 'mi', bengali: 'bn', pashto: 'ps', dari: 'fa', chechen: 'ce', kinyarwanda: 'rw', latvian: 'lv', samoan: 'sm', filipino: 'fil', 'māori': 'mi', catalan: 'ca', croatian: 'hr', czech: 'cs', danish: 'da', swedish: 'sv', arabic: 'ar', punjabi: 'pa', hebrew: 'he', italian: 'it', hindi: 'hi', greek: 'el', latin: 'it', sanskrit: 'hi', marathi: 'mr', rajasthani: 'hi', braj: 'hi', japanese: 'ja', chinese: 'zh', mandarin: 'zh', spanish: 'es', french: 'fr', german: 'de', persian: 'fa', portuguese: 'pt', russian: 'ru', korean: 'ko', turkish: 'tr', urdu: 'ur', polish: 'pl', hungarian: 'hu', vietnamese: 'vi', swahili: 'sw', amharic: 'am', armenian: 'hy', georgian: 'ka', tibetan: 'bo', thai: 'th', dutch: 'nl', bulgarian: 'bg', finnish: 'fi', norwegian: 'nb', icelandic: 'is', ukrainian: 'uk', romanian: 'ro', indonesian: 'id', malay: 'ms' };
 
 /** A Gurbani deck's anchors (front matter), in the order the lesson shows them. */
 export const ANCHORS = ['granth', 'angs', 'raag', 'author', 'form', 'ghar'];
@@ -429,12 +429,12 @@ export const ERAS = [
  */
 export const HISTORY_SHELVES: { shelf: string; folders: { name: string; inside?: string }[] }[] = [
   { shelf: 'Prehistory', folders: [{ name: 'Human prehistory' }] },
-  { shelf: 'Ancient history', folders: [{ name: 'History of ancient Greece' }, { name: 'History of ancient Rome' }, { name: 'History of ancient Persia' }] },
+  { shelf: 'Ancient history', folders: [{ name: 'History of ancient Mesopotamia' }, { name: 'The ancient Near East beyond Mesopotamia' }, { name: 'History of ancient Egypt' }, { name: 'History of ancient Greece' }, { name: 'History of ancient Rome' }, { name: 'History of ancient Persia' }] },
   { shelf: 'European history', folders: [{ name: 'Middle Ages' }, { name: 'History of the Byzantine Empire' }, { name: 'History of France' }, { name: 'Napoleonic Wars' }, { name: 'History of Russia' }, { name: 'Crimean War' }, { name: 'History of Ukraine' }] },
   { shelf: 'Middle Eastern history', folders: [{ name: 'History of the Middle East' }, { name: 'History of the Ottoman Empire' }, { name: 'History of Turkey' }, { name: 'Jewish history' }] },
   { shelf: 'Asian history', folders: [{ name: 'History of China' }, { name: 'History of Japan' }, { name: 'History of Central Asia' }, { name: 'History of South Asia' }, { name: 'History of Bangladesh', inside: 'History of South Asia' }, { name: 'History of Nepal', inside: 'History of South Asia' }, { name: 'History of Sri Lanka', inside: 'History of South Asia' }] },
   { shelf: 'African history', folders: [{ name: 'History of Africa' }, { name: 'The apartheid era', inside: 'History of Africa' }] },
-  { shelf: 'American history', folders: [{ name: 'History of the United States' }, { name: 'History of South America' }] },
+  { shelf: 'American history', folders: [{ name: 'History of the United States' }, { name: 'History of the ancient Americas' }, { name: 'History of South America' }] },
   { shelf: 'Religious history', folders: [{ name: 'History of Christianity' }, { name: 'History of Islam' }, { name: 'History of Hinduism' }, { name: 'History of Buddhism' }, { name: 'History of Sikhism' }] },
 ];
 export const HISTORY_SHELF_NAMES = new Set(HISTORY_SHELVES.map(s => s.shelf));

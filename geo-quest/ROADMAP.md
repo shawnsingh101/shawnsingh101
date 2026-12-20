@@ -252,3 +252,6 @@ collections from the app, reorder or delete cards, Browse for geography places (
 
 Ideas for later: movies, political science, international relations, AI, languages, jazz recordings (1926 recordings
 are free from 1 January 2027), holidays (Thanksgiving first), put-in-order cards, wine regions and grapes.
+
+
+**Ancient and prehistory plan (v1.183.0, owner request 2026-12-20): BUILT.** decks/History: History of ancient Mesopotamia (6), History of ancient Egypt (8, `shown in: History of Africa`), Minoans and Mycenaeans (Ancient Greece folder), Indus (2, South Asia folder, `shown in: Ancient history`), The ancient Near East beyond Mesopotamia (Hittites, Phoenicians and Carthage, Elam and the Medes), History of the ancient Americas (Olmec, Maya, Teotihuacan/Zapotec/Aztec; American history shelf), Human prehistory 8-9 (Gobekli Tepe and Catalhoyuk; Pacific and Australia). Andes (Caral, Chavin) already sit in History of South America. Also: `?cover=1.5` test scale for banner height (persists; `?cover=1` resets); mastered decks tint their tile/ring; done screen offers the next deck and the banner's other decks. Left: a photo pass on the new decks, a Polynesia deck of its own, Southeast Asia and Korea ancient decks.

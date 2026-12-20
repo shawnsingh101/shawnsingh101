@@ -3,7 +3,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { parseDeck, RECALL_MAX } from '../src/notes';
+import { parseDeck, RECALL_MAX, HISTORY_SHELF_NAMES } from '../src/notes';
 import { parseFlow } from '../src/flow';
 import { parseGraph } from '../src/graph';
 import katex from 'katex';
@@ -200,7 +200,7 @@ for (const [form, n, want] of [['C', '42', 310_000], ['C', '5', 110_000], ['C', 
 // Every [1040: …] card must name a line that exists.
 for (const [f, t] of files) for (const m of t.matchAll(/^[-*]\s+\[1040:\s*([^\]]+)\]/gm)) if (!cardLine(m[1])) issues.push(`1040 ${f}: no line "${m[1]}" in src/form1040.ts`);
 // `shown in: Taxes` must name a section some deck is filed in, or the deck is listed nowhere new.
-const sectionNames = new Set(decks.flatMap(({ d }) => [d.subject, ...d.path]));
+const sectionNames = new Set([...decks.flatMap(({ d }) => [d.subject, ...d.path]), ...HISTORY_SHELF_NAMES]); // History's shelves (Ancient history…) are sections too
 for (const { f, d } of decks) for (const sec of d.shownIn) if (!sectionNames.has(sec)) issues.push(`SHOWN IN ${f}: no section named "${sec}"`);
 // Blackjack: every box of the strategy chart (src/blackjack.ts) must be the best move by the odds.
 for (const b of boxes().filter(x => !x.ok)) issues.push(`BLACKJACK chart says ${b.chart} for ${b.row} vs ${b.up === 11 ? 'A' : b.up}; the odds say ${b.best}`);
