@@ -1724,3 +1724,4 @@ body { overflow-x: clip; }
 .st-tile:hover .st-tilebg, .st-tile:focus .st-tilebg { stroke: var(--accent); }
 .st-label.tile { font-size: 11px; text-anchor: start; }
 .st-dates { font-weight: 500; fill: var(--muted); font-size: 10px; }
+.skilltree svg text { text-rendering: geometricPrecision; }

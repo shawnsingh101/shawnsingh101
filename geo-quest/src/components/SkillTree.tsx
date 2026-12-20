@@ -122,7 +122,8 @@ function genericSpec(subject: string): Spec {
     if (g.id.startsWith('n-')) continue;
     const chain = sectionChain(g.section), band = chain[0] === subject ? (chain[1] ?? 'Collections') : chain[0];
     const composer = g.id.startsWith('cc-');
-    add(composer ? g.name : g.name, composer, band === subject ? 'Collections' : band, false, g.name, nodeId(g.id, g.topics[0].id), g.topics[0].icon as IconName);
+    // Every topic of a collection group is a deck of its own (Western Europe: countries, capitals, flags, leaders, currencies…), as in the list.
+    for (const t of g.topics) add(g.name, composer, band === subject ? 'Collections' : band, false, g.topics.length > 1 ? t.name : g.name, nodeId(g.id, t.id), t.icon as IconName);
   }
   // "Composers" (People shelf) and "By composer" (collection) are one band; a band with only one or two shelved people folds into "More people".
   const key = (b: string) => norm(b).replace(/^by /, '').replace(/s$/, '');
@@ -313,7 +314,7 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
           const s = stats.get(n.id)!, C = 2 * Math.PI * (R + 1.5), done = s.total > 0 && s.mastered === s.total, locked = !s.open;
           const ready = !locked && s.known === 0 && n.decks.length > 0 && (n.parent === null || (stats.get(n.parent)?.f ?? 0) >= 0.5);
           if (n.tw) {
-            const tw = n.tw, [title, dates] = splitDates(n.label), cx = -tw / 2 + 26, rr = 15, Ct = 2 * Math.PI * rr, chars = Math.floor((tw - 62) / 6.1);
+            const tw = n.tw, [title, dates0] = splitDates(n.label), dates = dates0 || (n.decks.length > 1 ? `${n.decks.length} decks` : ''), cx = -tw / 2 + 26, rr = 15, Ct = 2 * Math.PI * rr, chars = Math.floor((tw - 62) / 6.1);
             const lines = wrapLabel(title, chars, 3), total = lines.length + (dates ? 1 : 0);
             return (
               <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node st-tile' + (locked ? ' locked' : '') + (ready ? ' ready' : '')}
@@ -333,7 +334,7 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
           }
           return (
             <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (n.decks.length ? '' : ' empty')}
-              onClick={() => openCard(n)} onPointerEnter={e => { if (e.pointerType === 'mouse') setFocus(n.id); }} onPointerLeave={e => { if (e.pointerType === 'mouse') setFocus(null); }}
+              onClick={() => openCard(n)} onPointerEnter={e => { if (spec.links && e.pointerType === 'mouse') setFocus(n.id); }} onPointerLeave={e => { if (spec.links && e.pointerType === 'mouse') setFocus(null); }}
               role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') openCard(n); }}>
               <circle r={R + 1.5} className="st-track" />
               {s.f > 0 && <circle r={R + 1.5} className="st-ring" style={{ strokeDasharray: `${s.f * C} ${C}` }} transform="rotate(-90)" />}
