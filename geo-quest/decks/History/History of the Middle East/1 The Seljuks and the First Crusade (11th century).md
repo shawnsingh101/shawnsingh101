@@ -9,6 +9,7 @@ related: Iraq, Iran, Egypt
 - The dominance of the Arabs ended in the mid-11th century with the arrival of the {{Seljuk|which people?}} Turks.
 - The Seljuks captured Baghdad in {{1055|which year?}}.
 - Egypt held out under the {{Fatimid|which?}} caliphs until 1169.
+![Fatimid Caliphate](commons:The Fatimid Caliphate.png)
 - The Seljuk defeat of the Byzantine army at {{Manzikert|which battle?}} effectively ended Byzantine power in Anatolia.
 - The Seljuks ruled most of the Middle East for about {{200|how many?}} years before breaking into smaller sultanates.
 - Around 1078 the Seljuks formed the Sultanate of {{Rum|which?}}, with its capital at Nicaea.
@@ -27,4 +28,6 @@ related: Turkey, Israel, France
 ![Godfrey of Bouillon](commons:Godfrey of Bouillon (cropped).jpg)
 - The Norman from Italy who led the second army was {{Bohemond|who?}}.
 - The most prominent crusader at the start of the expedition was Raymond IV, Count of {{Toulouse|which place?}}.
+![Toulouse](commons:Toulouse - vue du Vieux Toulouse depuis St Sernin 06.jpg)
 - The Seljuks had controlled {{Jerusalem|which city?}} since 1087.
+![Jerusalem](commons:Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg)

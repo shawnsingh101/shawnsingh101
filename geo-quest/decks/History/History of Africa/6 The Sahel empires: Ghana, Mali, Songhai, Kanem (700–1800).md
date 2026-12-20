@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Africa article. Written from Wikipedia, D
 related: Mali, Senegal, Niger, Morocco
 - Wagadu's royal court had converted to {{Islam|which religion?}} by the 12th century, after interaction with the Almoravids.
 - Wagadu was conquered around 1200 by its former vassal, {{Sosso|which state?}}.
+![Sosso Empire](commons:Ghana successor map 1200.png)
 - {{Sundiata Keita|who?}} united the Mandinka clans, defeated Sosso and founded the Mali Empire.
 - Mali grew rich by controlling the trans-Saharan {{trade|what?}}.
 - Mali lost control of the Jolof Empire and of trading centers to the nomadic {{Tuareg|which people?}}.

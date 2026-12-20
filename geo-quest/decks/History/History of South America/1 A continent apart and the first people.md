@@ -6,6 +6,7 @@ Chapters follow Wikipedia's History of South America article. Written from Wikip
 
 ## An island continent
 - South America and Africa were once joined in a landmass called {{Gondwana|which?}}.
+![Gondwana](commons:Gondwana 420 Ma.png)
 - South America and Africa began to drift apart about {{110 million|how many?}} years ago, in the Albian.
 - Around 35 million years ago, South America separated from {{Antarctica|which continent?}}, becoming an isolated island-continent for about 30 million years.
 ![Antarctica](commons:Antarctica (orthographic projection).svg)

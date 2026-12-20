@@ -13,10 +13,12 @@ related: India
 - The key mutineer named in the article is {{Mangal Pandey|who?}}.
 ![Mangal Pandey](commons:Mangal Pandey 1984 stamp of India.jpg)
 - The rebels quickly reached {{Delhi|which city?}}.
+![Delhi](commons:Jama Masjid 2011.jpg)
 - In the aftermath, all power passed from the East India Company to the British {{Crown|what?}}.
 ![East India Company](commons:Flag of the British East India Company (1801).svg)
 - There were officially {{565|how many?}} princely states in 1947.
 - Only three princely states were large: Mysore, Hyderabad and {{Kashmir|which?}}.
+![Kashmir](commons:Kashmir region. LOC 2003626427 - showing sub-regions administered by different countries.jpg)
 
 ## The Raj
 related: India, Bangladesh

@@ -14,6 +14,7 @@ related: Britain, France
 - A telegraph reached the Black Sea coast in late 1854, so news reached London in {{two days|how long?}}.
 - When a cable was laid to Crimea in April 1855, news reached London in a few {{hours|how long?}}.
 - Both Russell and Leo {{Tolstoy|who?}}, who wrote Sevastopol Sketches, have been called the first war correspondent.
+![Leo Tolstoy](commons:Leo Tolstoy 1908 Portrait (3x4 cropped).jpg)
 - Russell's reports on the poor condition of the army helped bring down the {{Aberdeen|which prime minister?}} government.
 
 ## Medicine and reform

@@ -11,6 +11,7 @@ related: France, Egypt
 ![Battle of the Nile](commons:The Battle of the Nile.jpg)
 - In 1799 Napoleon seized power in a coup and set up the {{Consulate|which government?}}.
 - In 1801 Napoleon concluded a Concordat with {{Pope Pius VII|whom?}}, which restored peaceful relations between church and state while the Church did not get its lands back.
+![Pope Pius VII](commons:Sir Thomas Lawrence - Portrait of Pope Pius VII.jpg)
 - During the brief peace of 1802–03, Napoleon sold French {{Louisiana|which territory?}} to the United States, because it was indefensible.
 ![Louisiana Purchase](commons:Louisiana Purchase.png)
 - In {{1804|what year?}} the Senate named Napoleon Emperor, founding the First French Empire.

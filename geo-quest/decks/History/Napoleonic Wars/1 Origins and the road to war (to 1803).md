@@ -8,11 +8,13 @@ Chapters follow Wikipedia's Napoleonic Wars article. Written from Wikipedia, Dec
 ## The wars that came before
 related: France, Austria, Britain
 - In 1793 Austria, Prussia, Spain, Britain and others formed the {{First Coalition|which alliance?}} to curb revolutionary France, after the French king had been executed.
+![War of the First Coalition](commons:War of the first coalition.jpg)
 - Napoleon forced Austria to sign the Treaty of {{Campo Formio|which treaty?}}, leaving only Britain at war with France.
 - Napoleon's campaign in Egypt aimed to disrupt British control of {{India|which country?}}.
 ![Napoleon](commons:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg)
 - On 9 November 1799 Napoleon seized power in a bloodless coup, replacing the Directory with the {{Consulate|which government?}}.
 - The Austrians were defeated in Italy in June 1800 and in Bavaria that December; the Treaty of {{Lunéville|which treaty?}} sealed it.
+![Lunéville](commons:D0A3329-Modifier.jpg)
 - The Treaty of {{Amiens|which treaty?}} gave Britain and France a tense peace in 1802.
 ![Amiens](commons:0 Amiens - Place du Don - Cathédrale (1).JPG)
 native: Napoleon Bonaparte = Napoléon Bonaparte (French)

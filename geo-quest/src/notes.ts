@@ -427,6 +427,7 @@ export const ERAS = [
  * A History folder that isn't listed simply stays directly under History until it is given a shelf.
  */
 export const HISTORY_SHELVES: { shelf: string; folders: { name: string; inside?: string }[] }[] = [
+  { shelf: 'Prehistory', folders: [{ name: 'Human prehistory' }] },
   { shelf: 'Ancient history', folders: [{ name: 'History of ancient Greece' }, { name: 'History of ancient Rome' }, { name: 'History of ancient Persia' }] },
   { shelf: 'European history', folders: [{ name: 'Middle Ages' }, { name: 'History of the Byzantine Empire' }, { name: 'History of France' }, { name: 'Napoleonic Wars' }, { name: 'History of Russia' }, { name: 'Crimean War' }, { name: 'History of Ukraine' }] },
   { shelf: 'Middle Eastern history', folders: [{ name: 'History of the Middle East' }, { name: 'History of the Ottoman Empire' }, { name: 'History of Turkey' }, { name: 'Jewish history' }] },

@@ -47,9 +47,11 @@ related: Kyiv, Belarus
 
 ## Beyond the front line
 - In March 2023 the International Criminal Court issued an arrest warrant for {{Vladimir Putin|whom?}}, over the deportation of Ukrainian children to Russia.
+![Vladimir Putin](commons:Vladimir Putin (2026 02 23) (cropped).jpg)
 - {{North Korea|which country?}} sent troops to help Russia; Iran supplied drones.
 ![North Korean involvement in the Russo-Ukrainian war (2022–present)](commons:Russia's President Vladimir Putin on state visit to North Korea.jpg)
 - In 2026 US, Russian and Ukrainian envoys held the war's first three-way talks, in Abu Dhabi and {{Geneva|which city?}}.
+![Geneva](commons:Geneve 2005 001 Ork.ch.jpg)
 
 ## How many?
 - In November 2026 {{Meduza and Mediazona|which news outlets?}}, using Russian state statistics obtained by hackers, estimated that more than 700,000 Russian soldiers had died in the war.
@@ -60,6 +62,7 @@ as of: November 2026
 - About {{6–7 million|how many?}} Ukrainians have fled abroad: Europe's largest refugee crisis since World War II.
 as of: November 2026
 - The main sticking point in peace talks: Russia demands the rest of the {{Donbas|which region?}} that Ukraine still holds, about a fifth of Donetsk province.
+![Donbas](commons:Sviatohirsk Cave Monastery in Ukraine.jpg)
 as of: November 2026
 - Zelenskyy has offered an unconditional {{ceasefire|what?}} since March 2025; Russia refuses until its demands are met.
 as of: November 2026

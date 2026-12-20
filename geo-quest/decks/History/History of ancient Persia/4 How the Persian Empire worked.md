@@ -19,6 +19,7 @@ native: satrap = خشَثرپاوَن xšaθrapāvā (Old Persian)
 ![A daric of Artaxerxes II](commons:Double daric 330-300 obverse CdM Paris.jpg)
 - Royal inspectors toured the empire and reported on {{local conditions|what?}}, a check on the satraps' independence.
 - The Persepolis archives, tablets found in the 1930s, are mostly written in {{Elamite|which language?}}.
+![Elamite language](commons:ElamischeStrichschrift.jpg)
 
 ## Roads and languages
 related: Iran, Turkey

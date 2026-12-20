@@ -14,6 +14,7 @@ native: 科举 kējǔ (Chinese)
 
 ## Which dynasty?
 - The {{Sui dynasty|which dynasty?}} reunited China in 589, after almost 300 years of division, and built the Grand Canal.
+![Sui dynasty](commons:Cheui Dynasty 581 CE.png)
 native: 隋朝 Suí Cháo (Chinese)
 
 ## In order

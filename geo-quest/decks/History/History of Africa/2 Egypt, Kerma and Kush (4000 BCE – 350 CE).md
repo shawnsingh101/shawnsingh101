@@ -26,6 +26,7 @@ related: Egypt, Sudan
 - The Kushites revived {{pyramid|what?}} building during their rule of Egypt.
 - The {{Assyrians|which empire?}} drove the Kushites out of Egypt in 663 BCE.
 - The {{Achaemenid|which empire?}} Empire conquered Egypt in 525 BCE.
+![Achaemenid Empire](commons:Achaemenid Empire 500 BCE.jpg)
 - Alexander the Great conquered Egypt in {{332|what year BCE?}} BCE, and the Ptolemaic dynasty followed.
 - The Romans conquered Ptolemaic Egypt in {{30|what year BCE?}} BCE.
 - Kush broke up around the 5th century CE, under invasions by Aksum and the {{Noba|which people?}}.

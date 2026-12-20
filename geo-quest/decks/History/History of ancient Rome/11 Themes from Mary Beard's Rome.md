@@ -17,6 +17,7 @@ related: Rome
 ![Founding of Rome](commons:Kapitolinische Wölfin Museum Capitolini.jpg)
 - Archaeological evidence suggests that Rome began as a settlement on its hills around the {{8th century BC|which century?}}, which roughly fits the traditional date but says nothing about Romulus.
 - The Romans also told a second founding story, in which survivors of {{Troy|which city?}} led by Aeneas settled in Italy.
+![Troy](commons:Walls of Troy (2).jpg)
 - The Roman monarchy is attested in fragmentary 6th-century BC texts, so there were really kings, but the story of exactly {{seven|how many?}} kings is tradition.
 
 ## Who counted as a Roman?

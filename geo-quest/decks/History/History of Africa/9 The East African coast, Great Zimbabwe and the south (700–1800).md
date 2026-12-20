@@ -10,6 +10,7 @@ related: Kenya, Tanzania, Madagascar
 - Major Swahili city-states included Manda, Shanga, Mombasa and {{Kilwa|which city?}}.
 ![Kilwa Sultanate](commons:Flag used in the east coast of Tanzania according to a Portuguese 1576 map.svg)
 - Kilwa took control of the {{Sofala|which port?}} gold trade.
+![Sofala](commons:Sofala1683.jpg)
 - Madagascar was settled by {{Austronesians|which people?}} who crossed the Indian Ocean in outrigger canoes.
 - The Portuguese exploited divisions between the coastal {{city-states|what?}} to take control.
 - The Lamu-Swahili cities rebelled against the Portuguese and allied with {{Oman|which state?}}.

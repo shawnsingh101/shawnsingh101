@@ -10,7 +10,9 @@ related: Turkey, Bulgaria, Syria
 - Basil I's son and successor, {{Leo VI|who?}}, codified Byzantine law in Greek.
 ![Basil I](commons:Roman Emperor Basil I.png)
 - The soldier-emperors who expanded into Syria were Nikephoros II Phokas and John I {{Tzimiskes|who?}}.
+![John I Tzimiskes](commons:Bamberg Gunthertuch.jpg)
 - Byzantine forces reconquered {{Crete|which island?}} and Cyprus.
+![Crete](commons:Island of Crete, Greece.JPG)
 - The Bulgarian tsar who laid siege to Constantinople in 924 was {{Simeon I|who?}}.
 - Bulgarian power collapsed after Simeon died in {{927|what year?}}.
 - The emperor known as the Bulgar Slayer was {{Basil II|who?}}.

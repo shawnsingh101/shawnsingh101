@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Islam article. Written from Wikipedia, De
 ## The new capital
 related: Iraq, Persia
 - The Abbasids moved the capital from Damascus to {{Baghdad|which city?}}, because they stressed eastern affairs in Persia and Transoxania.
+![Baghdad](commons:5628442718 b10fc2c47f o.jpg)
 - Abbasid caliphs al-Mansur, Harun al-Rashid and al-{{Ma'mun|which caliph?}} presided over the flourishing of arts and sciences.
 ![Al-Ma'mun](commons:Coin of the Abbasid Caliph al-Ma'mun.jpg)
 - The {{House of Wisdom|what?}} employed Christian and Persian scholars to translate works into Arabic.
@@ -27,5 +28,6 @@ related: Iran, Egypt, Turkey
 ![Fatimid Caliphate](commons:The Fatimid Caliphate.png)
 - The Seljuk Turks, who revived {{Sunnism|which branch?}} as Shi'ism grew, took over from the Abbasids by 1055.
 - The Seljuk leader {{Alp Arslan|who?}} supported sciences and literature and founded the Nizamiyya of Baghdad.
+![Alp Arslan](commons:Alp Arslan on throne Majma al-Tawarikh by Hafiz Abru (cropped).png)
 - The {{Ghaznavids|which dynasty?}} were established by Turkic slave-soldiers.
 - The Mongols ended the Abbasid dynasty in {{1258|what year?}}.

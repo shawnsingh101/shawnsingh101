@@ -15,6 +15,7 @@ related: Spain, Portugal, Britain
 - The British army was driven from the peninsula at {{Corunna|which battle?}} in January 1809.
 - Spanish irregular fighters waged a "little war", the origin of the word {{guerrilla|what word?}}.
 - Wellington's Anglo-Portuguese army was safe behind the Lines of {{Torres Vedras|which defenses?}} near Lisbon.
+![Torres Vedras](commons:Casa da Quinta das Lapas - Lapas Grandes - Portugal (42746371922).jpg)
 - Napoleon later said that "that unfortunate war {{destroyed|what?}} me."
 - The historian David Gates called the war the "Spanish {{ulcer|what?}}."
 - The Peninsular War had about 60 major battles and 30 major {{sieges|what?}}, more than any other Napoleonic conflict.
@@ -31,7 +32,9 @@ related: Austria, Britain
 - The Treaty of {{Schönbrunn|which treaty?}} (14 October 1809) ended the war.
 ![Treaty of Schönbrunn](commons:Traité de paix conclu à Vienne le 14 octobre 1809.jpg)
 - The British expedition to Antwerp in 1809 failed; it is named for the island of {{Walcheren|which island?}}.
+![Walcheren](commons:Kampveerse toren.jpg)
 - The Tyrolese rebel leader {{Andreas Hofer|who?}} fought on until November 1809.
+![Andreas Hofer](commons:Portrait miniature of Andreas Hofer, manner of Jean-Baptiste-Jacques Augustin (19th century)..jpg)
 
 ## The empire at its height
 related: France, Austria

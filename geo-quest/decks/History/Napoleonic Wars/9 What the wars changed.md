@@ -11,7 +11,9 @@ related: France, Europe
 ![Catholic Church](commons:Saint Peter's Basilica facade, Rome, Italy.jpg)
 - Restored monarchs found it hard to bring back absolutism, and kept many reforms of Napoleon's time.
 - The {{Napoleonic Code|what?}} remains a legacy in civil law codes today.
+![Napoleonic Code](commons:Speyer, Historical Museum of the Palatinate - Code civil des Français.jpg)
 - The Congress of {{Vienna|which city?}} redrew Europe's borders and created a balance of power.
+![Vienna](commons:Palais Schwarzenberg Wien Sept 2020 1.jpg)
 - Prussia received the Rhineland and Westphalia, which later made it an {{industrial|what kind?}} leader.
 ![Prussia](commons:Flag of the Kingdom of Prussia (1803-1892).svg)
 - Britain emerged as the leading naval and {{economic|what kind?}} power.

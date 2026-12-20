@@ -7,9 +7,11 @@ Chapters follow Wikipedia's History of Sri Lanka article. Written from Wikipedia
 ## The southwest
 related: Sri Lanka, India
 - The northern kingdom around the Jaffna Peninsula is also known as the {{Aryacakravarti|which?}} dynasty.
+![Aryacakravarti dynasty](commons:Jaffna Royal family.jpeg)
 - King Parakramabahu II built a temple for the {{tooth relic|what?}} at Dambadeniya.
 - King Buvanekabahu I built the palace and fortress of {{Yapahuwa|which?}} in 1273.
 - The Moroccan traveller who visited during the Gampola period and wrote a book about it was {{Ibn Battuta|who?}}.
+![Ibn Battuta](commons:Handmade oil painting reproduction of Ibn Battuta in Egypt, a painting by Hippolyte Leon Benett..jpg)
 - The Gampola period produced the Lankatilaka and {{Gadaladeniya|which?}} temples.
 - The Kotte kingdom's early ruler Parakramabahu VI sent an officer named {{Alagakkonar|who?}} to check it.
 

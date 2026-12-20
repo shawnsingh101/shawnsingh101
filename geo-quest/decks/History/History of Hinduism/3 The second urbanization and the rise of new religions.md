@@ -10,8 +10,10 @@ related: India
 - Jainism's best-known teacher was {{Mahavira|who?}}.
 ![Mahavira](commons:Mahavir.jpg)
 - Buddhism's founder was the {{Buddha|who?}}.
+![The Buddha](commons:Buddha in Sarnath Museum (Dhammajak Mutra).jpg)
 - Ideas of samsara, the cycle of birth and death, and liberation came partly from the {{Shramana|which?}} traditions.
 - Brahmanism faced threats from urban growth, Buddhism, Alexander's campaign and the {{Maurya|which empire?}} Empire.
+![Maurya Empire](commons:Maurya Empire, c.250 BCE network model v01.png)
 - Alexander the Great's Indian campaign was in 327–325 {{BCE|which era?}}.
 - Buddhism was the mainstream religion until the {{Gupta|which period?}} period.
 - A last surviving element of Vedic ritual is the {{Shrauta|which?}} tradition, strong in South India.

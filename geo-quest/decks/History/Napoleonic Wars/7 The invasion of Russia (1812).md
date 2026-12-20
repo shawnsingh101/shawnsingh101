@@ -27,6 +27,7 @@ related: Russia, Moscow
 - The largest and bloodiest single-day battle of the wars was {{Borodino|which battle?}} on 7 September 1812.
 ![Borodino](commons:Battle of Borodino.jpg)
 - Napoleon entered {{Moscow|which city?}} on 14 September, to find it largely abandoned and set on fire.
+![Moscow](commons:Saint Basil's Cathedral and the Red Square.jpg)
 - The governor Count Fyodor {{Rostopchin|who?}} ordered the city burnt.
 - Alexander I refused to {{surrender|what?}}, so Napoleon's peace overtures failed.
 

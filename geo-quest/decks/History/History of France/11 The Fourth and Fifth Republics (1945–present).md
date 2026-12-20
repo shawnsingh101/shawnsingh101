@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of France article ("Since 1945"). Written fr
 related: France, Vietnam, Algeria, Egypt
 - The Fourth Republic, a parliamentary system controlled by shifting coalitions, was established by the constitution of {{13 October 1946|which date?}}.
 - The plan that framed postwar economic policy, supported by the Marshall Plan, was the {{Monnet Plan|which plan?}}.
+![Monnet Plan](commons:Jean Monnet.jpg)
 - The French defeat at the Battle of {{Dien Bien Phu|which battle?}} in 1954 led Pierre Mendès France to end the war in Indochina at the Geneva Conference.
 - At Geneva the Viet Minh gained control of Vietnam north of the {{17th parallel|which line?}}.
 ![Viet Minh](commons:Flag of North Vietnam (1945–1955).svg)
@@ -23,6 +24,7 @@ related: France, Vietnam, Algeria, Egypt
 ## De Gaulle's Fifth Republic
 related: France, Germany
 - The May 1958 seizure of power in Algiers by army units and settlers tore apart the Fourth Republic and brought {{Charles de Gaulle|who?}} back to power.
+![Charles de Gaulle](commons:De Gaulle-OWI (cropped) (c)(2).jpg)
 - De Gaulle founded the Fifth Republic with a strengthened {{presidency|which office?}}.
 ![De Gaulle welcomed by Adenauer in Cologne](commons:Bundesarchiv B 145 Bild-F011021-0002, Köln, Staatsbesuch de Gaulle, Begrüßung Adenauer.jpg)
 - De Gaulle's policy of "grandeur" meant complete autonomy in world affairs: he withdrew France from NATO's {{integrated military command|what?}} and vetoed Britain's entry into the Common Market.

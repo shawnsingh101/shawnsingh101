@@ -11,6 +11,7 @@ related: France, Paris
 - The Second Empire, under {{Napoleon III|who?}}, modernized France with infrastructure projects such as the railways.
 ![Napoleon III](commons:Alexandre Cabanel 002.jpg)
 - Napoleon III was captured and deposed in the catastrophic {{Franco-Prussian War|which war?}}, and a lasting Third Republic was established in 1870.
+![Franco-Prussian War](commons:A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg)
 - The radical experiment that arose in 1871 is called the Paris {{Commune|what?}}.
 ![Medieval commune](commons:San Gimignano (1).jpg)
 - The {{Dreyfus affair|what?}} highlighted the nation's divisions, as did laws reducing the Catholic Church's influence.

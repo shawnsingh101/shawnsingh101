@@ -13,6 +13,7 @@ related: India, Bangladesh
 - The Pala emperor Dharmapala founded {{Vikramashila|which?}} and revived Nalanda.
 ![Vikramashila](commons:Vikramshila 2012-08-10-17.14.08.jpg)
 - {{Nalanda|which?}} is considered one of the first great universities in recorded history.
+![Nalanda mahavihara](commons:Temple No.- 3, Nalanda Archaeological Site.jpg)
 - The Rashtrakuta Empire was founded by Dantidurga around {{753|which year?}}.
 - Amoghavarsha wrote *Kavirajamarga*, the earliest known work on poetics in {{Kannada|which language?}}.
 ![Amoghavarsha](commons:Old Kannada inscription (876 AD) of Rashtrakuta King Amoghavarsha I at Veerabhadra temple in Kumsi.jpg)
@@ -34,3 +35,4 @@ related: India, Sri Lanka
 - The Hindu Shahi dynasty ruled parts of eastern Afghanistan, northern Pakistan and {{Kashmir|which region?}}.
 ![Kingdom of Kashmir (1754–1762)](commons:Map of Kashmir in 1770.jpg)
 - From the 5th to the 13th century, support in royal courts grew for Shaivism, Vaishnavism and {{Shaktism|which?}}, while support for Buddhism declined.
+![Shaktism](commons:Statues of Vaishnavi, Varahi, Indrani and Camunda, National Museum, New Delhi.jpg)

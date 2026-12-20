@@ -55,10 +55,12 @@ related: Saragarhi
 native: ਸਿੰਘ ਸਭਾ Siṅgh Sabhā (Punjabi)
 - The Singh Sabha answered the missionaries, the {{Arya Samaj|which Hindu movement?}} and Muslim preachers.
 - The second great Singh Sabha, more reforming than the first, was founded at {{Lahore|where?}} in 1879.
+![Lahore](commons:Lahore Fort view from Baradari.jpg)
 - The Singh Sabha's college, founded at Amritsar in 1892: {{Khalsa College|what?}}.
 - In 1902 the Singh Sabhas came together in the {{Chief Khalsa Diwan|what?}}.
 ![Khalsa](commons:Khanda (Sikh Symbol).svg)
 - The Singh Sabha's scholar who wrote the encyclopedia of Sikh literature, the Mahan Kosh: Bhai {{Kahn Singh Nabha|who?}}.
+![Kahn Singh Nabha](commons:Posed photograph of Kahn Singh of Nabha seated.jpg)
 > He also wrote *Ham Hindu Nahin*, "We are not Hindus" (1898).
 - The gurdwaras of the early colonial era were run by hereditary {{mahants|whom?}}, whom the reformers accused of idols and caste rules.
 

@@ -9,6 +9,7 @@ related: Sudan, Egypt
 - Christian {{Makuria|which kingdom?}} halted Muslim expansion in the 7th century and signed a peace treaty with it.
 ![Makuria at the end of the 10th century.](commons:Makuria map, ca. 1000 AD.png)
 - Makuria defended the Coptic Patriarch of {{Alexandria|which city?}}.
+![Alexandria](commons:San Stefano Grand Plaza.JPG)
 - Makuria and {{Alodia|which kingdom?}} gradually collapsed after Mamluk aggression, plague and Bedouin migration.
 
 ## The Horn of Africa

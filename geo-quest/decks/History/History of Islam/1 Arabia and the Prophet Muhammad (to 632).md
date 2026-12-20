@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Islam article. Written from Wikipedia, De
 related: Arabia, Yemen, Mecca
 - After about 380 CE the dominant religion of the Himyarite Kingdom in Yemen was {{Judaism|which religion?}}.
 - Christianity took root in the {{Persian Gulf|which region?}}.
+![Persian Gulf](commons:PersianGulf vue satellite du golfe persique.jpg)
 - The {{Ḥanīf|who?}} were monotheists who sought a faith separate from both foreign religions and Arab polytheism.
 - The polytheistic {{Kaaba|which temple?}} in Mecca was a popular pilgrimage site and an important source of income.
 ![Kaaba](commons:The Ka'ba, Great Mosque of Mecca, Saudi Arabia (4).jpg)
@@ -24,6 +25,7 @@ related: Mecca, Medina
 ![Quran](commons:Birmingham Quran manuscript full.jpg)
 - Muhammad's first followers are called the {{ṣaḥāba|who?}}, "companions."
 - In 622 Muhammad migrated to Yathrib, later called {{Medina|which city?}}.
+![Medina](commons:Al-Masjid An-Nabawi (Bird's Eye View).jpg)
 - The migration from Mecca to Medina is called the {{hijra|what?}}, and it began the Islamic era.
 - The Constitution of Medina set out the rights and duties of the different {{communities|what?}}.
 - Muhammad secured control of Mecca in {{629|what year?}} and ordered the pagan idols destroyed.

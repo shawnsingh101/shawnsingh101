@@ -23,4 +23,5 @@ native: 元朝 Yuán Cháo (Chinese)
 
 ## In order
 - After the Song dynasty came the {{Yuan dynasty|which dynasty?}}.
+![Yuan dynasty](commons:Yuan Dynasty revised.png)
 native: 元朝 Yuán Cháo (Chinese)

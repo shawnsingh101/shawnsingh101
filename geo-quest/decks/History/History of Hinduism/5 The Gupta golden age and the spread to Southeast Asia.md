@@ -10,11 +10,13 @@ related: India
 - The first Puranas were written in the Gupta period, and the first {{temples|what?}} to Hindu deities appeared late in it.
 ![Hindu deities](commons:Ganesha Basohli miniature circa 1730 Dubost p73.jpg)
 - The famous astronomer {{Aryabhata|who?}} belongs to this age.
+![Aryabhata](commons:Aryabhatta of Bihar.jpg)
 - The Gupta society was ordered by Brahmanical beliefs including a strict {{caste|what?}} system.
 - The southern dynasty that built shore temples at Mahabalipuram was the {{Pallavas|which?}}.
 ![Shore Temple at Mahabalipuram](commons:Shore temple, mahabalipuram.jpg)
 - The Pallavas' script for Sanskrit inscriptions was {{Grantha|which?}}.
 - Bhakti poetry began in Tamil Nadu with the Vaishnava {{Alvars|who?}} and the Shaiva Nayanars.
+![Alvars](commons:Thiruthankal temple (7).jpg)
 
 ## Greater India
 related: Cambodia, Indonesia, Vietnam

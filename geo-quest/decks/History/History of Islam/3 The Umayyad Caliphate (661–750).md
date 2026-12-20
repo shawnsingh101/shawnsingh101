@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Islam article. Written from Wikipedia, De
 ## The first dynasty
 related: Syria, Spain, India
 - Muawiyah I founded the Umayyad dynasty, with its capital at {{Damascus|which city?}}.
+![Damascus](commons:Damascus Azem Palace reception hall (qa'a) 5104.jpg)
 - Muawiyah's decision to name his son {{Yazid|who?}} as heir was one of his most controversial legacies.
 ![Yazid I](commons:Arab-Sasanian coin issued by Yazid I ibn Mu'awiya in the year of the Battle of Karbala.jpg)
 - At its largest the Umayyad empire stretched from the Iberian Peninsula to {{India|which country?}}.

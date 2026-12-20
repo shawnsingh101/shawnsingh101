@@ -19,8 +19,11 @@ native: Ivan the Terrible = Иван Грозный Ivan Groznyy (Russian)
 - Ivan split his realm in two, ruling one part, the {{oprichnina|what was it called?}}, with his own followers, who carried out bloody purges of the nobles.
 native: oprichnina = опричнина oprichnina (Russian)
 - In 1570 the oprichniki carried out the massacre of {{Novgorod|which city?}}.
+![Veliky Novgorod](commons:Veliky Novgorod montage (2015).png)
 - In 1571 the Crimean Tatars burned {{Moscow|which city?}}, and in 1572 the Russians defeated them at the Battle of Molodi.
+![Moscow](commons:Saint Basil's Cathedral and the Red Square.jpg)
 - The Stroganov merchant family recruited {{Cossacks|which warriors?}} to colonize Siberia.
+![Cossacks](commons:Ilja Jefimowitsch Repin - Reply of the Zaporozhian Cossacks - Yorck.jpg)
 
 ## The Time of Troubles
 related: Moscow, Poland
@@ -34,6 +37,7 @@ related: Moscow, Poland
 - The Seven Boyars recognized the Polish prince {{Władysław IV Vasa|which prince?}} as tsar, and the Poles occupied Moscow.
 ![Władysław IV Vasa](commons:Rubens Wladyslaw Vasa.jpg)
 - A volunteer army led by the merchant {{Kuzma Minin|who?}} and Prince Dmitry Pozharsky expelled the foreign forces from Moscow in 1612.
+![Kuzma Minin](commons:Kuzma Minin engraving.png)
 native: Kuzma Minin = Кузьма Минин Kuzma Minin (Russian)
 - Russia survived the Time of Troubles thanks to the strength of its central {{bureaucracy|what?}}, which kept working whoever sat on the throne.
 
@@ -45,6 +49,7 @@ related: Moscow, Ukraine, Siberia
 - The Treaty of Pereyaslav between Russia and the {{Ukrainian Cossacks|which people?}} came during the Khmelnytsky Uprising against Polish rule and led to the Russo-Polish War of 1654–1667.
 ![Khmelnytsky Uprising](commons:Pic I V Ivasiuk Mykola Bohdan Khmelnytskys Entry to Kyiv.jpg)
 - At the Treaty of Andrusovo Poland gave up Left-bank Ukraine, Smolensk and {{Kyiv|which city?}}.
+![Kyiv](commons:Будинок з химерами, серпень 2019.jpg)
 - The Cossack explorer Semyon Dezhnev found the strait between {{Asia and America|which continents?}}, and Russians reached the Pacific by the end of the 1640s.
 - The Treaty of Nerchinsk fixed the border with {{Qing China|which empire?}} in the Amur region.
 - The Law Code of 1649 completed the {{enserfment|what?}} of the peasants: runaways became fugitives from the state.

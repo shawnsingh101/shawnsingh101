@@ -15,8 +15,11 @@ related: India, Sri Lanka
 ![Edicts of Ashoka](commons:Ashoka Lauriya Areraj inscription.jpg)
 - Mounds containing relics of the Buddha are called {{stupas|what?}}.
 - The best-preserved Mauryan Buddhist site is the Great Stupa of {{Sanchi|which place?}}.
+![Sanchi Stupa](commons:East Gateway - Stupa 1 - Sanchi Hill 2013-02-21 4398.JPG)
 - Ashoka also supported other faiths, including {{Jainism|which religion?}}.
+![Jainism](commons:Palitana.jpg)
 - According to Theravada sources, the third council was held at {{Pataliputra|which city?}}.
+![Pataliputra](commons:Pataliputra6.jpg)
 - The elder Moggaliputtatissa presided over the council, which aimed to {{purify|what?}} the sangha.
 
 ## Missions abroad
@@ -28,6 +31,7 @@ related: Greece, Sri Lanka
 - Ashoka's daughter {{Sanghamitta|who?}} brought a sapling of the Bodhi tree and founded the order of nuns.
 ![Sanghamitta](commons:Arhat Sangamitta Theri.jpg)
 - The sapling was planted in {{Anuradhapura|which city?}}.
+![Anuradhapura](commons:Ruwanweli Maha Saaya.jpg)
 - The Pali Canon was first written down in Sri Lanka during the 1st century {{BCE|which era?}}.
 - The commentator {{Buddhaghosa|who?}} systematized the Sri Lankan commentaries in the 4th–5th century.
 - After Parakramabahu I, the {{Mahavihara|which monastery?}} school became dominant in Sri Lanka.

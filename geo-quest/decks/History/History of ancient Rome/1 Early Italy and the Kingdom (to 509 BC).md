@@ -11,8 +11,11 @@ related: Rome, Italy, Tiber
 native: Romulus and Remus = Romulus et Remus (Latin)
 - In the legend of Rome's founding, the twins Romulus and Remus were rescued by a {{she-wolf|what animal?}}, and after a dispute Romulus killed Remus and became the city's only founder.
 - The Roman scholar Marcus Terentius {{Varro|who?}} dated the founding of Rome to 753 BC.
+![Marcus Terentius Varro](commons:Marco Terenzio Varrone.jpg)
 - Romulus's first settlement on the Palatine Hill was later called {{Roma quadrata|what?}}, "Square Rome".
+![Roma quadrata](commons:Rome in 753 BC.png)
 - A rival legend about the founding of Rome, told by Dionysius of Halicarnassus and in Virgil's *Aeneid*, says that Rome was founded by Trojans led by {{Aeneas|who?}}.
+![Aeneas](commons:Iapyx removing arrowhead from Aeneas.jpg)
 native: Aeneas = Aeneas (Latin)
 - Virgil told the Aeneas legend in his epic poem, the {{Aeneid|which poem?}}.
 ![Aeneid](commons:Aeneas' Flight from Troy by Federico Barocci.jpg)

@@ -44,6 +44,7 @@ related: Saint Petersburg
 - The Marxist party founded in 1898 was the {{Russian Social Democratic Labour Party (RSDLP)|which party?}}.
 ![Russian Social Democratic Labour Party](commons:Socialist red flag.svg)
 - In 1903 the RSDLP split into the radical {{Bolsheviks|which faction?}}, led by Vladimir Lenin, and the more moderate Mensheviks, led by Yuli Martov.
+![Bolsheviks](commons:Presidium of the 9th Congress of the Russian Communist Party (Bolsheviks).jpg)
 - The Bolsheviks wanted a small elite of professional revolutionaries as the {{vanguard|what?}} of the working class.
 
 ## 1905

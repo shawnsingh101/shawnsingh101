@@ -23,10 +23,12 @@ related: Nepal, India, China
 ## Democracy attempts
 related: Nepal, India
 - The 1951 revolution followed King {{Tribhuvan|who?}} fleeing his "palace prison" to India in 1950.
+![Tribhuvan of Nepal](commons:King Tribhuvan (cropped).png)
 - The agreement ending Rana rule is called the {{Delhi Compromise|which?}}.
 - The first democratic elections were held in {{1959|which year?}}, and B. P. Koirala became prime minister.
 - In 1960 King {{Mahendra|who?}} carried out a royal coup and dismissed the elected government.
 - The "partyless" system of 1960 was named the {{Panchayat|which?}} system.
+![Panchayati raj](commons:Muhamma grama panchayath.jpg)
 - In the May 1980 referendum, the Panchayat system won a {{narrow|how?}} victory.
 - The Jana Andolan of {{1990|which year?}} forced the monarchy to accept a multiparty parliament.
 

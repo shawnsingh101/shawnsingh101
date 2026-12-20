@@ -15,6 +15,7 @@ related: Israel, Rome
 ![Eucharist](commons:Última Cena - Juan de Juanes.jpg)
 - The first Christians met in private homes, with worship centered on a communal {{meal|what?}}.
 - Jesus kept twelve disciples closest, known as the Twelve {{Apostles|who?}}.
+![Apostle](commons:Mosaic with six of Jesus' apostles in Christianity.jpg)
 - Saul of Tarsus, a Pharisee who persecuted Christians, became {{Paul|which apostle?}} after an experience on the road to Damascus.
 - Converts were first called "Christians" by non-Christians at {{Antioch|which city?}}.
 ![Greek Orthodox Patriarchate of Antioch](commons:Damascus Greek Orthodox Patriarchate 9817.jpg)

@@ -32,6 +32,7 @@ related: Amritsar
 - The Jallianwala Bagh massacre came on {{Vaisakhi|which festival?}}, 13 April 1919.
 native: ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ Jalhiāṅvālā Bāg (Punjabi)
 - The officer who ordered the troops to fire at Jallianwala Bagh: General {{Reginald Dyer|who?}}.
+![Reginald Dyer](commons:General-Reginald-Dyer.jpg)
 - The British count of the dead at Jallianwala Bagh was {{379|how many?}}; Indian counts were well over a thousand.
 - The man who, in 1940, shot Michael O'Dwyer, governor of the Punjab in 1919, in London: {{Udham Singh|who?}}.
 ![Udham Singh](commons:Sardar Udham Singh.jpg)
@@ -47,7 +48,9 @@ native: ਊਧਮ ਸਿੰਘ Ūdham Siṅgh (Punjabi)
 - In 1914 a Japanese ship hired by Baba Gurdit Singh carried 376 passengers, most of them Sikhs, to {{Vancouver|which city?}}.
 ![Passengers aboard the Komagata Maru, 1914](commons:Komogata Maru LAC a034014 1914.jpg)
 - The ship turned away at Vancouver in 1914: the {{Komagata Maru|what?}}.
+![SS Komagata Maru](commons:Komagata Maru incident VPL 6225 (11243895045).jpg)
 - When the Komagata Maru returned to India, police fired on its passengers at {{Budge Budge|where?}}, near Calcutta.
+![Budge Budge](commons:Budge Budge Municipality.jpg)
 
 ## The Gurdwara Reform movement
 related: Nankana Sahib, Amritsar
@@ -56,6 +59,7 @@ related: Nankana Sahib, Amritsar
 native: ਅਕਾਲੀ ਦਲ Akālī Dal (Punjabi)
 - The Akalis' campaigns, carried on without violence, were called {{morchas|what?}}.
 - In February 1921 a mahant's men killed some 130 Akalis at {{Nankana Sahib|where?}}, Guru Nanak's birthplace.
+![Nankana Sahib](commons:The Entrance of Janam Asthan-2.jpg)
 - At {{Guru ka Bagh|where?}}, in 1922, unarmed Akalis took the police's beatings day after day without striking back.
 - The law that gave the historic gurdwaras to an elected SGPC: the Sikh Gurdwaras Act of {{1925|when?}}.
 - Militant Akalis who broke with non-violence in 1921: the {{Babbar Akalis|whom?}}.

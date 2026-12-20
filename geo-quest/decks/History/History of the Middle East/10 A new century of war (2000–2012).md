@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of the Middle East article. Written from Wik
 ## Intifada and barrier
 related: Israel, Palestine
 - The 2000 summit that failed to further peace was held at {{Camp David|where?}}.
+![Camp David](commons:Laurel Cabin, Camp David 2012.jpg)
 - Ariel {{Sharon|who?}} visited the Temple Mount in 2000, which led to the Second Intifada.
 ![Sharon Springs, New York](commons:Sharon Springs, New York 2016 424.jpg)
 - Israel began building a barrier in the {{West Bank|where?}} in 2002, after a wave of suicide bombings.

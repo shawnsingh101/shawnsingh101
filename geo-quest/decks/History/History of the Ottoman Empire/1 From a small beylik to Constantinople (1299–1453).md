@@ -14,6 +14,7 @@ related: Turkey, Byzantine Empire
 ![Anatolian beyliks](commons:Beylicats d%u2019Anatolie vers 1330-en.svg)
 - In the foundation story known as "Osman's {{Dream|what?}}", a great tree grows from his roots and covers the sky, a sign of empire.
 - In that dream four rivers flow from the tree's roots: the Tigris, the Euphrates, the Nile and the {{Danube|which river?}}.
+![Danube](commons:View from Gellért Hill to the Danube, Hungary - Budapest (28493220635).jpg)
 
 ## Across the straits
 related: Turkey, Bulgaria
@@ -24,6 +25,7 @@ related: Turkey, Bulgaria
 - In 1369 the Ottoman capital moved to {{Edirne|which city?}}, also called Adrianople.
 ![Edirne](commons:Selimiye Mosque and The Statue of Architect Sinan - panoramio.jpg)
 - In 1387 the Ottomans captured the city of {{Thessaloniki|which city?}} from the Venetians.
+![Thessaloniki](commons:Tessaloniki BW 2017-10-05 18-22-47.jpg)
 - The Ottoman victory at {{Kosovo|where?}} in 1389 effectively ended Serbian power.
 - The Battle of {{Nicopolis|which battle?}} (1396), widely seen as the last large crusade of the Middle Ages, failed to stop the Ottoman advance.
 ![Battle of Nicopolis](commons:NikopolisSchlacht.jpg)
@@ -36,6 +38,7 @@ related: Turkey, Bulgaria
 - After Bayezid's capture his sons fought a civil war over the succession, called the {{Interregnum|what?}}, until 1413.
 ![Ottoman Interregnum](commons:Ottoman Princes Musa and Suleiman Celebi.jpg)
 - The civil war ended when {{Mehmed I|who?}} emerged as sultan and restored Ottoman power.
+![Mehmed I](commons:Mehmet I honoraries miniature.jpg)
 - Murad II defeated the Hungarian, Polish and Wallachian armies of Władysław III and János Hunyadi at the Battle of {{Varna|where?}} in 1444.
 ![Battle of Varna, 1444](commons:Chelebowski_varna.jpg)
 - Four years later, Murad II again beat Hunyadi at the Second Battle of {{Kosovo|where?}}.

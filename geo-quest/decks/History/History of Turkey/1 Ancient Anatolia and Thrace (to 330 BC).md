@@ -7,11 +7,14 @@ Chapters follow Wikipedia's History of Turkey article. The Ottoman period has it
 ## The first farmers
 related: Turkey
 - {{Göbekli Tepe|which site?}}, close to 12,000 years old, is among the world's oldest Neolithic sites.
+![Göbekli Tepe](commons:Göbekli Tepe, Urfa.jpg)
 - Other important Anatolian Neolithic sites include {{Çatalhöyük|which site?}} and Alaca Höyük.
 ![Çatalhöyük](commons:Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 08.jpg)
 - Parts of Anatolia lie in the {{Fertile Crescent|which region?}}, an origin of agriculture.
+![Fertile Crescent](commons:Fertile Crescent.png)
 - Early Anatolian farmers began migrating into {{Europe|where?}} about 9,000 years ago.
 - The earliest layers of {{Troy|which city?}} go back to around 4500 BC.
+![Troy](commons:Walls of Troy (2).jpg)
 - The Urfa Man statue, from about 9000 BC, is called the oldest known naturalistic life-sized sculpture of a {{human|what?}}.
 
 ## Hittites and their neighbors
@@ -35,8 +38,11 @@ related: Iran, Greece
 ![Urartu](commons:Urartu 743-en.svg)
 - Phrygia fell around 650 BC when the {{Cimmerians|which people?}} attacked.
 - After Phrygia, power passed to the Carians, Lycians and {{Lydians|which people?}}.
+![Lydians](commons:Lydia circa 50 AD - English legend.jpg)
 - All of Anatolia was incorporated into the {{Achaemenid|which empire?}} Persian Empire and divided into satrapies.
+![Achaemenid Empire](commons:Achaemenid Empire 500 BCE.jpg)
 - Darius I built the {{Royal Road|what?}} linking Susa with the west Anatolian city of Sardis.
+![Royal Road](commons:Achaemenid Empire at its greatest extent according to Oxford Atlas of World History 2002.jpg)
 - The Ionian Revolt of the early fifth century BC was the direct prelude to the {{Greco-Persian|which?}} Wars.
 
 ## Greek cities and Thrace

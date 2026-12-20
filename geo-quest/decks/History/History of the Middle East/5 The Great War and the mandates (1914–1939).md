@@ -9,6 +9,7 @@ related: Turkey, Saudi Arabia, United Kingdom
 - Enver Pasha's alliance with {{Germany|which country?}} led the Ottomans into the First World War.
 ![Enver Pasha](commons:Enver Pasha 1911.jpg)
 - When a direct assault at {{Gallipoli|where?}} failed in 1915, Britain turned to fomenting revolution within Ottoman lands.
+![Gallipoli](commons:Gallipoli peninsula from space.png)
 - The British found an ally in Sharif {{Hussein|who?}}, the hereditary ruler of Mecca.
 - The secret treaty in which Britain and France divided the Middle East was the {{Sykes–Picot|which?}} Agreement.
 ![Sykes–Picot Agreement](commons:MPK1-426 Sykes Picot Agreement Map signed 8 May 1916.jpg)
@@ -29,11 +30,13 @@ related: Syria, Lebanon, Iraq, Jordan
 - Britain received the Mandate for Palestine at the San Remo Conference in April {{1920|which year?}}.
 - In 1918 the Jewish population of Palestine was less than {{8 percent|how much?}}, according to Wikipedia.
 - The British-written Transjordan Memorandum of September 1922 set up a mandate east of the {{Jordan River|which river?}}.
+![Jordan River](commons:20100923 mer morte13.JPG)
 - {{Ibn Saud|who?}} founded the Kingdom of Saudi Arabia in 1932.
 ![Ibn Saud](commons:Official Portrait of King Abdulaziz.jpg)
 - The French defeated Syrian forces at the Battle of {{Maysalun|which battle?}} in 1920.
 ![Battle of Maysalun](commons:Gouraud inspecting troops at Maysalun.jpg)
 - In 1919 the Egyptian activist {{Saad Zaghloul|whom?}} orchestrated mass demonstrations.
+![Saad Zaghloul](commons:ModernEgypt, Saad Zaghloul, BAP 14785.jpg)
 - The nominally independent Kingdom of Egypt was created in {{1922|which year?}}.
 
 ## Oil and Turkey

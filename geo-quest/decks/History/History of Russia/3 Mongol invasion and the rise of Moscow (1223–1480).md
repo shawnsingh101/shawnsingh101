@@ -20,6 +20,7 @@ related: Russia, Moscow, Vladimir
 ## Novgorod and the west
 related: Novgorod
 - Prince {{Alexander Nevsky|which prince?}} of Novgorod repelled attacks from the west by the Northern Crusades, but as Grand Prince he accepted that he was a vassal of the Golden Horde.
+![Alexander Nevsky](commons:AlexanderNevskyTitul.jpg)
 native: Alexander Nevsky = Александр Невский Aleksandr Nevskiy (Russian)
 
 ## Moscow rises

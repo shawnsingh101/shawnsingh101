@@ -25,6 +25,7 @@ related: Japan, United States, Pacific
 - The atomic bomb dropped on {{Hiroshima|which city?}} on 6 August 1945 killed over 70,000 people.
 ![Atomic bomb mushroom clouds over Hiroshima (left) and Nagasaki (right)](commons:Atomic bombing of Japan.jpg)
 - A second bomb struck {{Nagasaki|which city?}} on 9 August, the day the Soviet Union declared war.
+![Nagasaki](commons:Nagasaki City View from Glover Garden, Nagasaki 2014.jpg)
 - Emperor {{Hirohito|who?}} announced the surrender on the radio on 15 August 1945.
 ![Hirohito](commons:Hirohito in dress uniform (cropped).jpg)
 

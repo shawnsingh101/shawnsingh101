@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 ## Revival and revolution
 related: Sri Lanka, Myanmar, Thailand
 - In 1873 the monk Gunananda won the {{Panadura|which?}} debate against Christians in Ceylon.
+![Panadura](commons:Samadhi Buddha statue in Panadura, Sri Lanka..jpg)
 - American convert {{Henry Olcott|who?}} helped found Buddhist modernism.
 - Anagarika {{Dharmapala|who?}} founded the Maha Bodhi Society to restore Bodh Gaya.
 ![Anagarika Dharmapala](commons:Dharmapala color.jpg)

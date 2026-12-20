@@ -15,6 +15,7 @@ native: Peter the Great = Пётр Великий Pyotr Velikiy (Russian)
 - At the Battle of {{Poltava|which battle?}} in 1709, Peter defeated the Swedish army.
 ![The Victory at Poltava](commons:'The Victory at Poltava' by Alexander Evstafyevich Kotzebue, 1862, Hermitage.JPG)
 - In 1703 Peter founded {{Saint Petersburg|which city?}}, which became the new capital.
+![Saint Petersburg](commons:Spb 06-2017 img20 StMichael Castle (cropped).jpg)
 native: Saint Petersburg = Санкт-Петербург Sankt-Peterburg (Russian)
 - In 1721 Peter took the title of {{emperor|what title?}}, and the Tsardom became the Russian Empire.
 - Peter replaced the old boyar council with a {{Senate|what body?}} in 1711.
@@ -49,6 +50,7 @@ native: Yemelyan Pugachev = Емельян Пугачёв Yemelyan Pugachyov (Ru
 ## Alexander I and Napoleon
 related: Moscow, France, Finland
 - Alexander I took Finland from Sweden in 1809 and {{Bessarabia|which region?}} from the Ottomans in 1812.
+![Bessarabia](commons:Комплекс Аккерманської фортеці, Білгород-Дністровський.jpg)
 - After defeat at Austerlitz in 1805, Alexander made peace with Napoleon in the Treaty of {{Tilsit|which treaty?}} in 1807.
 - The alliance collapsed because the {{Continental System|what?}}, which cut off trade with Britain, hurt Russia's economy.
 - Napoleon invaded Russia in {{1812|what year?}} with about 450,000 men.
@@ -79,3 +81,4 @@ related: Crimea, Sevastopol, Turkey
 ![Sevastopol memorial](commons:Crimea Sevastopol Istorychny boulevard Memorial complex-54.jpg)
 - The Crimean War exposed Russia as {{militarily weak and technologically backward|what?}}, with few railroads and a corrupt bureaucracy.
 - The peace forced Russia to demilitarize the {{Black Sea|which sea?}}.
+![Black Sea](commons:Black Sea Nasa May 25 2004.jpg)

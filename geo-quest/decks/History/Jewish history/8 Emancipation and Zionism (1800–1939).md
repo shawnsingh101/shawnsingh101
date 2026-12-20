@@ -27,5 +27,7 @@ related: Palestine, Israel
 - The British Mandate for Palestine was set up in {{1920|what year?}}.
 - The Jewish leadership created the {{Haganah|what?}} to protect its farms and kibbutzim.
 - The Hebrew University of {{Jerusalem|which city?}} was established under the Mandate.
+![Jerusalem](commons:Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg)
 - Arab opposition to immigration and settlement led to clashes, and the Arab revolt of {{1936|what year?}}–1939.
 - Between the world wars, Jews were prominent in science and culture; the scientist {{Albert Einstein|who?}} was among the most famous.
+![Albert Einstein](commons:Albert Einstein Head cleaned.jpg)

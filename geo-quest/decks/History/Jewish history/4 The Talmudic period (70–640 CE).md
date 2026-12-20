@@ -17,4 +17,5 @@ related: Iraq, Israel
 ![Tisha B'Av](commons:(Venice) La distruzione del tempio di Gerusalemme -Francesco Hayez - gallerie Accademia Venice.jpg)
 - In 363 the emperor {{Julian|who?}} ordered the Temple rebuilt, but it failed, possibly after an earthquake.
 - In 614 Jews allied with the invading {{Persians|who?}}, and were given Jerusalem to govern briefly.
+![Persians](commons:Ancient Persian costumes.jpg)
 - Muslim Arab armies took the region from the Byzantines in {{637|what year?}}.

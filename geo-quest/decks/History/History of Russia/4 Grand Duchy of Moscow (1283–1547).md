@@ -14,6 +14,7 @@ native: Ivan III = Иван III Великий Ivan Tretiy Velikiy (Russian)
 - Ivan III rivaled the Grand Duchy of {{Lithuania|which state?}} for control of the semi-independent principalities of the upper Dnieper and Oka.
 ![Grand Duchy of Lithuania](commons:Royal banner of the Grand Duchy of Lithuania.svg)
 - In the 1470s Ivan stopped paying tribute to the Tatars, which opened the way to the defeat of the declining {{Golden Horde|what state?}}.
+![Golden Horde](commons:Map of the Golden Horde (with text).png)
 - Ivan's 1472 marriage to {{Sophia Palaiologina|whom?}}, a Byzantine princess, strengthened the idea of Moscow as heir to the fallen Byzantine Empire.
 - A monk named Filofei (Philotheus of Pskov) wrote to Ivan III that his kingdom would be the {{Third Rome|what?}}.
 > After the fall of Constantinople in 1453, Moscow could be seen as the seat of Orthodox Christianity.

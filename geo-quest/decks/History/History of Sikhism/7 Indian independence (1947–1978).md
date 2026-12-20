@@ -29,7 +29,9 @@ Sikhs fought in all of India's wars: in **1971** Lt. Gen. **Jagjit Singh Aurora*
 related: Lahore, Nankana Sahib, Pakistan
 - The Punjab was divided between India and Pakistan in {{August 1947|when?}}.
 - At Partition, Ranjit Singh's capital, {{Lahore|which city?}}, went to Pakistan.
+![Lahore](commons:Lahore Fort view from Baradari.jpg)
 - At Partition, Guru Nanak's birthplace, {{Nankana Sahib|which town?}}, went to Pakistan.
+![Nankana Sahib](commons:The Entrance of Janam Asthan-2.jpg)
 - At Partition nearly all the Sikhs of the West Punjab moved to {{India|where?}}.
 - The deaths of Partition are put at between {{200,000 and two million|how many?}}.
 - The Akali leader at Partition, who had opposed the making of Pakistan: Master {{Tara Singh|who?}}.

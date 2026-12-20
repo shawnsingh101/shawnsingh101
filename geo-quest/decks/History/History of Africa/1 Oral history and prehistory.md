@@ -20,6 +20,7 @@ related: Africa, Sahara
 - The "Out of Africa II" migration, about {{50,000|how many years ago?}} years ago, carried modern humans to the rest of the world.
 ![Successive dispersals](commons:Spreading homo sapiens la.svg)
 - When the Ice Ages ended, about 10,500 BCE, the {{Sahara|which desert?}} became a green, fertile land again.
+![Sahara](commons:Sahara real color.jpg)
 - Rock art at {{Tassili n'Ajjer|which site?}} shows a fertile Sahara and large populations.
 ![North African rock painting representing "a horned goddess."](commons:Running Horned Woman, 6,000–4,000 B.C.E., pigment on rock, Tassili n’Ajjer, Algeria.jpg)
 - Around 3500 BCE the Sahara went through rapid {{desertification|what?}}.

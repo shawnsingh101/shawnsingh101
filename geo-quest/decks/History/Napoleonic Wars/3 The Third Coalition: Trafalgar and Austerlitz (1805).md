@@ -8,6 +8,7 @@ Chapters follow Wikipedia's Napoleonic Wars article. Written from Wikipedia, Dec
 ## The sea
 related: Britain, France, Spain
 - Napoleon massed 180,000 troops at {{Boulogne|which port?}} to invade Britain, but first needed to win control of the Channel.
+![Boulogne-sur-Mer](commons:Boulogne vue generale phare beffroi mer.jpg)
 - The Royal Navy blockaded Admiral {{Villeneuve|who?}} in Cádiz until he sailed out on 19 October 1805.
 - The British caught the Franco-Spanish fleet at {{Trafalgar|which battle?}} on 21 October 1805.
 ![Trafalgar](commons:Trafalgar-Auguste Mayer.jpg)

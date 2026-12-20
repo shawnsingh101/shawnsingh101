@@ -37,6 +37,7 @@ related: Bangladesh
 - In 2017 hundreds of thousands of {{Rohingya|which people?}} refugees fled Myanmar into Bangladesh.
 ![Rohingya refugees in Bangladesh](commons:Kutupalong Refugee Camp (John Owens-VOA).jpg)
 - Major projects completed under Hasina include the {{Padma Bridge|which?}} and the Dhaka Metro Rail.
+![Padma Bridge](commons:The padma bridge 02.jpg)
 
 ## 2024 and after
 related: Bangladesh, India

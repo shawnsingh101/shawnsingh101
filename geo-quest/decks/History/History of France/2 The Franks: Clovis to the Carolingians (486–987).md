@@ -27,6 +27,7 @@ native: Charlemagne = Charlemagne (French)
 - On Christmas Day of the year {{800|what year?}} Pope Leo III crowned Charlemagne Emperor of the Romans.
 ![The coronation of Charlemagne](commons:Sacre de Charlemagne.jpg)
 - Two of Louis the Pious's sons swore allegiance to each other against their brother Lothair in the {{Oaths of Strasbourg|what oaths?}}.
+![Oaths of Strasbourg](commons:Serments de Strasbourg.jpg)
 - The Treaty of {{Verdun|which treaty?}} in 843 divided the Carolingian Empire among Louis's three sons, and the western part became the basis of the future French kingdom.
 ![Verdun](commons:Porte Verdun.JPG)
 - The kingdom was ravaged by {{Viking|which raiders?}} raiders, and the counts of Paris, Odo and his brother Robert, rose to fame in the fight against them.

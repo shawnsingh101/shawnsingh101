@@ -29,6 +29,8 @@ related: Central Asia
 - The Qing emperor {{Qianlong|who?}} took control of Xinjiang in 1758.
 ![Qianlong Emperor](commons:乾隆皇帝朝服像轴.png)
 - The founder of the Mughal Empire, {{Babur|who?}}, traced descent to Timur.
+![Babur](commons:Humayun and Babur (Late Shah Jahan Album) Babur detail.jpg)
 - Babur's original home was the {{Fergana|which?}} Valley.
 ![Fergana Valley](commons:ValleDeFerganáTopográfico en.svg)
 - Persia expanded north past the Oxus under {{Nader Shah|who?}}.
+![Nader Shah](commons:Contemporary portrait of Nader Shah. Artist unknown, created in ca. 1740 in Iran (cropped).jpg)

@@ -7,10 +7,12 @@ Chapters follow Wikipedia's History of the Middle East article. Written from Wik
 ## The 12th century
 related: Syria, Egypt, Cyprus
 - In October 1138 an earthquake struck {{Aleppo|which city?}}, killing an estimated 230,000 people.
+![Aleppo](commons:Aleppo Citadel entrance - seen from southeast 9933.jpg)
 - The Seljuk recapture of {{Edessa|which city?}} in 1144 prompted the Second Crusade.
 - Unlike the first, the Second Crusade was led by kings: Conrad III of Germany and {{Louis VII|which king?}} of France.
 ![Second Crusade](commons:BattleOfInab.jpg)
 - The Second Crusade began to collapse after it failed to take {{Damascus|which city?}} in 1148.
+![Damascus](commons:Damascus Azem Palace reception hall (qa'a) 5104.jpg)
 - The Kurdish warrior family of Najm al-Din Ayyub gave its name to the {{Ayyubid|which?}} dynasty.
 ![Ayyubid dynasty](commons:Ayyubid Sultanate 1193 AD.jpg)
 - In 1171 {{Saladin|who?}} abolished the Shi'ite Fatimid Caliphate and founded the Ayyubid dynasty.
@@ -29,9 +31,11 @@ related: Turkey, Egypt, Italy
 ![Pope Innocent III](commons:Pope Innocent III (Monastery of Subiaco).jpg)
 - The Fourth Crusade was led by the Italian Boniface I, Marquis of {{Montferrat|which place?}}.
 - The Fourth Crusade attacked {{Constantinople|which city?}}, a Christian city, to depose Alexios III.
+![Constantinople](commons:Byzantine Constantinople-en.png)
 - The Fifth Crusade (1217–1221) captured {{Damietta|which city?}} in Egypt, then lost it.
 ![Siege of Damietta (1169)](commons:Capturing Damiate.jpg)
 - The Ayyubids defeated the Fifth Crusade on the banks of the {{Nile|which river?}} in August 1221.
+![Nile](commons:Beautiful nature along Nile River 01.jpg)
 - Holy Roman Emperor {{Frederick II|who?}} led the Sixth Crusade, landing at Acre in 1228 with an army of 12,000.
 - Frederick II secured Jerusalem by negotiation in {{1229|which year?}}, rather than by battle.
 - In 1244 the {{Khwarazmians|which people?}} took Jerusalem back from the Christians.

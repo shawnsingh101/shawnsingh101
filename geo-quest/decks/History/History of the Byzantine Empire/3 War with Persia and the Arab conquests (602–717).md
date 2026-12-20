@@ -7,7 +7,9 @@ Chapters follow Wikipedia's History of the Byzantine Empire article. Written fro
 ## Heraclius
 related: Iran, Syria, Egypt
 - The tyrant {{Phocas|who?}} was deposed in 610 by Heraclius, who sailed from Carthage with an icon on the prow.
+![Phocas](commons:Phocas, British Museum.jpg)
 - The Sassanids captured Damascus and Jerusalem and removed the {{True Cross|what relic?}}.
+![True Cross](commons:Giotto Crucifixion.jpg)
 - Heraclius adopted Greek for official use instead of {{Latin|which language?}}.
 - To heal a doctrinal divide, Heraclius proposed {{monotheletism|what?}}.
 - The text posted at Hagia Sophia in 638 was the {{Ekthesis|which?}}.
@@ -26,5 +28,7 @@ related: Turkey, Bulgaria
 ![Slavs](commons:Slavic europe (Kosovo shaded).svg)
 - Constans II was opposed by Maximus the Confessor and Pope {{Martin I|who?}}.
 - The deposed emperor Justinian II recaptured the throne with the help of the {{Bulgars|which people?}}.
+![Bulgars](commons:53-manasses-chronicle.jpg)
 - The period of political instability after Justinian II is called the Twenty Years' {{Anarchy|what?}}.
 - The 7th century left the empire reduced to {{Anatolia|which?}} and fragments of Italy and the Balkans.
+![Anatolia](commons:Map of the geographic region of Anatolia.png)

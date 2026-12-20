@@ -27,6 +27,7 @@ related: France, Russia, Palestine
 - Menshikov demanded a Russian protectorate over about 12 million Orthodox {{Christians|which people?}} in the empire.
 ![Alexander Sergeyevich Menshikov](commons:Франц Крюгер - портрет князя А. С. Меншикова.jpg)
 - The Sultan, backed by the British ambassador Stratford Canning, Lord {{Stratford de Redcliffe|who?}}, refused.
+![Stratford Canning, 1st Viscount Stratford de Redcliffe](commons:Lord Stratford Canning.jpg)
 - Today most historians see the dispute over the holy places as only a {{pretext|what?}} for the war.
 - The Tsar had spoken with the British ambassador Sir George Hamilton {{Seymour|who?}} early in 1853, even offering Britain Egypt and Crete.
 ![George Hamilton Seymour](commons:Ferdinand Georg Waldmüller (1793-1865) - Sir George Hamilton Seymour (1797–1880), Diplomat - 397 - Government Art Collection.jpg)

@@ -19,6 +19,7 @@ related: India, Pakistan
 - The first state-level society of the Vedic period was the {{Kuru|which?}} kingdom.
 ![Kuru kingdom](commons:Map of Kuru Kingdom.jpg)
 - The Videha kingdom reached prominence under King {{Janaka|who?}}.
+![Janaka](commons:Janaka, king of Mithila and father of Sita (cropped).jpg)
 
 ## The second urbanization
 related: India, Nepal

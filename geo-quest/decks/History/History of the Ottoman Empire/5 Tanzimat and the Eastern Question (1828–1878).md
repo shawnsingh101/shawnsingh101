@@ -28,10 +28,12 @@ related: Russia, United Kingdom, Ukraine
 - About 200,000 {{Crimean Tatars|which people?}} out of 300,000 moved to the Ottoman Empire.
 ![Crimean Tatars](commons:Flag of the Crimean Tatar people.svg)
 - Muslim refugees from Russia and elsewhere were called {{Muhacir|what?}}; they shaped the country that became Turkey.
+![Muhacir](commons:Muhajir.jpg)
 
 ## Constitution and coup
 related: Turkey
 - The Young Ottomans forced Sultan {{Abdülaziz|who?}} to abdicate in 1876 through a military coup.
+![Abdulaziz](commons:Sultan Abd-ul-Aziz - P. Sebah (1838-1910).jpg)
 - Murad V was deposed within months because he was mentally {{ill|how?}}.
 - Abdülhamid II was invited to take power on condition that he declare a constitutional monarchy, which he did on {{23 November 1876|what date?}}.
 - The 1876 constitution is called the *Kanûn-u {{Esâsî|which word?}}*, meaning "Basic Law".

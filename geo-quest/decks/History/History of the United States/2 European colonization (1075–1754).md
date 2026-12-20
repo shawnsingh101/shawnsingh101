@@ -6,6 +6,7 @@ Chapters follow Wikipedia's History of the United States article. Cards about a 
 
 ## European colonization
 - The first permanent English settlement in North America was {{Jamestown|where?}}, Virginia, in 1607.
+![Jamestown](commons:Jamestownzuniga.jpg)
 - The Pilgrims arrived on the {{Mayflower|which ship?}} at Plymouth in 1620.
 ![The Mayflower in Plymouth Harbor](commons:Mayflower in Plymouth Harbor, by William Halsall.jpg)
 - The Dutch colony of New Amsterdam became {{New York|what city?}} when the English took it in 1664.

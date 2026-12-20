@@ -30,5 +30,6 @@ related: Turkey
 ![Leo I (emperor)](commons:Leo I Louvre Ma1012 n2.jpg)
 - Leo I allied with the {{Isaurians|which people?}} against the Alan general Aspar.
 - The Ostrogothic king sent by Zeno to take Italy was {{Theodoric|who?}}.
+![Theodoric](commons:Teodorico re dei Goti (493-526).png)
 - The emperor who perfected Constantine's coinage by fixing the weight of the copper follis was {{Anastasius I|who?}}.
 ![Anastasius I Dicorus](commons:Anastasius I. minted 507-518.jpg)
