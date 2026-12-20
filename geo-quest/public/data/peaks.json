@@ -1074,6 +1074,26 @@
    "admin1": "Canterbury Region"
   },
   {
+   "id": "Q181476",
+   "layer": "peak",
+   "name": "Cotopaxi",
+   "group": "m-am",
+   "lon": -78.429,
+   "lat": -0.689,
+   "image": "Vólcan Cotopaxi.jpg",
+   "wiki": "Cotopaxi",
+   "elevation": 5897,
+   "country": "Q736",
+   "countryName": "Ecuador",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "5,897 m · Andes · Cotopaxi Province, Ecuador",
+   "admin1Ids": [
+    "Q241140"
+   ],
+   "admin1": "Cotopaxi Province"
+  },
+  {
    "id": "Q238147",
    "layer": "peak",
    "name": "Pico de Orizaba",
@@ -1116,26 +1136,6 @@
    "capitals": [],
    "capitalAnswer": null,
    "facts": "2,864 m · Triglav Group · Slovenia"
-  },
-  {
-   "id": "Q181476",
-   "layer": "peak",
-   "name": "Cotopaxi",
-   "group": "m-am",
-   "lon": -78.429,
-   "lat": -0.689,
-   "image": "Vólcan Cotopaxi.jpg",
-   "wiki": "Cotopaxi",
-   "elevation": 5897,
-   "country": "Q736",
-   "countryName": "Ecuador",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "5,897 m · Andes · Cotopaxi Province, Ecuador",
-   "admin1Ids": [
-    "Q241140"
-   ],
-   "admin1": "Cotopaxi Province"
   },
   {
    "id": "Q219986",
@@ -2035,6 +2035,26 @@
    "admin1": "Jeju Province"
   },
   {
+   "id": "Q213704",
+   "layer": "peak",
+   "name": "Pico Bolívar",
+   "group": "m-am",
+   "lon": -71.046,
+   "lat": 8.541,
+   "image": "PicoBolivarMerida.JPG",
+   "wiki": "Pico_Bolívar",
+   "elevation": 4978,
+   "country": "Q717",
+   "countryName": "Venezuela",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "4,978 m · Cordillera de Mérida · Mérida, Venezuela",
+   "admin1Ids": [
+    "Q165582"
+   ],
+   "admin1": "Mérida"
+  },
+  {
    "id": "Q503368",
    "layer": "peak",
    "name": "Carrauntoohil",
@@ -2148,26 +2168,6 @@
    "facts": "322 m · Belgium, Germany"
   },
   {
-   "id": "Q213704",
-   "layer": "peak",
-   "name": "Pico Bolívar",
-   "group": "m-am",
-   "lon": -71.046,
-   "lat": 8.541,
-   "image": "PicoBolivarMerida.JPG",
-   "wiki": "Pico_Bolívar",
-   "elevation": 4978,
-   "country": "Q717",
-   "countryName": "Venezuela",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "4,978 m · Cordillera de Mérida · Mérida, Venezuela",
-   "admin1Ids": [
-    "Q165582"
-   ],
-   "admin1": "Mérida"
-  },
-  {
    "id": "Q235062",
    "layer": "peak",
    "name": "Galeras",
@@ -2181,7 +2181,7 @@
    "countryName": "Colombia",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "4,276 m · Andes · Nariño Department, Colombia",
+   "facts": "4,276 m · Cordillera Central · Nariño Department, Colombia",
    "admin1Ids": [
     "Q230217"
    ],
@@ -2563,6 +2563,33 @@
    "admin1": "California"
   },
   {
+   "id": "Q148521",
+   "layer": "peak",
+   "name": "Illimani",
+   "group": "m-am",
+   "lon": -67.791,
+   "lat": -16.633,
+   "image": "Bolivia illimani.png",
+   "wiki": "Illimani",
+   "elevation": 6438,
+   "country": "Q750",
+   "countryName": "Bolivia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "6,438 m · Cordillera Real · La Paz Department, Bolivia",
+   "native": [
+    {
+     "name": "Jillimani",
+     "lang": "Aymara",
+     "code": "ay"
+    }
+   ],
+   "admin1Ids": [
+    "Q272784"
+   ],
+   "admin1": "La Paz Department"
+  },
+  {
    "id": "Q277441",
    "layer": "peak",
    "name": "Mount Wilhelm",
@@ -2706,33 +2733,6 @@
     "Q140646"
    ],
    "admin1": "Kachin State"
-  },
-  {
-   "id": "Q148521",
-   "layer": "peak",
-   "name": "Illimani",
-   "group": "m-am",
-   "lon": -67.791,
-   "lat": -16.633,
-   "image": "Bolivia illimani.png",
-   "wiki": "Illimani",
-   "elevation": 6438,
-   "country": "Q750",
-   "countryName": "Bolivia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "6,438 m · Cordillera Real · La Paz Department, Bolivia",
-   "native": [
-    {
-     "name": "Jillimani",
-     "lang": "Aymara",
-     "code": "ay"
-    }
-   ],
-   "admin1Ids": [
-    "Q272784"
-   ],
-   "admin1": "La Paz Department"
   },
   {
    "id": "Q1050238",

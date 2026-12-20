@@ -4687,6 +4687,26 @@
    "admin1": "Tennessee, North Carolina"
   },
   {
+   "id": "Q273195",
+   "layer": "site",
+   "name": "Carlsbad Caverns National Park",
+   "group": "u-am",
+   "lon": -104.444,
+   "lat": 32.175,
+   "image": "Carlsbad Interior Formations.jpg",
+   "wiki": "Carlsbad_Caverns_National_Park",
+   "whsId": "721",
+   "country": "Q30",
+   "countryName": "United States",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #721 · New Mexico, United States",
+   "admin1Ids": [
+    "Q1522"
+   ],
+   "admin1": "New Mexico"
+  },
+  {
    "id": "Q241074",
    "layer": "site",
    "name": "Rocas Atoll",
@@ -4816,26 +4836,6 @@
    "admin1": "Dakhlet Nouadhibou"
   },
   {
-   "id": "Q273195",
-   "layer": "site",
-   "name": "Carlsbad Caverns National Park",
-   "group": "u-am",
-   "lon": -104.444,
-   "lat": 32.175,
-   "image": "Carlsbad Interior Formations.jpg",
-   "wiki": "Carlsbad_Caverns_National_Park",
-   "whsId": "721",
-   "country": "Q30",
-   "countryName": "United States",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #721 · New Mexico, United States",
-   "admin1Ids": [
-    "Q1522"
-   ],
-   "admin1": "New Mexico"
-  },
-  {
    "id": "Q948975",
    "layer": "site",
    "name": "Inca road system",
@@ -4902,46 +4902,6 @@
    "admin1": "Jujuy Province"
   },
   {
-   "id": "Q202845",
-   "layer": "site",
-   "name": "Tongariro National Park",
-   "group": "u-oc",
-   "lon": 175.583,
-   "lat": -39.2,
-   "image": "Tongariro Mahuia River n.jpg",
-   "wiki": "Tongariro_National_Park",
-   "whsId": "421",
-   "country": "Q664",
-   "countryName": "New Zealand",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #421 · Manawatū-Whanganui Region, New Zealand",
-   "admin1Ids": [
-    "Q139907"
-   ],
-   "admin1": "Manawatū-Whanganui Region"
-  },
-  {
-   "id": "Q679568",
-   "layer": "site",
-   "name": "Purnululu National Park",
-   "group": "u-oc",
-   "lon": 128.546,
-   "lat": -17.449,
-   "image": "Purnululu National Park DSC03767.jpg",
-   "wiki": "Purnululu_National_Park",
-   "whsId": "1094",
-   "country": "Q408",
-   "countryName": "Australia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1094 · Western Australia, Australia",
-   "admin1Ids": [
-    "Q3206"
-   ],
-   "admin1": "Western Australia"
-  },
-  {
    "id": "Q647777",
    "layer": "site",
    "name": "Lençóis Maranhenses National Park",
@@ -4967,6 +4927,66 @@
     "Q42362"
    ],
    "admin1": "Maranhão"
+  },
+  {
+   "id": "Q202845",
+   "layer": "site",
+   "name": "Tongariro National Park",
+   "group": "u-oc",
+   "lon": 175.583,
+   "lat": -39.2,
+   "image": "Tongariro Mahuia River n.jpg",
+   "wiki": "Tongariro_National_Park",
+   "whsId": "421",
+   "country": "Q664",
+   "countryName": "New Zealand",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #421 · Manawatū-Whanganui Region, New Zealand",
+   "admin1Ids": [
+    "Q139907"
+   ],
+   "admin1": "Manawatū-Whanganui Region"
+  },
+  {
+   "id": "Q251999",
+   "layer": "site",
+   "name": "Uluṟu-Kata Tjuṯa National Park",
+   "group": "u-oc",
+   "lon": 130.986,
+   "lat": -25.322,
+   "image": "UluruClip3ArtC1941.jpg",
+   "wiki": "Uluṟu-Kata_Tjuṯa_National_Park",
+   "whsId": "447",
+   "country": "Q408",
+   "countryName": "Australia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #447 · Northern Territory, Australia",
+   "admin1Ids": [
+    "Q3235"
+   ],
+   "admin1": "Northern Territory"
+  },
+  {
+   "id": "Q679568",
+   "layer": "site",
+   "name": "Purnululu National Park",
+   "group": "u-oc",
+   "lon": 128.546,
+   "lat": -17.449,
+   "image": "Purnululu National Park DSC03767.jpg",
+   "wiki": "Purnululu_National_Park",
+   "whsId": "1094",
+   "country": "Q408",
+   "countryName": "Australia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1094 · Western Australia, Australia",
+   "admin1Ids": [
+    "Q3206"
+   ],
+   "admin1": "Western Australia"
   },
   {
    "id": "Q391391",
@@ -5071,26 +5091,6 @@
    "capitals": [],
    "capitalAnswer": null,
    "facts": "UNESCO World Heritage Site #260 · Ecuador"
-  },
-  {
-   "id": "Q251999",
-   "layer": "site",
-   "name": "Uluṟu-Kata Tjuṯa National Park",
-   "group": "u-oc",
-   "lon": 130.986,
-   "lat": -25.322,
-   "image": "UluruClip3ArtC1941.jpg",
-   "wiki": "Uluṟu-Kata_Tjuṯa_National_Park",
-   "whsId": "447",
-   "country": "Q408",
-   "countryName": "Australia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #447 · Northern Territory, Australia",
-   "admin1Ids": [
-    "Q3235"
-   ],
-   "admin1": "Northern Territory"
   },
   {
    "id": "Q267394",
@@ -5284,6 +5284,22 @@
    "admin1": "New South Wales"
   },
   {
+   "id": "Q46275",
+   "layer": "site",
+   "name": "New Zealand Subantarctic Islands",
+   "group": "u-oc",
+   "lon": 166.104,
+   "lat": -50.75,
+   "image": "Campbell Island Landscape.jpg",
+   "wiki": "New_Zealand_Subantarctic_Islands",
+   "whsId": "877",
+   "country": "Q664",
+   "countryName": "New Zealand",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #877 · New Zealand"
+  },
+  {
    "id": "Q575398",
    "layer": "site",
    "name": "Te Wahipounamu",
@@ -5302,22 +5318,6 @@
     "Q864971"
    ],
    "admin1": "Southland Region"
-  },
-  {
-   "id": "Q46275",
-   "layer": "site",
-   "name": "New Zealand Subantarctic Islands",
-   "group": "u-oc",
-   "lon": 166.104,
-   "lat": -50.75,
-   "image": "Campbell Island Landscape.jpg",
-   "wiki": "New_Zealand_Subantarctic_Islands",
-   "whsId": "877",
-   "country": "Q664",
-   "countryName": "New Zealand",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #877 · New Zealand"
   },
   {
    "id": "Q391496",

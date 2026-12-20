@@ -2041,11 +2041,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit%20of%20%C3%9Clle%20Madise%20to%20Latvia%2C%2013%20October%202026%20-%2003%20(cropped).jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q16407395",
    "noFace": false,
-   "facts": "President of Estonia"
+   "facts": "President of Estonia · Independent politician"
   },
   {
    "id": "L-Q191-prime-minister",
@@ -5536,11 +5536,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/La%CA%BBauli%20Leuatea%20Schmidt%20in%202023.jpg?width=450",
-   "party": "Faʻatuatua i le Atua Samoa ua Tasi",
-   "partyLong": "Faʻatuatua i le Atua Samoa ua Tasi",
+   "party": "Human Rights Protection Party",
+   "partyLong": "Human Rights Protection Party",
    "wikidata": "Q16734600",
    "noFace": false,
-   "facts": "Prime Minister of Samoa · Faʻatuatua i le Atua Samoa ua Tasi"
+   "facts": "Prime Minister of Samoa · Human Rights Protection Party"
   },
   {
    "id": "L-Q1039-president",
@@ -6108,11 +6108,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dissanayake%202026.jpg?width=450",
-   "party": "National People's Power",
-   "partyLong": "National People's Power",
+   "party": "Janatha Vimukthi Peramuna",
+   "partyLong": "Janatha Vimukthi Peramuna",
    "wikidata": "Q4777855",
    "noFace": false,
-   "facts": "President of Sri Lanka · National People's Power"
+   "facts": "President of Sri Lanka · Janatha Vimukthi Peramuna"
   },
   {
    "id": "L-Q730-president",
@@ -6350,11 +6350,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Xanana%202011.jpg?width=450",
-   "party": "Revolutionary Front for an Independent East Timor",
-   "partyLong": "Revolutionary Front for an Independent East Timor",
+   "party": "National Congress for Timorese Reconstruction",
+   "partyLong": "National Congress for Timorese Reconstruction",
    "wikidata": "Q11509",
    "noFace": false,
-   "facts": "Prime Minister of Timor-Leste · Revolutionary Front for an Independent East Timor"
+   "facts": "Prime Minister of Timor-Leste · National Congress for Timorese Reconstruction"
   },
   {
    "id": "L-Q945-president",
@@ -7471,11 +7471,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": null,
-   "party": null,
-   "partyLong": null,
+   "party": "Houthis",
+   "partyLong": "Houthis",
    "wikidata": "Q2558262",
    "noFace": false,
-   "facts": "Leader of the Houthis"
+   "facts": "Leader of the Houthis · Houthis"
   },
   {
    "id": "L-Q805-chairman-of-the-supreme-political-council",
