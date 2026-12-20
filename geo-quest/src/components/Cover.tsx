@@ -31,7 +31,7 @@ function shrink(file: File): Promise<string> {
   });
 }
 
-export function Cover({ id, def, color, compact, bleed, children }: { id: string; def?: Banner; color: string; compact?: boolean; bleed?: boolean; children: ReactNode }) {
+export function Cover({ id, def, color, compact, bleed, onTap, children }: { id: string; def?: Banner; color: string; compact?: boolean; bleed?: boolean; onTap?: () => void; children: ReactNode }) {
   const [saved, setSaved] = useState<Saved | undefined>(() => load()[id]);
   const [mode, setMode] = useState<'view' | 'menu' | 'move'>('view');
   const [link, setLink] = useState(''), [err, setErr] = useState('');
@@ -56,7 +56,7 @@ export function Cover({ id, def, color, compact, bleed, children }: { id: string
   return (
     <div className={'cover-wrap' + (compact ? ' fill' : '') + (bleed ? ' bleed' : '')}>
       <div ref={box} className={'cover' + (compact ? ' compact' : '') + (src ? ' has-img' : '') + (mode === 'move' ? ' moving' : '')} style={{ ['--d' as string]: color, backgroundImage: src ? `url("${src}")` : undefined, backgroundPosition: `center ${focus * 100}%` }}
-        title={mode === 'move' ? 'Drag the picture up or down' : def?.title} onPointerDown={down} onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }}>
+        title={mode === 'move' ? 'Drag the picture up or down' : def?.title} onClick={e => { if (onTap && mode === 'view' && !(e.target as HTMLElement).closest('button')) onTap(); }} onPointerDown={down} onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }}>
         <div className="cover-text">{children}</div>
         {mode === 'move'
           ? <><span className="cover-hint">Drag to reposition</span><button className="cover-btn solid" onClick={() => setMode('view')}>Done</button></>
