@@ -17,13 +17,13 @@ import { ThinkerPhoto, initialsOf, useThinkerPhoto } from './ThinkerPhoto';
 import { Cover } from './Cover';
 import type { Dataset } from '../types';
 
-interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; icon?: IconName; person?: boolean; decks: { title: string; node: string }[]; x: number; y: number }
+interface N { id: string; label: string; wiki: string; parent: string | null; also: string[]; color: string; branch: string; era: number; icon?: IconName; person?: boolean; decks: { title: string; node: string }[]; x: number; y: number; tw?: number }
 /** A tree: its bands (eras in Philosophy, folders elsewhere), its bubbles and how they are coloured. */
-type Era = { name: string; span: string; hue: string; banner?: Banner; cover: string; shelf?: number; rank?: number };
+type Era = { key?: string; name: string; span: string; hue: string; banner?: Banner; cover: string; shelf?: number; rank?: number };
 /** `shelves` (History) are bigger bands that hold several of the eras as inner bands, the way the list nests History of Japan under Asian history. */
 interface Spec { subject: string; eras: Era[]; shelves?: Era[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
-const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 120, INSET = 12;
+const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 120, INSET = 12, TILE_ROW = 70;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today', 'Movements and big questions'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f', '#8a8a96'];
@@ -77,7 +77,7 @@ function people(): N[] {
 
 const PHILO = 'Philosophy';
 /** Subjects shown as a tree (with a Skill tree | List switch). */
-export const TREE_SUBJECTS = [PHILO, 'Art', 'Music', 'Literature', 'Critical theory', 'International relations', 'Psychology', 'Sociology', 'Political thought', 'Government', 'Science', 'History', 'Math', 'Games', 'Film', 'Religion', 'Economics', 'Anthropology', 'Poetry', 'Architecture', 'Computer science', 'Artificial intelligence', 'Cybersecurity', 'Home systems', 'Food & drink', 'Books', 'Life', 'Policy', 'Foreign Service'];
+export const TREE_SUBJECTS = [PHILO, 'Art', 'Music', 'Literature', 'Critical theory', 'International relations', 'Psychology', 'Sociology', 'Political thought', 'Government', 'Science', 'History', 'Math', 'Games', 'Film', 'Religion', 'Economics', 'Anthropology', 'Poetry', 'Architecture', 'Computer science', 'Artificial intelligence', 'Cybersecurity', 'Home systems', 'Food & drink', 'Books', 'Life', 'Policy', 'Foreign Service', 'Geography', 'Earth history', 'Languages', 'People'];
 const PALETTE = ['#c4684a', '#4a86c5', '#8a5bc8', '#d9a441', '#3f9a8c', '#5b6f8f', '#b5527a', '#6f9a3f'];
 
 function philosophySpec(): Spec {
@@ -94,7 +94,16 @@ function genericSpec(subject: string): Spec {
   const decks = DECKS.filter(d => own(d) || d.shelves.includes(subject)).sort((a, b) => +own(b) - +own(a));
   const people = decks.filter(d => d.subject === 'People' && !d.title.includes(':')).map(d => d.title);
   const gid = (d: (typeof DECKS)[number]) => { const g = groupById('n-' + d.id); return g ? { node: nodeId(g.id, g.topics[0].id), icon: g.topics[0].icon as IconName } : null; };
-  const bandOf = (d: (typeof DECKS)[number]) => own(d) ? (subject === 'Government' ? d.path[d.path.length - 1] : d.path[0]) ?? subject : d.path[0] ?? subject;
+  // A folder with two or more sub-folders (Film › Japanese cinema › History / Forms / Directors) is a shelf; each sub-folder is an inner band
+  // (key 'Shelf\u0001Sub'). Decks sitting loosely in a shelf folder go in an 'Overview' band. History has its own shelves (HISTORY_SHELVES).
+  const SEP = '\u0001', subsOf = new Map<string, Set<string>>();
+  if (subject !== 'History' && subject !== 'Government') for (const d of decks) if (own(d) && d.path.length >= 2) subsOf.set(d.path[0], (subsOf.get(d.path[0]) ?? new Set()).add(d.path[1]));
+  const bandOf = (d: (typeof DECKS)[number]) => {
+    if (!own(d)) return d.path[0] ?? subject;
+    if (subject === 'Government') return d.path[d.path.length - 1] ?? subject;
+    const top = d.path[0] ?? subject;
+    return (subsOf.get(top)?.size ?? 0) >= 2 ? top + SEP + (d.path[1] ?? 'Overview') : top;
+  };
   type Grp = { label: string; person: boolean; band: string; mine: boolean; icon?: IconName; decks: { title: string; node: string }[] };
   const groups = new Map<string, Grp>();
   const add = (label: string, person: boolean, band: string, mine: boolean, title: string, node: string, icon: IconName) => {
@@ -123,7 +132,7 @@ function genericSpec(subject: string): Spec {
   for (const g of groups.values()) { const k = key(g.band); if (!g.mine && g.person && (sizes.get(k) ?? 0) < 3 && [...groups.values()].filter(x => key(x.band) === k).every(x => !x.mine)) g.band = 'More people'; else g.band = display.get(k)!; }
   const bands = [...new Set([...groups.values()].map(g => g.band))];
   const base = SUBJECT_BANNERS[subject] ?? DISTRICT_BANNERS[DISTRICTS.find(x => x.subjects.includes(subject))?.id ?? ''];
-  const eras: Era[] = bands.map((name, i) => ({ name, span: '', hue: PALETTE[i % PALETTE.length], banner: BAND_BANNERS[subject + '/' + name] ?? (base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }), cover: `band-${subject}-${name}` }));
+  const eras: Era[] = bands.map((key, i) => { const name = key.split(SEP).pop()!; return { key, name, span: '', hue: PALETTE[i % PALETTE.length], banner: BAND_BANNERS[subject + '/' + name] ?? (base && { ...base, focus: [0.5, 0.2, 0.8, 0.35, 0.65][i % 5] }), cover: `band-${subject}-${key.replace(SEP, '-')}` }; });
   const nodes: N[] = [...groups.values()].map(g => ({ id: subject + ':' + g.label, label: g.label, wiki: g.person ? g.label : '', person: g.person, icon: g.icon, parent: null, also: [], color: eras[bands.indexOf(g.band)].hue, branch: g.band, era: bands.indexOf(g.band), decks: g.decks.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })), x: 0, y: 0 }));
   eras.forEach((e, i) => { const n = nodes.filter(x => x.era === i).length; const ps = nodes.filter(x => x.era === i && x.person).length; e.span = ps === n ? `${n} ${n === 1 ? 'person' : 'people'}` : ps === 0 ? `${n} ${n === 1 ? 'topic' : 'topics'}` : `${n} people and topics`; });
   // History: the list nests folders on shelves (Asian history › History of Japan); the tree does the same, a bigger band per shelf with an inner band per folder.
@@ -136,7 +145,18 @@ function genericSpec(subject: string): Spec {
     });
     eras.forEach(e => { const k = used.findIndex(({ sh }) => sh.folders.some(f => f.name === e.name)); if (k >= 0) { e.shelf = k; e.rank = used[k].sh.folders.findIndex(f => f.name === e.name); } });
   }
-  return { subject, links: false, nodes, eras, shelves, branches: eras.map(e => ({ id: e.name, name: e.name, color: e.hue })) };
+  // Any other subject: shelves come from the folders that have sub-folders.
+  if (!shelves) {
+    const names = [...new Set(bands.filter(b => b.includes(SEP)).map(b => b.split(SEP)[0]))];
+    if (names.length) {
+      shelves = names.map((nm, k) => {
+        const inner = eras.filter(e => e.key!.startsWith(nm + SEP)), count = nodes.filter(n => inner.some(e => eras.indexOf(e) === n.era)).length;
+        inner.forEach((e, r) => { e.shelf = k; e.rank = r; });
+        return { name: nm.replace(/^\d+\s+/, ''), span: `${inner.length} parts, ${count} topics`, hue: PALETTE[(k + 3) % PALETTE.length], banner: BAND_BANNERS[subject + '/' + nm] ?? (base && { ...base, focus: [0.5, 0.25, 0.75, 0.4][k % 4] }), cover: `shelf-${subject}-${nm}` };
+      });
+    }
+  }
+  return { subject, links: false, nodes, eras, shelves, branches: eras.map(e => ({ id: e.key ?? e.name, name: e.name, color: e.hue })) };
 }
 
 const SPECS = new Map<string, Spec>();
@@ -154,9 +174,17 @@ function layout(spec: Spec, per: number, closed: Set<number> = new Set()) {
   const grid = (e: number, y0: number, headH: number) => {
     const inEra = all.filter(n => n.era === e).sort((a, b) => (order.get(a.branch) ?? 99) - (order.get(b.branch) ?? 99) || idx(a.id) - idx(b.id));
     if (!inEra.length) return -1;
-    const rows = Math.ceil(inEra.length / per);
-    inEra.forEach((n, i) => { const c = i % per, r = Math.floor(i / per), inRow = Math.min(per, inEra.length - r * per); n.x = RAIL + inset + (c + (per - inRow) / 2 + 0.5) * COL; n.y = y0 + headH + r * ROW; });
-    return headH + rows * ROW - 4;
+    // People are round bubbles with a name; topics (History periods, decks) are wide tiles with the title and its dates, two across on a phone.
+    const tileMode = !spec.links, circles = inEra.filter(n => !tileMode || n.person), tiles = inEra.filter(n => tileMode && !n.person);
+    const rows = Math.ceil(circles.length / per);
+    circles.forEach((n, i) => { const c = i % per, r = Math.floor(i / per), inRow = Math.min(per, circles.length - r * per); n.x = RAIL + inset + (c + (per - inRow) / 2 + 0.5) * COL; n.y = y0 + headH + r * ROW; n.tw = undefined; });
+    let h = headH + rows * ROW - 4;
+    if (tiles.length) {
+      const perT = Math.max(2, Math.floor(per / 2)), tw = (per * COL) / perT, top = rows ? y0 + headH + rows * ROW - 28 : y0 + headH - 22;
+      tiles.forEach((n, i) => { const c = i % perT, r = Math.floor(i / perT), inRow = Math.min(perT, tiles.length - r * perT); n.x = RAIL + inset + (c + (perT - inRow) / 2 + 0.5) * tw; n.y = top + 32 + r * TILE_ROW; n.tw = tw - 8; });
+      h = top - y0 + Math.ceil(tiles.length / perT) * TILE_ROW + 4;
+    }
+    return h;
   };
   const shelfOf = (e: number) => spec.eras[e].shelf;
   // Shelves first (in their order, each holding its folders), then any band that has no shelf.
@@ -174,6 +202,12 @@ function layout(spec: Spec, per: number, closed: Set<number> = new Set()) {
     bands.push({ name, y, h, era: e, kind: 'top' }); y += h + 18;
   });
   return { bands, width, height: y, hidden };
+}
+
+/** "The Punic Wars (264–146 BC)" → the title and its dates, shown on two lines in a tile. */
+function splitDates(label: string): [string, string] {
+  const m = label.match(/^(.*?)\s*\(([^()]*\d[^()]*)\)\s*$/);
+  return m ? [m[1], m[2]] : [label, ''];
 }
 
 /** A bubble's name over up to three short lines, ending in … if it still doesn't fit. */
@@ -220,6 +254,9 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
     stats.set(n.id, { f: total ? known / total : 0, known, total, due, mastered, open });
   }
   const [card, setCard] = useState<N | null>(null);
+  // Study a whole band (a shelf, a folder): the play button on its cover opens this sheet.
+  const [bandSheet, setBandSheet] = useState<{ name: string; nodes: string[] } | null>(null);
+  const bandDecks = (b: { kind: string; era: number; shelf?: number }) => { const eras = b.kind === 'shelf' ? spec.eras.map((_, i) => i).filter(i => spec.eras[i].shelf === b.shelf) : [b.era]; return nodes.filter(n => eras.includes(n.era)).flatMap(n => n.decks.map(d => d.node)); };
   const [focus, setFocus] = useState<string | null>(null);
   const openCard = (n: N) => { setFocus(n.id); if (n.decks.length) setCard(n); };
   const nextUp = () => {
@@ -260,6 +297,10 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
               <rect x={x + 8} y={b.y + 12 + 46} width={w - 16} height={64} fill="transparent" />
               <g transform={`translate(${x + w - 30},${b.y + 12 + 92})`} pointerEvents="none"><circle r="11" className="st-chev-bg" /><path d="M-4,-2 L0,3 L4,-2" className="st-chev" transform={closed.has(b.shelf!) ? '' : 'rotate(180)'} /></g>
             </g>}
+            {bandDecks(b).length > 0 && <g className="st-shelf-toggle st-band-play" role="button" tabIndex={0} aria-label={`Study ${b.name}`} onClick={() => setBandSheet({ name: b.name, nodes: bandDecks(b) })} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') setBandSheet({ name: b.name, nodes: bandDecks(b) }); }}>
+              <g transform={`translate(${x + w - (b.kind === 'shelf' ? 64 : 30)},${b.y + 12 + (sub ? 54 : 92)})`}><circle r="12" className="st-chev-bg" /><path d="M-3,-5 L5,0 L-3,5 Z" fill="#fff" /></g>
+              <circle cx={x + w - (b.kind === 'shelf' ? 64 : 30)} cy={b.y + 12 + (sub ? 54 : 92)} r="14" fill="transparent" />
+            </g>}
           </g>;
         })}
         {nodes.filter(n => n.parent && byId.has(n.parent)).map(n => {
@@ -271,6 +312,25 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
         {nodes.filter(n => !hidden.has(n.era)).map((n, i) => {
           const s = stats.get(n.id)!, C = 2 * Math.PI * (R + 1.5), done = s.total > 0 && s.mastered === s.total, locked = !s.open;
           const ready = !locked && s.known === 0 && n.decks.length > 0 && (n.parent === null || (stats.get(n.parent)?.f ?? 0) >= 0.5);
+          if (n.tw) {
+            const tw = n.tw, [title, dates] = splitDates(n.label), cx = -tw / 2 + 26, rr = 15, Ct = 2 * Math.PI * rr, chars = Math.floor((tw - 62) / 6.1);
+            const lines = wrapLabel(title, chars, 3), total = lines.length + (dates ? 1 : 0);
+            return (
+              <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node st-tile' + (locked ? ' locked' : '') + (ready ? ' ready' : '')}
+                onClick={() => openCard(n)} role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') openCard(n); }}>
+                <rect x={-tw / 2} y={-30} width={tw} height={60} rx={12} className="st-tilebg" />
+                <g transform={`translate(${cx},0)`}>
+                  <circle r={rr + 3} fill={n.color} opacity={0.3} /><circle r={rr + 3} className="st-track" />
+                  {s.f > 0 && <circle r={rr + 3} className="st-ring" style={{ strokeDasharray: `${s.f * 2 * Math.PI * (rr + 3)} ${2 * Math.PI * (rr + 3)}`, }} transform="rotate(-90)" />}
+                  {n.icon && <g transform="translate(-9,-9)" className="st-icon"><Icon name={n.icon} size={18} /></g>}
+                  {locked && <g className="st-lock" transform="translate(13,13)"><circle r="8" /><path d="M-3,-1.5 v-2 a3,3 0 0 1 6,0 v2 M-4,-1.5 h8 v6 h-8 z" /></g>}
+                </g>
+                {done && <circle className="st-gem" cx={tw / 2 - 10} cy={-20} r="5" />}
+                {s.due > 0 && <g transform={`translate(${tw / 2 - 12},-20)`}><circle r="8" className="st-due" /><text textAnchor="middle" dy=".35em" className="st-duen">{s.due > 99 ? '99+' : s.due}</text></g>}
+                <text className="st-label tile" x={-tw / 2 + 52} y={-(total - 1) * 6.6 + 3.5}>{lines.map((l, k) => <tspan key={k} x={-tw / 2 + 52} dy={k ? '1.12em' : 0}>{l}</tspan>)}{dates && <tspan x={-tw / 2 + 52} dy="1.3em" className="st-dates">{dates}</tspan>}</text>
+              </g>
+            );
+          }
           return (
             <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (n.decks.length ? '' : ' empty')}
               onClick={() => openCard(n)} onPointerEnter={e => { if (e.pointerType === 'mouse') setFocus(n.id); }} onPointerLeave={e => { if (e.pointerType === 'mouse') setFocus(null); }}
@@ -291,6 +351,24 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
         <span className="muted st-credits">Banners from Wikimedia Commons: {[...new Map(spec.eras.flatMap(e => e.banner ? [e.banner] : []).map(b => [b.file, b])).values()].map((b, i) => <span key={b.file}>{i ? '; ' : ''}<a href={'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(b.file.replace(/ /g, '_'))} target="_blank" rel="noreferrer">{b.title}</a></span>)}.</span>
         <span className="muted">The ring around a bubble fills as you learn its cards; a gold dot means all mastered.</span>
       </div>
+      {bandSheet && (() => {
+        const ns = bandSheet.nodes, open = ns.filter(n => isUnlocked(ds, p, n)), tot = ns.reduce((a, n) => { const t = nodeStats(ds, p, n); return { known: a.known + t.known, total: a.total + t.total, due: a.due + t.due }; }, { known: 0, total: 0, due: 0 });
+        const study = () => { update(x => { x.active = [...new Set([...x.active, ...open])]; }); setBandSheet(null); startStudy(open); };
+        const quiz = () => { const t = bandSheet.name; setBandSheet(null); startQuiz({ key: 'band:' + t, title: `${t}: all decks`, draw: () => shuffle(ns.flatMap(n => cardsForNode(ds, n))).filter(r => !skipped(getProgress(), r.kind)).slice(0, 25) }); };
+        return (
+          <div className="sheet st-card" role="dialog" aria-label={bandSheet.name}>
+            <button className="btn ghost close icon-btn" onClick={() => setBandSheet(null)} aria-label="Close"><Icon name="x" /></button>
+            <h2>{bandSheet.name}</h2>
+            <div className="mini-bar"><i style={{ width: `${tot.total ? (tot.known / tot.total) * 100 : 0}%` }} /></div>
+            <p className="muted small">{tot.known} of {tot.total} cards known{tot.due ? ` · ${tot.due} due` : ''} · {ns.length} deck{ns.length === 1 ? '' : 's'}{open.length < ns.length ? ` (${ns.length - open.length} still locked)` : ''}</p>
+            <div className="sheet-actions">
+              {open.length > 0 && <button className="btn primary" onClick={study}><Icon name="play" /> Study all {open.length} deck{open.length === 1 ? '' : 's'}</button>}
+              {tot.total > 0 && <button className="btn" onClick={quiz}><Icon name="target" size={15} /> Quiz all</button>}
+              {open.length > 0 && <AutoButton ds={ds} nodes={open} className="btn" onStart={() => { setBandSheet(null); startAuto({ nodes: open }); }} />}
+            </div>
+          </div>
+        );
+      })()}
       {card && cs && (
         <div className="sheet st-card" role="dialog" aria-label={card.label}>
           <button className="btn ghost close icon-btn" onClick={() => setCard(null)} aria-label="Close"><Icon name="x" /></button>
