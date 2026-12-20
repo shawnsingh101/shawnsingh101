@@ -23,7 +23,7 @@ type Era = { key?: string; name: string; span: string; hue: string; banner?: Ban
 /** `shelves` (History) are bigger bands that hold several of the eras as inner bands, the way the list nests History of Japan under Asian history. */
 interface Spec { subject: string; eras: Era[]; shelves?: Era[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
-const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 134, INSET = 12, TILE_ROW = 76;
+const BASE_COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 134, INSET = 12, TILE_ROW = 76;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today', 'Movements and big questions'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f', '#8a8a96'];
@@ -164,12 +164,14 @@ const SPECS = new Map<string, Spec>();
 export function specFor(subject: string): Spec { let s = SPECS.get(subject); if (!s) { s = subject === PHILO ? philosophySpec() : genericSpec(subject); SPECS.set(subject, s); } return s; }
 
 /** Era bands, each a grid of `per` across, grouped by branch so every colour sits together. */
-function layout(spec: Spec, per: number, closed: Set<number> = new Set()) {
+function layout(spec: Spec, per: number, closed: Set<number> = new Set(), cw = 0) {
   const all = spec.nodes, order = new Map(spec.branches.map((b, i) => [b.id, i]));
   type B = { name: string; y: number; h: number; era: number; kind: 'top' | 'shelf' | 'sub'; shelf?: number };
   const bands: B[] = [], hidden = new Set<number>();
   const idx = (id: string) => all.findIndex(t => t.id === id);
-  const inset = spec.shelves ? INSET : 0, width = RAIL + per * COL + 2 * inset;
+  const inset = spec.shelves ? INSET : 0;
+  // The drawing is exactly as wide as its box, so it is never scaled: Safari places the banners (foreignObject) wrongly in a scaled SVG.
+  const COL = cw > 0 ? (cw - RAIL - 2 * inset) / per : BASE_COL, width = RAIL + per * COL + 2 * inset;
   let y = 0;
   /** Lay out one era's bubbles starting at y (after a header of headH); returns the band's height. */
   const grid = (e: number, y0: number, headH: number) => {
@@ -237,16 +239,16 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
   const spec = useMemo(() => specFor(subject), [subject]), nodes = spec.nodes;
   const wrap = useRef<HTMLDivElement>(null);
   // How many thinkers fit across: 4 on a phone (labels stay readable at full size), more on a wider screen.
-  const [per, setPer] = useState(4);
+  const [per, setPer] = useState(4), [cw, setCw] = useState(0);
   useEffect(() => {
     const el = wrap.current; if (!el) return;
-    const fit = () => setPer(Math.max(4, Math.min(10, Math.floor(el.clientWidth / COL))));
+    const fit = () => { setCw(Math.round(el.clientWidth)); setPer(Math.max(4, Math.min(10, Math.floor(el.clientWidth / BASE_COL)))); };
     fit(); const ro = new ResizeObserver(fit); ro.observe(el); return () => ro.disconnect();
   }, []);
   // Shelves (History) start closed so the tree isn't crowded; tap a shelf's cover to open it.
   const [closed, setClosed] = useState<Set<number>>(() => new Set((specFor(subject).shelves ?? []).map((_, i) => i)));
   const toggleShelf = (i: number) => setClosed(c => { const n = new Set(c); if (n.has(i)) n.delete(i); else n.add(i); return n; });
-  const { bands, width, height, hidden } = useMemo(() => layout(spec, per, closed), [spec, per, closed]);
+  const { bands, width, height, hidden } = useMemo(() => layout(spec, per, closed, cw), [spec, per, closed, cw]);
   const byId = useMemo(() => new Map(nodes.map(n => [n.id, n])), [nodes]);
   const stats = new Map<string, { f: number; known: number; total: number; due: number; mastered: number; open: boolean }>();
   for (const n of nodes) {
