@@ -1,4 +1,5 @@
 ---
+person: Kenji Mizoguchi
 title: Kenji Mizoguchi
 icon: film
 ---

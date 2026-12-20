@@ -1,4 +1,5 @@
 ---
+person: Du Fu
 title: Du Fu
 ---
 The Poet Sage, who wrote down a country’s suffering: his life and two poems to say line by line.

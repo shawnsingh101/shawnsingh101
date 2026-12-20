@@ -1,4 +1,5 @@
 ---
+person: Yasujirō Ozu
 title: Yasujirō Ozu
 icon: film
 ---

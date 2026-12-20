@@ -1,4 +1,5 @@
 ---
+person: Hayao Miyazaki
 title: Hayao Miyazaki
 icon: film
 ---

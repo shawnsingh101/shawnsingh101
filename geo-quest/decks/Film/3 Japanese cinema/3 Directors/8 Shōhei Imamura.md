@@ -1,4 +1,5 @@
 ---
+person: Shōhei Imamura
 title: Shōhei Imamura
 icon: film
 ---

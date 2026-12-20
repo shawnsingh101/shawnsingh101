@@ -1,4 +1,5 @@
 ---
+person: Wang Wei (Tang dynasty)
 title: Wang Wei
 ---
 The Poet Buddha, painter and musician: his life and two quiet poems to say line by line.

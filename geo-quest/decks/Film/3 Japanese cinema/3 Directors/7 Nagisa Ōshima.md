@@ -1,4 +1,5 @@
 ---
+person: Nagisa Ōshima
 title: Nagisa Ōshima
 icon: film
 ---

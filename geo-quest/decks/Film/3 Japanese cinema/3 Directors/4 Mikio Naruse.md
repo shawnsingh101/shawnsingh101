@@ -1,4 +1,5 @@
 ---
+person: Mikio Naruse
 title: Mikio Naruse
 icon: film
 ---

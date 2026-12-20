@@ -1,4 +1,5 @@
 ---
+person: Takeshi Kitano
 title: Takeshi Kitano
 icon: film
 ---

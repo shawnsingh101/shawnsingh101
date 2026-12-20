@@ -1,4 +1,5 @@
 ---
+person: Hirokazu Kore-eda
 title: Hirokazu Kore-eda
 icon: film
 ---

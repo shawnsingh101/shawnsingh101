@@ -1,4 +1,5 @@
 ---
+person: Alexander Pushkin
 title: Pushkin
 ---
 The founder of modern Russian literature: his life and two poems to say line by line.

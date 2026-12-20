@@ -1,4 +1,5 @@
 ---
+person: Emily Dickinson
 title: Emily Dickinson
 ---
 The poet of Amherst: her life and two stanzas to say line by line.
