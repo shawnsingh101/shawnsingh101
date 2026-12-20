@@ -429,12 +429,12 @@ export const ERAS = [
  */
 export const HISTORY_SHELVES: { shelf: string; folders: { name: string; inside?: string }[] }[] = [
   { shelf: 'Prehistory', folders: [{ name: 'Human prehistory' }] },
-  { shelf: 'Ancient history', folders: [{ name: 'History of ancient Mesopotamia' }, { name: 'History of ancient Egypt' }, { name: 'History of ancient Greece' }, { name: 'History of ancient Rome' }, { name: 'History of ancient Persia' }] },
+  { shelf: 'Ancient history', folders: [{ name: 'History of ancient Mesopotamia' }, { name: 'The ancient Near East beyond Mesopotamia' }, { name: 'History of ancient Egypt' }, { name: 'History of ancient Greece' }, { name: 'History of ancient Rome' }, { name: 'History of ancient Persia' }] },
   { shelf: 'European history', folders: [{ name: 'Middle Ages' }, { name: 'History of the Byzantine Empire' }, { name: 'History of France' }, { name: 'Napoleonic Wars' }, { name: 'History of Russia' }, { name: 'Crimean War' }, { name: 'History of Ukraine' }] },
   { shelf: 'Middle Eastern history', folders: [{ name: 'History of the Middle East' }, { name: 'History of the Ottoman Empire' }, { name: 'History of Turkey' }, { name: 'Jewish history' }] },
   { shelf: 'Asian history', folders: [{ name: 'History of China' }, { name: 'History of Japan' }, { name: 'History of Central Asia' }, { name: 'History of South Asia' }, { name: 'History of Bangladesh', inside: 'History of South Asia' }, { name: 'History of Nepal', inside: 'History of South Asia' }, { name: 'History of Sri Lanka', inside: 'History of South Asia' }] },
   { shelf: 'African history', folders: [{ name: 'History of Africa' }, { name: 'The apartheid era', inside: 'History of Africa' }] },
-  { shelf: 'American history', folders: [{ name: 'History of the United States' }, { name: 'History of South America' }] },
+  { shelf: 'American history', folders: [{ name: 'History of the United States' }, { name: 'History of the ancient Americas' }, { name: 'History of South America' }] },
   { shelf: 'Religious history', folders: [{ name: 'History of Christianity' }, { name: 'History of Islam' }, { name: 'History of Hinduism' }, { name: 'History of Buddhism' }, { name: 'History of Sikhism' }] },
 ];
 export const HISTORY_SHELF_NAMES = new Set(HISTORY_SHELVES.map(s => s.shelf));

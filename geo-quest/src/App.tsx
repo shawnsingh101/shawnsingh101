@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { loadDataset } from './data';
-import { reconcile, removeDeviceDecks, useProgress } from './srs';
+import { reconcile, removeDeviceDecks, update, useProgress } from './srs';
 import { PUBLISHED_DEVICE } from './notes';
 import { setChosenSounds, sounds, startMusic, stopMusic, unlockAudio } from './sound';
 import { Quiz } from './views/Quiz';
@@ -72,7 +72,7 @@ export function App() {
   if (landing) return <Landing ds={ds} leaving={leaving}
     onStart={() => { if (p.settings.sound) sounds.startup(); leave(() => { setMenu(false); if (!p.active.length) setTab('tree'); }); }}
     onSettings={() => leave(() => setMenu(true))} />;
-  if (session) return <Study key={(session.auto ? 'auto:' : '') + (session.quiz?.key ?? 'srs')} auto={session.auto} ds={ds} quiz={session.quiz} nodes={session.nodes} cards={session.cards} onExit={() => setSession(null)} goQuiz={() => { setSession(null); setTab('quiz'); }} />;
+  if (session) return <Study key={(session.auto ? 'auto:' : '') + (session.quiz?.key ?? 'srs') + (session.nodes?.join(',') ?? '')} auto={session.auto} ds={ds} quiz={session.quiz} nodes={session.nodes} cards={session.cards} onExit={() => setSession(null)} goNext={n => { update(x => { if (!x.active.includes(n)) x.active = [...x.active, n]; }); setSession({ nodes: [n] }); }} goQuiz={() => { setSession(null); setTab('quiz'); }} />;
   const startQuiz = (quiz: QuizSpec) => setSession({ quiz });
   const startStudy = (nodes?: string[]) => setSession({ nodes });
   const startCards = (cards: CardRef[]) => setSession({ cards });

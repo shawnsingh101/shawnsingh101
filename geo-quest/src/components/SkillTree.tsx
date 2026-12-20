@@ -274,6 +274,7 @@ function Face({ n, delay }: { n: N; delay: number }) {
   );
 }
 
+const SHELF_MEMORY = new Map<string, Set<number>>();
 export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAuto }: { subject: string; ds: Dataset; onOpen: (node: string) => void; startStudy: (nodes?: string[]) => void; startQuiz: (q: QuizSpec) => void; startAuto: (spec: { nodes?: string[] }) => void }) {
   const p = useProgress();
   const spec = useMemo(() => specFor(subject), [subject]), nodes = spec.nodes;
@@ -286,7 +287,9 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
     fit(); const ro = new ResizeObserver(fit); ro.observe(el); return () => ro.disconnect();
   }, []);
   // Shelves (History) start closed so the tree isn't crowded; tap a shelf's cover to open it.
-  const [closed, setClosed] = useState<Set<number>>(() => new Set((specFor(subject).shelves ?? []).map((_, i) => i)));
+  // Remembered while the app stays open, so coming back from a deck or quiz finds the shelf you were in still open.
+  const [closed, setClosedRaw] = useState<Set<number>>(() => SHELF_MEMORY.get(subject) ?? new Set((specFor(subject).shelves ?? []).map((_, i) => i)));
+  const setClosed = (f: (c: Set<number>) => Set<number>) => setClosedRaw(c => { const n = f(c); SHELF_MEMORY.set(subject, n); return n; });
   const toggleShelf = (i: number) => setClosed(c => { const n = new Set(c); if (n.has(i)) n.delete(i); else n.add(i); return n; });
   const { bands, width, height, hidden } = useMemo(() => layout(spec, per, closed, cw), [spec, per, closed, cw]);
   const byId = useMemo(() => new Map(nodes.map(n => [n.id, n])), [nodes]);
@@ -361,7 +364,7 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
             const tw = n.tw, [title, dates0] = splitDates(n.label), dates = dates0 || (n.decks.length > 1 ? `${n.decks.length} decks` : ''), cx = -tw / 2 + 26, rr = 15, Ct = 2 * Math.PI * rr, chars = Math.floor((tw - 62) / 6.1);
             const lines = wrapLabel(title, chars, 3), total = lines.length + (dates ? 1 : 0);
             return (
-              <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node st-tile' + (locked ? ' locked' : '') + (ready ? ' ready' : '')}
+              <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node st-tile' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (done ? ' done' : '')} style={{ ['--mastered' as string]: n.color }}
                 onClick={() => openCard(n)} role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') openCard(n); }}>
                 <rect x={-tw / 2} y={-30} width={tw} height={60} rx={12} className="st-tilebg" />
                 <g transform={`translate(${cx},0)`}>
@@ -377,7 +380,7 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
             );
           }
           return (
-            <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (n.decks.length ? '' : ' empty')}
+            <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (done ? ' done' : '') + (n.decks.length ? '' : ' empty')} style={{ ['--mastered' as string]: n.color }}
               onClick={() => openCard(n)} onPointerEnter={e => { if (spec.links && e.pointerType === 'mouse') setFocus(n.id); }} onPointerLeave={e => { if (spec.links && e.pointerType === 'mouse') setFocus(null); }}
               role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') openCard(n); }}>
               <circle r={R + 1.5} className="st-track" />
@@ -449,6 +452,18 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
 }
 
 /** What a deck's sheet shows about the person or topic bubble it belongs to (searches every tree). */
+/** The deck that follows this one in the skill tree (the next in its banner; the first of the next banner after the last one). */
+export function nextDeck(node: string): { node: string; title: string; band?: string; here: string; mates: { node: string; title: string }[] } | null {
+  for (const subject of ['History', ...TREE_SUBJECTS]) {
+    const spec = specFor(subject);
+    const flat = spec.eras.flatMap((e, i) => spec.nodes.filter(n => n.era === i).flatMap(n => n.decks.map(d => ({ ...d, era: i }))));
+    const at = flat.findIndex(d => d.node === node); if (at < 0) continue;
+    const here = spec.eras[flat[at].era].name, mates = flat.filter(d => d.era === flat[at].era && d.node !== node).map(d => ({ node: d.node, title: d.title }));
+    const nx = flat[at + 1]; if (!nx) return mates.length ? { node: '', title: '', here, mates } : null;
+    return { node: nx.node, title: nx.title, band: nx.era !== flat[at].era ? spec.eras[nx.era].name : undefined, here, mates };
+  }
+  return null;
+}
 export function thinkerSummary(node: string) {
   for (const subject of TREE_SUBJECTS) {
     const spec = specFor(subject), n = spec.nodes.find(x => x.decks.some(d => d.node === node)); if (!n) continue;

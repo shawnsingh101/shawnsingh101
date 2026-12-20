@@ -1730,3 +1730,7 @@ body { overflow-x: clip; }
 .pe-circle img { position: absolute; max-width: none; user-select: none; -webkit-user-drag: none; }
 .pe-sliders { display: grid; gap: .3rem; width: 100%; } .pe-sliders label { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; font-size: .85rem; }
 .st-card-head .thinker-photo.mine { object-fit: cover; }
+
+/* A mastered deck (every card mastered) takes its band's color: the whole tile background, or the circle's outline. */
+.st-tile.done .st-tilebg { fill: color-mix(in srgb, var(--mastered) 24%, var(--surface)); stroke: var(--mastered); stroke-width: 2; }
+.st-node.done:not(.st-tile) .st-track, .st-node.done:not(.st-tile) .st-ring { stroke: var(--mastered); stroke-width: 4.5; }
