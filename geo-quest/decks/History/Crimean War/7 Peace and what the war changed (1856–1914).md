@@ -15,7 +15,9 @@ related: Paris, Russia, Ottoman Empire
 - Russia returned Kars to the Ottomans and gave Southern {{Bessarabia|which region?}} to Moldavia.
 ![Partitions of Moldavia](commons:Partitions of Moldavia.jpg)
 - The allies handed back Sevastopol and other Russian places they had occupied, such as {{Kerch|which port?}}.
+![Kerch](commons:Kerch ObeliskOfGlory.jpg)
 - In the 1856 Treaty of Paris, both Russia and the Ottomans agreed to build no naval arsenal on the {{Black Sea|which sea?}} coast.
+![Black Sea](commons:Black Sea Nasa May 25 2004.jpg)
 - The Danubian Principalities were nominally Ottoman again but became in practice {{independent|what?}}.
 ![Moldavia and Wallachia in 1856-1859](commons:Rom1856-1859.png)
 - The great powers promised to respect the independence and territorial integrity of the {{Ottoman Empire|which state?}}.

@@ -13,9 +13,11 @@ related: Germany, Spain, France
 - Austria's minister Klemens von {{Metternich|who?}} offered Napoleon the Frankfurt proposals in November 1813, which he rejected.
 ![Klemens von Metternich](commons:Prince Metternich by Lawrence.jpeg)
 - Wellington crushed the French at {{Salamanca|which battle?}} in 1812.
+![Salamanca](commons:68436-Salamanca (49093713952) edited.jpg)
 - At {{Vitoria|which battle?}} on 21 June 1813 the Allies broke French power in Spain.
 - Austria joined the coalition openly after the armistice of {{1813|what year?}}.
 - Napoleon won at Dresden, but lost the "Battle of the Nations" at {{Leipzig|which city?}} on 16–19 October 1813.
+![Leipzig](commons:Blick vom City-Hochhaus Leipzig 05.jpg)
 - The Allies entered {{Paris|which city?}} on 30 March 1814.
 - Napoleon abdicated on 6 April 1814 and was exiled to {{Elba|which island?}}.
 ![Principality of Elba](commons:Bandiera Elba.svg)
@@ -25,6 +27,7 @@ related: Germany, Spain, France
 ## The Hundred Days
 related: France, Belgium, Britain, Prussia
 - Napoleon escaped Elba and landed at {{Cannes|which port?}} on 1 March 1815.
+![Cannes](commons:Cannes from Suquet Tower 03.jpg)
 - Napoleon struck first, defeating the Prussians at {{Ligny|which battle?}} on 16 June 1815.
 ![Napoleon](commons:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg)
 - Marshal {{Ney|who?}} held the crossroads of Quatre Bras on the same day.

@@ -14,6 +14,7 @@ related: Iran, United States
 - The Pahlavi dynasty was overthrown in the {{1979|which year?}} Iranian revolution.
 - Khomeini made Iran a Shi'ite {{theocratic|what kind of?}} state.
 - Shi'ite militants held 66 Americans hostage in the U.S. embassy in {{Tehran|which city?}} from 1979 to 1981.
+![Tehran](commons:North of Tehran Skyline view.jpg)
 - U.S. president Jimmy {{Carter|which president?}} lost the 1980 election amid an oil-related recession.
 - The hostages were freed in 1981 when Ronald {{Reagan|which president?}} took office.
 ![Reagan era](commons:President Ronald Reagan and Vice President Bush Speaking to The Press in The Rose Garden - DPLA - f94e088942d7a3230aa209232b218606.jpg)
@@ -26,9 +27,11 @@ related: Lebanon, Iraq, Iran
 - Lebanese president-elect {{Bachir Gemayel|who?}} was assassinated in 1982.
 ![Bachir Gemayel](commons:Bachir While Giving A Speech (cropped).jpg)
 - The 1982 massacre of 2,000 to 3,500 civilians took place at {{Sabra and Shatila|which camps?}}.
+![Sabra and Shatila massacre](commons:Dead bodies piled up in Shatila camp, Beirut, Lebanon, on 20 September 1982. Several hundred Palestine refugees and other civilians were massacred in the Sabra and Shatila districts of south Beirut between 16 and 18 September.jpg)
 - The Lebanese Shi'ite party and militant group supported by Iran that came out of Lebanon's civil war and the 1982 Israeli invasion is {{Hezbollah|which?}}.
 - Saddam Hussein invaded Iran in {{1980|which year?}}, starting the Iran–Iraq War.
 - Hussein wanted to overturn the 1975 {{Algiers|which?}} Agreement, which gave Iran control of the Shatt al-Arab waterway.
+![Algiers](commons:La baie d'Alger (cropped).jpg)
 
 ## Sadat and Iran-Contra
 related: Egypt, Nicaragua

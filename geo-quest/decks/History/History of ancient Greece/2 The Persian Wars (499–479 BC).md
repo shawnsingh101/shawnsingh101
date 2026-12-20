@@ -29,4 +29,5 @@ native: Salamis = Σαλαμίς Salamís (Ancient Greek)
 - In 479 BC the Persians were defeated on land at the Battle of {{Plataea|which battle?}}.
 ![Battle of Plataea](commons:Scene of the Battle of Plataea.jpg)
 - The Greek alliance against Persia was led first by the Spartan Pausanias and from 477 by {{Athens|which city?}}.
+![Athens](commons:Athens Acropolis at Daybreak.jpg)
 - By {{460|what year?}} BC Persia had been driven out of the Aegean.

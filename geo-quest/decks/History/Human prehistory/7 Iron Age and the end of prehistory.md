@@ -32,4 +32,5 @@ related: Ireland
 ![Moai at Ahu Tongariki](commons:AhuTongariki.JPG)
 related: Chile
 - The Americas' long prehistory is covered under the {{Pre-Columbian|which era?}} era, before Europeans arrived.
+![Pre-Columbian era](commons:El Castillo Stitch 2008 Edit 1.jpg)
 - When writing spreads and records begin, a region leaves prehistory and enters {{ancient history|which period?}}, the next shelf.

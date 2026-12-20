@@ -13,6 +13,7 @@ related: Turkey, Serbia
 ![Stefan Dušan](commons:Car Dušan, Manastir Lesnovo, XIV vek, Makedonija.jpg)
 - John Cantacuzenus took Constantinople in {{1347|what year?}}.
 - Turkish mercenaries seized {{Gallipoli|which place?}} in 1354.
+![Gallipoli](commons:Gallipoli peninsula from space.png)
 - An earthquake at Gallipoli helped the Turks cross into {{Europe|which continent?}}.
 - The Ottomans dominated much of the Balkans after the Battle of {{Kosovo|which?}}.
 ![Kosovo](commons:Flag of Kosovo.svg)
@@ -33,5 +34,6 @@ related: Turkey
 - The last de facto successor state, which had split away in 1204, was the Empire of {{Trebizond|which?}}.
 ![Empire of Trebizond](commons:Banner of the Empire of Trebizond.svg)
 - Moscow's grand prince {{Ivan III|who?}} married Sophia Paleologue and claimed the role of Orthodox patron.
+![Ivan III of Russia](commons:Ivan III of Russia 3.jpg)
 - The idea that Moscow was the heir of Rome and Constantinople is called the {{Third Rome|what?}}.
 ![Deesis mosaic in Hagia Sophia](commons:Deesis mosaic Hagia Sophia.jpg)

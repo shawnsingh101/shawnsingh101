@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of France article ("State building into the 
 related: France, Normandy, Île-de-France
 - In medieval France the king's authority was more {{religious|what kind?}} than administrative, and in the 11th century princes such as the dukes of Normandy and the counts of Flanders held kingdom-like power.
 - The Capetians were both king and prince: as kings they held the crown of Charlemagne, and as counts of Paris their own lands, the {{Île-de-France|which region?}}.
+![Île-de-France](commons:Eiffel Tower from the Tour Montparnasse 3, Paris May 2014.jpg)
 - The most important conquest by a French vassal was the {{Norman Conquest|what?}} of England by William the Conqueror.
 - French knights founded and ruled the {{Crusader|which kind of?}} states, and took part in the Iberian reconquista.
 
@@ -38,3 +39,4 @@ related: France, England, Bouvines
 - Louis IX's two crusades, the Seventh and the Eighth, were both {{failures|what outcome?}}; he died during the Eighth.
 - {{Philip IV|which king?}} the Fair (1285–1314) ended the Knights Templar, established the Parlement of Paris, and was so powerful that he could name popes.
 - During the reign of Philip IV the papacy was moved to {{Avignon|which city?}}, and all the popes of the time were French.
+![Avignon](commons:Vue aérienne 2 JP Campomar.jpg)

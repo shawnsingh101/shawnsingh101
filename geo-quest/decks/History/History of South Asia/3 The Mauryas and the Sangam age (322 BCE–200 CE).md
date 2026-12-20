@@ -11,6 +11,7 @@ related: India, Afghanistan
 - Chandragupta overthrew the {{Nanda|which?}} Empire to found the Maurya Empire.
 ![Nanda Empire](commons:Nanda Empire, c.325 BCE.png)
 - The Mauryans defeated {{Seleucus I|who?}}, founder of the Seleucid Empire, and gained land west of the Indus.
+![Seleucus I Nicator](commons:Seleukos I Nikator Bronze Roman 100BCE-100CE Museo Archeologico Nazionale Naples AN 5590 1.jpg)
 - Chandragupta's son and successor was {{Bindusara|who?}}.
 ![Bindusara](commons:Lomas Rishi entrance.jpg)
 - Ashoka's campaign against {{Kalinga|which?}} in about 260 BCE caused immense loss of life.

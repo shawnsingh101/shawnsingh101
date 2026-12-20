@@ -32,6 +32,7 @@ related: Brazil, Ecuador
 ## Island and coast peoples
 related: Venezuela, Colombia, Guyana
 - Christopher Columbus first described the {{Arawak|which people?}} as peaceful.
+![Arawak](commons:Arowak woman by John Gabriel Stedman.jpg)
 - The warlike seafaring people who left the Orinoco area to settle the islands were the {{Carib|which people?}}.
 - Before the Spanish Conquest, Venezuela and Colombia may have had about {{one million|how many?}} indigenous people.
 - West of Venezuela, the pre-Columbian population grew {{maize|which crop?}}, while in the east it grew manioc.

@@ -64,6 +64,7 @@ native: ਵੱਡਾ ਘੱਲੂਘਾਰਾ Vaḍḍā Ghallūghārā (Punjabi
 ## Amritsar destroyed and rebuilt
 related: Amritsar, Golden Temple
 - In 1757 Harmandir Sahib was demolished by the forces of Ahmad Shah Abdali's son, {{Timur Shah|whom?}}, and his general Jahan Khan.
+![Timur Shah Durrani](commons:Timur Shah Durrani.jpg)
 - The old Sikh who vowed to reach Harmandir Sahib in 1757 and died in the fighting at Amritsar: Baba {{Deep Singh|who?}}.
 ![Baba Deep Singh, a fresco at Gurdwara Baba Atal, Amritsar](commons:Baba Deep Singh fresco from Gurdwara Baba Atal, Amritsar.jpg)
 > Baba Deep Singh was also a scholar and scribe, who made copies of the Granth at Damdama Sahib.
@@ -76,7 +77,9 @@ related: Lahore, Sirhind, Delhi
 - In 1764 the Sikhs took {{Sirhind|which city?}} and killed its Afghan governor, Zain Khan.
 ![Saka Sirhind](commons:Diorama sculptural monument of Mata Gujri and the Chhote Sahibzade in the Thanda Burj at Gurdwara Shaheed Baba Tega Singh Ji, Chand Purana, Bagha Purana tehsil, Moga district, Punjab, India, April 2023.jpg)
 - The Sikhs took {{Lahore|which city?}} for good in 1765.
+![Lahore](commons:Lahore Fort view from Baradari.jpg)
 - In March 1783 Sikh horsemen under {{Baghel Singh|whom?}} rode into Delhi and raised the Nishan Sahib over the Red Fort.
+![Baghel Singh](commons:Detail of Sardar Baghel Singh Karorasinghia from a Janamsakhi painting of Guru Nanak and Bhai Mardana laying with their feet towards the Kaaba in Mecca, Punjab Hills, manuscript dated to 1793.jpg)
 - Baghel Singh stayed in Delhi to build gurdwaras at the Sikh sites of the city, among them {{Bangla Sahib|which gurdwara?}}.
 ![Gurdwara Bangla Sahib, Delhi](commons:Gurdwara Bangla Sahib.jpg)
 > Also Sis Ganj Sahib, where Guru Tegh Bahadur was martyred, and Rakab Ganj Sahib.

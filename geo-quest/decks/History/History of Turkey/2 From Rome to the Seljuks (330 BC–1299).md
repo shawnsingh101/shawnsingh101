@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Turkey article. Written from Wikipedia, D
 ## Hellenistic and Roman Anatolia
 related: Turkey, Greece
 - Achaemenid rule in Anatolia ended with the conquests of {{Alexander the Great|who?}}, between 334 and 330 BC.
+![Alexander the Great](commons:Alexander Mosaic detail of Alexander the Great (3x4 cropped).jpg)
 - The Treaty of {{Apamea|which treaty?}} (188 BC) made the Seleucids retreat from Anatolia.
 - Rome's allies, the Kingdom of {{Pergamum|which kingdom?}} and the Republic of Rhodes, received former Seleucid lands.
 - Roman rule was strengthened by a "hands off" approach that left local control in place and provided {{military protection|what?}}.

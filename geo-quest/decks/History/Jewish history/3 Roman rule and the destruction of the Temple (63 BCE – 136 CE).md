@@ -22,6 +22,7 @@ related: Judea, Rome
 ![Siege of Masada](commons:Israel-2013-Aerial 21-Masada.jpg)
 - After the Temple fell, the Sadducees and {{Essenes|which sect?}} faded away, and the Pharisees' traditions became the foundation of Rabbinic Judaism.
 - Yohanan ben Zakkai set up a center of Torah study at {{Yavneh|which place?}}.
+![Yavne](commons:Yavne panoramic view2.JPG)
 - Worship shifted to prayer, Torah study and gatherings in {{synagogues|what?}}.
 
 ## Revolts in the diaspora and Judea
@@ -31,6 +32,7 @@ related: Egypt, Judea
 - The Bar Kokhba revolt of 132–136 CE was triggered by Hadrian's plan to build a pagan colony called {{Aelia Capitolina|what?}} on Jerusalem's ruins.
 ![Bar Kokhba tetradrachm](commons:Barkokhba-silver-tetradrachm.jpg)
 - The revolt's leader {{Simon Bar Kokhba|who?}} was styled "prince of Israel."
+![Simon bar Kokhba](commons:Arthur Szyk (1894-1951). Bar Kochba (1927), Paris.jpg)
 - After the revolt, Jews were banned from entering {{Jerusalem|which city?}}.
 ![Siege of Jerusalem (70 CE)](commons:(Venice) La distruzione del tempio di Gerusalemme -Francesco Hayez - gallerie Accademia Venice.jpg)
 - The Romans renamed the province {{Syria Palaestina|what?}}.

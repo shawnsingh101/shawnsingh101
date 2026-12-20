@@ -14,11 +14,13 @@ related: India
 ![Mahayana sutras](commons:Nepal Thangka with Prajnaparamita.jpg)
 - Mahayana remained a minority in India for a long time, but is now dominant in East Asia and {{Tibet|where?}}.
 - The Shunga king who is accused by Buddhist texts of persecution was {{Pushyamitra|who?}}.
+![Pushyamitra Shunga](commons:Bharhut Sunga individual.jpg)
 - Modern historians find no solid evidence of {{active persecution|what?}} under the Shungas.
 
 ## The Greeks and the Kushans
 related: Afghanistan, Pakistan
 - The Indo-Greek king {{Menander|who?}} may have converted to Buddhism.
+![Menander](commons:Menander Chiaramonti Inv1453.jpg)
 - A dialogue between Menander and the monk Nagasena is the {{Milinda Pañha|which text?}}.
 ![Milinda Panha](commons:Folios of the Bhikkhuni-patimokkha (BL IO Man.Pali 21).jpg)
 - The first human images of the Buddha appeared around the 1st century BCE in a style called {{Greco-Buddhist|which style?}}.
@@ -29,7 +31,9 @@ related: Afghanistan, Pakistan
 - The Kushan emperor known for supporting Buddhism was {{Kanishka|who?}}.
 ![Kanishka](commons:KanishkaCoin3.JPG)
 - Kanishka's capital in Gandhara was {{Peshawar|which city?}}.
+![Peshawar](commons:Islamia College Peshawar (Public Sector University), Khyber Pakhtunkhwa, Pakistan cropped.jpg)
 - The oldest Buddhist manuscripts yet found were written in the {{Gandhari|which language?}} language.
+![Gandhari](commons:Gandhari with maids.jpg)
 - Kushan support helped Buddhism spread along the {{Silk Road|what?}}.
 ![Silk Road](commons:Silk road Kazakhstan.svg)
 - Later, under the Hephthalites, Gandhara was visited by the Chinese pilgrim {{Xuanzang|who?}}.

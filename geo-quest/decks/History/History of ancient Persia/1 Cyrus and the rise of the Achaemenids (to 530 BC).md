@@ -25,7 +25,9 @@ native: Cyrus the Great = کوروش بزرگ Kuroš-e Bozorg (Persian)
 ![Croesus](commons:Croesus portrait.jpg)
 - Cyrus fought wars against Bactria and the nomadic {{Saka|which people?}} in Central Asia, where he founded garrison towns such as Cyropolis.
 - In October 539 BC Cyrus captured {{Babylon|which city?}}, taking its king Nabonidus prisoner.
+![Babylon](commons:Ishtar Gate.jpg)
 - In Babylon Cyrus portrayed himself as restoring the divine order disturbed by Nabonidus, who had favored the moon god Sin over the god {{Marduk|which god?}}.
+![Marduk](commons:Chaos Monster and Sun God.png)
 - Cyrus is credited with freeing the {{Jews|which people?}} from the Babylonian captivity and allowing them to rebuild the Temple in Jerusalem.
 - Cyrus's tomb stands at {{Pasargadae|which place?}}, where Alexander the Great later visited it.
 ![Tomb of Cyrus](commons:Pasargad_Tomb_Cyrus3.jpg)

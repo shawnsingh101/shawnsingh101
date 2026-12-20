@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of South America article. Written from Wikip
 related: Portugal, Spain, Brazil
 - Before Europeans arrived, an estimated {{20–30 million|how many?}} people lived in South America.
 - Papal bulls between 1452 and 1493 paved the way for European colonization and {{Catholic|which?}} missions.
+![Catholic Church](commons:Saint Peter's Basilica facade, Rome, Italy.jpg)
 - In 1494 Spain and Portugal signed the Treaty of {{Tordesillas|which treaty?}}.
 ![Treaty of Tordesillas](commons:Treaty of Tordesillas.jpg)
 - The Treaty of Tordesillas drew a line 370 leagues west of the {{Cape Verde|which islands?}} Islands.

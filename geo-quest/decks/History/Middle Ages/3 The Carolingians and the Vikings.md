@@ -7,6 +7,7 @@ Chapters follow Wikipedia's Middle Ages article. Written from Wikipedia, Decembe
 ## Charlemagne's empire
 related: France, Germany
 - The Mayor of the Palace whose descendants became the Carolingians was {{Charles Martel|who?}}.
+![Charles Martel](commons:Charles Martel divise le royaume entre Pépin et Carloman.jpg)
 - The Carolingian dynasty took power in a coup of {{753|what year?}} led by Pippin.
 - Charlemagne was crowned emperor on Christmas Day in the year {{800|what year?}}.
 - Charlemagne's court at {{Aachen|which city?}} was the center of a cultural revival.

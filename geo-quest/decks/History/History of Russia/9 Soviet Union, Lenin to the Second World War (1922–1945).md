@@ -31,6 +31,7 @@ native: kolkhoz = колхоз kolkhoz (Russian)
 - The famine that followed collectivization killed several million peasants, mostly in {{Ukraine and Kazakhstan|where?}} and parts of southwestern Russia.
 ![Famine, 1933](commons:Famine en URSS 1933.jpg)
 - From the mid-1930s the Soviet government returned to a policy of {{Russification|what policy?}}, and the languages of many Soviet nations were switched to the Cyrillic alphabet.
+![Russification](commons:Russification evidence.jpg)
 
 ## The terror
 related: Moscow
@@ -58,6 +59,7 @@ related: Moscow, Stalingrad, Leningrad, Berlin
 - Germany invaded the Soviet Union on {{22 June 1941|what date?}}.
 ![Map of the war in the east, 1941–1942](commons:Second world war europe 1941-1942 map en.png)
 - In December 1941 the Red Army threw German forces back from {{Moscow|which city?}} in a counterattack.
+![Moscow](commons:Saint Basil's Cathedral and the Red Square.jpg)
 - The two decisive German defeats on the Eastern Front were at {{Stalingrad|which city?}} and Kursk.
 ![The Battle of Stalingrad](commons:Bundesarchiv Bild 183-E0406-0022-001, Russland, Kesselschlacht Stalingrad.jpg)
 - The Red Army captured {{Berlin|which city?}} in May 1945.

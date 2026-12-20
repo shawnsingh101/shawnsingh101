@@ -10,6 +10,7 @@ related: Europe
 - The three traditional divisions of Western history are antiquity, the medieval period and the {{modern|which?}} period.
 - The phrase "Middle Ages" first appears in Latin in {{1469|what year?}}, as media tempestas.
 - The poet {{Petrarch|who?}} called the post-Roman centuries "dark" compared to classical antiquity.
+![Petrarch](commons:Portrait of Francesco Petrarca (called Petrarch) - French school, 17th century.jpg)
 - The historian {{Leonardo Bruni|who?}} was the first to use a three-part division of history.
 ![Leonardo Bruni](commons:Walker Art Gallery, Leonard Bruni.jpg)
 - The most common starting date is around 500, and Bruni used the year {{476|what year?}}.
@@ -29,3 +30,4 @@ related: Italy, Turkey
 - By 493 Italy was conquered by the {{Ostrogoths|which?}}.
 ![Ostrogoths](commons:Tomb of Theodoric the Great Ravenna (cropped).jpg)
 - The large-scale movements of peoples between the 4th and 8th centuries are called the {{Migration Period|what?}}.
+![Migration Period](commons:Invasions of the Roman Empire 1.png)

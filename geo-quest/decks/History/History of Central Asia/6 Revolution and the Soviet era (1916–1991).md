@@ -10,6 +10,7 @@ related: Uzbekistan, Mongolia
 - In 1917 a provisional government of {{Jadid|which?}} reformers met at Kokand and declared Turkestan's autonomy.
 ![Salah Jadid](commons:Salah Jadid (cropped).png)
 - The 1917 Kokand autonomy government was crushed by forces of the {{Tashkent|which?}} Soviet.
+![Tashkent](commons:Nest One Tashkent.jpg)
 - Guerrillas who fought the communists until 1924 were the {{Basmachi|who?}}.
 ![Basmachi movement](commons:Fires in Bukhara 1920.jpg)
 - Mongolia became a communist People's Republic in {{1924|what year?}}.
@@ -26,6 +27,7 @@ related: Kazakhstan, Russia
 - Forced collectivization killed at least a million people, mostly in the {{Kazakh|which?}} SSR.
 ![Kazakh Soviet Socialist Republic](commons:Flag of the Kazakh Soviet Socialist Republic (1953–1991); Flag of Kazakhstan (1991–1992).svg)
 - The nuclear test sites and the {{Baikonur|which?}} Cosmodrome were located in Kazakhstan.
+![Baikonur](commons:Baikonuriss.jpg)
 - The Virgin Lands campaign began in {{1954|what year?}}.
 - The Virgin Lands campaign brought more than 300,000 settlers, mostly from {{Ukraine|which?}}, to northern Kazakhstan.
 ![Kazakhstan](commons:Flag of Kazakhstan.svg)

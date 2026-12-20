@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Buddhism article. Written from Wikipedia,
 ## The founder
 related: India, Nepal
 - Buddhism began in the 5th century BCE around the kingdom of {{Magadha|which kingdom?}} in ancient India.
+![Magadha](commons:Mahajanapadas (c. 500 BCE).png)
 - Buddhism's founder, Siddhartha {{Gautama|which family name?}}, was born into the small Shakya republic, in modern Nepal.
 - The Buddha is also called {{Shakyamuni|what title?}}, meaning "the sage of the Shakya clan."
 - Biographies of the Buddha with legendary details were written only after {{200 BCE|when?}}.

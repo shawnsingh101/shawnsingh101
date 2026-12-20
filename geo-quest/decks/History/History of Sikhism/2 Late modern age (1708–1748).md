@@ -29,6 +29,7 @@ The Sikhs went to the jungles and the hills. In 1733 the governor of Lahore trie
 ![Banda Singh Bahadur](commons:Banda Singh Bahadur.jpg)
 related: Nanded, Sirhind, Samana, Delhi
 - Banda Singh Bahadur was born Lachhman Dev, in 1670 at {{Rajouri|where?}}, in the Jammu hills.
+![Rajouri](commons:Rajouri city skyline photo.jpg)
 - Before he met Guru Gobind Singh, Banda was a bairagi ascetic called {{Madho Das|what name?}}.
 - Banda met Guru Gobind Singh in 1708 at {{Nanded|where?}}, on the Godavari.
 ![Guru Gobind Singh](commons:Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail).jpg)
@@ -44,6 +45,7 @@ native: ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ Bandā Siṅgh Bahādar (Punja
 - At Chappar Chiri Banda's army killed {{Wazir Khan|whom?}}, the governor of Sirhind who had the Guru's younger sons put to death.
 ![Wazir Khan (Sirhind)](commons:Possible depiction of Wazir Khan of Sirhind being beheaded from an illustrated folio of ‘Tawarikh-i Jahandar Shah’, Awadh or Lucknow, ca.1770.jpg)
 - After Chappar Chiri Banda took the city of {{Sirhind|which city?}}.
+![Sirhind](commons:Gurdwara Fatehgarh Sahib.jpg)
 - Banda made his capital at Mukhlisgarh, renamed {{Lohgarh|what?}}, "fortress of iron".
 - At Lohgarh Banda struck coins in the names of {{Guru Nanak and Guru Gobind Singh|whose?}}.
 - Banda broke up the great estates and gave the land to {{those who tilled it|whom?}}.
@@ -54,11 +56,13 @@ native: ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ Bandā Siṅgh Bahādar (Punja
 
 ## The jungles and the hills
 - After Banda's death, the emperor {{Farrukhsiyar|which emperor?}} ordered the Sikhs to convert or be killed, with a reward for each head.
+![Farrukhsiyar](commons:Muhhamad Farukhsiyar.jpg)
 - While the Sikhs were in hiding, the gurdwaras were kept by the {{Udasis|whom?}}, followers of Guru Nanak's son Sri Chand.
 ![Udasi](commons:Portrait of two Udasi mendicants of Sikhism in Delhi, Shepherd & Robertson (possibly), ca.1859–69.png)
 - Mata {{Sundari|who?}}, Guru Gobind Singh's widow, guided the Sikhs from Delhi in these years.
 - Mata Sundari sent Bhai {{Mani Singh|whom?}} to Amritsar as the keeper of Harmandir Sahib.
 - Governor of Lahore from 1726, who hunted the Sikhs for nearly twenty years: {{Zakariya Khan|who?}}.
+![Zakariya Khan Bahadur](commons:Zakariya Khan Bahadur, Subahdar (governor) of Lahore subah (province) resting, detail from a 19th century Sikh drawing.jpg)
 - The Sikhs fought in small bands, striking and vanishing, a tactic called {{dhai phut|what?}}, "hit and run".
 
 ## The truce of 1733 and after
@@ -75,4 +79,6 @@ native: ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ Navāb Kapūr Siṅgh (Punjabi)
 > He had been arrested over a tax for holding a Diwali gathering at Amritsar. Bhai Mani Singh is remembered too as a scribe of the Granth and Guru Gobind Singh's companion.
 - When {{Nadir Shah|who?}} of Persia went home laden from the sack of Delhi in 1739, the Sikhs raided his rear and freed his captives.
 - In 1740 two Sikhs, Mehtab Singh and Sukha Singh, killed {{Massa Ranghar|whom?}}, who had made Harmandir Sahib a place of dancing and drink.
+![Massa Ranghar](commons:Detail of a painting showing Massa Ranghar being entertained by Nautch dancers at the Golden Temple in Amritsar.jpg)
 - In 1745 Bhai {{Taru Singh|who?}} was put to death at Lahore, his scalp cut off, for refusing to cut his hair.
+![Bhai Taru Singh](commons:Martyrdom of Taru Singh.jpg)

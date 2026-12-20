@@ -17,6 +17,7 @@ related: Egypt, Syria, Greece
 - Greek states grouped into alliances such as the Aetolian League and the {{Achaean League|which league?}}, formed in the 280s BC in the Peloponnese.
 ![Achaean League](commons:Achaean League 192 BC.png)
 - Many Greeks emigrated to new Hellenistic cities such as {{Alexandria|which city?}} and Antioch, as far away as present-day Afghanistan and Pakistan.
+![Alexandria](commons:San Stefano Grand Plaza.JPG)
 
 ## Rome takes over
 related: Rome, Greece

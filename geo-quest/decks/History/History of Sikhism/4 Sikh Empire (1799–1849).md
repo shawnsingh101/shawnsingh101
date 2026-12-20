@@ -36,6 +36,7 @@ related: Lahore, Gujranwala, Amritsar
 ![Ranjit Singh](commons:Maharaj Ranjit Singh.jpg)
 native: ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ Mahārājā Raṇjīt Siṅgh (Punjabi)
 - Ranjit Singh's capital was {{Lahore|which city?}}.
+![Lahore](commons:Lahore Fort view from Baradari.jpg)
 - The Treaty of Amritsar of 1809 made the {{Sutlej|which river?}} the border between Ranjit Singh and the British.
 ![Cis-Sutlej states](commons:British and native states in the Cis-Sutlej Division between 1847–51, by Abdos Sobhan, 1858 (F.4-27).jpg)
 - Ranjit Singh's government was called the {{Sarkar-i-Khalsa|what?}}: rule in the name of the Khalsa, not of himself.
@@ -49,6 +50,7 @@ native: ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ Mahārājā Raṇjīt
 ## Conquests and generals
 related: Multan, Kashmir, Peshawar, Jamrud
 - Ranjit Singh took {{c1::Multan}} in 1818 and {{c1::Kashmir}} in 1819.
+![Multan](commons:Multan, pakistan (2).jpg)
 - Ranjit Singh's army took {{Peshawar|which city?}} in 1834.
 ![Peshawar](commons:Islamia College Peshawar (Public Sector University), Khyber Pakhtunkhwa, Pakistan cropped.jpg)
 - Ranjit Singh's greatest general, who governed Kashmir and held the Khyber frontier: {{Hari Singh Nalwa|who?}}.

@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Bangladesh article. Written from Wikipedi
 related: Bangladesh, India
 - After the Mauryas declined, Bengal's Buddhist centre of Pundra stayed significant, and local rulers paid tribute to the {{Gupta|which empire?}} Empire.
 - In the 6th century the Gauda kings rose in the west of Bengal, with their capital near modern Murshidabad, under {{Shashanka|which king?}}.
+![Shashanka](commons:Gauda ruler Sasanka Deva. Circa AD 600-635. Samatata type. Assam mint.jpg)
 - The Pala Empire ruled Bengal until the middle of the 12th century and was the first independent {{Buddhist|which religion?}} dynasty of Bengal.
 ![Pala Empire](commons:Map of the Pala Empire.png)
 - The name Pala means "{{protector|what?}}".
@@ -26,6 +27,7 @@ related: Bangladesh, India
 - The independent Ilyas Shahi dynasty lasted from 1342 to {{1487|which year?}}.
 - The Ilyas Shahi sultans built India's biggest mosque, the {{Adina|which?}} mosque, at Pandua.
 - Raja {{Ganesha|who?}}, a Hindu feudal lord, seized control of Bengal in 1414.
+![Ganesha](commons:Ganesha Basohli miniature circa 1730 Dubost p73.jpg)
 - In 1486 an {{Abyssinian|which people?}}, Barbak Shahzada, seized power.
 - The Hussain Shahi dynasty (1494–1538) is considered Bengal's {{golden age|what?}}.
 - The Hussain Shahi sultan Alauddin Hussain Shah extended the sultanate to {{Chittagong|which port?}}, where the first Portuguese merchants arrived.
@@ -38,6 +40,7 @@ related: Bangladesh, India
 - The Bengal province was the Mughal Empire's {{wealthiest|which?}} province.
 - The twelve landlords who resisted the Mughals were called the {{Bara Bhuiyan|which?}}.
 - The Bara Bhuiyan were led by {{Isa Khan|who?}}, based in Sonargaon.
+![Isa Khan](commons:Isa Khan- Masnad-i-Ala Portrait.png)
 - Dhaka became a provincial capital in {{1610|which year?}}.
 - The governor who renamed Dhaka Jahangirnagar was {{Islam Khan|who?}}.
 - Shaista Khan, governor from 1664 to 1688, is famous for reconquering {{Chittagong|which port?}} from the Arakanese.

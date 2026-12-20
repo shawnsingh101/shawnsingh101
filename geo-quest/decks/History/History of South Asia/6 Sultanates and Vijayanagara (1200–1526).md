@@ -13,11 +13,14 @@ related: India, Pakistan, Afghanistan
 - The Sultanate repelled the {{Mongol|which?}} invasions under Alauddin Khalji.
 ![Mongol Empire](commons:Expansion of the Mongol Empire 1206–1294.gif)
 - A major factor was its Turkic {{Mamluk|what kind of?}} slave army, skilled in nomadic cavalry warfare.
+![Mamluk](commons:Three Mamelukes with lances on horseback.jpg)
 - Timur defeated the Tughlaq sultan's army on 17 December {{1398|which year?}}.
 - After Timur's army sacked it for three days and nights, {{Delhi|which city?}} was left in ruins.
+![Delhi](commons:Jama Masjid 2011.jpg)
 - The Bahmani Sultanate split in 1518 into the five {{Deccan|which?}} sultanates.
 ![Deccan sultanates](commons:Deccan Sultanates in 16th Century.jpg)
 - The wealthy Sultanate of {{Bengal|which?}} lasted over three centuries and was known for religious pluralism.
+![Bengal](commons:Map of Bengal region.png)
 
 ## Vijayanagara and others
 related: India

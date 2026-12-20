@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of South America article. Written from Wikip
 ## Other colonists
 related: Guyana, Suriname, French Guiana
 - Attracted by the legend of {{El Dorado|which?}}, the Dutch founded a fort in Guayana in 1616.
+![El Dorado](commons:Laguna de Guatavita centro de la leyenda del Dorado.jpg)
 - France settled Cayenne in {{1643|which year?}}, in what is now French Guiana.
 - French Guiana remains an overseas {{department|what?}} of France.
 ![French Guiana](commons:French Guiana in France 2016.svg)

@@ -22,7 +22,9 @@ related: Tibet, Uzbekistan
 - Princess Wencheng married {{Songtsen Gampo|who?}}.
 ![Songtsen Gampo](commons:The King Songtsen Gampo.jpg)
 - In 763 the Tibetans captured the Chinese capital {{Chang'an|which city?}} for fifteen days.
+![Chang'an](commons:Prince Yide's tomb, towers.jpg)
 - A treaty of 821 is recorded on a bilingual pillar outside the {{Jokhang|which temple?}} temple in Lhasa.
+![Jokhang](commons:Jokhang Temple in Tibet.jpg)
 - The Umayyad commander {{Qutayba ibn Muslim|who?}} led early conquests in 705–715.
 - At the Battle of {{Talas|which battle?}} in 751 an Arab army defeated a Tang force.
 ![Battle of Talas](commons:Battle of Talas.png)

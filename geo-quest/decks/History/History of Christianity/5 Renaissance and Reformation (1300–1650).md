@@ -39,6 +39,7 @@ related: Germany, England, Switzerland
 - The Reformed churches followed John {{Calvin|who?}}.
 ![John Calvin](commons:John Calvin Museum Catharijneconvent RMCC s84 cropped.png)
 - {{Henry VIII|which king?}} created the Church of England by severing it from papal authority.
+![Henry VIII](commons:After Hans Holbein the Younger - Portrait of Henry VIII - Google Art Project.jpg)
 - The Catholic response was the {{Counter-Reformation|what?}}, including the Council of Trent from 1545 to 1563.
 ![Counter-Reformation](commons:Bartolomé Esteban Murillo, Faith or The Church Triumphant as, 165 x 251 cm.jpg)
 - The Society of Jesus, the {{Jesuits|who?}}, adopted military-style discipline and loyalty to the pope.

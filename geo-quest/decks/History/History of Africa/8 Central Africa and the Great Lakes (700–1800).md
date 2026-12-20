@@ -17,6 +17,7 @@ related: Congo, Angola, Portugal
 - Queen {{Nzinga|who?}} fiercely resisted the Portuguese conquest of Ndongo.
 ![Posthumous lithograph of Nzinga of Ndongo and Matamba](commons:Ann Zingha.jpg)
 - The Dutch, allied to Kongo, briefly occupied {{Luanda|which city?}}.
+![Luanda](commons:Luanda 2025 focused (cropped).jpg)
 - By the 1670s Portugal controlled most of {{Ndongo|which kingdom?}}.
 
 ## The savanna and the lakes

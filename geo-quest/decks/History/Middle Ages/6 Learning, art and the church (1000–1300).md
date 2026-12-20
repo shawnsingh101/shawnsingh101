@@ -18,6 +18,7 @@ related: Italy, France
 - Roman numerals were replaced by the decimal system through {{Islamic|which?}} influence.
 ![Islamic State](commons:Islamic State flag.svg)
 - Islamic medicine influenced the school at {{Salerno|which?}}.
+![Salerno](commons:Panorama of salerno from arechi.jpg)
 
 ## Cathedrals
 related: France, England
@@ -31,7 +32,9 @@ related: France, England
 ## Reform and orders
 related: France, Italy
 - The reform movement that began at an abbey founded in 909 was the {{Cluniac|which?}} Reforms.
+![Cluniac Order](commons:Peter the Venerable.jpg)
 - The Cistercians expanded rapidly under {{Bernard of Clairvaux|who?}}.
+![Bernard of Clairvaux](commons:San Bernardo, de Juan Correa de Vivar (Museo del Prado).jpg)
 - The orders approved in the 13th century, living by begging, were the Franciscans and the {{Dominicans|which?}}.
 ![Franciscans](commons:FrancescoCoA PioM.svg)
 - The Franciscan order was founded by {{Francis of Assisi|who?}}.

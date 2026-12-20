@@ -36,8 +36,10 @@ related: Rome, United Kingdom, Wales
 ![Agrippina the Younger](commons:Rome Agrippina Minor.jpg)
 - In AD 60 the Roman general Suetonius Paulinus massacred the druids on the island of {{Mona (Anglesey)|which island?}}.
 - While Paulinus was away, a revolt in East Anglia led by Queen {{Boudica|who?}} of the Iceni burned Camulodunum, Londinium and Verulamium.
+![Boudica](commons:Queen Boudica by John Opie.jpg)
 > The article calls her Boadicea; she killed herself to avoid being paraded in triumph in Rome.
 - Nero is widely blamed for being the first persecutor of Christians and for the {{Great Fire of Rome|which event?}}, rumored to have been started by the emperor himself.
+![Great Fire of Rome](commons:Robert, Hubert - Incendie à Rome -.jpg)
 - Nero killed himself in AD {{68|what year?}}, after the Praetorian Guard deserted him and the Senate condemned him to death.
 
 ## The Flavians
@@ -45,6 +47,7 @@ related: Rome, Israel, Jerusalem
 - After the Year of the Four Emperors in AD 69, {{Vespasian|who?}} took power and founded the Flavian dynasty.
 ![Bust of Vespasian](commons:Vespasianus01 pushkin edit.png)
 - Vespasian began construction of the {{Colosseum|which building?}}, officially the Flavian Amphitheater.
+![Colosseum](commons:Colosseo 2020.jpg)
 - In AD 70 Titus besieged and destroyed {{Jerusalem|which city?}}, and the Second Temple was demolished.
 ![Titus](commons:Titus Ny Carlsberg Glyptotek IN3159.jpg)
 - The Roman campaign in Judea followed a Jewish uprising in AD {{66|what year?}}.

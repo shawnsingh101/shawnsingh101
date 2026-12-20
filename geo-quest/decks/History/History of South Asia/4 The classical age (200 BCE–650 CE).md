@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of India article. Written from Wikipedia, De
 ## After the Mauryas
 related: India, Afghanistan
 - The Shunga dynasty was founded by {{Pushyamitra|who?}} Shunga, who overthrew the last Maurya emperor.
+![Pushyamitra Shunga](commons:Bharhut Sunga individual.jpg)
 - The Great Stupa at {{Sanchi|where?}} dates from Shunga times.
 ![Sanchi Stupa](commons:East Gateway - Stupa 1 - Sanchi Hill 2013-02-21 4398.JPG)
 - The Śātavāhanas were based in Amaravati in Andhra Pradesh and Pratishthana, today's {{Paithan|which?}}.
@@ -14,6 +15,7 @@ related: India, Afghanistan
 - The Kushan Empire expanded out of present-day {{Afghanistan|which country?}}.
 ![Music of Afghanistan](commons:Afghan musicians in Farah.jpg)
 - Kushan emperor {{Kanishka|who?}} the Great was a great patron of Buddhism.
+![Kanishka](commons:KanishkaCoin3.JPG)
 - The period of peace under Kushan rule is called {{Pax Kushana|which?}}.
 - The Kushans linked Indian Ocean maritime trade with the {{Silk Road|which?}}.
 ![Silk Road](commons:Silk road Kazakhstan.svg)

@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of South America article. Dictatorship-era v
 ## Depression, war and industry
 related: United States, Brazil
 - Theodore Roosevelt's {{Big Stick|which?}} Doctrine modified the older Monroe Doctrine to defend US interests directly.
+![Big stick ideology](commons:Tr-bigstick-cartoon.JPG)
 - The Great Depression collapsed demand for South American raw materials, so governments turned to import substitution {{industrialization|what?}}.
 ![Great Depression](commons:Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927.jpg)
 - Franklin Roosevelt's policy toward the region was called the {{Good Neighbor|which?}} policy.
@@ -14,6 +15,7 @@ related: United States, Brazil
 - Brazil was strategically important in the Second World War because it has the closest point in the Americas to {{Africa|which continent?}}.
 - Brazil was the only country to send an {{expeditionary|what kind of?}} force to the European theatre.
 - Brazil's President {{Getúlio Vargas|whom?}} met Roosevelt in Natal, in the meeting known as the Potenji River Conference.
+![Getúlio Vargas](commons:Getulio Vargas (1930).jpg)
 - Argentina, Brazil and Chile fought an arms race over {{dreadnoughts|what warships?}} early in the century.
 - The last interstate wars in South America were Bolivia–Paraguay and Peru–{{Ecuador|which country?}}.
 ![South America](commons:South America (orthographic projection).svg)

@@ -9,6 +9,7 @@ related: Turkey, Italy, Egypt, Iran
 - After conquering Constantinople, Mehmed II took the title *Kayser-i Rûm*, meaning {{Caesar of Rome|what?}}.
 ![Caesar (title)](commons:Seal of the Caesar John Doukas.jpg)
 - To back this claim Mehmed II invaded {{Otranto|which Italian town?}} in 1480; plans to go deeper into Italy ended when he died in 1481.
+![Otranto](commons:Otranto - Seafront - 01.jpg)
 - Selim I (1512–1520) defeated Shah Ismail I of Safavid Persia at the Battle of {{Chaldiran|where?}} in 1514.
 ![Selim I](commons:Yavuz Sultan I. Selim Han.jpg)
 - Selim I conquered {{Egypt|which country?}}, which ended with the execution of Tuman Bay II.

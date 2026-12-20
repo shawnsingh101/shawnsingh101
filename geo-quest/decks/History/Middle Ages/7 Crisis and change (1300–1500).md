@@ -37,6 +37,7 @@ related: France, Italy, Czechia
 ## Seeds of the modern age
 related: Italy, Portugal, Germany
 - Great vernacular writers include Dante, Petrarch, Boccaccio and Geoffrey {{Chaucer|who?}}.
+![Geoffrey Chaucer](commons:Chaucer manuscrit portrait (détail).jpeg)
 - The Portuguese prince who sponsored exploration was Henry the {{Navigator|what title?}}.
 - Bartolomeu Dias rounded the Cape of Good Hope in {{1486|what year?}}.
 - {{Vasco da Gama|who?}} sailed around Africa to India in 1498.

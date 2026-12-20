@@ -23,6 +23,7 @@ related: Peru, Bolivia, Ecuador
 ![Quipu](commons:Inca Quipu.jpg)
 - The Inca farmed mountain slopes with {{terraces|what?}}.
 - The Spanish conquest of the Inca was led by Francisco {{Pizarro|who?}}.
+![Francisco Pizarro](commons:Portrait of Francisco Pizarro.jpg)
 - The Inca fell through the spread of disease and {{internal strife|what?}}, as well as Spanish conquest.
 
 ## Peoples of the northern Andes

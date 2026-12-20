@@ -10,6 +10,7 @@ related: United States, Greece, Soviet Union
 - The Truman Doctrine guaranteed the security of Turkey and {{Greece|which country?}}.
 ![Truman Doctrine](commons:Truman initiating Korean involvement.jpg)
 - After taking part in the {{Korean War|which war?}}, Turkey joined NATO in 1952.
+![Korean War](commons:Chosin.jpg)
 - Turkey is seen as a bulwark against Soviet expansion into the {{Mediterranean|which sea?}}.
 
 ## Cyprus
@@ -25,4 +26,5 @@ related: Cyprus
 - In 1984 the {{PKK|which group?}} began an insurgency against the Turkish government, a conflict that Wikipedia says has claimed over 40,000 lives.
 - Since the liberalization of the Turkish economy in the {{1980s|which decade?}}, Turkey has had stronger economic growth and greater political stability.
 - The only woman to be Turkish prime minister, in the 1990s, was {{Tansu Çiller|whom?}}.
+![Tansu Çiller](commons:Turkish prime minister Tansu Çiller in Brussels.jpg)
 - In March 1995 twenty-three people were killed in the {{Gazi|which?}} incidents in Istanbul, which began with an armed attack on coffee shops.

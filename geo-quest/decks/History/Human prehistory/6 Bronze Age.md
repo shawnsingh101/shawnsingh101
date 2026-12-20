@@ -45,4 +45,5 @@ Anatolia (the Hittites)
 Mesopotamia
 ```
 - Around the 12th century BC, Bronze Age palace societies of the eastern Mediterranean, including the {{Hittites|which empire?}} of Anatolia, collapsed.
+![Hittites](commons:Empire of the Hitties.png)
 related: Turkey

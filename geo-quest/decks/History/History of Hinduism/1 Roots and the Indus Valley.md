@@ -10,6 +10,7 @@ related: India
 - Hinduism took shape around the beginning of the {{Common Era|what era?}}.
 - Hinduism's roots include the Vedic religion, the renouncer traditions called {{Shramana|which?}}, and local tribal religions.
 - Rock paintings about 10,000 years old at {{Bhimbetka|which shelters?}} may point to prehistoric roots.
+![Bhimbetka rock shelters](commons:Rock Shelter 8, Bhimbetka 02.jpg)
 
 ## The Indus Valley
 related: Pakistan, India

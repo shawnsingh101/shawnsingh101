@@ -7,6 +7,7 @@ Chapters follow Wikipedia's History of Bangladesh article. Casualty figures for 
 ## The Nawabs and the Company
 related: Bangladesh, India, United Kingdom
 - In 1715 the capital of Bengal moved to {{Murshidabad|which city?}}, and Dhaka declined.
+![Murshidabad](commons:Nizamat Imambara 2, Murshidabad.jpg)
 - The nawab who tried to expel foreign traders and was defeated in 1757 was {{Siraj-ud-Daulah|who?}}.
 ![Siraj-ud-Daulah](commons:Siraj ud-Daulah.jpg)
 - The battle of 1757 is called {{Plassey|which battle?}} (Polashi).
@@ -33,6 +34,7 @@ related: Bangladesh, Pakistan, India
 - In the 1954 provincial elections the Muslim League won only {{7|how many?}} of 390 seats in East Pakistan.
 - In 1966 Sheikh Mujibur Rahman proclaimed a {{6-point|how many points?}} plan titled "Our Charter of Survival".
 - The 1968 case alleging a conspiracy for secession with Indian aid was the {{Agartala|which?}} Conspiracy Case.
+![Agartala](commons:Ujjayanta palace Tripura State Museum Agartala India.jpg)
 - Ayub Khan resigned in March {{1969|which year?}}.
 
 ## 1971

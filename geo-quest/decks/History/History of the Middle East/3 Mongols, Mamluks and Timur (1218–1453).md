@@ -10,7 +10,9 @@ related: Iran, Uzbekistan, Iraq, Egypt
 - In 1218 about 100,000 Mongol soldiers entered the {{Khwarazmian|which?}} Empire and took Bukhara and Samarkand.
 - Muslims nicknamed Genghis Khan the "{{Accursed One|what?}}", because of the destruction.
 - After Genghis died in 1227, his son {{Ögedei|which son?}} became the new Khagan.
+![Ögedei Khan](commons:YuanEmperorAlbumOgedeiPortrait.jpg)
 - The Middle Eastern quarter of the empire went to Genghis's son {{Tolui|which son?}}.
+![Tolui](commons:Tolui Khan.jpg)
 - The Mongol siege of {{Baghdad|which city?}} in 1258 temporarily ended the Abbasid Caliphate.
 ![Siege of Baghdad](commons:Bagdad1258.jpg)
 - The Mongol leader in the region was {{Hulegu|whom?}} Khan.

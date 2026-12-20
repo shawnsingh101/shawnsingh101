@@ -11,6 +11,7 @@ related: Greece, Thebes, Sparta
 ![Battle of Leuctra](commons:Pelopidas leading the Thebans at the battle of Leuctra.jpg)
 - After Thebes invaded Laconia, {{Messenia|which region?}} gained independence, and Sparta never recovered from the loss of its fertile land and helot workforce.
 - At Mantinea in 362 BC Thebes won but lost its general {{Epaminondas|who?}}, and no major Greek state could dominate afterward.
+![Epaminondas](commons:Epaminondas - Temple of Ancient Virtue, Stowe - Buckinghamshire, England - DSC07376 (cropped).jpg)
 
 ## Philip and Alexander
 related: Macedonia, Greece

@@ -15,11 +15,13 @@ related: Egypt, Tunisia, Libya, Algeria
 ## The Armenians
 related: Armenia
 - Armenians pressed for the implementation of Article 61 of the Congress of {{Berlin|which city?}}.
+![Berlin](commons:Museumsinsel Berlin Juli 2021 1 (cropped) b.jpg)
 - In response Sultan Abdülhamid II set up the {{Hamidiye|which?}} regiments in eastern Anatolia, mostly irregular Kurdish cavalry.
 ![Ottoman cruiser Hamidiye](commons:Savuranoglu hamidiye.jpg)
 - Between 1894 and 1896, between 100,000 and 300,000 Armenians were killed in the {{Hamidian massacres|what?}}.
 ![Hamidian massacres](commons:1895erzurum-victims.jpg)
 - In 1896 Armenian militants seized the headquarters of the {{Ottoman Bank|which institution?}} in Istanbul to draw European attention to the massacres, but failed to gain help.
+![Ottoman Bank](commons:Ottoman Banks Archives and Research Centre.jpg)
 
 ## Revolution
 related: Turkey, Bosnia and Herzegovina

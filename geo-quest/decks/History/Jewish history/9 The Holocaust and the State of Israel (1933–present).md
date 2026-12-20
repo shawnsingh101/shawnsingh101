@@ -8,9 +8,11 @@ Chapters follow Wikipedia's Jewish history article. Written from Wikipedia, Dece
 related: Germany, Poland
 - The Nazi Party came to power in {{1933|what year?}}, and anti-Jewish laws followed.
 - After the invasion of the Soviet Union in 1941, the Nazis began the {{Final Solution|what?}}, an organized operation to annihilate the Jewish people.
+![Final Solution](commons:Heydrich-Endlosung.jpg)
 - About {{six million|how many?}} Jews were murdered.
 - The Holocaust is also known by the Hebrew word {{Shoah|what?}}.
 - As many as one million Jews were murdered at the camp complex of {{Auschwitz|which camp?}}.
+![Auschwitz concentration camp](commons:Auschwitz I (22 May 2010) b.jpg)
 - After the war, the scale of the horror led to greater efforts to establish a Jewish state in {{Palestine|which place?}}.
 
 ## The State of Israel

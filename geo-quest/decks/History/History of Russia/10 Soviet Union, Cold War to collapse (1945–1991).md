@@ -36,10 +36,12 @@ related: Kazakhstan
 - The Soviet space program was founded by {{Sergey Korolev|who?}}.
 ![Soviet space program](commons:Sputnik-516.jpg)
 - On 4 October 1957 the Soviet Union launched {{Sputnik|which satellite?}}, the first satellite.
+![Sputnik 1](commons:Первый в мире искусственный спутник Земли.jpg)
 - On 12 April 1961 {{Yuri Gagarin|who?}} became the first human in space, aboard Vostok 1.
 ![Yuri Gagarin](commons:Yuri Gagarin (1961) - Restoration.jpg)
 native: Yuri Gagarin = Юрий Гагарин Yuriy Gagarin (Russian)
 - {{Valentina Tereshkova|who?}} was the first woman in space, and Alexei Leonov made the first spacewalk.
+![Valentina Tereshkova](commons:Valentina Tereshkova (2024-02-29) crop.jpg)
 - The space station {{Mir|which station?}} was the first consistently inhabited long-term station, serving from 1986 to 2001.
 
 ## Perestroika and the end

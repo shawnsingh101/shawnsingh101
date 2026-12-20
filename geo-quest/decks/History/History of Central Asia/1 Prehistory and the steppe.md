@@ -27,5 +27,6 @@ related: Mongolia, Kazakhstan
 - Steppe horsemen were deadly because they could shoot a composite {{bow|which weapon?}} from horseback.
 - Steppe empires often declined quickly because conquests were divided among all of a khan's {{sons|whom?}}.
 - Nomads could simply retreat deep into the steppe, as the Scythians did when the {{Persians|which empire?}} invaded.
+![Persians](commons:Ancient Persian costumes.jpg)
 - Nomad armies needed three or four horses per warrior, so extended campaigns away from {{grazing land|what?}} were hard.
 - Steppe conquerors who ruled settled lands often assimilated into their {{subjects|whose?}} culture.

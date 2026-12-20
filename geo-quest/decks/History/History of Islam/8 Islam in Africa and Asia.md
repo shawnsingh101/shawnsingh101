@@ -21,7 +21,9 @@ related: Ethiopia, Somalia, Mali, Nigeria
 ## Asia
 related: India, Indonesia, China
 - On the Indian subcontinent Islam first appeared in {{Kerala|which state?}}, where Arab traders had long visited.
+![Kerala](commons:Boathouse (7063399547).jpg)
 - Muhammad bin Qasim conquered {{Sindh|which region?}} in the 8th century.
+![Sindh](commons:Jinnah Mausoleum.JPG)
 - {{Qutb-ud-din Aybak|who?}} conquered Delhi in 1206 and began the Delhi Sultanate.
 - Razia {{Sultana|who?}} was one of the few female Muslim rulers in the Delhi Sultanate.
 ![Delhi Sultanate](commons:Map of the Mamluk Dynasty.png)

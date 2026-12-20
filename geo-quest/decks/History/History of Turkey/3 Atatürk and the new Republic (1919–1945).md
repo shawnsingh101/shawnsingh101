@@ -10,6 +10,7 @@ related: Turkey, Greece, United Kingdom
 ![Ankara Atatürk High School](commons:Ankara Atatürk Lisesi.jpg)
 - In 1921–1923 the Armenian, Greek, French and British armies were expelled; the Armistice of {{Mudanya|which?}} was signed on 11 October 1922.
 - The Chanak Crisis of 1922 between the UK and the Ankara government helped to topple the ministry of David {{Lloyd George|which prime minister?}}.
+![David Lloyd George](commons:David Lloyd George.jpg)
 - The Treaty of Lausanne (24 July 1923) replaced the Treaty of {{Sèvres|which treaty?}}.
 ![Treaty of Lausanne](commons:Turkey-Greece-Bulgaria on Treaty of Lausanne.png)
 - The Lausanne Convention required a population exchange between Greece and {{Turkey|which country?}}.

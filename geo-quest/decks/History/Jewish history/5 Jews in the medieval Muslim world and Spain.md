@@ -10,6 +10,7 @@ related: Iraq, Spain, Egypt
 - The Geonic period ran from about 650 to {{1250|what year?}}, with the Babylonian academies as the chief centers of learning.
 - {{Saadiah Gaon|who?}} engaged deeply with Western philosophy for the first time.
 - Jews generally had second-class status, but served at Muslim courts, especially during the {{Fatimid|which?}} period.
+![Fatimid Caliphate](commons:The Fatimid Caliphate.png)
 - The golden age of Jewish culture in Spain came under Muslim rule from 711 to {{1031|what year?}}.
 - {{Hasdai ibn Shaprut|who?}} was court physician and minister to Abd al-Rahman III.
 - Jewish thinkers of the age included Samuel Ha-Nagid, Solomon ibn Gabirol, Judah Halevi and {{Maimonides|who?}}.

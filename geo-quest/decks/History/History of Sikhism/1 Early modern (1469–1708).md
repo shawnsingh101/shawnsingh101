@@ -53,6 +53,7 @@ related: Nankana Sahib, Sultanpur Lodhi, Kartarpur, Pakistan
 ![Guru Angad, a miniature painting](commons:Guru Angad miniature painting.jpg)
 related: Khadur Sahib, Harike
 - Guru Angad was born Lehna in 1504 at {{Harike|where?}}, in today's Ferozepur district.
+![Harike](commons:HARIKE wetlands.jpg)
 - Before he met Guru Nanak, Lehna was a worshipper of {{Durga|which goddess?}}, leading pilgrims to her temple at Jwalamukhi.
 ![Durga](commons:IMG 1697 Durga Temple.jpg)
 - Guru Angad's wife, Mata {{Khivi|who?}}, ran the langar, which the Granth itself praises.
@@ -80,6 +81,7 @@ related: Goindwal
 ![Akbar](commons:Govardhan. Akbar With Lion and Calf ca. 1630, Metmuseum (cropped).jpg)
 - Guru Amar Das spoke against {{sati|what custom?}}, the burning of widows.
 - Guru Amar Das's best-known bani is {{Anand Sahib|which bani?}}.
+![Anand Sahib](commons:Guru Granth Sahib manuscript housed at Sri Keshgarh Sahib, Anandpur and dated to 1803 B.S. (1746 C.E.) beautifully decorated with gold and floral arabesques 01.jpg)
 - Guru Amar Das chose his son-in-law {{Jetha|whom?}}, husband of Bibi Bhani, as Guru.
 - Guru Amar Das died at Goindwal in 1574, aged {{95|how old?}}.
 
@@ -147,6 +149,7 @@ related: Kiratpur Sahib, Delhi, Gurdwara Bangla Sahib
 - Guru Har Krishan became Guru at the age of {{five|how old?}}, the youngest Guru.
 - Guru Har Krishan died in Delhi in 1664 of {{smallpox|what?}}, caught while tending the sick.
 - The pool of Gurdwara {{Bangla Sahib|which gurdwara?}} in Delhi is remembered for healing people in the epidemic.
+![Gurdwara Bangla Sahib](commons:Front view of Gurudwara Bangla Sahib, Delhi.jpg)
 - Guru Har Krishan's last words named his successor as "Baba {{Bakale|where?}}", the one at Bakala.
 > His granduncle Tegh Bahadur was living at the village of Bakala.
 
@@ -157,6 +160,7 @@ related: Anandpur Sahib, Delhi, Gurdwara Sis Ganj Sahib, Kashmir
 - In 1675 {{Kashmiri Pandits|who?}} came to Guru Tegh Bahadur at Anandpur for help against forced conversion under Aurangzeb.
 ![Kashmiri Pandits](commons:KashmirPundit1895BritishLibrary.jpg)
 - Guru Tegh Bahadur was executed in {{Delhi|what city?}} in 1675, on the orders of Aurangzeb.
+![Delhi](commons:Jama Masjid 2011.jpg)
 - Where Guru Tegh Bahadur was beheaded, in Chandni Chowk, stands Gurdwara {{Sis Ganj Sahib|which gurdwara?}}.
 ![Gurdwara Sis Ganj Sahib, Delhi](commons:Sisganj GUrudwara in Old Delhi.jpg4.jpg)
 - Executed just before Guru Tegh Bahadur: Bhai {{c1::Mati Das}}, Bhai Sati Das and Bhai {{c1::Dayala}}.
@@ -181,9 +185,11 @@ native: ਖ਼ਾਲਸਾ Khālsā (Punjabi)
 ![Saka Sirhind](commons:Diorama sculptural monument of Mata Gujri and the Chhote Sahibzade in the Thanda Burj at Gurdwara Shaheed Baba Tega Singh Ji, Chand Purana, Bagha Purana tehsil, Moga district, Punjab, India, April 2023.jpg)
 > Separated from their father at the Sirsa river in the retreat from Anandpur, they were bricked in alive after refusing to convert.
 - Guru Gobind Singh's two elder sons, Ajit Singh and Jujhar Singh, died in battle at {{Chamkaur|where?}}.
+![Chamkaur Sahib](commons:Gurdwara Katalgarh Sahib in Chamkaur Sahib.jpg)
 - Guru Gobind Singh wrote to Aurangzeb a letter in Persian, the {{Zafarnama|what?}}, "the letter of victory".
 ![Garrett Zafarnama](commons:Timur granting audience on the occasion of his accession (right).jpg)
 - After Aurangzeb's death, Guru Gobind Singh sided with {{Bahadur Shah I|whom?}} in the war of succession.
+![Bahadur Shah I](commons:Mughal Shah Alam.png)
 - Guru Gobind Singh was stabbed by an assassin and died of the wounds in 1708 at {{Nanded|where?}}.
 ![Takht Sri Hazur Sahib, Nanded](commons:Takht Sri Hazur Sahib.jpg)
 > Today in Maharashtra, India; the place is Takht Sri Hazur Sahib.

@@ -22,5 +22,6 @@ related: Tunisia, Algeria, Morocco, Carthage
 - Carthage built an extensive trading empire until its conquest by Rome in the {{Punic|which wars?}} Wars.
 ![Punic Wars](commons:Domain changes during the Punic Wars BC.gif)
 - {{Jugurtha|who?}} of Numidia fought the Romans, until Bocchus I of Mauretania sold him out.
+![Jugurtha](commons:Faustus Cornelius Sulla, AR denarius, 56 BC, RRC 426-1.jpg)
 - In the 5th century CE the {{Vandals|which people?}} conquered Roman Africa, and the Byzantines reconquered it a century later.
 ![Vandals](commons:Halsring neck ring with plug clasp from the Vandalic Treasure of Osztrópataka displayed at the Kunsthistorisches Museum in Vienna, Austria.jpg)

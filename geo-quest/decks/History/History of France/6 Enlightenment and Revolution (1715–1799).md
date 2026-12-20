@@ -13,6 +13,7 @@ related: France, Canada, United States
 - By the Treaty of {{Paris|which treaty?}} in 1763, France lost its North American empire.
 ![Treaty of Paris (1763)](commons:SevenYearsWar.png)
 - France bought {{Corsica|which island?}} from Genoa in 1767.
+![Corsica](commons:The Mountainous Spine of Corsica.jpeg)
 - France allied with the Americans in {{1778|what year?}}, and an army and navy that turned the American Revolution into a world war.
 ![The surrender of Cornwallis at Yorktown](commons:Surrender of Lord Cornwallis.jpg)
 - At Yorktown, Rochambeau and the Marquis de {{Lafayette|who?}} joined American forces in defeating the British.
@@ -26,6 +27,7 @@ related: France, Paris
 - Montesquieu published *{{The Spirit of Laws|which work?}}* in 1748, and Rousseau published his first discourse in 1750.
 ![The Spirit of Law](commons:Montesquieu, De l'Esprit des loix (1st ed, 1748, vol 1, title page).jpg)
 - The leader of the French Enlightenment, writer of enormous influence across Europe, was {{Voltaire|who?}}.
+![Voltaire](commons:Nicolas de Largillière - Portrait de Voltaire (1694-1778) en 1718 - P208 - musée Carnavalet - 5 (cropped).jpg)
 - The chemist {{Antoine Lavoisier|who?}} formulated the law of conservation of mass and discovered oxygen and hydrogen.
 ![Antoine Lavoisier](commons:David - Portrait of Monsieur Lavoisier (cropped)2.jpg)
 
@@ -40,3 +42,4 @@ related: France, Paris
 - The Reign of Terror (1793–94), in which about 16,000 people were executed by {{guillotine|what device?}}, ended in July 1794.
 - In 1795 the Republic was replaced by the {{Directory|which government?}}, which was ended in 1799 by a coup.
 - The Revolution is generally seen as ending with the coup of 18 {{Brumaire|which month?}} in November 1799.
+![Brumaire](commons:Brumaire.jpg)

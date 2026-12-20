@@ -23,5 +23,6 @@ related: Vatican, Europe
 ![Justification (theology)](commons:Fra Angelico 024.jpg)
 - {{Pentecostalism|which movement?}} is the largest and fastest-growing branch of Protestantism.
 - The three main branches of Eastern Christianity are Eastern Orthodox, Oriental Orthodox and {{Eastern Catholic|which branch?}}.
+![Eastern Catholic Churches](commons:Lviv - Cathedral of Saint George 01.JPG)
 - {{Liberation theology|what?}} combined with the social gospel to aid Latin America's poor.
 - After the Holocaust many realized that {{supersessionism|what belief?}}, the belief that Christians replaced the Jews as God's chosen people, can lead to hatred.

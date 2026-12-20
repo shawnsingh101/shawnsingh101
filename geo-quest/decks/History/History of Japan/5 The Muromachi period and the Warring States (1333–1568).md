@@ -17,6 +17,7 @@ related: Kyoto, Japan
 - The {{Ōnin|which war?}} War broke out in 1467 over the shogun's succession and burned Kyoto to the ground.
 ![19th-century print by Utagawa Yoshitora depicting a battle](commons:Onin-War-1467-1477-The-Battle-of-Onin-by-Utagawa-Yoshitora.png)
 - By 1477 the shogun had lost all power over the daimyō, who ruled hundreds of independent states in the "{{Warring States|what period?}}" period.
+![Warring States period](commons:EN-WarringStatesAll260BCE.jpg)
 - Two famous daimyō of the era were Uesugi Kenshin and {{Takeda Shingen|who?}}.
 ![Ukiyo-e of Takeda Shingen by Utagawa Kuniyoshi](commons:Takeda Shingen.jpg)
 - Hired spies and assassins, the {{ninja|who?}}, are an enduring symbol of the time.

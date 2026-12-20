@@ -35,5 +35,6 @@ native: Russkaya Pravda = Русская Правда Russkaya Pravda (Russian)
 - At the end of the 11th century the {{Kipchaks (Cumans)|which nomads?}} replaced the Pechenegs as the dominant power on the southern steppe; their raids pushed many Slavs north.
 - Kievan Rus' fell apart mainly because of {{in-fighting among the princes|why?}} of the ruling family, who ruled it collectively.
 - As Kyiv declined, power moved to Vladimir-Suzdal in the northeast, {{Novgorod|which northern city?}} and Halych-Volhynia in the southwest.
+![Veliky Novgorod](commons:Veliky Novgorod montage (2015).png)
 - The final blow came in the 13th century, when the {{Mongol|which invaders?}} Golden Horde destroyed Kyiv.
 ![Mongol invasion of Kievan Rus'](commons:1236-1242 Mongol invasions of Europe.jpg)

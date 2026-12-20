@@ -26,4 +26,5 @@ native: 明朝 Míng Cháo (Chinese)
 
 ## In order
 - After the Yuan dynasty came the {{Ming dynasty|which dynasty?}}.
+![Ming dynasty](commons:Map of Ming Chinese empire 1415 (cropped 2).jpg)
 native: 明朝 Míng Cháo (Chinese)

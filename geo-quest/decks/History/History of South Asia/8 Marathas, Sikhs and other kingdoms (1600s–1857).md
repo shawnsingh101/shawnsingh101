@@ -20,11 +20,14 @@ related: India, Pakistan
 related: Pakistan, India
 - The Sikh Empire governed the northwest from {{1799|which year?}} to 1849.
 - The Sikh Empire was under the leadership of Maharaja {{Ranjit Singh|who?}}.
+![Ranjit Singh](commons:Maharaj Ranjit Singh.jpg)
 - Ranjit Singh's Khalsa Army was trained in {{European|whose?}} military techniques.
 - After Ranjit Singh's death, the empire weakened, leading to the Anglo-Sikh {{Wars|what?}} with the East India Company.
 - Under the 1846 Treaty of Amritsar, the British sold {{Kashmir|which region?}} to Maharaja Gulab Singh.
+![Kashmir](commons:Kashmir region. LOC 2003626427 - showing sub-regions administered by different countries.jpg)
 - The Kingdom of Mysore expanded under Hyder Ali and his son {{Tipu Sultan|who?}}.
 ![Hyder Ali](commons:"Hyder Ali," a steel engraving from the 1790's (with modern hand coloring).jpg)
 - The Nizam of {{Hyderabad|which state?}} declared himself independent in 1724.
+![Hyderabad](commons:Aerial view of Durgam cheruvu and Hitech CIty.jpg)
 - On 23 June 1757 the last independent Nawab of Bengal, {{Siraj ud-Daulah|who?}}, was betrayed at the Battle of Plassey.
 ![Siraj-ud-Daulah](commons:Siraj ud-Daulah.jpg)

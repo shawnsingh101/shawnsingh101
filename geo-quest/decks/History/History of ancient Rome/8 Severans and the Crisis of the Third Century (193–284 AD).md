@@ -28,9 +28,11 @@ related: Rome, Syria, Persia
 - In the 49 years after 235 there were {{26|how many?}} emperors, most of them soldiers from the lower classes of distant provinces.
 - Massive military spending caused the {{devaluation|what?}} of Roman coins and hyperinflation.
 - A deadly pandemic, the Plague of {{Cyprian|which plague?}}, broke out in AD 250.
+![Cyprian](commons:Cyprian von Karthago2.jpg)
 - The emperor {{Valerian|who?}} was the first Roman emperor captured by an enemy, the Sassanids of Persia, in AD 260.
 - In 260 the empire split into three: the Gallic Empire in the west, the Palmyrene Empire under Queen {{Zenobia|who?}} in the east, and the central Roman state.
 ![The divided empire around 271](commons:Map of Ancient Rome 271 AD.svg)
 - The emperor {{Aurelian|who?}} reconquered both breakaway empires between 271 and 275.
+![Aurelian](commons:Aureus of Aurelian (Milan) (obverse).jpg)
 - Emperor Claudius {{Gothicus|what nickname?}} defeated the Gothic invaders in 268–270.
 ![Claudius Gothicus](commons:ClaudiusGothicusSC265569.jpg)

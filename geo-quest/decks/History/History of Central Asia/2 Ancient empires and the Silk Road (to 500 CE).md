@@ -8,6 +8,7 @@ Chapters follow Wikipedia's History of Central Asia article. Written from Wikipe
 related: Mongolia, China, Tajikistan
 - The first steppe empire, a model for later ones, was the {{Xiongnu|which?}} Empire.
 - Both the Median and {{Achaemenid|which?}} empires ruled parts of Central Asia.
+![Achaemenid Empire](commons:Achaemenid Empire 500 BCE.jpg)
 - Alexander the Great founded {{Alexandria Eschate|which city?}}, "Alexandria the Furthest," in 329 BC in modern Tajikistan.
 ![Alexandria Eschate](commons:EuthydemusI.jpg)
 - In 250 BC Bactria seceded from the Seleucids as the {{Greco-Bactrian|which?}} Kingdom.

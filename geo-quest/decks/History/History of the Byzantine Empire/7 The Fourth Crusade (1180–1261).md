@@ -19,6 +19,7 @@ related: Italy, Turkey
 - The crusaders took Constantinople on {{13 April|what date?}} 1204.
 ![Delacroix: the Crusaders enter Constantinople](commons:Eugène Delacroix - Prise de Constantinople par les croisés (12 avril 1204).jpg)
 - Many priceless relics ended up in Western Europe, a large number in {{Venice|which city?}}.
+![Venice](commons:Venezia aerial view.jpg)
 
 ## Exile and return
 related: Turkey, Greece
@@ -30,3 +31,4 @@ related: Turkey, Greece
 ![Palaiologos](commons:Byzantine Palaiologos Eagle.svg)
 - To avoid another sack, Michael VIII forced the church to submit to {{Rome|which?}}.
 - The mercenary band that ravaged the countryside under Andronikos II was the {{Catalan Company|what?}}.
+![Catalan Company](commons:Crònica de Ramon Muntaner.jpg)

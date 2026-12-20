@@ -12,6 +12,7 @@ related: France, Germany, Belgium
 - After the Marne the war became a stalemate of {{trench warfare|what?}}, with lines running from the Swiss border to the North Sea.
 - Famous battles of 1916 on French soil include {{Verdun|which battle?}} and the Somme.
 - After the assassination of the pacifist socialist leader {{Jean Jaurès|who?}}, the French socialists joined the war effort, in a wartime truce called the Union sacrée.
+![Jean Jaurès](commons:Jean Jaurès, 1904, by Nadar.jpg)
 - By 1917 war-weariness reached the army, and soldiers were reluctant to attack; the {{mutinies|what?}} protested futile frontal assaults and poor conditions.
 ![French soldiers marching in Paris on 14 July 1917](commons:El 114 de infantería, en París, el 14 de julio de 1917, León Gimpel.jpg)
 - The armistice took effect on {{11 November 1918|what date?}}, at the eleventh hour of the eleventh day of the eleventh month.
@@ -29,6 +30,7 @@ related: France, Germany, Syria, Lebanon
 - The elaborate border fortifications built in the 1920s, which did not extend into Belgium, were the {{Maginot Line|what?}}.
 ![Maginot Line](commons:Maginot line 1.jpg)
 - Foreign minister {{Aristide Briand|who?}} directed French foreign policy from 1925 to 1932 and sought friendly relations with Weimar Germany.
+![Aristide Briand](commons:Aristide Briand.png)
 
 ## The thirties
 related: France

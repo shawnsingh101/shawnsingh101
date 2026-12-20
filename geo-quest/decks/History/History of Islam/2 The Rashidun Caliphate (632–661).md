@@ -12,6 +12,7 @@ related: Arabia, Iraq, Syria, Egypt
 - Under {{ʿUmar|which caliph?}} Syria, Egypt, Mesopotamia and much of Persia were added to the empire.
 - ʿUmar founded the {{Bayt al-mal|what?}}, a welfare institution for Muslim and non-Muslim poor.
 - Armies stayed in encampments that grew into cities such as Basra, Kufa and {{Fustat|which city?}}.
+![Fustat](commons:Fostat-329.jpg)
 - ʿUthmān ordered a {{standard|what?}} copy of the Quran to be prepared, as people were reciting it with variations.
 ![Quran](commons:Birmingham Quran manuscript full.jpg)
 - Muawiyah built a navy that beat the Byzantines at the Battle of the {{Masts|which battle?}} in 655.

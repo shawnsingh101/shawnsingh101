@@ -11,6 +11,7 @@ related: Serbia, Ottoman Empire, United States, Latin America
 - The Serbian rebel leader was {{Karađorđe|who?}}, who sought help from Russia, Austria and even Napoleon.
 ![Karađorđe](commons:Karađorđe Petrović, by Vladimir Borovikovsky, 1816.jpg)
 - In 1812 the Treaty of {{Bucharest|which treaty?}} ended the Russo-Turkish War and kept Serbian autonomy.
+![Bucharest](commons:Bucharest University Square (cropped).jpg)
 - The Ottoman Empire was an ally of France in these years, while the Serbs were backed by {{Russia|which country?}}.
 - The War of 1812 between the United States and Britain ended in a stalemate under the Treaty of {{Ghent|which treaty?}}.
 ![Ghent Altarpiece](commons:Ghent Altarpiece Google Art Project.jpg)

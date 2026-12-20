@@ -20,6 +20,7 @@ related: Rome, Italy, Turkey
 ![Kingdom of Odoacer](commons:Kingdom of Italy - 476 to 479 AD.png)
 > Many historians use 476 as the end of classical antiquity and the start of the Middle Ages.
 - The last emperor, Romulus Augustus, was the son of the general {{Orestes|who?}}.
+![Orestes](commons:Orestes Apollo Louvre Cp710.jpg)
 - Julius {{Nepos|who?}} continued to rule from Dalmatia until 480, and some historians consider him the last western emperor.
 ![Julius Nepos](commons:Solidus of Julius Nepos.png)
 

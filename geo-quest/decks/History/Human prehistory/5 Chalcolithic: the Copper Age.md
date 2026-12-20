@@ -26,6 +26,7 @@ related: Serbia
 ![The Timna Valley](commons:Timna 7.JPG)
 related: Israel
 - The {{Vinča|which culture?}} culture of Europe has copper finds securely dated to slightly earlier than those of the Fertile Crescent.
+![Vinča](commons:Vinca pogled iz vazduha.jpg)
 related: Serbia
 - The {{Varna Necropolis|which cemetery?}} in Bulgaria held some of the oldest worked gold in the world.
 ![Gold from the Varna Necropolis](commons:Or de Varna - Nécropole.jpg)

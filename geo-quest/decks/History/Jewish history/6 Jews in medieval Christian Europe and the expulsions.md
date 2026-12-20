@@ -24,6 +24,7 @@ related: Spain, Portugal
 ![Alhambra Decree](commons:Spanishhaggadah.jpg)
 - Jews had to choose conversion or {{exile|what?}}.
 - Jews regard the expulsion from Spain as the worst catastrophe between the destruction of Jerusalem and the {{Holocaust|what?}}.
+![The Holocaust](commons:Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1b.jpg)
 - Spanish Jews were expelled from {{Portugal|which country?}} in 1496, after being allowed in for a time.
 - Many exiles went to the Ottoman Empire, especially {{Thessaloniki|which city?}}, which became the world's largest Jewish city.
 ![History of the Jews in Thessaloniki](commons:Jews of Salonika-1917.jpg)

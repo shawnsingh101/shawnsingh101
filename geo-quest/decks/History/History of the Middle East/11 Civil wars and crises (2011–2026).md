@@ -35,9 +35,11 @@ as of: December 2026
 ## Syria after Assad, and 2026
 related: Syria, Iran
 - In 2024 Syrian opposition forces captured {{Damascus|which city?}}, and al-Assad fled the country.
+![Damascus](commons:Damascus Azem Palace reception hall (qa'a) 5104.jpg)
 as of: December 2026
 - The head of Tahrir al-Sham who became Syria's president in 2025 is Ahmed al-{{Sharaa|who?}}.
 ![Ahmed al-Sharaa](commons:Ahmed al-Sharaa, President of Syria, in March 2026.jpg)
 as of: December 2026
 - In early 2026, after Iranian forces killed tens of thousands of protesters, Israel and the U.S. launched air strikes on Iran that killed its Supreme Leader, {{Ali Khamenei|whom?}}, according to Wikipedia.
+![Ali Khamenei](commons:Ali Khamenei Nowruz message official portrait 1397 02 (3 x 4 cropped).jpg)
 as of: December 2026

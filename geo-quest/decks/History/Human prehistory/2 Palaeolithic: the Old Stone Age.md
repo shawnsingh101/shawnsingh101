@@ -10,6 +10,7 @@ From the first stone tools to the end of the last ice age. Outline follows the P
 - The earliest known stone tools, about 3.3 million years old, come from the {{Lomekwi|which site?}} site in Kenya.
 ![Lake Turkana, where Lomekwi lies](commons:Lake turkana satellite.jpg)
 - The Lomekwi tools are older than the genus Homo and were probably used by {{Kenyanthropus|which hominin?}}.
+![Kenyanthropus](commons:Kenyanthropus platyops-MGL 95210-P5030042-white.jpg)
 - The teardrop-shaped stone tool shaped on both faces, typical of the Acheulean, is the {{hand axe|what tool?}}.
 ![A hand axe](commons:Biface Cintegabelle MHNT PRE 2009.0.201.1 V2.jpg)
 - Java Man, found on the island of Java, was the first fossil of {{Homo erectus|which species?}} to be discovered.

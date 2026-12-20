@@ -12,6 +12,7 @@ related: Egypt, Cyprus
 - Herodotus depicts Cambyses as impious and mad, and as having killed the sacred bull {{Apis|which bull?}}, but an epitaph of 524 BC shows Cambyses taking part in the bull's funeral rites as pharaoh.
 - Cambyses placed a garrison made up mainly of {{Jewish|what people?}} soldiers at Elephantine in Egypt.
 - Cambyses' expeditions to the south aimed to conquer the Kingdom of {{Meroë|which kingdom?}}; archaeology suggests the expedition was not the failure Herodotus described.
+![Meroë](commons:NubianMeroePyramids30sep2005(2).jpg)
 
 ## The usurper and Darius
 related: Iran
