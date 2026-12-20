@@ -314,18 +314,23 @@ export function reloadApp() {
 }
 
 // ---- backup / move between phone and laptop ----------------------------------------
-// Banner pictures and their positions (components/Cover.tsx) live in their own storage key, so the backup carries them along.
-const COVERS_KEY = 'geoquest:covers';
+// Banner pictures, positions and heights (components/Cover.tsx), the photos you chose for skill-tree bubbles and tiles
+// (nodePhotos.ts) and the skill-tree band height (coverScale.ts) live in their own storage keys, so the backup carries them along.
+const COVERS_KEY = 'geoquest:covers', PHOTOS_KEY = 'geoquest:nodephotos', SCALE_KEY = 'geoquest:cover';
+const readJson = (k: string): unknown => { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch { return {}; } };
 export function exportProgress() {
-  let covers: unknown; try { covers = JSON.parse(localStorage.getItem(COVERS_KEY) || '{}'); } catch { covers = {}; }
-  return JSON.stringify({ ...state, covers });
+  let scale: string | null = null; try { scale = localStorage.getItem(SCALE_KEY); } catch { /* no storage */ }
+  return JSON.stringify({ ...state, covers: readJson(COVERS_KEY), nodePhotos: readJson(PHOTOS_KEY), coverScale: scale });
 }
 export function importProgress(json: string) {
-  const raw = JSON.parse(json), covers = raw?.covers; if (raw) delete raw.covers;
+  const raw = JSON.parse(json), covers = raw?.covers, photos = raw?.nodePhotos, scale = raw?.coverScale;
+  if (raw) { delete raw.covers; delete raw.nodePhotos; delete raw.coverScale; }
   const p = revive(raw);
   if (p.v !== 1 || typeof p.cards !== 'object') throw new Error('Not an Intelligence Quest backup');
-  if (covers && typeof covers === 'object') { // the backup's banners win over this device's, the rest stay
-    try { localStorage.setItem(COVERS_KEY, JSON.stringify({ ...JSON.parse(localStorage.getItem(COVERS_KEY) || '{}'), ...covers })); } catch { /* no room */ }
+  // the backup's pictures win over this device's; anything else already here stays
+  for (const [key, val] of [[COVERS_KEY, covers], [PHOTOS_KEY, photos]] as const) if (val && typeof val === 'object') {
+    try { localStorage.setItem(key, JSON.stringify({ ...(readJson(key) as object), ...val })); } catch { /* no room */ }
   }
+  try { if (typeof scale === 'string') localStorage.setItem(SCALE_KEY, scale); } catch { /* no room */ }
   state = p; save(); listeners.forEach(l => l());
 }

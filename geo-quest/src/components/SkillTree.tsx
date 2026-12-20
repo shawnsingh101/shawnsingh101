@@ -283,6 +283,89 @@ function Face({ n, delay }: { n: N; delay: number }) {
   );
 }
 
+type Stat = { f: number; known: number; total: number; due: number; mastered: number; open: boolean };
+/** One bubble (a round person or topic) or tile (a wide topic) of the skill tree, drawn the same wherever it appears. `at` puts it at its place in the tree. */
+function Glyph({ n, s, i = 0, ready = false, at = false, onOpen, onHover, tw: twOver }: { n: N; s: Stat; i?: number; ready?: boolean; at?: boolean; onOpen: (n: N) => void; onHover?: (id: string | null) => void; tw?: number }) {
+  const C = 2 * Math.PI * (R + 1.5), done = s.total > 0 && s.mastered === s.total, locked = !s.open, place = at ? `translate(${n.x},${n.y})` : undefined, id = at ? 'st-' + n.id.replace(/\W/g, '_') : undefined;
+  const tw = twOver ?? n.tw;
+  if (tw) {
+    const [title, dates0] = splitDates(n.label), dates = dates0 || (n.decks.length > 1 ? `${n.decks.length} decks` : ''), cx = -tw / 2 + 26, rr = 15, chars = Math.floor((tw - 62) / 6.1);
+    const lines = wrapLabel(title, chars, 3), total = lines.length + (dates ? 1 : 0);
+    return (
+      <g id={id} transform={place} className={'st-node st-tile' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (done ? ' done' : '')} style={{ ['--mastered' as string]: n.color }}
+        onClick={() => onOpen(n)} role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') onOpen(n); }}>
+        <rect x={-tw / 2} y={-30} width={tw} height={60} rx={12} className="st-tilebg" />
+        <g transform={`translate(${cx},0)`}>
+          <circle r={rr + 3} fill={n.color} opacity={0.3} /><circle r={rr + 3} className="st-track" />
+          {s.f > 0 && <circle r={rr + 3} className="st-ring" style={{ strokeDasharray: `${s.f * 2 * Math.PI * (rr + 3)} ${2 * Math.PI * (rr + 3)}`, }} transform="rotate(-90)" />}
+          <TileIcon n={n} />
+          {locked && <g className="st-lock" transform="translate(13,13)"><circle r="8" /><path d="M-3,-1.5 v-2 a3,3 0 0 1 6,0 v2 M-4,-1.5 h8 v6 h-8 z" /></g>}
+        </g>
+        {done && <circle className="st-gem" cx={tw / 2 - 10} cy={-20} r="5" />}
+        {s.due > 0 && <g transform={`translate(${tw / 2 - 12},-20)`}><circle r="8" className="st-due" /><text textAnchor="middle" dy=".35em" className="st-duen">{s.due > 99 ? '99+' : s.due}</text></g>}
+        <text className="st-label tile" x={-tw / 2 + 52} y={-(total - 1) * 6.6 + 3.5}>{lines.map((l, k) => <tspan key={k} x={-tw / 2 + 52} dy={k ? '1.12em' : 0}>{l}</tspan>)}{dates && <tspan x={-tw / 2 + 52} dy="1.3em" className="st-dates">{dates}</tspan>}</text>
+      </g>
+    );
+  }
+  return (
+    <g id={id} transform={place} className={'st-node' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (done ? ' done' : '') + (n.decks.length ? '' : ' empty')} style={{ ['--mastered' as string]: n.color }}
+      onClick={() => onOpen(n)} onPointerEnter={e => { if (onHover && e.pointerType === 'mouse') onHover(n.id); }} onPointerLeave={e => { if (onHover && e.pointerType === 'mouse') onHover(null); }}
+      role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') onOpen(n); }}>
+      <circle r={R + 1.5} className="st-track" />
+      {s.f > 0 && <circle r={R + 1.5} className="st-ring" style={{ strokeDasharray: `${s.f * C} ${C}` }} transform="rotate(-90)" />}
+      <Face n={n} delay={i * 30} />
+      {locked && <g className="st-lock" transform={`translate(${R - 6},${R - 6})`}><circle r="9" /><path d="M-3,-1.5 v-2 a3,3 0 0 1 6,0 v2 M-4,-1.5 h8 v6 h-8 z" /></g>}
+      {done && <circle className="st-gem" cx={R - 3} cy={-(R - 3)} r="6" />}
+      {s.due > 0 && <g transform={`translate(${-(R - 2)},${-(R - 2)})`}><circle r="8" className="st-due" /><text textAnchor="middle" dy=".35em" className="st-duen">{s.due > 99 ? '99+' : s.due}</text></g>}
+      <text className="st-label" y={R + 15} textAnchor="middle">{wrapLabel(n.label).map((l, k) => <tspan key={k} x="0" dy={k ? '1.05em' : 0}>{l}</tspan>)}</text>
+    </g>
+  );
+}
+
+function MateSvg({ n, s, tile, onPick }: { n: N; s: Stat; tile: boolean; onPick: (n: N) => void }) {
+  const w = tile ? 236 : 96;
+  return (
+    <svg viewBox={tile ? `${-w / 2 - 2} -33 ${w + 4} 66` : `${-w / 2} ${-R - 6} ${w} ${2 * R + 46}`} width={w} height={tile ? 66 : 2 * R + 46} role="group">
+      <defs><clipPath id="face-clip"><circle r={R - 3} /></clipPath><clipPath id="tile-clip"><circle r={15} /></clipPath></defs>
+      <Glyph n={n} s={s} tw={tile ? w : undefined} onOpen={() => onPick(n)} />
+    </svg>
+  );
+}
+/** One deck's bubble or tile as it is in the tree (for the "Next" suggestion). */
+export function NodeTile({ node, ds, onPick }: { node: string; ds: Dataset; onPick: (n: { label: string; decks: { title: string; node: string }[] }) => void }) {
+  const p = useProgress();
+  for (const subject of ['History', ...TREE_SUBJECTS]) {
+    const spec = specFor(subject), n = spec.nodes.find(x => x.decks.some(d => d.node === node)); if (!n) continue;
+    let known = 0, total = 0, due = 0, mastered = 0, open = false;
+    for (const d of n.decks) { const t = nodeStats(ds, p, d.node); known += t.known; total += t.total; due += t.due; mastered += t.mastered; if (isUnlocked(ds, p, d.node)) open = true; }
+    return <MateSvg n={n} s={{ f: total ? known / total : 0, known, total, due, mastered, open }} tile={!spec.links && !n.person} onPick={onPick} />;
+  }
+  return null;
+}
+
+/** The bubbles and tiles that share a banner with this deck, drawn as they are in the tree (this deck's own and, if asked, the next one marked). */
+export function BandMates({ node, ds, onPick, skip }: { skip?: string; node: string; ds: Dataset; onPick: (n: { label: string; decks: { title: string; node: string }[] }) => void }) {
+  const p = useProgress();
+  for (const subject of ['History', ...TREE_SUBJECTS]) {
+    const spec = specFor(subject), me = spec.nodes.find(n => n.decks.some(d => d.node === node)); if (!me) continue;
+    const tileMode = !spec.links, mates = spec.nodes.filter(n => n.era === me.era && n.decks.length && n.id !== me.id && !(skip && n.decks.some(d => d.node === skip)));
+    if (!mates.length) return null;
+    const stat = (n: N): Stat => { let known = 0, total = 0, due = 0, mastered = 0, open = false; for (const d of n.decks) { const t = nodeStats(ds, p, d.node); known += t.known; total += t.total; due += t.due; mastered += t.mastered; if (isUnlocked(ds, p, d.node)) open = true; } return { f: total ? known / total : 0, known, total, due, mastered, open }; };
+    return (
+      <div className="band-mates">
+        <b>More in {spec.eras[me.era].name}</b>
+        <div className="band-mates-row">
+          {mates.map(n => {
+            const tile = tileMode && !n.person;
+            return <div key={n.id} className="band-mate"><MateSvg n={n} s={stat(n)} tile={tile} onPick={onPick} /></div>;
+          })}
+        </div>
+      </div>
+    );
+  }
+  return null;
+}
+
 const SHELF_MEMORY = new Map<string, Set<number>>();
 export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAuto }: { subject: string; ds: Dataset; onOpen: (node: string) => void; startStudy: (nodes?: string[]) => void; startQuiz: (q: QuizSpec) => void; startAuto: (spec: { nodes?: string[] }) => void }) {
   const p = useProgress();
@@ -367,40 +450,8 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
         })}
         {nodes.filter(n => n.id === focus).flatMap(n => n.also.filter(a => byId.has(a)).map(a => <path key={'a' + n.id + a} d={edge(byId.get(a)!, n)} className="st-also" style={{ stroke: n.color }} />))}
         {nodes.filter(n => !hidden.has(n.era)).map((n, i) => {
-          const s = stats.get(n.id)!, C = 2 * Math.PI * (R + 1.5), done = s.total > 0 && s.mastered === s.total, locked = !s.open;
-          const ready = !locked && s.known === 0 && n.decks.length > 0 && (n.parent === null || (stats.get(n.parent)?.f ?? 0) >= 0.5);
-          if (n.tw) {
-            const tw = n.tw, [title, dates0] = splitDates(n.label), dates = dates0 || (n.decks.length > 1 ? `${n.decks.length} decks` : ''), cx = -tw / 2 + 26, rr = 15, Ct = 2 * Math.PI * rr, chars = Math.floor((tw - 62) / 6.1);
-            const lines = wrapLabel(title, chars, 3), total = lines.length + (dates ? 1 : 0);
-            return (
-              <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node st-tile' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (done ? ' done' : '')} style={{ ['--mastered' as string]: n.color }}
-                onClick={() => openCard(n)} role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') openCard(n); }}>
-                <rect x={-tw / 2} y={-30} width={tw} height={60} rx={12} className="st-tilebg" />
-                <g transform={`translate(${cx},0)`}>
-                  <circle r={rr + 3} fill={n.color} opacity={0.3} /><circle r={rr + 3} className="st-track" />
-                  {s.f > 0 && <circle r={rr + 3} className="st-ring" style={{ strokeDasharray: `${s.f * 2 * Math.PI * (rr + 3)} ${2 * Math.PI * (rr + 3)}`, }} transform="rotate(-90)" />}
-                  <TileIcon n={n} />
-                  {locked && <g className="st-lock" transform="translate(13,13)"><circle r="8" /><path d="M-3,-1.5 v-2 a3,3 0 0 1 6,0 v2 M-4,-1.5 h8 v6 h-8 z" /></g>}
-                </g>
-                {done && <circle className="st-gem" cx={tw / 2 - 10} cy={-20} r="5" />}
-                {s.due > 0 && <g transform={`translate(${tw / 2 - 12},-20)`}><circle r="8" className="st-due" /><text textAnchor="middle" dy=".35em" className="st-duen">{s.due > 99 ? '99+' : s.due}</text></g>}
-                <text className="st-label tile" x={-tw / 2 + 52} y={-(total - 1) * 6.6 + 3.5}>{lines.map((l, k) => <tspan key={k} x={-tw / 2 + 52} dy={k ? '1.12em' : 0}>{l}</tspan>)}{dates && <tspan x={-tw / 2 + 52} dy="1.3em" className="st-dates">{dates}</tspan>}</text>
-              </g>
-            );
-          }
-          return (
-            <g key={n.id} id={'st-' + n.id.replace(/\W/g, '_')} transform={`translate(${n.x},${n.y})`} className={'st-node' + (locked ? ' locked' : '') + (ready ? ' ready' : '') + (done ? ' done' : '') + (n.decks.length ? '' : ' empty')} style={{ ['--mastered' as string]: n.color }}
-              onClick={() => openCard(n)} onPointerEnter={e => { if (spec.links && e.pointerType === 'mouse') setFocus(n.id); }} onPointerLeave={e => { if (spec.links && e.pointerType === 'mouse') setFocus(null); }}
-              role="button" tabIndex={0} aria-label={`${n.label}: ${s.known} of ${s.total} known`} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') openCard(n); }}>
-              <circle r={R + 1.5} className="st-track" />
-              {s.f > 0 && <circle r={R + 1.5} className="st-ring" style={{ strokeDasharray: `${s.f * C} ${C}` }} transform="rotate(-90)" />}
-              <Face n={n} delay={i * 30} />
-              {locked && <g className="st-lock" transform={`translate(${R - 6},${R - 6})`}><circle r="9" /><path d="M-3,-1.5 v-2 a3,3 0 0 1 6,0 v2 M-4,-1.5 h8 v6 h-8 z" /></g>}
-              {done && <circle className="st-gem" cx={R - 3} cy={-(R - 3)} r="6" />}
-              {s.due > 0 && <g transform={`translate(${-(R - 2)},${-(R - 2)})`}><circle r="8" className="st-due" /><text textAnchor="middle" dy=".35em" className="st-duen">{s.due > 99 ? '99+' : s.due}</text></g>}
-              <text className="st-label" y={R + 15} textAnchor="middle">{wrapLabel(n.label).map((l, k) => <tspan key={k} x="0" dy={k ? '1.05em' : 0}>{l}</tspan>)}</text>
-            </g>
-          );
+          const s = stats.get(n.id)!, ready = s.open && s.known === 0 && n.decks.length > 0 && (n.parent === null || (stats.get(n.parent)?.f ?? 0) >= 0.5);
+          return <Glyph key={n.id} n={n} s={s} i={i} ready={ready} at onOpen={openCard} onHover={spec.links ? setFocus : undefined} />;
         })}
       </svg>
       <div className="st-legend">

@@ -37,7 +37,7 @@ const DECK_BY_GROUP = new Map(DECKS.map(d => ['n-' + d.id, d]));
 function philosopherOf(groupId: string) { const d = DECK_BY_GROUP.get(groupId); if (!d || (d.subject !== 'Philosophy' && !d.shelves.includes('Philosophy'))) return null; const t = thinkerOfDeck(d.title, d.path); return t ? { wiki: faceTitle(t), name: t.label } : null; }
 
 type StartAuto = (spec: { nodes?: string[]; cards?: CardRef[]; quiz?: QuizSpec }) => void;
-function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto, onSwitch }: { onSwitch?: (n: string) => void; ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto }) {
+export function NodeSheet({ ds, node, onClose, startQuiz, startStudy, startAuto, onSwitch }: { onSwitch?: (n: string) => void; ds: Dataset; node: string; onClose: () => void; startQuiz: (q: QuizSpec) => void; startStudy: (nodes?: string[]) => void; startAuto: StartAuto }) {
   const p = useProgress();
   const { groupId, topic } = parseNode(node);
   const g = groupById(groupId);
