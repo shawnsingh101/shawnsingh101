@@ -52,9 +52,9 @@ def scan(targets: dict) -> dict:
             rows = pq.ParquetFile(f).read(columns=cols).to_pylist()
         for j, r in enumerate(rows):
             k = squash(r['text'])
-            if k in targets and r['status'] == 'good' and r['weak_words'] <= 1 and 1.0 <= r['duration_s'] <= 16:
+            if k in targets and r['status'] in ('good', 'check') and r['weak_words'] <= 1 and 1.0 <= r['duration_s'] <= 16:
                 # A clip with no weak word always beats one with a single weak word (the reader is still the reader; the flag is the aligner's doubt).
-                if k not in best or (r['weak_words'], -r['mean_logp']) < (best[k]['weak_words'], -best[k]['mean_logp']):
+                if k not in best or (r['status'] != 'good', r['weak_words'], -r['mean_logp']) < (best[k]['status'] != 'good', best[k]['weak_words'], -best[k]['mean_logp']):
                     best[k] = {**{c: r[c] for c in cols if c != 'text'}, 'shard': os.path.basename(name), 'row': j}
         print('scanned', os.path.basename(name), len(best), flush=True)
     return best
