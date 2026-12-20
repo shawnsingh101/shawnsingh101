@@ -1,4 +1,5 @@
 ---
+band: Directors
 title: Kiyoshi Kurosawa: the 2000s
 icon: film
 ---

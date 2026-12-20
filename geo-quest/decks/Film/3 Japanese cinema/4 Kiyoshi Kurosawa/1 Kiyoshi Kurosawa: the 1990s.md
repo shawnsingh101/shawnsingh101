@@ -1,4 +1,5 @@
 ---
+band: Directors
 title: Kiyoshi Kurosawa: the 1990s
 icon: film
 ---
