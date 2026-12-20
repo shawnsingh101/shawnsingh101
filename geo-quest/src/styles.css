@@ -1717,3 +1717,10 @@ body { overflow-x: clip; }
 .st-shelf-toggle { cursor: pointer; outline: none; }
 .st-chev-bg { fill: rgba(0,0,0,.45); }
 .st-chev { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Skill tree: a topic is a wide tile (progress ring, title, dates) so long names have room. */
+.st-tilebg { fill: color-mix(in srgb, var(--surface) 80%, transparent); stroke: var(--line); }
+.st-tile { cursor: pointer; }
+.st-tile:hover .st-tilebg, .st-tile:focus .st-tilebg { stroke: var(--accent); }
+.st-label.tile { font-size: 11px; text-anchor: start; }
+.st-dates { font-weight: 500; fill: var(--muted); font-size: 10px; }
