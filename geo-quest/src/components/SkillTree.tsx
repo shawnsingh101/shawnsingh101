@@ -23,7 +23,7 @@ type Era = { key?: string; name: string; span: string; hue: string; banner?: Ban
 /** `shelves` (History) are bigger bands that hold several of the eras as inner bands, the way the list nests History of Japan under Asian history. */
 interface Spec { subject: string; eras: Era[]; shelves?: Era[]; branches: { id: string; name: string; color: string }[]; nodes: N[]; links: boolean }
 
-const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 120, INSET = 12, TILE_ROW = 70;
+const COL = 88, ROW = 108, R = 24, HEAD = 164, RAIL = 26, SHELF_HEAD = 132, SUB_HEAD = 134, INSET = 12, TILE_ROW = 76;
 const ERA_NAMES = ['Before Socrates', 'Athens and the schools of living', 'Late antiquity and the Middle Ages', 'The Renaissance and the Enlightenment', 'The nineteenth century', 'The twentieth century and today', 'Movements and big questions'];
 // Each era gets its own light tint, a date span and a dot on the timeline down the left.
 const ERA_HUE = ['#d9a441', '#4a86c5', '#8a5bc8', '#c4684a', '#3f9a8c', '#5b6f8f', '#8a8a96'];
@@ -175,13 +175,13 @@ function layout(spec: Spec, per: number, closed: Set<number> = new Set()) {
   const grid = (e: number, y0: number, headH: number) => {
     const inEra = all.filter(n => n.era === e).sort((a, b) => (order.get(a.branch) ?? 99) - (order.get(b.branch) ?? 99) || idx(a.id) - idx(b.id));
     if (!inEra.length) return -1;
-    // People are round bubbles with a name; topics (History periods, decks) are wide tiles with the title and its dates, two across on a phone.
+    // People are round bubbles with a name; topics (History periods, decks) are wide tiles with the title and its dates, one per row on a phone (two across would squeeze the names), more across on a wider screen.
     const tileMode = !spec.links, circles = inEra.filter(n => !tileMode || n.person), tiles = inEra.filter(n => tileMode && !n.person);
     const rows = Math.ceil(circles.length / per);
     circles.forEach((n, i) => { const c = i % per, r = Math.floor(i / per), inRow = Math.min(per, circles.length - r * per); n.x = RAIL + inset + (c + (per - inRow) / 2 + 0.5) * COL; n.y = y0 + headH + r * ROW; n.tw = undefined; });
     let h = headH + rows * ROW - 4;
     if (tiles.length) {
-      const perT = Math.max(2, Math.floor(per / 2)), tw = (per * COL) / perT, top = rows ? y0 + headH + rows * ROW - 28 : y0 + headH - 22;
+      const perT = per < 6 ? 1 : Math.max(2, Math.floor(per / 2)), tw = (per * COL) / perT, top = rows ? y0 + headH + rows * ROW - 28 : y0 + headH - 22;
       tiles.forEach((n, i) => { const c = i % perT, r = Math.floor(i / perT), inRow = Math.min(perT, tiles.length - r * perT); n.x = RAIL + inset + (c + (perT - inRow) / 2 + 0.5) * tw; n.y = top + 32 + r * TILE_ROW; n.tw = tw - 8; });
       h = top - y0 + Math.ceil(tiles.length / perT) * TILE_ROW + 4;
     }
@@ -193,7 +193,7 @@ function layout(spec: Spec, per: number, closed: Set<number> = new Set()) {
     const inner = spec.eras.map((_, e) => e).filter(e => shelfOf(e) === si).sort((a, b) => (spec.eras[a].rank ?? 0) - (spec.eras[b].rank ?? 0));
     const top = y, subs: B[] = []; let yy = top + SHELF_HEAD + 8;
     if (closed.has(si)) { inner.forEach(e => hidden.add(e)); if (all.some(n => inner.includes(n.era))) { bands.push({ name: sh.name, y: top, h: SHELF_HEAD - 4, era: -1, kind: 'shelf', shelf: si }); y = top + SHELF_HEAD + 14; } return; }
-    for (const e of inner) { const h = grid(e, yy, SUB_HEAD); if (h < 0) continue; subs.push({ name: spec.eras[e].name, y: yy, h, era: e, kind: 'sub', shelf: si }); yy += h + 16; }
+    for (const e of inner) { const h = grid(e, yy, SUB_HEAD); if (h < 0) continue; subs.push({ name: spec.eras[e].name, y: yy, h, era: e, kind: 'sub', shelf: si }); yy += h + 22; }
     if (!subs.length) return;
     bands.push({ name: sh.name, y: top, h: yy - top + 4, era: -1, kind: 'shelf', shelf: si }, ...subs); y = yy + 18;
   });
