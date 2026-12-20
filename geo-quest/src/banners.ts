@@ -49,6 +49,8 @@ export const SUBJECT_BANNERS: Record<string, Banner> = {
 // One picture for a band (a folder or section) of a subject's skill tree, keyed 'Subject/Band name'. A band not listed here
 // borrows its subject's picture (see genericSpec in components/SkillTree.tsx). Free pictures from Wikimedia Commons that show the band's topic.
 export const BAND_BANNERS: Record<string, Banner> = {
+  'History/Prehistory': { file: '9 Bisonte Magdaleniense polícromo.jpg', title: 'A polychrome Magdalenian bison, Altamira', aspect: 1.5, focus: 0.5 },
+  'History/Human prehistory': { file: '9 Bisonte Magdaleniense polícromo.jpg', title: 'A polychrome Magdalenian bison, Altamira', aspect: 1.5, focus: 0.5 },
   'History/Ancient history': { file: 'Jacques-Louis David - Leonidas at Thermopylae - WGA6095.jpg', title: 'David, Leonidas at Thermopylae', aspect: 1.36, focus: 0.5 },
   'History/European history': { file: 'Jacques Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg', title: 'David, Bonaparte Crossing the Alps', aspect: 0.85, focus: 0.5 },
   'History/Middle Eastern history': { file: 'Dome of the Rock Jerusalem.jpg', title: 'The Dome of the Rock, Jerusalem', aspect: 1.33, focus: 0.5 },
