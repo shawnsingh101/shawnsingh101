@@ -314,9 +314,18 @@ export function reloadApp() {
 }
 
 // ---- backup / move between phone and laptop ----------------------------------------
-export function exportProgress() { return JSON.stringify(state); }
+// Banner pictures and their positions (components/Cover.tsx) live in their own storage key, so the backup carries them along.
+const COVERS_KEY = 'geoquest:covers';
+export function exportProgress() {
+  let covers: unknown; try { covers = JSON.parse(localStorage.getItem(COVERS_KEY) || '{}'); } catch { covers = {}; }
+  return JSON.stringify({ ...state, covers });
+}
 export function importProgress(json: string) {
-  const p = revive(JSON.parse(json));
+  const raw = JSON.parse(json), covers = raw?.covers; if (raw) delete raw.covers;
+  const p = revive(raw);
   if (p.v !== 1 || typeof p.cards !== 'object') throw new Error('Not an Intelligence Quest backup');
+  if (covers && typeof covers === 'object') { // the backup's banners win over this device's, the rest stay
+    try { localStorage.setItem(COVERS_KEY, JSON.stringify({ ...JSON.parse(localStorage.getItem(COVERS_KEY) || '{}'), ...covers })); } catch { /* no room */ }
+  }
   state = p; save(); listeners.forEach(l => l());
 }

@@ -291,7 +291,7 @@ export function SkillTree({ subject, ds, onOpen, startStudy, startQuiz, startAut
             <rect x={x} y={b.y + 4} width={w} height={b.h} rx={14} className={'st-band' + (sub ? ' sub' : '')} />
             <rect x={x} y={b.y + 4} width={5} height={b.h} rx={2.5} className="st-bandbar" />
             <foreignObject x={x + 8} y={b.y + 12} width={w - 16} height={ch}>
-              <div style={{ height: ch }}><Cover id={era.cover} def={era.banner} color={era.hue} compact><h2>{b.name}</h2><span className="tagline">{era.span}</span></Cover></div>
+              <div style={{ height: ch }}><Cover id={era.cover} def={era.banner} color={era.hue} compact onTap={b.kind === 'shelf' ? () => toggleShelf(b.shelf!) : undefined}><h2>{b.name}</h2><span className="tagline">{era.span}</span></Cover></div>
             </foreignObject>
             {!sub && <circle cx={RAIL / 2} cy={b.y + 36} r={6} className="st-raildot" />}
             {b.kind === 'shelf' && <g className="st-shelf-toggle" role="button" tabIndex={0} aria-expanded={!closed.has(b.shelf!)} aria-label={`${b.name}: ${closed.has(b.shelf!) ? 'open' : 'close'}`} onClick={() => toggleShelf(b.shelf!)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') toggleShelf(b.shelf!); }}>
