@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-21",
+  "id": "Q61757",
+  "name": "Hortobágy National Park",
+  "field": "added",
+  "from": null,
+  "to": "Hortobágy National Park"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "Q208181",
+  "name": "Blenheim Palace",
+  "field": "removed",
+  "from": "Blenheim Palace",
+  "to": null
+ },
+ {
   "date": "2026-12-20",
   "id": "Q1028",
   "name": "Morocco",

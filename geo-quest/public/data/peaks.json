@@ -828,6 +828,26 @@
    }
   },
   {
+   "id": "Q120306",
+   "layer": "peak",
+   "name": "Mount Logan",
+   "group": "m-icons",
+   "lon": -140.405,
+   "lat": 60.567,
+   "image": "Mount Logan.jpg",
+   "wiki": "Mount_Logan",
+   "elevation": 5959,
+   "country": "Q16",
+   "countryName": "Canada",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "5,959 m · Saint Elias Mountains · Yukon, Canada",
+   "admin1Ids": [
+    "Q2009"
+   ],
+   "admin1": "Yukon"
+  },
+  {
    "id": "Q3375",
    "layer": "peak",
    "name": "Zugspitze",
@@ -855,26 +875,6 @@
    "admin1": "Bavaria"
   },
   {
-   "id": "Q120306",
-   "layer": "peak",
-   "name": "Mount Logan",
-   "group": "m-icons",
-   "lon": -140.405,
-   "lat": 60.567,
-   "image": "Mount Logan.jpg",
-   "wiki": "Mount_Logan",
-   "elevation": 5959,
-   "country": "Q16",
-   "countryName": "Canada",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "5,959 m · Saint Elias Mountains · Yukon, Canada",
-   "admin1Ids": [
-    "Q2009"
-   ],
-   "admin1": "Yukon"
-  },
-  {
    "id": "Q168714",
    "layer": "peak",
    "name": "Mount Tambora",
@@ -893,6 +893,27 @@
     "Q5062"
    ],
    "admin1": "West Nusa Tenggara"
+  },
+  {
+   "id": "Q233836",
+   "layer": "peak",
+   "name": "Ojos del Salado",
+   "group": "m-icons",
+   "lon": -68.541,
+   "lat": -27.11,
+   "image": "Ojos del Salado summit.jpg",
+   "wiki": "Ojos_del_Salado",
+   "elevation": 6893,
+   "country": "Q298",
+   "countryName": "Chile and Argentina",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "6,893 m · Andes · Chile, Argentina",
+   "admin1Ids": [
+    "Q44756",
+    "Q2120"
+   ],
+   "admin1": "Catamarca Province, Atacama Region"
   },
   {
    "id": "Q181157",
@@ -929,27 +950,6 @@
     "Q127167"
    ],
    "admin1": "Western Cape"
-  },
-  {
-   "id": "Q233836",
-   "layer": "peak",
-   "name": "Ojos del Salado",
-   "group": "m-icons",
-   "lon": -68.541,
-   "lat": -27.11,
-   "image": "Ojos del Salado summit.jpg",
-   "wiki": "Ojos_del_Salado",
-   "elevation": 6893,
-   "country": "Q298",
-   "countryName": "Chile and Argentina",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "6,893 m · Andes · Chile, Argentina",
-   "admin1Ids": [
-    "Q44756",
-    "Q2120"
-   ],
-   "admin1": "Catamarca Province, Atacama Region"
   },
   {
    "id": "Q60967",
@@ -2373,7 +2373,7 @@
    "countryName": "Chile and Argentina",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "3,406 m · Fitz Roy massif · Chile, Argentina",
+   "facts": "3,406 m · Patagonian Andes · Chile, Argentina",
    "admin1Ids": [
     "Q2189",
     "Q44821"
@@ -3710,7 +3710,7 @@
    "countryName": "New Zealand",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "2,885 m · Inland Kaikōura Range · Marlborough District, Canterbury Region, New Zealand",
+   "facts": "2,885 m · Kaikōura Ranges · Marlborough District, Canterbury Region, New Zealand",
    "admin1Ids": [
     "Q140083",
     "Q657004"
