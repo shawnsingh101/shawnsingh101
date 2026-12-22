@@ -43,7 +43,7 @@ function reverb(c: AudioContext) {
 // Each kind of sound ("role") has a default and a few alternatives you can try in Settings → Sound lab.
 // A sound is a file name: "tap" is public/sfx/tap.mp3, "lab/ui-click3" is public/sfx/lab/ui-click3.mp3.
 // UI clicks are played a little lower and through a soft filter, so they sound padded rather than sharp.
-export type Role = 'tap' | 'back' | 'toggle' | 'open' | 'flip' | 'deal' | 'shuffle' | 'right' | 'wrong' | 'medal' | 'unlock';
+export type Role = 'tap' | 'back' | 'toggle' | 'open' | 'flip' | 'deal' | 'shuffle' | 'right' | 'wrong' | 'medal' | 'unlock' | 'select';
 interface Voice { file: string; level: number; rate?: number; soft?: boolean }
 export const ROLES: { id: Role; name: string; when: string; voice: Voice; options: string[] }[] = [
   { id: 'tap', name: 'Click', when: 'buttons and tabs', voice: { file: 'tap', level: 0.32, rate: 0.85, soft: true }, options: ['lab/ui-click3', 'lab/ui-click1', 'lab/ui-mouseclick1', 'lab/click_001', 'lab/tick_004', 'lab/drop_001', 'lab/pluck_001', 'lab/select_002', 'lab/ui-switch12'] },
@@ -56,6 +56,7 @@ export const ROLES: { id: Role; name: string; when: string; voice: Voice; option
   { id: 'right', name: 'Right', when: 'a right map answer', voice: { file: 'right', level: 0.45 }, options: ['lab/confirmation_003', 'lab/glass_002', 'lab/maximize_002', 'lab/pluck_002'] },
   { id: 'wrong', name: 'Wrong', when: 'a missed map answer', voice: { file: 'wrong', level: 0.4 }, options: ['lab/error_002', 'lab/error_004', 'lab/bong_001'] },
   { id: 'medal', name: 'Medal', when: 'a quiz at 90% or more', voice: { file: 'medal', level: 0.5 }, options: ['lab/confirmation_004', 'lab/glass_004', 'lab/maximize_003'] },
+  { id: 'select', name: 'Select', when: 'picking an element on the periodic table', voice: { file: 'lab/select_001', level: 0.45 }, options: ['lab/select_002', 'lab/click_001', 'lab/drop_001', 'lab/tick_004', 'lab/pluck_001'] },
   { id: 'unlock', name: 'Unlock', when: 'starting a skill, finishing a quiz', voice: { file: 'unlock', level: 0.45 }, options: ['lab/maximize_003', 'lab/confirmation_003', 'lab/open_002'] },
 ];
 let chosen: Partial<Record<Role, string>> = {};
@@ -84,10 +85,11 @@ function sound(file: string, v: Pick<Voice, 'level' | 'rate' | 'soft'>, waitForI
   if (v.soft) { const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2600; lp.Q.value = 0.5; node = s.connect(lp); }
   node.connect(g).connect(fx); s.start();
 }
-function play(role: Role) {
+function play(role: Role, pitch = 1) {
   const r = ROLES.find(x => x.id === role)!;
   const pick = chosen[role];
-  sound(pick ?? r.voice.file, pick ? { level: r.voice.level, soft: r.voice.soft } : r.voice);
+  const v = pick ? { level: r.voice.level, soft: r.voice.soft } : r.voice;
+  sound(pick ?? r.voice.file, pitch === 1 ? v : { ...v, rate: pitch });
 }
 /** Sound lab: play a candidate for a role (the default when `file` is null), loading it first if needed. */
 export function preview(role: Role, file: string | null) {
@@ -100,6 +102,8 @@ export const sounds = {
   right: () => play('right'), wrong: () => play('wrong'),
   flip: () => play('flip'), deal: () => play('deal'), shuffle: () => play('shuffle'),
   medal: () => play('medal'), level: () => play('unlock'),
+  // Letting go of a pick is the same click, lower.
+  select: () => play('select'), unselect: () => play('select', 0.72),
   startup,
 };
 

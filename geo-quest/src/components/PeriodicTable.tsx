@@ -104,11 +104,15 @@ export function TableCard({ q, prompt, done, auto, onDone, onNext }: { q: TableQ
   const [kept, setKept] = useState<Element | null>(null), [over, setOver] = useState<Element | null>(null);
   const shown = over ?? kept ?? BY_SYMBOL.get(q.answer[0])!;
   const score = tableScore(q, picked), grade = recallGrade(score.net, score.total);
-  const press = (e: Element, on?: boolean) => setPicked(was => {
-    const next = new Set(one ? [] : was);
-    if (on) next.add(e.symbol); else next.delete(e.symbol);
-    return next;
-  });
+  const press = (e: Element, on?: boolean) => {
+    if (soundOn && picked.has(e.symbol) !== on) (on ? sounds.select : sounds.unselect)();
+    setPicked(was => {
+      const next = new Set(one ? [] : was);
+      if (on) next.add(e.symbol); else next.delete(e.symbol);
+      return next;
+    });
+  };
+  const keep = (e: Element) => { if (soundOn) sounds.select(); setKept(e); };
   const submit = () => {
     if (done || !picked.size) return;
     setAnswered(true);
@@ -145,7 +149,7 @@ export function TableCard({ q, prompt, done, auto, onDone, onNext }: { q: TableQ
               <button type="button" className="btn small primary" disabled={!picked.size} onClick={submit}>Submit</button>
             </div>}
           </TopCard>
-          <Grid cls={e => cls(e) + (done && shown === e ? ' picked-ring' : '')} blank={q.blank && !done ? () => true : undefined} press={done ? e => setKept(e) : auto ? undefined : press} pressed={done ? undefined : e => picked.has(e.symbol)} look={done ? setOver : undefined} />
+          <Grid cls={e => cls(e) + (done && shown === e ? ' picked-ring' : '')} blank={q.blank && !done ? () => true : undefined} press={done ? keep : auto ? undefined : press} pressed={done ? undefined : e => picked.has(e.symbol)} look={done ? setOver : undefined} />
           {done && answered && <p className="pt-key"><span className="right">Right</span><span className="wrong">Wrong</span><span className="missed">Missed</span></p>}
         </Sheet>
       )}
@@ -158,6 +162,8 @@ export function PeriodicPanel({ count, onQuiz }: { count: number; onQuiz: () => 
   const [open, setOpen] = useState(false);
   const [pick, setPick] = useState<Element | null>(null), [over, setOver] = useState<Element | null>(null);
   const shown = over ?? pick;
+  const soundOn = useProgress().settings.sound;
+  const choose = (e: Element) => { if (soundOn) sounds.select(); setPick(e); };
   const [only, setOnly] = useState<Family | null>(null);
   return (
     <div className="pt-panel">
@@ -172,7 +178,7 @@ export function PeriodicPanel({ count, onQuiz }: { count: number; onQuiz: () => 
             {shown ? <ElementInfo e={shown} /> : <p className="muted">Hover or tap an element to read about it, or pick a family below.</p>}
             {count > 0 && <div className="pt-actions"><span /><button type="button" className="btn small primary" onClick={() => { setOpen(false); onQuiz(); }}>Quiz me</button></div>}
           </TopCard>
-          <Grid cls={e => `fam-${e.family}${only && only !== e.family ? ' faded' : ''}${shown === e ? ' picked-ring' : ''}`} press={e => setPick(e)} look={setOver} />
+          <Grid cls={e => `fam-${e.family}${only && only !== e.family ? ' faded' : ''}${shown === e ? ' picked-ring' : ''}`} press={choose} look={setOver} />
           <p className="pt-key">{(Object.keys(FAMILY_NAME) as Family[]).map(f => <button key={f} type="button" className={'fam-' + f + (only === f ? ' on' : '')} aria-pressed={only === f} onClick={() => setOnly(only === f ? null : f)}>{FAMILY_NAME[f]}</button>)}</p>
         </Sheet>
       )}
