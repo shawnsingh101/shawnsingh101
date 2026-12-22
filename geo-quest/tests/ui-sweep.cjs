@@ -13,7 +13,7 @@ const SHOTS = process.env.SHOTS ?? '/tmp/';
     await page.reload(); await page.click('text=Start'); await page.waitForTimeout(900);
     // Tabs
     if (process.env.SWEEP_LOG) require("fs").appendFileSync(process.env.SWEEP_LOG, [name, 'Tabs', new Date().toISOString().slice(11, 19)].join(" ") + "\n");
-    for (const t of ['Today', 'Library', 'Quiz', 'Map', 'Me']) { await page.click(`.tabs >> text=${t}`); await page.waitForTimeout(700); }
+    for (const t of ['Library', 'Quiz', 'Map', 'Me']) { await page.click(`.tabs >> text=${t}`); await page.waitForTimeout(700); }
     // The list view (Atlas) is inside Map; the Dashboard is a card in the Library.
     if (process.env.SWEEP_LOG) require("fs").appendFileSync(process.env.SWEEP_LOG, [name, 'The list view (Atlas) is inside Map; the', new Date().toISOString().slice(11, 19)].join(" ") + "\n");
     await page.click('.tabs >> text=Map'); await page.click('.view-switch >> text=List'); await page.waitForTimeout(500);
@@ -49,6 +49,8 @@ const SHOTS = process.env.SHOTS ?? '/tmp/';
         await bar.click(); await page.waitForTimeout(900); quizzes++;
         for (let i = 0; i < 4; i++) {
           if (!(await page.$('.card'))) break;
+          // A periodic table question opens full screen: close it, so the sweep can move on.
+          if (await page.$('.pt-sheet')) { await page.click('.pt-x'); cards++; break; }
           const txt = (await page.textContent('.card')).replace(/\s+/g, ' ');
           if (/undefined|NaN|\[object|null\b/.test(txt)) problems.push(`${name} BAD TEXT ${qs} › ${a}: ${txt.slice(0, 140)}`);
           await page.keyboard.press('Space'); await page.waitForTimeout(500); cards++;
