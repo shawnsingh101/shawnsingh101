@@ -2,12 +2,13 @@
 // explore. Both open full screen; on a phone held upright the whole screen is turned sideways so all 18 columns fit.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { ELEMENTS, BY_SYMBOL, FAMILY_NAME, tableScore, type Element, type Family, type TableQ } from '../elements';
+import { ELEMENTS, BY_SYMBOL, FAMILY_NAME, factsOf, tableScore, type Element, type Family, type TableQ } from '../elements';
 import { Rich } from './Code';
 import { Icon } from './Icons';
 import { recallGrade, RECALL_LABEL, type RecallGrade } from './Recall';
 import { sounds } from '../sound';
 import { useProgress } from '../srs';
+import { commonsUrl } from '../data';
 
 function Sheet({ label, onClose, children }: { label: string; onClose: () => void; children: ReactNode }) {
   useEffect(() => {
@@ -21,9 +22,37 @@ function Sheet({ label, onClose, children }: { label: string; onClose: () => voi
   return createPortal(<div className="pt-sheet" role="dialog" aria-modal="true" aria-label={label} onClick={e => e.stopPropagation()}><div className="pt-page">{children}</div></div>, document.body);
 }
 
-interface GridProps { cls: (e: Element) => string; blank?: (e: Element) => boolean; press?: (e: Element, on?: boolean) => void; pressed?: (e: Element) => boolean }
+interface GridProps { cls: (e: Element) => string; blank?: (e: Element) => boolean; press?: (e: Element, on?: boolean) => void; pressed?: (e: Element) => boolean; look?: (e: Element | null) => void }
 
-function Grid({ cls, blank, press, pressed }: GridProps) {
+/** One element's card: picture, names, a few facts and its article. */
+function ElementInfo({ e }: { e: Element }) {
+  const f = factsOf(e), [broken, setBroken] = useState('');
+  return (
+    <div className="pt-info">
+      {f.image && broken !== f.image && <a className="pt-pic" href={'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(f.image)} target="_blank" rel="noreferrer" title="Picture: Wikimedia Commons (credit and license)">
+        <img src={commonsUrl(f.image, 330)} alt={e.name} onError={() => setBroken(f.image!)} /></a>}
+      <div className="pt-about">
+        <p className="pt-name"><b>{e.name}</b> <span>{e.symbol} · {e.z}</span>{f.symbolFrom && <span><i lang="la">{f.symbolFrom[0]}</i> ({f.symbolFrom[1]})</span>}<a href={f.wiki} target="_blank" rel="noreferrer">Wikipedia ↗</a></p>
+        <p className="muted pt-family">{FAMILY_NAME[e.family]} · period {e.period}{e.group ? `, group ${e.group}` : ''}</p>
+        <p><span className="muted">Name:</span> {f.origin}. <span className="muted">Found in:</span> {f.use}.</p>
+        <dl>{f.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+      </div>
+    </div>
+  );
+}
+
+/** The card above the table, in the same style as every other card. */
+function TopCard({ meta, onClose, children }: { meta: ReactNode; onClose: () => void; children: ReactNode }) {
+  return (
+    <article className="card pt-top">
+      <div className="card-meta">{meta}</div>
+      <button type="button" className="pt-x" aria-label="Close the table" onClick={onClose}><Icon name="x" size={16} /></button>
+      {children}
+    </article>
+  );
+}
+
+function Grid({ cls, blank, press, pressed, look }: GridProps) {
   // A drag selects (or, starting on a selected element, clears) everything it crosses.
   const drag = useRef<{ on: boolean; x: number; y: number; seen: Set<string> } | null>(null);
   const at = (x: number, y: number) => BY_SYMBOL.get(document.elementFromPoint(x, y)?.closest<HTMLElement>('[data-el]')?.dataset.el ?? '');
@@ -52,7 +81,8 @@ function Grid({ cls, blank, press, pressed }: GridProps) {
           <button key={e.symbol} type="button" data-el={e.symbol} data-sfx="none" className={'pt-cell ' + cls(e)} style={{ gridColumn: e.col, gridRow: e.row }}
             aria-pressed={pressed ? pressed(e) : undefined} aria-label={hide ? `${e.group ? 'Group ' + e.group + ', period ' + e.period : 'Lower row ' + e.period + ', place ' + (e.col - 2)}` : e.name}
             // Pointer presses are handled above; this is the keyboard (Enter or space on a focused cell).
-            onClick={ev => { if (ev.detail === 0) press?.(e, !pressed?.(e)); }}>
+            onClick={ev => { if (ev.detail === 0) press?.(e, !pressed?.(e)); }}
+            onPointerEnter={ev => { if (ev.pointerType === 'mouse') look?.(e); }} onPointerLeave={ev => { if (ev.pointerType === 'mouse') look?.(null); }} onFocus={() => look?.(e)}>
             {!hide && <><small>{e.z}</small><b>{e.symbol}</b></>}
           </button>
         );
@@ -70,6 +100,9 @@ export function TableCard({ q, prompt, done, auto, onDone, onNext }: { q: TableQ
   const [open, setOpen] = useState(true);
   const [answered, setAnswered] = useState(false); // false with done = Autoplay showing the answer
   const one = q.answer.length === 1;
+  // Once answered, the table is a reference: hover to look, tap or click to keep an element's card up.
+  const [kept, setKept] = useState<Element | null>(null), [over, setOver] = useState<Element | null>(null);
+  const shown = over ?? kept ?? BY_SYMBOL.get(q.answer[0])!;
   const score = tableScore(q, picked), grade = recallGrade(score.net, score.total);
   const press = (e: Element, on?: boolean) => setPicked(was => {
     const next = new Set(one ? [] : was);
@@ -95,23 +128,24 @@ export function TableCard({ q, prompt, done, auto, onDone, onNext }: { q: TableQ
     <div className="pt-card" onClick={e => e.stopPropagation()}>
       <p className="cloze front"><Rich before={prompt} /></p>
       {done && <p className="recall-score">{result}<br /><span className="muted">{names}</span></p>}
+      {done && <ElementInfo e={shown} />}
       <button type="button" className={'btn' + (done ? ' small ghost' : ' primary')} onClick={() => setOpen(true)}><Icon name="layers" size={16} /> {done ? 'See it on the table' : 'Open the periodic table'}</button>
       {open && (
         <Sheet label="Periodic table question" onClose={() => setOpen(false)}>
-          <header className="pt-head">
-            <div className="pt-q">
-              <b><Rich before={prompt} /></b>
-              <small aria-live="polite">{done ? result : one ? 'Tap one element' : `Tap or drag to select · ${picked.size} selected`}</small>
-              {done && <small className="pt-names">{names}</small>}
-            </div>
-            {!done && !auto && <>
+          <TopCard meta={<><span>Periodic table</span><span aria-live="polite">{done ? null : one ? 'Tap one element' : `${picked.size} selected`}</span></>} onClose={() => setOpen(false)}>
+            <p className="cloze front"><Rich before={prompt} /></p>
+            {done ? <>
+              <p className="pt-result" aria-live="polite">{result}<span className="muted"> · {names}</span></p>
+              <ElementInfo e={shown} />
+              <div className="pt-actions"><small className="muted">Hover or tap any element to read about it</small>
+                {!auto && answered && <button type="button" className="btn small primary" onClick={onNext}>Next</button>}</div>
+            </> : !auto && <div className="pt-actions">
+              <small className="muted">{one ? '' : 'Tap, or drag across several'}</small>
               {!one && <button type="button" className="btn small ghost" disabled={!picked.size} onClick={() => setPicked(new Set())}>Clear</button>}
               <button type="button" className="btn small primary" disabled={!picked.size} onClick={submit}>Submit</button>
-            </>}
-            {done && !auto && answered && <button type="button" className="btn small primary" onClick={onNext}>Next</button>}
-            <button type="button" className="pt-x" aria-label="Close the table" onClick={() => setOpen(false)}><Icon name="x" size={18} /></button>
-          </header>
-          <Grid cls={cls} blank={q.blank && !done ? () => true : undefined} press={done || auto ? undefined : press} pressed={e => picked.has(e.symbol)} />
+            </div>}
+          </TopCard>
+          <Grid cls={e => cls(e) + (done && shown === e ? ' picked-ring' : '')} blank={q.blank && !done ? () => true : undefined} press={done ? e => setKept(e) : auto ? undefined : press} pressed={done ? undefined : e => picked.has(e.symbol)} look={done ? setOver : undefined} />
           {done && answered && <p className="pt-key"><span className="right">Right</span><span className="wrong">Wrong</span><span className="missed">Missed</span></p>}
         </Sheet>
       )}
@@ -122,7 +156,8 @@ export function TableCard({ q, prompt, done, auto, onDone, onNext }: { q: TableQ
 /** The chart to explore, on the Science page: colored by family, tap an element to read about it. */
 export function PeriodicPanel({ count, onQuiz }: { count: number; onQuiz: () => void }) {
   const [open, setOpen] = useState(false);
-  const [pick, setPick] = useState<Element | null>(null);
+  const [pick, setPick] = useState<Element | null>(null), [over, setOver] = useState<Element | null>(null);
+  const shown = over ?? pick;
   const [only, setOnly] = useState<Family | null>(null);
   return (
     <div className="pt-panel">
@@ -133,15 +168,11 @@ export function PeriodicPanel({ count, onQuiz }: { count: number; onQuiz: () => 
       {count > 0 && <button type="button" className="btn small" onClick={onQuiz}><Icon name="target" size={15} /> Quiz me on the table</button>}
       {open && (
         <Sheet label="Periodic table" onClose={() => setOpen(false)}>
-          <header className="pt-head">
-            <div className="pt-q">
-              <b>{pick ? `${pick.name} (${pick.symbol})` : 'Periodic table'}</b>
-              <small aria-live="polite">{pick ? <>Number {pick.z} · {FAMILY_NAME[pick.family]} · period {pick.period}{pick.group ? `, group ${pick.group}` : ''} · <a href={'https://en.wikipedia.org/wiki/' + (pick.symbol === 'Hg' ? 'Mercury_(element)' : pick.name)} target="_blank" rel="noreferrer">Wikipedia ↗</a></> : 'Tap an element, or a family below'}</small>
-            </div>
-            {count > 0 && <button type="button" className="btn small primary" onClick={() => { setOpen(false); onQuiz(); }}>Quiz me</button>}
-            <button type="button" className="pt-x" aria-label="Close the table" onClick={() => setOpen(false)}><Icon name="x" size={18} /></button>
-          </header>
-          <Grid cls={e => `fam-${e.family}${only && only !== e.family ? ' faded' : ''}${pick === e ? ' picked-ring' : ''}`} press={e => setPick(e)} />
+          <TopCard meta={<span>Periodic table</span>} onClose={() => setOpen(false)}>
+            {shown ? <ElementInfo e={shown} /> : <p className="muted">Hover or tap an element to read about it, or pick a family below.</p>}
+            {count > 0 && <div className="pt-actions"><span /><button type="button" className="btn small primary" onClick={() => { setOpen(false); onQuiz(); }}>Quiz me</button></div>}
+          </TopCard>
+          <Grid cls={e => `fam-${e.family}${only && only !== e.family ? ' faded' : ''}${shown === e ? ' picked-ring' : ''}`} press={e => setPick(e)} look={setOver} />
           <p className="pt-key">{(Object.keys(FAMILY_NAME) as Family[]).map(f => <button key={f} type="button" className={'fam-' + f + (only === f ? ' on' : '')} aria-pressed={only === f} onClick={() => setOnly(only === f ? null : f)}>{FAMILY_NAME[f]}</button>)}</p>
         </Sheet>
       )}
