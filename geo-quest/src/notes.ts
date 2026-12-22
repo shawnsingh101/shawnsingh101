@@ -11,6 +11,7 @@ import { bureauOf, bureauAnswer } from './bureaus';
 import { membership, memberCount } from './memberships';
 import { parseHand, answerFor } from './blackjack';
 import { lookup as granthPlace } from './sggs';
+import { parseTable, BY_SYMBOL, type TableQ } from './elements';
 
 export interface NoteCard {
   pre: string; answer: string; post: string;  // cloze: "pre [answer] post"; front/back: pre = front, answer = back
@@ -19,6 +20,7 @@ export interface NoteCard {
   hint?: string;                               // what the blank says before you flip: {{Milan|what city?}} → "what city?"
   parts?: (string | { answer: string; hint?: string })[]; // a grouped cloze ({{c1::…}}): the sentence with several blanks
   strata?: string;                             // "[strata: Phanerozoic]": a geologic time card showing the unit's blocks (src/geotime.ts)
+  table?: TableQ;                              // "[table: He Ne Ar]": answered by selecting elements on the periodic table (src/elements.ts)
   budget?: string;                             // "[budget: spending]": the federal budget as blocks, names blank (src/budget.ts)
   form1040?: string;                           // "[1040: 11a]": a line of Form 1040 with the example household's numbers, its name blank (src/form1040.ts)
   also?: string[];                             // an "also in: Philadelphia" line after it: the card is also in that deck
@@ -275,6 +277,9 @@ export function parseDeck(file: string, text: string): Deck {
     // "[practice] Ask for a name and greet it": a practice card (its code blocks follow).
     const prac = /^\[practice\]\s*(.+)$/i.exec(t);
     if (prac) { add({ pre: prac[1], answer: 'its solution', post: '', front: false, practice: { starter: '', cases: [], check: '', solution: '' } }, 'practice:' + prac[1]); continue; }
+    // "[table: He Ne Ar | also: Og] Select the noble gases.": answered on the periodic table.
+    const pt = /^\[table:\s*([^\]]+)\]\s*(.+)$/i.exec(t);
+    if (pt) { const { unknown, ...q } = parseTable(pt[1]); if (q.answer.length && !unknown.length) add({ pre: pt[2], answer: q.answer.map(x => BY_SYMBOL.get(x)!.name).join(', '), post: '', front: true, table: q }, 'table:' + pt[2]); continue; }
     // "[strata: Mesozoic]": a time-scale card drawn from src/geotime.ts (the unit's place and its blank parts).
     const st = /^\[strata:\s*([^\]]+)\]\s*(.*)$/i.exec(t);
     if (st) { add({ pre: st[2] || `The parts of the ${st[1]}, oldest at the bottom`, answer: st[1], post: '', front: true, strata: st[1].trim() }, 'strata:' + st[1]); continue; }

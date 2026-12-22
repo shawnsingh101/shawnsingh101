@@ -15,6 +15,8 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
+**Periodic table** (owner request 2026-12-22; v1.185.0, not yet reviewed): explore chart on the Science page (`src/components/PeriodicTable.tsx`, data in `src/elements.ts`) and `[table: …]` cards in `decks/Science/Chemistry/` (8 decks, under the Chemistry banner; partial credit = right picks minus wrong). A phone held upright shows the table turned sideways. NEXT: owner to try the drag on a real phone; more questions or a timed "name them all" mode if wanted.
+
 **Tree and list consistency pass** (owner request 2026-12-20; v1.182.0, not yet reviewed): skill-tree bands are now built from the list's own folders to any depth (deepest folder names the band, single-child parents go in the small print, History's shelves unchanged), so Permitting and the grid / United States (AI policy) match the list and American history › History of the United States › By place › New Jersey / New York / Pennsylvania nests as asked (New Jersey moved into its own folder; `idpath:` keeps its progress). Presidents now sit inside History of the United States instead of a second American history band. Art › Where to see it: museums merged by Wikipedia page (Louvre), each shows city and country (`Group.sub`). Life: folders renamed Kingdom Animalia / Class Mammalia / Class Reptilia (`idpath:` keeps progress). Tap a bubble or tile › Change photo (`src/nodePhotos.ts`, `PhotoEditor.tsx`). NEXT: owner to look at the trees; covers the owner set on old band names (Energy, Technology) start from the default picture; nothing else open.
 
 **History › Prehistory** (owner request 2026-12-20; v1.180-1.181): new shelf `Prehistory` (first in `HISTORY_SHELVES`) holding folder `decks/History/Human prehistory/` (7 decks: what prehistory is, Palaeolithic, Mesolithic, Neolithic, Chalcolithic, Bronze Age, Iron Age; outline from Wikipedia Prehistory; cover is the Altamira bison). v1.181 added ~340 pictures across History by exact Wikipedia title match (pageimages), pruned by hand. Next: a second photo pass for the ~1,000 still-bare cards (concepts, events, names the title match missed); Commons API rate limits this sandbox, English Wikipedia pageimages in batches of 40 works. A cloze-targeting rule (anchor concept, 1-3 words, why/how over trivia) is waiting on the owner's extra notes before it goes into GUIDELINES.md.
@@ -247,8 +249,7 @@ collections from the app, reorder or delete cards, Browse for geography places (
 | 2 | **Practice mode, part 2**: math and statistics | Numbers that change each time, worked steps |
 | 3 | **Quotes** | Fill in the key words; quote ↔ who said it |
 | 4 | **Astronomy star chart** | Constellations on the map engine |
-| 5 | **Periodic table** | An interactive chart like the time scale |
-| 6 | **Finance** | Linked to coursework and the Dashboard |
+| 5 | **Finance** | Linked to coursework and the Dashboard |
 
 Ideas for later: movies, political science, international relations, AI, languages, jazz recordings (1926 recordings
 are free from 1 January 2027), holidays (Thanksgiving first), put-in-order cards, wine regions and grapes.

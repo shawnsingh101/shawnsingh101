@@ -43,6 +43,7 @@ import { Inset } from './Inset';
 import { Related } from './Related';
 import { commonsUrl } from '../data';
 import { StrataCard } from './GeoTime';
+import { TableCard } from './PeriodicTable';
 import { BudgetCard } from './Budget';
 import { Form1040Card } from './Form1040';
 import { PlaceSheet } from '../views/Atlas';
@@ -207,7 +208,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
   // already a button, link, picture, map or text box keeps its own job, so this only catches taps that would otherwise do nothing.
   const halfTap = (e: import('react').MouseEvent<HTMLDivElement>) => {
     if (!revealed || !f || f.mode !== 'reveal' || !pv || auto || peek || away || editing || sheet || lesson) return;
-    if (f.recall && recallG !== null) return; // a parts card has one "Next" button instead
+    if (f.table || (f.recall && recallG !== null)) return; // parts and table cards have one "Next" button instead
     if (f.practice || tapResult) return;
     if (!window.matchMedia('(pointer: coarse)').matches) return; // phones and tablets only; a mouse user has the buttons and keys
     if ((e.target as HTMLElement).closest('button, a, input, textarea, select, summary, label, img, svg, canvas, [role="button"], [role="dialog"], .gallery, .lightbox, .study-top, .study-map, .grades, kbd')) return;
@@ -230,7 +231,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
       }
       // Typing in a practice card's editor is typing, not a shortcut; and a practice card flips by passing (or giving up).
       if ((e.target as HTMLElement | null)?.closest?.('textarea, input')) return;
-      if (!revealed && (f.practice || (f.recall && !auto))) return; // a parts card handles its own keys until every part is checked
+      if (!revealed && (f.practice || ((f.recall || f.table) && !auto))) return; // a parts card handles its own keys until every part is checked
       if (!revealed && (e.key === ' ' || e.key === 'Enter') && f.mode === 'reveal') { e.preventDefault(); reveal(); }
       else if (!revealed && (e.key === ' ' || e.key === 'Enter') && f.mode === 'tap') { e.preventDefault(); dontKnow(); }
       // 1 Again · 2 Hard · 3 Good · 4 Easy (space = Good), like Anki. A missed map tap can only be "Again".
@@ -511,7 +512,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
           : <div className="side-placeholder"><Icon name="image" size={28} /><span>The picture shows when you flip the card</span></div>}
       </div>}
       <div className="card-wrap">
-        <article className={'card' + (revealed ? ' revealed' : '')} onClick={() => f.mode === 'reveal' && !f.practice && !f.recall && reveal()}>
+        <article className={'card' + (revealed ? ' revealed' : '')} onClick={() => f.mode === 'reveal' && !f.practice && !f.recall && !f.table && reveal()}>
           <div className="card-meta">
             {quiz ? <span>{quiz.title}</span> : <span>{group?.name}</span>}<span>{item.ref.kind === 'note' ? c.name : (c.building && item.ref.kind === 'artMaker' ? 'Who designed it?' : c.book && item.ref.kind === 'artMaker' ? 'Who wrote it?' : KIND_LABEL[item.ref.kind])}</span>{item.isNew && <span className="new">new</span>}
           </div>
@@ -530,6 +531,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
           {f.members && <MemberMap ds={ds} code={f.members.code} whose={f.members.whose} revealed={revealed} />}
           {f.recall && auto ? <AutoRecall r={f.recall} prompt={f.pre} shown={Math.max(0, step)} />
           : f.recall ? <RecallCard key={item.ref.id + ':' + done} r={f.recall} prompt={f.pre} done={revealed} onDone={(got, n) => { setRecallG(recallGrade(got, n)); reveal(); }} />
+          : f.table ? <TableCard key={item.ref.id + ':' + done} q={f.table} prompt={f.pre} done={revealed} auto={auto} onDone={g => { setRecallG(g); setRevealed(true); }} onNext={() => next(recallG!)} />
           : f.practice ? <PracticeCard key={item.ref.id} p={f.practice} prompt={f.pre} revealed={revealed} onDone={reveal} />
           : f.code?.text.includes('\u0000') ? <>
             <p className="cloze front"><Rich before={f.pre} /></p>
@@ -594,19 +596,19 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
           {revealed && <Related ds={ds} place={c} onOpen={setSheet} />}
           {!sidePic && revealed && s.pictures && f.picture && !f.promptPicture && <Picture {...f.picture} />}
           {revealed && !f.picture && c.flag && c.layer !== 'note' && !f.promptFlag && !f.answerFlag && s.pictures && <div className="mini-flag"><Flag file={c.flag} name={c.name} size={160} /></div>}
-          {!revealed && f.mode === 'reveal' && !f.practice && !f.recall && <p className="hint">{flipped ? 'Picture where it is, then tap the card to see it on the map' : 'Tap the card to reveal'}<span className="kbd-only"> (or press space)</span></p>}
+          {!revealed && f.mode === 'reveal' && !f.practice && !f.recall && !f.table && <p className="hint">{flipped ? 'Picture where it is, then tap the card to see it on the map' : 'Tap the card to reveal'}<span className="kbd-only"> (or press space)</span></p>}
           {!revealed && f.mode === 'tap' && <div className="tap-hint">
             <p className="hint">Tap the right place on the map{regionIds.length > 1 ? ` — zoomed to ${group?.name}` : ''}</p>
             <button className="btn small" onClick={e => { e.stopPropagation(); dontKnow(); }}>I don't know<kbd className="kbd-only">space</kbd></button>
           </div>}
         </article>
 
-        {revealed && f.recall && recallG !== null && pv && (
+        {revealed && (f.recall || f.table) && recallG !== null && pv && (
           <div className="grades">
             <button className={'grade full g' + recallG} onClick={() => next(recallG)}><b>Next · {RECALL_LABEL[recallG]}</b>{showIntervals && <small>see it again in {pv[recallG]}</small>}<kbd>space</kbd></button>
           </div>
         )}
-        {revealed && !(f.recall && recallG !== null) && f.mode === 'reveal' && (!quiz || pv) && pv && (!auto || !f.recall || !durs || step >= durs.length - 1) && (
+        {revealed && !((f.recall || f.table) && recallG !== null) && f.mode === 'reveal' && (!quiz || pv) && pv && (!auto || !f.recall || !durs || step >= durs.length - 1) && (
           <div className="grades">
             {([[Rating.Again, 'Again'], [Rating.Hard, 'Hard'], [Rating.Good, 'Good'], [Rating.Easy, 'Easy']] as [Grade, string][]).map(([g, label]) => (
               <button key={g} className={'grade g' + g} onClick={() => next(g)}><b>{label}</b>{showIntervals && <small>{pv[g]}</small>}<kbd>{g === Rating.Good ? '3 · space' : g}</kbd></button>

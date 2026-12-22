@@ -357,6 +357,7 @@ export interface CardFace {
   asOf?: string;                           // "November 2026": a live topic's card about how things stand now
   picture2?: { file: string; caption: string; prompt: boolean }; // a second picture: with the question (a fossil), or after it (a range map)
   lineage?: { steps: Step[]; label: string }; // shown with the answer: the animal's place in the tree, or the dinosaur's in time
+  table?: import('./elements').TableQ; // a periodic table card: answered by selecting elements
   strata?: string;         // a geologic time card: the unit's place in the time scale and its (blank) parts
   budget?: string;         // a federal budget card: the blocks sized by dollars, names blank (src/budget.ts)
   form1040?: string;       // a Form 1040 line with the example household's numbers, its name blank (src/form1040.ts)
@@ -405,6 +406,7 @@ function rawFace(ref: CardRef): CardFace {
   if (ref.kind === 'note' && c.card) {
     // Note decks: a cloze ("Equal parts {{gin}}, Campari…") or a front :: back card.
     const n = c.card;
+    if (n.table) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, table: n.table };
     if (n.strata) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, strata: n.strata };
     if (n.form1040) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, form1040: n.form1040, link: n.link, asOf: n.asOf };
     if (n.budget) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, budget: n.budget, link: n.link, asOf: n.asOf };
