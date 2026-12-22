@@ -186,15 +186,13 @@ export function factsOf(e: Element): Facts {
   return { wiki: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(r.wiki.replace(/ /g, '_')), image: e.z <= 100 ? r.image : undefined, origin, use, symbolFrom: SYMBOL_FROM[e.symbol], rows: rows.filter(x => x[1]) };
 }
 
-/** A periodic table question: the elements to select, ones that are fine either way (the family's edge is debated), and
- *  whether the table is shown blank (the question is where the element sits). */
-export interface TableQ { answer: string[]; also: string[]; blank: boolean }
+/** A periodic table question: the elements to select, and ones that are fine either way (the family's edge is debated). */
+export interface TableQ { answer: string[]; also: string[] }
 
-/** "He Ne Ar | also: Og | blank" (the inside of a [table: …] card). Returns any symbols it doesn't know, for the audit. */
+/** "He Ne Ar | also: Og" (the inside of a [table: …] card). Returns any symbols it doesn't know, for the audit. */
 export function parseTable(spec: string): TableQ & { unknown: string[] } {
-  const q: TableQ & { unknown: string[] } = { answer: [], also: [], blank: false, unknown: [] };
+  const q: TableQ & { unknown: string[] } = { answer: [], also: [], unknown: [] };
   for (const part of spec.split('|').map(x => x.trim())) {
-    if (part === 'blank') { q.blank = true; continue; }
     const also = /^also:/i.test(part);
     for (const s of part.replace(/^also:/i, '').split(/[\s,]+/).filter(Boolean)) (BY_SYMBOL.has(s) ? (also ? q.also : q.answer) : q.unknown).push(s);
   }

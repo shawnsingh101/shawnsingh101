@@ -22,7 +22,7 @@ function Sheet({ label, onClose, children }: { label: string; onClose: () => voi
   return createPortal(<div className="pt-sheet" role="dialog" aria-modal="true" aria-label={label} onClick={e => e.stopPropagation()}><div className="pt-page">{children}</div></div>, document.body);
 }
 
-interface GridProps { cls: (e: Element) => string; blank?: (e: Element) => boolean; press?: (e: Element, on?: boolean) => void; pressed?: (e: Element) => boolean; look?: (e: Element | null) => void }
+interface GridProps { cls: (e: Element) => string; press?: (e: Element, on?: boolean) => void; pressed?: (e: Element) => boolean; look?: (e: Element | null) => void }
 
 /** One element's card: picture, names, a few facts and its article. */
 function ElementInfo({ e }: { e: Element }) {
@@ -44,15 +44,18 @@ function ElementInfo({ e }: { e: Element }) {
 /** The card above the table, in the same style as every other card. */
 function TopCard({ meta, onClose, children }: { meta: ReactNode; onClose: () => void; children: ReactNode }) {
   return (
-    <article className="card pt-top">
-      <div className="card-meta">{meta}</div>
-      <button type="button" className="pt-x" aria-label="Close the table" onClick={onClose}><Icon name="x" size={16} /></button>
-      {children}
-    </article>
+    // The card sits in a space of fixed height: it grows and shrinks inside it, and the table below never moves.
+    <div className="pt-slot">
+      <article className="card pt-top">
+        <div className="card-meta">{meta}</div>
+        <button type="button" className="pt-x" aria-label="Close the table" onClick={onClose}><Icon name="x" size={16} /></button>
+        {children}
+      </article>
+    </div>
   );
 }
 
-function Grid({ cls, blank, press, pressed, look }: GridProps) {
+function Grid({ cls, press, pressed, look }: GridProps) {
   // A drag selects (or, starting on a selected element, clears) everything it crosses.
   const drag = useRef<{ on: boolean; x: number; y: number; seen: Set<string> } | null>(null);
   const at = (x: number, y: number) => BY_SYMBOL.get(document.elementFromPoint(x, y)?.closest<HTMLElement>('[data-el]')?.dataset.el ?? '');
@@ -74,21 +77,21 @@ function Grid({ cls, blank, press, pressed, look }: GridProps) {
         for (let i = 1; i <= n; i++) visit(at(d.x + (ev.clientX - d.x) * i / n, d.y + (ev.clientY - d.y) * i / n));
         d.x = ev.clientX; d.y = ev.clientY;
       }}
-      onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }}>
-      {ELEMENTS.map(e => {
-        const hide = blank?.(e);
-        return (
-          <button key={e.symbol} type="button" data-el={e.symbol} data-sfx="none" className={'pt-cell ' + cls(e)} style={{ gridColumn: e.col, gridRow: e.row }}
-            aria-pressed={pressed ? pressed(e) : undefined} aria-label={hide ? `${e.group ? 'Group ' + e.group + ', period ' + e.period : 'Lower row ' + e.period + ', place ' + (e.col - 2)}` : e.name}
+      onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }}
+      onPointerLeave={ev => { if (ev.pointerType === 'mouse') look?.(null); }}>
+      {Array.from({ length: 18 }, (_, i) => <span key={'g' + i} className="pt-num" title={`Group ${i + 1}`} style={{ gridColumn: i + 2, gridRow: 1 }}>{i + 1}</span>)}
+      {Array.from({ length: 7 }, (_, i) => <span key={'p' + i} className="pt-num" title={`Period ${i + 1}`} style={{ gridColumn: 1, gridRow: i + 2 }}>{i + 1}</span>)}
+      {ELEMENTS.map(e => (
+          <button key={e.symbol} type="button" data-el={e.symbol} data-sfx="none" className={'pt-cell ' + cls(e)} style={{ gridColumn: e.col + 1, gridRow: e.row + 1 }}
+            aria-pressed={pressed ? pressed(e) : undefined} aria-label={e.name}
             // Pointer presses are handled above; this is the keyboard (Enter or space on a focused cell).
             onClick={ev => { if (ev.detail === 0) press?.(e, !pressed?.(e)); }}
-            onPointerEnter={ev => { if (ev.pointerType === 'mouse') look?.(e); }} onPointerLeave={ev => { if (ev.pointerType === 'mouse') look?.(null); }} onFocus={() => look?.(e)}>
-            {!hide && <><small>{e.z}</small><b>{e.symbol}</b></>}
+            onPointerEnter={ev => { if (ev.pointerType === 'mouse') look?.(e); }} onFocus={() => look?.(e)}>
+            <small>{e.z}</small><b>{e.symbol}</b>
           </button>
-        );
-      })}
-      <span className="pt-gap" style={{ gridColumn: 3, gridRow: 6 }}>57–71</span>
-      <span className="pt-gap" style={{ gridColumn: 3, gridRow: 7 }}>89–103</span>
+      ))}
+      <span className="pt-gap" style={{ gridColumn: 4, gridRow: 7 }}>57–71</span>
+      <span className="pt-gap" style={{ gridColumn: 4, gridRow: 8 }}>89–103</span>
     </div>
   );
 }
@@ -149,8 +152,8 @@ export function TableCard({ q, prompt, done, auto, onDone, onNext }: { q: TableQ
               <button type="button" className="btn small primary" disabled={!picked.size} onClick={submit}>Submit</button>
             </div>}
           </TopCard>
-          <Grid cls={e => cls(e) + (done && shown === e ? ' picked-ring' : '')} blank={q.blank && !done ? () => true : undefined} press={done ? keep : auto ? undefined : press} pressed={done ? undefined : e => picked.has(e.symbol)} look={done ? setOver : undefined} />
-          {done && answered && <p className="pt-key"><span className="right">Right</span><span className="wrong">Wrong</span><span className="missed">Missed</span></p>}
+          <Grid cls={e => cls(e) + (done && shown === e ? ' picked-ring' : '')} press={done ? keep : auto ? undefined : press} pressed={done ? undefined : e => picked.has(e.symbol)} look={done ? setOver : undefined} />
+          {<p className="pt-key" style={done && answered ? undefined : { visibility: 'hidden' }}><span className="right">Right</span><span className="wrong">Wrong</span><span className="missed">Missed</span></p>}
         </Sheet>
       )}
     </div>
