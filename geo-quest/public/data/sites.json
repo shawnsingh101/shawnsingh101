@@ -941,6 +941,38 @@
    "admin1": "North Rhine-Westphalia"
   },
   {
+   "id": "Q35045",
+   "layer": "site",
+   "name": "Potosí",
+   "group": "u-icons",
+   "lon": -65.753,
+   "lat": -19.589,
+   "image": "Vista de la Villa Imperial de Potosí.jpg",
+   "wiki": "Potosí",
+   "whsId": "420",
+   "country": "Q750",
+   "countryName": "Bolivia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #420 · Potosí Department, Bolivia",
+   "native": [
+    {
+     "name": "Putusi",
+     "lang": "Aymara",
+     "code": "ay"
+    },
+    {
+     "name": "Potosi",
+     "lang": "Guaraní",
+     "code": "gn"
+    }
+   ],
+   "admin1Ids": [
+    "Q238079"
+   ],
+   "admin1": "Potosí Department"
+  },
+  {
    "id": "Q172697",
    "layer": "site",
    "name": "Marquesas Islands",
@@ -986,38 +1018,6 @@
     "Q56345291"
    ],
    "admin1": "Keserwan-Jbeil Governorate"
-  },
-  {
-   "id": "Q35045",
-   "layer": "site",
-   "name": "Potosí",
-   "group": "u-icons",
-   "lon": -65.753,
-   "lat": -19.589,
-   "image": "Vista de la Villa Imperial de Potosí.jpg",
-   "wiki": "Potosí",
-   "whsId": "420",
-   "country": "Q750",
-   "countryName": "Bolivia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #420 · Potosí Department, Bolivia",
-   "native": [
-    {
-     "name": "Putusi",
-     "lang": "Aymara",
-     "code": "ay"
-    },
-    {
-     "name": "Potosi",
-     "lang": "Guaraní",
-     "code": "gn"
-    }
-   ],
-   "admin1Ids": [
-    "Q238079"
-   ],
-   "admin1": "Potosí Department"
   },
   {
    "id": "Q184427",
@@ -4866,6 +4866,26 @@
    ]
   },
   {
+   "id": "Q251999",
+   "layer": "site",
+   "name": "Uluṟu-Kata Tjuṯa National Park",
+   "group": "u-oc",
+   "lon": 130.986,
+   "lat": -25.322,
+   "image": "UluruClip3ArtC1941.jpg",
+   "wiki": "Uluṟu-Kata_Tjuṯa_National_Park",
+   "whsId": "447",
+   "country": "Q408",
+   "countryName": "Australia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #447 · Northern Territory, Australia",
+   "admin1Ids": [
+    "Q3235"
+   ],
+   "admin1": "Northern Territory"
+  },
+  {
    "id": "Q1130112",
    "layer": "site",
    "name": "Cradle of Humankind",
@@ -4954,26 +4974,6 @@
     "Q139907"
    ],
    "admin1": "Manawatū-Whanganui Region"
-  },
-  {
-   "id": "Q251999",
-   "layer": "site",
-   "name": "Uluṟu-Kata Tjuṯa National Park",
-   "group": "u-oc",
-   "lon": 130.986,
-   "lat": -25.322,
-   "image": "UluruClip3ArtC1941.jpg",
-   "wiki": "Uluṟu-Kata_Tjuṯa_National_Park",
-   "whsId": "447",
-   "country": "Q408",
-   "countryName": "Australia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #447 · Northern Territory, Australia",
-   "admin1Ids": [
-    "Q3235"
-   ],
-   "admin1": "Northern Territory"
   },
   {
    "id": "Q679568",
