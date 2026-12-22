@@ -42,7 +42,7 @@ related: Italy, Florence
 - **After a card**, a picture line, `native:`, `species:`, `also in:` or `> note` belong to that card only (all the cards
   made from that line). Under a heading, before any card, a picture / `native:` / `species:` apply to the whole topic.
 - **`- [table: He Ne Ar Kr Xe Rn | also: Og] Select the noble gases.`**: answered by selecting elements on the periodic table,
-  for full, partial or no credit. `also:` lists elements that count either way; `| blank` hides the symbols ("Where is iron?").
+  for full, partial or no credit. `also:` lists elements that count either way.
 - **`- [strata: Mesozoic] The periods of the Mesozoic era`**: a geologic time card (the era's place, its periods blank).
 - **`- front :: back`**: a question-and-answer card. **`:::`** makes cards in both directions.
 - **`> text`**: a note shown after the answer of the card above it.
