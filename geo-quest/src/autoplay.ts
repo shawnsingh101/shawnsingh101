@@ -19,7 +19,7 @@ export function autoSteps(f: CardFace, s: Pick<Settings, 'autoFront' | 'autoBack
     return [cap(front), ...parts.map(cap), Math.max(2.5, s.autoBack * 0.6)];
   }
   // Things drawn on the back take longer to take in.
-  const extra = (f.picture ? 1.5 : 0) + (f.map !== 'none' ? 2 : 0) + (f.lineup ? 4 : 0) + (f.lineage ? 2 : 0) + (f.strata || f.budget || f.form1040 ? 3 : 0)
+  const extra = (f.picture ? 1.5 : 0) + (f.map !== 'none' ? 2 : 0) + (f.lineup ? 4 : 0) + (f.lineage ? 2 : 0) + (f.table || f.strata || f.budget || f.form1040 ? 3 : 0)
     + (f.code && /^(flow|stack|org|graph|derive)$/.test(f.code.lang) ? 3 : 0) + (f.members ? 2 : 0);
   const back = s.autoBack + extra + WORD * Math.min(words(f.answer) + words(f.note) + (f.asOf ? 0 : 0), 80);
   return [cap(front), cap(back)];

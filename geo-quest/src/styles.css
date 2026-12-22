@@ -1741,3 +1741,44 @@ body { overflow-x: clip; }
 .band-mates-row { display: flex; flex-wrap: wrap; gap: .5rem .6rem; justify-content: center; }
 .band-mate svg, .band-next-wrap svg { overflow: visible; display: block; }
 .band-pick { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; align-items: center; }
+
+/* The periodic table (components/PeriodicTable.tsx) */
+.pt-sheet { position: fixed; inset: 0; z-index: 60; background: var(--bg); color: var(--ink); overflow: hidden; }
+.pt-page { width: 100vw; height: 100dvh; box-sizing: border-box; display: flex; flex-direction: column; gap: .4rem; padding: max(.5rem, env(safe-area-inset-top)) max(.6rem, env(safe-area-inset-right)) max(.5rem, env(safe-area-inset-bottom)) max(.6rem, env(safe-area-inset-left)); }
+/* A phone held upright: turn the whole page sideways so the 18 columns get the long edge. */
+@media (orientation: portrait) and (max-width: 700px) {
+  .pt-page { width: 100dvh; height: 100vw; transform-origin: top left; transform: translateX(100vw) rotate(90deg); padding: .5rem max(.6rem, env(safe-area-inset-bottom)) .5rem max(.6rem, env(safe-area-inset-top)); }
+}
+.pt-head { display: flex; align-items: center; gap: .5rem; }
+.pt-q { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
+.pt-q small { color: var(--muted); }
+.pt-q .pt-names { font-size: .72rem; max-height: 2.6em; overflow-y: auto; }
+.pt-x { flex: none; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.pt-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); grid-template-rows: repeat(7, minmax(0, 1fr)) .35fr repeat(2, minmax(0, 1fr)); gap: 2px; width: 100%; max-width: 1200px; max-height: 760px; margin: auto; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.pt-grid.pickable { touch-action: none; }
+.pt-cell { container-type: size; position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; overflow: hidden; padding: 0; margin: 0; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; transition: background .12s, border-color .12s, opacity .2s; }
+.pt-cell b { font-size: min(44cqh, 46cqw); line-height: 1; margin-top: 12cqh; }
+.pt-cell small { position: absolute; top: 5cqh; left: 8cqw; font-size: min(22cqh, 24cqw); line-height: 1; color: var(--muted); }
+.pt-gap { display: grid; place-items: center; font-size: .6rem; color: var(--muted); }
+.pt-cell.picked { background: #2f6fde; border-color: #2f6fde; color: #fff; }
+.pt-cell.right, .pt-key .right { background: var(--right); border-color: var(--right); color: #fff; }
+.pt-cell.wrong, .pt-key .wrong { background: var(--wrong); border-color: var(--wrong); color: #fff; }
+.pt-cell.missed, .pt-key .missed { background: color-mix(in srgb, var(--gold) 30%, var(--surface)); border: 2px dashed var(--gold); }
+.pt-cell.either { background: color-mix(in srgb, var(--right) 25%, var(--surface)); }
+.pt-cell.picked small, .pt-cell.right small, .pt-cell.wrong small { color: #fff; }
+.pt-cell.faded { opacity: .35; }
+.pt-cell.picked-ring { outline: 3px solid var(--ink); outline-offset: -1px; }
+.fam-alkali { --fam: #e8664a; } .fam-alkaline { --fam: #e8a23c; } .fam-transition { --fam: #5b8def; } .fam-post { --fam: #4fa3a5; } .fam-metalloid { --fam: #7aa94f; }
+.fam-nonmetal { --fam: #2f9e7a; } .fam-halogen { --fam: #b56bc9; } .fam-noble { --fam: #7c6fd6; } .fam-lanthanide { --fam: #d46a92; } .fam-actinide { --fam: #a9745b; } .fam-unknown { --fam: #8a909e; }
+.pt-cell[class*="fam-"] { background: color-mix(in srgb, var(--fam) 28%, var(--surface)); border-color: color-mix(in srgb, var(--fam) 45%, var(--surface)); }
+.pt-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; margin: 0; font-size: .72rem; }
+.pt-key > * { padding: .1rem .55rem; border-radius: 99px; border: 1px solid transparent; }
+.pt-key button { font: inherit; color: var(--ink); cursor: pointer; background: color-mix(in srgb, var(--fam) 28%, var(--surface)); }
+.pt-key button.on { border-color: var(--ink); }
+.pt-card .btn { margin-top: .4rem; }
+.pt-panel { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .6rem 0 1rem; }
+.pt-launch { flex: 1 1 260px; display: flex; align-items: center; gap: .9rem; text-align: left; padding: .8rem 1rem; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
+.pt-launch > span:last-child { display: flex; flex-direction: column; }
+.pt-launch small { color: var(--muted); }
+.pt-mini { flex: none; display: grid; grid-template-columns: repeat(18, 4px); grid-template-rows: repeat(7, 4px) 2px repeat(2, 4px); gap: 1px; }
+.pt-mini i { background: var(--fam); border-radius: 1px; }

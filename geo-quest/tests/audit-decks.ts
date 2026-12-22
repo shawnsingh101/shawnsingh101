@@ -8,6 +8,7 @@ import { parseFlow } from '../src/flow';
 import { parseGraph } from '../src/graph';
 import katex from 'katex';
 import { parseEquations } from '../src/equations';
+import { parseTable } from '../src/elements';
 import { geotimeDeck, epochDeck } from '../src/geotime';
 import { budgetDeck } from '../src/budget';
 import { aiLab, aiModel } from '../src/aimodels';
@@ -50,6 +51,8 @@ for (const d of defs) {
   if (!d.symbols.length) issues.push(`EQUATION no symbols: ${d.name}`);
 }
 for (const { f, d } of decks) {
+  // A [table: …] line with a symbol that doesn't exist is skipped by the app, so name it here.
+  for (const m of files.find(x => x[0] === f)![1].matchAll(/^\s*- \[table:\s*([^\]]+)\]/gim)) { const t = parseTable(m[1]); if (t.unknown.length || !t.answer.length) issues.push(`TABLE ${f}: ${t.unknown.length ? 'unknown element ' + t.unknown.join(' ') : 'no elements'} in [table: ${m[1]}]`); }
   // Edit a card opens the card's own line: every card must know it, and it must be a bullet.
   const src = files.find(x => x[0] === f)![1].split('\n');
   for (const { card: c } of d.cards) if (!c.line || !/^\s*[-*]\s/.test(src[c.line - 1] ?? '')) issues.push(`LINE ${f}: "${c.pre.slice(0, 50)}" points at line ${c.line}: "${(src[(c.line ?? 1) - 1] ?? '').slice(0, 50)}"`);
@@ -82,7 +85,7 @@ for (const { f, d } of decks) {
     if (c.lineup) { const lab = aiLab(c.lineup.lab); if (!lab) issues.push(`LINEUP ${f}: no lab "${c.lineup.lab}" in src/aimodels.ts`); else if (!aiModel(lab, c.lineup.model)) issues.push(`LINEUP ${f}: ${lab.name} has no model "${c.lineup.model}" in src/aimodels.ts`); }
     if (c.form1040 && !c.answer) issues.push(`1040 ${f}: line ${c.form1040} has no "fill" (how to fill it in) in src/form1040.ts`);
     if (c.budget && !c.answer) issues.push(`BUDGET ${f}: no budget picture "${c.budget}" (src/budget.ts BUDGET_CARDS)`);
-    if (c.front && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand && !c.granth) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
+    if (c.front && !c.table && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand && !c.granth) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
     // The question must not give the answer away: an acronym answer followed by its spelled-out name, "{{DNS}} (Domain
     // Name System)", or the answer written out elsewhere on the card. The expansion belongs in the answer, shown on the flip.
     if (!c.front && !c.practice && !c.parts) {
