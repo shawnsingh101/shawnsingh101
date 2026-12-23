@@ -2,7 +2,7 @@
 title: Russo-Ukrainian war
 era: Contemporary
 follows: Russo-Ukrainian war (2022–present); Peace negotiations in the Russo-Ukrainian war (2022–present)
-checked: 2026-12-16
+checked: 2026-12-23
 ---
 The war Russia began against Ukraine in 2014, and its full-scale invasion of 24 February 2022: the largest and deadliest war in Europe since World War II. A live topic: every Wednesday the Wikipedia articles it follows are checked, and new cards or updates to the "as of" cards are suggested. Written from Wikipedia, November 2026.
 

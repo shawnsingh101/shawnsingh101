@@ -2,7 +2,7 @@
 title: Who's in it? The membership map
 icon: map
 follows: Member states of NATO; Member state of the European Union; BRICS; OPEC; ASEAN
-checked: 2026-11-28
+checked: 2026-12-23
 ---
 The world's clubs on the map: picture who belongs to NATO, the EU, BRICS, OPEC and the rest, then see them light up; or see a group lit up and name it. Membership changes (Sweden joined NATO in 2024, Indonesia BRICS in 2025, Bulgaria the euro in 2026), so these cards carry a date and the member lists are checked every Wednesday.
 

@@ -1,7 +1,7 @@
 ---
 title: Google DeepMind's models
 follows: Gemini (language model); Google DeepMind
-checked: 2026-12-12
+checked: 2026-12-23
 ---
 The milestone models of Google and Google DeepMind, from BERT to the Gemini 4 line: what each one made possible. Flip a card to see the whole lineup with that model lit. Not every version is here, only the ones that moved the frontier. Dates before 2026 are from Google's announcements; the newest models rest on Google's own 2026 posts and press reports.
 

@@ -5,7 +5,7 @@ cap: 802, 803, 806, 801, 709, 705, 2102
 crs: Energy; Environmental Protection; Public Lands and Natural Resources; Native Americans
 icon: sliders
 follows: Bipartisan American Affordability and Jobs Act of 2026
-checked: 2026-12-10
+checked: 2026-12-23
 ---
 The strongest case each side makes about the 2026 permitting law (BAAJA), attributed to who makes it, with the evidence each cites and the other side's reply. Neither side's claims about the future are established; the law is days old.
 

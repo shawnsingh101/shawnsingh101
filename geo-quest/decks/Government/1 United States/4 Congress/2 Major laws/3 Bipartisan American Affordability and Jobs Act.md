@@ -4,7 +4,7 @@ cap: 802, 803, 806, 801, 709, 705, 2102, 2103, 107
 crs: Energy; Environmental Protection; Public Lands and Natural Resources; Native Americans; Taxation
 icon: flag
 follows: Bipartisan American Affordability and Jobs Act of 2026
-checked: 2026-12-10
+checked: 2026-12-23
 ---
 The permitting law signed December 3, 2026, broken down in the same format as every bill here: what it does, how it passed, title by title, money by area, the CBO score, and the arguments. The debate behind it is in Policy › Energy › Permitting and the grid.
 

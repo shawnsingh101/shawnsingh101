@@ -4,7 +4,7 @@ cap: 1600, 1608, 1606, 1602
 crs: Armed Forces and National Security
 icon: flag
 follows: National Defense Authorization Act for Fiscal Year 2026; National Defense Authorization Act for Fiscal Year 2027
-checked: 2026-11-29
+checked: 2026-12-23
 ---
 The yearly defense policy law, the latest one enacted (December 2025), broken down in the same format as every bill here: what it does, how it passed, title by title, money by area, the CBO score, and the arguments. Next year's bill is at the end.
 

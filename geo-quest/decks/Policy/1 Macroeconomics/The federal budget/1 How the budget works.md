@@ -6,7 +6,7 @@ crs: Economics and Public Finance
 shelves: Economics
 icon: coin
 follows: United States federal budget; United States debt ceiling
-checked: 2026-11-29
+checked: 2026-12-23
 ---
 How Washington decides what to spend: the three kinds of spending, the deficit and the debt, the debt limit, emergency money, and the calendar from the president's request to October 1. The numbers for the latest year are in the chart on the Policy page and in The numbers. Big bills broken down, and where this year's funding stands, are under Government › United States › Congress.
 

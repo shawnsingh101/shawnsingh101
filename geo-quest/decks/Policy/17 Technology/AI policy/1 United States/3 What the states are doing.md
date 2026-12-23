@@ -5,7 +5,7 @@ cap: 1709
 crs: Science, Technology, Communications
 icon: sliders
 follows: Regulation of artificial intelligence in the United States; Transparency in Frontier Artificial Intelligence Act; Responsible AI Safety and Education Act; Colorado AI Act; TRAIGA
-checked: 2026-11-29
+checked: 2026-12-23
 ---
 With no federal AI law, the states have moved first. The main kinds of state AI law, and the four states that have gone furthest.
 

@@ -4,7 +4,7 @@ cap: 107, 105, 302, 1302, 1600, 900, 806
 crs: Taxation; Economics and Public Finance; Health; Social Welfare; Armed Forces and National Security; Immigration; Energy
 icon: capitol
 follows: One Big Beautiful Bill Act
-checked: 2026-11-29
+checked: 2026-12-23
 ---
 The 2025 reconciliation law (P.L. 119-21): taxes, Medicaid and food aid, defense, the border and the debt limit in one bill. Broken down the same way as every bill here: what it does, how it passed, title by title, money by area, the CBO score, and the arguments. Where it touches the budget, see How the budget works and the chart on the Policy page.
 

@@ -5,7 +5,7 @@ cap: 1709
 crs: Science, Technology, Communications
 icon: sliders
 follows: Regulation of artificial intelligence in the United States; Executive Order 14365
-checked: 2026-11-29
+checked: 2026-12-23
 ---
 What Washington has done on AI: executive orders, the AI Action Plan, the fight over state laws, and the few laws Congress has passed.
 

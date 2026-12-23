@@ -5,7 +5,7 @@ cap: 802, 803, 806, 801, 709, 705
 crs: Energy; Environmental Protection
 icon: sliders
 follows: Bipartisan American Affordability and Jobs Act of 2026
-checked: 2026-12-10
+checked: 2026-12-23
 ---
 Short answers to say out loud about the 2026 permitting law: a 30-second answer, a two-minute answer in five beats, and replies to the objections a friend is most likely to raise. The last line of the 30-second answer and the "where I land" lines are the owner's view; everything else is the law and each side's argument.
 

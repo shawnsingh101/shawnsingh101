@@ -5,7 +5,7 @@ cap: 802, 803, 806, 801, 709, 705
 crs: Energy; Environmental Protection; Public Lands and Natural Resources
 icon: sliders
 follows: Bipartisan American Affordability and Jobs Act of 2026
-checked: 2026-12-10
+checked: 2026-12-23
 ---
 How America ended up with a permitting system that reviews, certifies and consults before a power line or pipeline can be built, and the attempts to change it before the 2026 law. The law itself is in Government › Congress › Major laws; the two sides and the owner's own view are in the next decks.
 
