@@ -11577,7 +11577,13 @@
        "lang": "Romanian",
        "code": "ro"
       }
-     ]
+     ],
+     "audio": {
+      "ro": [
+       "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1b/LL-Q7913_(ron)-KlaudiuMihaila-Bucure%C8%99ti.wav/LL-Q7913_(ron)-KlaudiuMihaila-Bucure%C8%99ti.wav.mp3",
+       "https://upload.wikimedia.org/wikipedia/commons/1/1b/LL-Q7913_(ron)-KlaudiuMihaila-Bucure%C8%99ti.wav"
+      ]
+     }
     }
    ],
    "native": [
@@ -14016,13 +14022,13 @@
     "isCapital": false
    },
    "audio": {
-    "it": [
-     "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/LL-Q652_(ita)-Francyskus-Svizzera.wav/LL-Q652_(ita)-Francyskus-Svizzera.wav.mp3",
-     "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q652_(ita)-Francyskus-Svizzera.wav"
-    ],
     "fr": [
      "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/72/Fr-us-Suisse.oga/Fr-us-Suisse.oga.mp3",
      "https://upload.wikimedia.org/wikipedia/commons/7/72/Fr-us-Suisse.oga"
+    ],
+    "it": [
+     "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/LL-Q652_(ita)-Francyskus-Svizzera.wav/LL-Q652_(ita)-Francyskus-Svizzera.wav.mp3",
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q652_(ita)-Francyskus-Svizzera.wav"
     ]
    },
    "population": 9104063,

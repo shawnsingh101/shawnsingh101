@@ -96,20 +96,20 @@
   }
  },
  "limit": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "limit": 41104,
-  "subject": 40655.5
+  "subject": 40666.3
  },
  "debtNow": {
-  "date": "2026-12-18",
-  "public": 33077.4,
-  "intragov": 7781.3,
-  "total": 40858.7
+  "date": "2026-12-21",
+  "public": 33078.2,
+  "intragov": 7788.6,
+  "total": 40866.8
  },
  "gdp": {
-  "year": 32247,
+  "year": 32249.9,
   "prior": 30478,
   "source": "BEA nominal GDP (FRED series GDP), average of the fiscal year’s four quarters"
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

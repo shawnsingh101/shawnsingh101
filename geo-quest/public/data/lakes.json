@@ -757,6 +757,22 @@
    "size": 4400
   },
   {
+   "id": "Q192770",
+   "layer": "lake",
+   "name": "Saimaa",
+   "image": "Luonteri Neitvuori.jpg",
+   "lon": 28.25,
+   "lat": 61.25,
+   "wiki": "Saimaa",
+   "countries": [
+    "Q33"
+   ],
+   "group": "l-eu",
+   "nameThe": "Saimaa",
+   "facts": "4,400 km² · Finland",
+   "size": 4400
+  },
+  {
    "id": "Q201294",
    "layer": "lake",
    "name": "Qinghai Lake",
@@ -777,22 +793,6 @@
    }
   },
   {
-   "id": "Q192770",
-   "layer": "lake",
-   "name": "Saimaa",
-   "image": "Luonteri Neitvuori.jpg",
-   "lon": 28.25,
-   "lat": 61.25,
-   "wiki": "Saimaa",
-   "countries": [
-    "Q33"
-   ],
-   "group": "l-eu",
-   "nameThe": "Saimaa",
-   "facts": "4,400 km² · Finland",
-   "size": 4400
-  },
-  {
    "id": "Q845876",
    "layer": "lake",
    "name": "Lake of the Woods",
@@ -801,12 +801,12 @@
    "lat": 49.25,
    "wiki": "Lake_of_the_Woods",
    "countries": [
-    "Q30",
-    "Q16"
+    "Q16",
+    "Q30"
    ],
    "group": "l-am",
    "nameThe": "Lake of the Woods",
-   "facts": "4,350 km² · United States, Canada",
+   "facts": "4,350 km² · Canada, United States",
    "size": 4350
   },
   {
