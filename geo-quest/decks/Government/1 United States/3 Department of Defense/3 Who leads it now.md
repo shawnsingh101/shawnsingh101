@@ -2,7 +2,7 @@
 title: Who leads the Pentagon now
 icon: person
 follows: United States Department of Defense; Joint Chiefs of Staff; Department of War (name)
-checked: 2026-11-28
+checked: 2026-12-23
 ---
 The people at the top of the Defense Department today. A live topic: the Wikipedia articles it follows are checked every Wednesday, and these cards are rewritten when someone changes.
 
@@ -36,5 +36,4 @@ as of: November 2026
 ![Steven S. Nordhaus (3)](commons:Steven S. Nordhaus (3).jpg)
 
 ## The name
-- The House voted in July 2026 to make "Department of War" the legal name in the annual defense bill; it becomes law only if the {{Senate|which chamber?}} agrees too.
-as of: November 2026
+- The House voted in July 2026 to make "Department of War" the legal name in the annual defense bill, but in December the House and Senate {{dropped|did what with?}} that provision.

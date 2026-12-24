@@ -1,7 +1,7 @@
 ---
 title: OpenAI's models
 follows: Generative pre-trained transformer; OpenAI
-checked: 2026-12-12
+checked: 2026-12-23
 ---
 The milestone models of OpenAI, from GPT-1 to the Astra line: what each one made possible. Flip a card to see the whole lineup with that model lit. Not every version is here, only the ones that moved the frontier. Dates before 2026 are from OpenAI's announcements; the newest models rest on press reports and are marked.
 

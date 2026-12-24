@@ -5,7 +5,7 @@ cap: 802, 803, 806, 801, 709, 705
 crs: Energy; Environmental Protection
 icon: sliders
 follows: Bipartisan American Affordability and Jobs Act of 2026
-checked: 2026-12-10
+checked: 2026-12-23
 ---
 This deck is the owner's own view of the permitting debate, not Wikipedia's and not a neutral summary. Every card says "in the owner's view." Edit it freely; the facts behind it are in the other decks.
 

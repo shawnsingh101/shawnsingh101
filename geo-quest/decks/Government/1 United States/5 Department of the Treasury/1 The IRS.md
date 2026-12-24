@@ -5,7 +5,7 @@ crs: Taxation
 shown in: Taxes
 icon: coin
 follows: Internal Revenue Service; Commissioner of Internal Revenue
-checked: 2026-11-29
+checked: 2026-12-23
 ---
 The Internal Revenue Service: the Treasury bureau that collects federal taxes and runs the tax code. Where it came from, how it is organized, who leads it now, and the fight over free filing. Filed under the Treasury and shown in Policy › Taxes.
 

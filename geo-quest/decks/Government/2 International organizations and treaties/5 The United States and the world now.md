@@ -2,7 +2,7 @@
 title: The United States and the world now
 icon: flag
 follows: Withdrawal of the United States from the Paris Agreement; 2026 United Nations Secretary-General selection; New START
-checked: 2026-11-28
+checked: 2026-12-23
 ---
 Where the United States stands with the big international bodies and treaties today: what it has left, what has lapsed, and what is being decided. A live topic: these cards are checked every Wednesday and rewritten when things change. Neutral and attributed: each side's reasons in its own words.
 

@@ -1,7 +1,7 @@
 ---
 title: Who leads it now
 follows: United States Department of State; United States Secretary of State
-checked: 2026-11-25
+checked: 2026-12-23
 ---
 The people in the top jobs at State today, and the priorities they've set. A live topic: every Wednesday the Wikipedia articles it follows are checked, and changes are suggested. Written from the department's public schedules, its leadership pages and Wikipedia, November 2026.
 

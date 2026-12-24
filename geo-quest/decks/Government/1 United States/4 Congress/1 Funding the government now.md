@@ -4,7 +4,7 @@ cap: 105
 crs: Economics and Public Finance
 icon: coin
 follows: 2026 United States federal government shutdowns; Continuing resolution; 2026 United States federal budget
-checked: 2026-12-12
+checked: 2026-12-23
 ---
 Where this year's money stands: which of the 12 appropriations bills are funded for all of fiscal year 2027, the continuing resolution keeping the rest open, and the next shutdown deadline. A live topic, checked every Wednesday. How the process works is in How the budget works; what the money buys is in the chart on the Policy page and in The numbers.
 
