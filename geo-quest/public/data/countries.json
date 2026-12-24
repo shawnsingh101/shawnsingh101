@@ -19,7 +19,7 @@
    "capitals": [
     {
      "id": "Q40811",
-     "name": "Sokhumi",
+     "name": "Sukhumi",
      "preferred": false,
      "role": null,
      "image": "Sokhumi Collage.jpg",
@@ -30,7 +30,7 @@
     }
    ],
    "native": [],
-   "capitalAnswer": "Sokhumi",
+   "capitalAnswer": "Sukhumi",
    "highest": {
     "id": "Q768409",
     "name": "Dombai-Ulgen",

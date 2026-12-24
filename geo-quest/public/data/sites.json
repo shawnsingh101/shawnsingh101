@@ -1697,6 +1697,37 @@
    "admin1": "Centre-Val de Loire"
   },
   {
+   "id": "Q216059",
+   "layer": "site",
+   "name": "Mount Tai",
+   "group": "u-as",
+   "lon": 117.1,
+   "lat": 36.267,
+   "image": "泰山 南天门.jpg",
+   "wiki": "Mount_Tai",
+   "whsId": "437",
+   "country": "Q148",
+   "countryName": "China",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #437 · Shandong, China",
+   "native": [
+    {
+     "name": "泰山",
+     "lang": "Chinese",
+     "code": "zh-hans"
+    }
+   ],
+   "admin1Ids": [
+    "Q43407"
+   ],
+   "admin1": "Shandong",
+   "zh": {
+    "han": "泰山",
+    "pinyin": "Tàishān"
+   }
+  },
+  {
    "id": "Q192522",
    "layer": "site",
    "name": "Çatalhöyük",
@@ -1762,37 +1793,6 @@
     "Q812"
    ],
    "admin1": "Florida"
-  },
-  {
-   "id": "Q216059",
-   "layer": "site",
-   "name": "Mount Tai",
-   "group": "u-as",
-   "lon": 117.1,
-   "lat": 36.267,
-   "image": "泰山 南天门.jpg",
-   "wiki": "Mount_Tai",
-   "whsId": "437",
-   "country": "Q148",
-   "countryName": "China",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #437 · Shandong, China",
-   "native": [
-    {
-     "name": "泰山",
-     "lang": "Chinese",
-     "code": "zh-hans"
-    }
-   ],
-   "admin1Ids": [
-    "Q43407"
-   ],
-   "admin1": "Shandong",
-   "zh": {
-    "han": "泰山",
-    "pinyin": "Tàishān"
-   }
   },
   {
    "id": "Q235004",
@@ -2782,6 +2782,26 @@
    }
   },
   {
+   "id": "Q4516",
+   "layer": "site",
+   "name": "Lorentz National Park",
+   "group": "u-as",
+   "lon": 137.973,
+   "lat": -4.63,
+   "image": "Taman Nasional Lorentz.jpg",
+   "wiki": "Lorentz_National_Park",
+   "whsId": "955",
+   "country": "Q252",
+   "countryName": "Indonesia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #955 · Papua, Indonesia",
+   "admin1Ids": [
+    "Q5095"
+   ],
+   "admin1": "Papua"
+  },
+  {
    "id": "Q152225",
    "layer": "site",
    "name": "Bikini Atoll",
@@ -2816,26 +2836,6 @@
     "Q3235"
    ],
    "admin1": "Northern Territory"
-  },
-  {
-   "id": "Q4516",
-   "layer": "site",
-   "name": "Lorentz National Park",
-   "group": "u-as",
-   "lon": 137.973,
-   "lat": -4.63,
-   "image": "Taman Nasional Lorentz.jpg",
-   "wiki": "Lorentz_National_Park",
-   "whsId": "955",
-   "country": "Q252",
-   "countryName": "Indonesia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #955 · Papua, Indonesia",
-   "admin1Ids": [
-    "Q5095"
-   ],
-   "admin1": "Papua"
   },
   {
    "id": "Q767128",
@@ -3096,6 +3096,34 @@
    "admin1": "Southern Region"
   },
   {
+   "id": "Q194504",
+   "layer": "site",
+   "name": "Church of the Nativity",
+   "group": "u-as",
+   "lon": 35.208,
+   "lat": 31.704,
+   "image": "Church of the Nativity (7703592746).jpg",
+   "wiki": "Church_of_the_Nativity",
+   "whsId": "1433",
+   "country": "Q219060",
+   "countryName": "Palestine",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1433 · Bethlehem Governorate, Judea and Samaria Area, Palestine",
+   "native": [
+    {
+     "name": "كنيسة المهد",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q247037",
+    "Q513200"
+   ],
+   "admin1": "Bethlehem Governorate, Judea and Samaria Area"
+  },
+  {
    "id": "Q189417",
    "layer": "site",
    "name": "Appian Way",
@@ -3122,29 +3150,6 @@
     "Q1282"
    ],
    "admin1": "Apulia, Lazio"
-  },
-  {
-   "id": "Q1075023",
-   "layer": "site",
-   "name": "Chitwan National Park",
-   "group": "u-as",
-   "lon": 84.333,
-   "lat": 27.5,
-   "image": "Chitwan swamp.jpg",
-   "wiki": "Chitwan_National_Park",
-   "whsId": "284",
-   "country": "Q837",
-   "countryName": "Nepal",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #284 · Nepal",
-   "native": [
-    {
-     "name": "चितवन राष्ट्रिय निकुञ्ज",
-     "lang": "Nepali",
-     "code": "ne"
-    }
-   ]
   },
   {
    "id": "Q188694",

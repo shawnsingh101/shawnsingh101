@@ -1337,11 +1337,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahamat%20D%C3%A9by.jpg?width=450",
-   "party": "independent politician",
-   "partyLong": "independent politician",
+   "party": "Patriotic Salvation Movement",
+   "partyLong": "Patriotic Salvation Movement",
    "wikidata": "Q16206405",
    "noFace": false,
-   "facts": "President of Chad · Independent politician"
+   "facts": "President of Chad · Patriotic Salvation Movement"
   },
   {
    "id": "L-Q657-prime-minister",
@@ -6350,11 +6350,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Xanana%202011.jpg?width=450",
-   "party": "National Congress for Timorese Reconstruction",
-   "partyLong": "National Congress for Timorese Reconstruction",
+   "party": "Revolutionary Front for an Independent East Timor",
+   "partyLong": "Revolutionary Front for an Independent East Timor",
    "wikidata": "Q11509",
    "noFace": false,
-   "facts": "Prime Minister of Timor-Leste · National Congress for Timorese Reconstruction"
+   "facts": "Prime Minister of Timor-Leste · Revolutionary Front for an Independent East Timor"
   },
   {
    "id": "L-Q945-president",
@@ -7096,10 +7096,9 @@
    "lat": 15.5,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamish%20Falconer%20at%20the%20United%20Nations%20Two-State%20Solution%20Conference%20-%2054684657787%20(cropped).jpg?width=450",
    "party": null,
    "partyLong": null,
-   "wikidata": "Q7460973",
+   "wikidata": null,
    "noFace": false,
    "facts": "Prime Minister of Yemen"
   },

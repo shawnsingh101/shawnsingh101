@@ -427,6 +427,20 @@
    "capitalAnswer": null
   },
   {
+   "id": "Q156684",
+   "layer": "range",
+   "name": "Alaska Range",
+   "image": "Alaska Range Mountain Peaks.jpg",
+   "lon": -151.007,
+   "lat": 63.069,
+   "wiki": "Alaska_Range",
+   "group": "m-ranges",
+   "nameThe": "the Alaska Range",
+   "facts": "United States",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
    "id": "Q214284",
    "layer": "range",
    "name": "Stanovoy Range",
@@ -446,20 +460,6 @@
      "code": "ru"
     }
    ]
-  },
-  {
-   "id": "Q156684",
-   "layer": "range",
-   "name": "Alaska Range",
-   "image": "Alaska Range Mountain Peaks.jpg",
-   "lon": -151.007,
-   "lat": 63.069,
-   "wiki": "Alaska_Range",
-   "group": "m-ranges",
-   "nameThe": "the Alaska Range",
-   "facts": "United States",
-   "capitals": [],
-   "capitalAnswer": null
   },
   {
    "id": "Q293713",
@@ -929,20 +929,6 @@
    ]
   },
   {
-   "id": "Q1124584",
-   "layer": "range",
-   "name": "Sierra Madre Occidental",
-   "image": "Sierra Madre Occidental.jpg",
-   "lon": -108.058,
-   "lat": 26.746,
-   "wiki": "Sierra_Madre_Occidental",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Madre Occidental",
-   "facts": "Mexico",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q682334",
    "layer": "range",
    "name": "Altyn-Tagh",
@@ -966,6 +952,20 @@
     "han": "阿尔金山脉",
     "pinyin": "Ā'ěrjīn Shānmài"
    }
+  },
+  {
+   "id": "Q1124584",
+   "layer": "range",
+   "name": "Sierra Madre Occidental",
+   "image": "Sierra Madre Occidental.jpg",
+   "lon": -108.058,
+   "lat": 26.746,
+   "wiki": "Sierra_Madre_Occidental",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Madre Occidental",
+   "facts": "Mexico",
+   "capitals": [],
+   "capitalAnswer": null
   },
   {
    "id": "Q1898305",
@@ -1105,20 +1105,6 @@
    "capitalAnswer": null
   },
   {
-   "id": "Q1817102",
-   "layer": "range",
-   "name": "Mackenzie Mountains",
-   "image": "Keelepeak.jpg",
-   "lon": -132,
-   "lat": 64.667,
-   "wiki": "Mackenzie_Mountains",
-   "group": "m-ranges2",
-   "nameThe": "the Mackenzie Mountains",
-   "facts": "Canada",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q143014",
    "layer": "range",
    "name": "Cordillera Oriental (Colombia)",
@@ -1129,6 +1115,20 @@
    "group": "m-ranges2",
    "nameThe": "the Cordillera Oriental (Colombia)",
    "facts": "Colombia",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
+   "id": "Q1817102",
+   "layer": "range",
+   "name": "Mackenzie Mountains",
+   "image": "Keelepeak.jpg",
+   "lon": -132,
+   "lat": 64.667,
+   "wiki": "Mackenzie_Mountains",
+   "group": "m-ranges2",
+   "nameThe": "the Mackenzie Mountains",
+   "facts": "Canada",
    "capitals": [],
    "capitalAnswer": null
   },

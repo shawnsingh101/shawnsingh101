@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-24",
+  "id": "Q23334",
+  "name": "Abkhazia",
+  "field": "capitalAnswer",
+  "from": "Sokhumi",
+  "to": "Sukhumi"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "Q194504",
+  "name": "Church of the Nativity",
+  "field": "added",
+  "from": null,
+  "to": "Church of the Nativity"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "Q1075023",
+  "name": "Chitwan National Park",
+  "field": "removed",
+  "from": "Chitwan National Park",
+  "to": null
+ },
+ {
   "date": "2026-12-22",
   "id": "L-Q1016-libyan-national-army",
   "name": "Leader of the Libyan National Army",

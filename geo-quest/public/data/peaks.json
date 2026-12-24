@@ -1158,6 +1158,26 @@
    "admin1": "Gasa District"
   },
   {
+   "id": "Q235539",
+   "layer": "peak",
+   "name": "Mount Whitney",
+   "group": "m-am",
+   "lon": -118.292,
+   "lat": 36.579,
+   "image": "Mount Whitney 2003-03-25.jpg",
+   "wiki": "Mount_Whitney",
+   "elevation": 4421,
+   "country": "Q30",
+   "countryName": "United States",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "4,421 m · Sierra Nevada · California, United States",
+   "admin1Ids": [
+    "Q99"
+   ],
+   "admin1": "California"
+  },
+  {
    "id": "Q3388",
    "layer": "peak",
    "name": "Grossglockner",
@@ -1211,26 +1231,6 @@
     "Q7948"
    ],
    "admin1": "Kamchatka Krai"
-  },
-  {
-   "id": "Q235539",
-   "layer": "peak",
-   "name": "Mount Whitney",
-   "group": "m-am",
-   "lon": -118.292,
-   "lat": 36.579,
-   "image": "Mount Whitney 2003-03-25.jpg",
-   "wiki": "Mount_Whitney",
-   "elevation": 4421,
-   "country": "Q30",
-   "countryName": "United States",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "4,421 m · Sierra Nevada · California, United States",
-   "admin1Ids": [
-    "Q99"
-   ],
-   "admin1": "California"
   },
   {
    "id": "Q76309",
