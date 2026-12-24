@@ -42,8 +42,10 @@ native: École normale supérieure (French)
 ![The École normale supérieure, rue d'Ulm](commons:École normale supérieure de Paris, 26 January 2013.jpg)
 - On his first day at the École normale supérieure, Derrida met the Marxist philosopher {{Louis Althusser|whom?}}, who became a friend.
 native: Louis Althusser (French)
+![Louis Althusser](commons:Althusser.jpg)
 - After working in the Husserl Archive in Leuven, Derrida wrote his master's thesis on the founder of phenomenology, {{Edmund Husserl|whom?}}.
 native: Edmund Husserl (German)
+![Edmund Husserl](commons:Edmund Husserl 1910s.jpg)
 - On a grant to Harvard in 1956–57 Derrida read Joyce's *Ulysses*, and in 1957 in Boston he married the psychoanalyst {{Marguerite Aucouturier|whom?}}.
 native: Marguerite Aucouturier (French)
 - During the Algerian War, Derrida did his military service by {{teaching soldiers' children|how?}}.
@@ -60,7 +62,9 @@ related: Czechoslovakia, Prague, Apartheid
 - In 1981 the Czechoslovak police arrested Derrida after an unauthorized seminar for dissidents and charged him with {{drug trafficking|what crime?}}; he said the drugs were planted.
 - Arrested in Czechoslovakia in 1981, Derrida was freed with the help of the French government of {{François Mitterrand|whom?}} and of Michel Foucault.
 native: François Mitterrand (French)
+![President François Mitterrand](commons:President François Mitterrand in 1983 (cropped).jpg)
 - Derrida campaigned against apartheid and the death penalty, and to free the American death-row prisoner {{Mumia Abu-Jamal|whom?}}.
+![Mumia Abu-Jamal](commons:Portrait of Mumia Abu-Jamal, c. 1980.jpg)
 
 ## The petitions of 1977
 related: French petitions against age-of-consent laws

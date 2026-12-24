@@ -68,12 +68,14 @@ Back beside the Sun :: new moon
 
 ## Two months
 - The Moon's orbit measured against the stars, 27.3 days, is the {{sidereal|which?}} month.
+![Lunar libration with phase Oct 2007 (continuous loop)](commons:Lunar libration with phase Oct 2007 (continuous loop).gif)
 - The cycle of phases, from full to full, takes about {{29.5 days|how long?}}.
 - The month of phases, set by the Sun, is called the {{synodic|which?}} month.
 - The cycle of phases takes longer than one orbit because Earth is moving around the {{Sun|what?}} at the same time.
 
 ## The same face
 - The Moon spins once on its axis in the same time it takes to orbit Earth, which is called {{synchronous rotation|what?}}.
+![At left, tidally locked (synchronous rotation). At right, not tidally locked](commons:Tidal locking of the Moon with the Earth.gif)
 - Earth's gravity slowed the Moon's spin until it kept one face toward us, a state called {{tidal locking|what?}}.
 - The far side of the Moon gets {{as much sunlight|how much?}} as the near side; it is "dark" only in being unseen.
 - At new moon, the Moon's {{far side|which side?}} is fully lit.
@@ -84,6 +86,7 @@ native: Луна-3 Luna-3 (Russian)
 
 ## The week
 - The seven-day week may come from the time between the Moon's {{quarter phases|what?}}.
+![Moon phases](commons:Moon phases en.jpg)
 - The days of the week are named for the seven "wanderers": the Sun, the Moon and the five {{planets|what?}} visible to the naked eye.
 - Monday is the {{Moon|what?}}'s day; Saturday is Saturn's.
 - In Spanish, Tuesday (*martes*) is named for the planet {{Mars|which planet?}}.

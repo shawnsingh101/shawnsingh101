@@ -40,6 +40,7 @@ related: Florence
 related: Rome
 - The pilgrim's guide through Hell and most of Purgatory is the Roman poet {{Virgil|who?}}, representing human reason.
 - From the top of Purgatory the guide is {{Beatrice|who?}}, who represents divine revelation and grace.
+![Beata Beatrix by Dante Gabriel Rossetti (c. 1870)](commons:Dante Gabriel Rossetti - Beata Beatrix, 1864-1870.jpg)
 - The guide in the last cantos of Paradise is {{Bernard of Clairvaux|who?}}, who stands for contemplative devotion to Mary.
 - Virgil can go no farther than the Earthly Paradise because human {{reason|what?}} cannot grasp divine grace.
 - Dante reflects that only two people before him were granted this journey while alive: {{Aeneas|who?}} and Saint Paul.
@@ -49,12 +50,14 @@ related: Florence
 - Dante belonged to the party of the {{Guelphs|which?}}, who in general favored the pope over the emperor.
 - The Florentine Guelphs split into the "Whites" and the {{Blacks|which?}}.
 - Dante was exiled from Florence in {{1302|what year?}} after troops of Charles of Valois entered the city.
+![Charles of Valois](commons:Karel Valois.jpg)
 - Dante's longing for a strong {{emperor|what ruler?}} to restore order in Italy runs through the whole poem.
 - The pope whose support for the Black Guelphs led to Dante's exile was {{Boniface VIII|who?}}.
 
 ## Sources and influences
 related: Rome, Athens
 - Dante knew Homer only by name, so for style and myth he used Virgil, Ovid, Lucan and {{Statius|who?}}.
+![Raphael's Parnassus (1509-1511). Left to right: Petrarch, Ennius, Dante, Homer, Virgil, and Statius](commons:Parnaso 03.jpg)
 - The philosopher on whom Dante built the poem's philosophy is {{Aristotle|who?}}.
 - The Divine Comedy has been called "the {{Summa|which work?}} in verse", after Aquinas.
 - The poem's language is often drawn from the Latin Bible known as the {{Vulgate|what?}}.

@@ -66,6 +66,7 @@ native: Theophrastus = Θεόφραστος Theóphrastos (Ancient Greek)
 related: Alexander the Great, Philip II of Macedon, Pella
 - About 343 BCE, King {{Philip II|whom?}} of Macedon invited Aristotle to Pella to tutor his thirteen-year-old son.
 native: Philip II = Φίλιππος Phílippos (Ancient Greek)
+![Bust of Phillip II](commons:Phillip II, king of Macedonia, Roman copy of Greek original, Ny Carlsberg Glyptotek, Copenhagen (36420294055).jpg)
 - Aristotle's pupil in Macedon was the boy who became {{Alexander the Great|whom?}}.
 native: Alexander the Great = Ἀλέξανδρος ὁ Μέγας Aléxandros ho Mégas (Ancient Greek)
 - Historians doubt that Aristotle taught Alexander for long: the lessons probably lasted only {{two or three years|how long?}}, when Alexander was about thirteen to fifteen.

@@ -31,6 +31,7 @@ related: Kairo
 related: Kantō region
 - In *Pulse*, the ghosts launch a full-scale invasion of the {{Kantō|which region?}} region, causing mass disappearances and an evacuation of Tokyo.
 - In *Pulse*, Ryosuke and Michi are rescued from Tokyo Bay by a ship whose captain is played by Kōji {{Yakusho|who?}}.
+![Koji Yakusho](commons:Yakusho Koji from "Perfect Days" at Red Carpet of the Tokyo International Film Festival 2023 (53348111441).jpg)
 - In *Pulse*, the ship sets off for {{Latin America|where?}} as survivors reveal the same events are happening worldwide.
 - In *Pulse*'s last scene, Ryosuke fades into a stain as Michi reflects on finding happiness in being {{alone|what?}} with her last friend in the world.
 
