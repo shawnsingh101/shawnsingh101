@@ -1,5 +1,6 @@
 // Shown on the home screen. Add a line at the top with each update (and bump package.json "version").
 export const CHANGELOG: { version: string; notes: string }[] = [
+  { version: '1.190.0', notes: 'Hindi alphabet chart: open it at the top of the Languages page. Every letter, vowel sign and mark is laid out by how it is said. Hover or tap one for a large view, how to say it, its transliteration, a sample word and sentence with speaker buttons, the letter it is easy to confuse it with, and each consonant with every vowel.' },
   { version: '1.189.0', notes: 'Hindi grows to 480 words. New: six script decks (vowels, consonants, nasal marks, joined letters, reading, and sounds that are easy to confuse), Units 1 and 2 with words, short grammar lessons with practice sentences, and listening cards that play the Hindi first and hide the text until you flip. Each new word has its gender or verb notes and an example sentence.' },
   { version: '1.188.0', notes: 'Languages now has Hindi in place of the Urdu test: starter words, everyday speaking, professional topics and speaking test practice with model answers, all with speaker buttons.' },
   { version: '1.187.0', notes: 'Languages now has Urdu: a small test deck of five public affairs words with speaker buttons, to check that your device can say Urdu.' },

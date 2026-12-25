@@ -36,7 +36,7 @@ export const DISTRICTS: { id: string; name: string; tagline: string; hue: string
   { id: 'life', name: 'Everyday life', tagline: 'Things you use', hue: '#7a7a1e', subjects: ['Home systems', 'Food & drink', 'Games'] },
 ];
 export const SHORT: Record<string, string> = {
-  Geography: 'Countries, capitals, flags, rivers, mountains', History: 'By region, by era, by person', People: 'Faces, lives and why they matter', Languages: 'Your first 250 words, with sound',
+  Geography: 'Countries, capitals, flags, rivers, mountains', History: 'By region, by era, by person', People: 'Faces, lives and why they matter', Languages: 'Hindi and Russian, with sound',
   'Earth history': 'Eons, eras and the rock record', Anthropology: 'How cultures differ and what they share', Art: 'Famous works, named from the picture', Music: 'Hear it, name the piece',
   Literature: 'What great writers wrote and meant', Books: 'Essential reading, shelved by topic', Architecture: 'Famous buildings and tours', Film: 'Directors and what their films show', Poetry: 'Poems to say line by line',
   Philosophy: 'From the Presocratics to Nietzsche', Religion: 'Sacred places, texts and practice', 'Critical theory': 'Saussure to Butler', 'Political thought': 'Revolutionaries and what they argued',
