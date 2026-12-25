@@ -41,6 +41,9 @@ related: Italy, Florence
 - **Cloze is the default.** Front :: back is for the rare card a sentence can't carry.
 - **After a card**, a picture line, `native:`, `species:`, `also in:` or `> note` belong to that card only (all the cards
   made from that line). Under a heading, before any card, a picture / `native:` / `species:` apply to the whole topic.
+- **`- [listen] आप कहाँ रहते हैं? :: Where do you live?`**: a listening card. The first part is spoken by the device
+  voice with its text hidden; you answer with the meaning. `[listen: Which word is it?]` changes the question. It needs
+  its own `native:` line (language and respelling). With no voice on the device the words are shown, with a note saying so.
 - **`- [table: He Ne Ar Kr Xe Rn | also: Og] Select the noble gases.`**: answered by selecting elements on the periodic table,
   for full, partial or no credit. `also:` lists elements that count either way.
 - **`- [strata: Mesozoic] The periods of the Mesozoic era`**: a geologic time card (the era's place, its periods blank).

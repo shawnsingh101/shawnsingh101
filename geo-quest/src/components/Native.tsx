@@ -1,6 +1,6 @@
 import type { Audio, Capital, Chinese, NativeName, Place } from '../types';
 import { useProgress } from '../srs';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Icon } from './Icons';
 import { gurmukhiToDevanagari } from '../gurmukhi';
 import { hasPunjabiClip, playPunjabi, stopPunjabi, useClipsReady } from '../punjabiVoice';
@@ -30,6 +30,23 @@ function bestVoice(lang: string): SpeechSynthesisVoice | undefined {
   const woman = (v: SpeechSynthesisVoice) => (/female|woman|tingting|ting-ting|meijia|mei-jia|sinji|sin-ji|huihui|yaoyao|xiaoxiao|milena|katya|irina|svetlana|ekaterina|samantha|karen|allison|ava\b|susan|zira|hazel|jenny|aria|victoria|google (us english|uk english female|русский|普通话|粤語)/i.test(v.name) ? 2.5 : 0);
   const score = (v: SpeechSynthesisVoice) => woman(v) + (/premium/i.test(v.name) ? 5 : /enhanced|natural|neural/i.test(v.name) ? 4 : /google/i.test(v.name) ? 3 : /siri/i.test(v.name) ? 2 : 0) + (v.localService ? 0 : 0.5);
   return [...pool].sort((a, b) => score(b) - score(a))[0];
+}
+
+/** Whether the device can read this language aloud: false = it has no voice for it, null = its voice list isn't in yet. */
+function voiceFor(code: string): boolean | null {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return false;
+  const found = !!bestVoice(code);
+  return found ? true : VOICES.length ? false : null;
+}
+export function useVoice(code: string): boolean | null {
+  const [has, setHas] = useState(() => voiceFor(code));
+  useEffect(() => {
+    if (!('speechSynthesis' in window)) return;
+    const check = () => setHas(voiceFor(code));
+    check(); speechSynthesis.addEventListener?.('voiceschanged', check);
+    return () => speechSynthesis.removeEventListener?.('voiceschanged', check);
+  }, [code]);
+  return has;
 }
 
 /** Says the text; returns false when the device has no voice that can read it. Punjabi: first a ready-made clip in the

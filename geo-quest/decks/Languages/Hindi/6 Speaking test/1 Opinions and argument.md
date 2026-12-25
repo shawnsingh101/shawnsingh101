@@ -29,5 +29,5 @@ native: संक्षेप में … sankshep mein (Hindi)
 - Say in Hindi: “If I were the mayor, I would improve the schools.” {{अगर मैं महापौर होता, तो स्कूलों को बेहतर बनाता।|say it aloud}}
 native: अगर मैं महापौर होता, तो स्कूलों को बेहतर बनाता। agar main mahaapaur hotaa, to skoolon ko behtar banaataa (Hindi)
 > The “if it were so” form: होता … बनाता.
-- Say in Hindi: “If the government spent more, things could improve.” {{अगर सरकार ज़्यादा खर्च करती, तो हालात सुधर सकते थे।|say it aloud}}
-native: अगर सरकार ज़्यादा खर्च करती, तो हालात सुधर सकते थे। agar sarkaar zyaadaa kharch kartee, to haalaat sudhar sakte the (Hindi)
+- Say in Hindi: “If the government spent more, things could improve.” {{अगर सरकार ज़्यादा खर्च करती, तो हालात सुधर सकते।|say it aloud}}
+native: अगर सरकार ज़्यादा खर्च करती, तो हालात सुधर सकते। agar sarkaar zyaadaa kharch kartee, to haalaat sudhar sakte (Hindi)

@@ -37,6 +37,7 @@ import { EditCard } from './EditCard';
 import { cardSource } from '../notes';
 import { Icon } from './Icons';
 import { LocalName, speakAnswer, speakNative, stopSpeaking } from './Native';
+import { Listen } from './Listen';
 import { Portrait, Incoming } from './Portrait';
 import { Lookalikes } from './Lookalikes';
 import { Inset } from './Inset';
@@ -268,7 +269,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
     // The question is the sentence with "blank" where the answer goes; each answer is read as it comes up.
     const ask = f.parts ? f.parts.map(x => typeof x === 'string' ? x : x.hint ?? 'what?').join('') // grouped blanks: the hidden ones say their hint ("what?"), the rest are read as written
       : f.recall || f.practice || f.frontBack || !f.blank ? f.pre : `${f.pre} ${f.blank} ${f.hidePostUntilReveal ? '' : f.post}`;
-    const text = step === 0 ? (s.autoReadQ ? ask : '')
+    const text = step === 0 ? (s.autoReadQ && !f.listen ? ask : '') // a listening card speaks for itself
       : !s.autoRead ? '' : f.recall ? (f.recall.steps[step - 1]?.answer ?? '') : step === 1 && !f.answerFlag ? f.answer : '';
     speaking.current = !!text && speakAnswer(clean(text), s.autoSpeed, () => { speaking.current = false; });
     return () => { speaking.current = false; stopSpeaking(); };
@@ -555,6 +556,10 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
           </p> : f.granth ? <>
             <p className="cloze front"><Rich before={f.pre} /></p>
             <GranthCard name={f.granth} revealed={revealed} />
+          </> : f.listen ? <>
+            <p className="cloze front"><Rich before={f.pre} /></p>
+            <Listen key={item.ref.id + ':' + done} {...f.listen} revealed={revealed} />
+            {revealed && <p className="back"><Rich before={f.answer} /></p>}
           </> : f.frontBack ? <>
             <p className="cloze front"><Rich before={f.pre} /></p>
             {revealed && <p className="back"><Rich before={f.answer} /></p>}
@@ -570,7 +575,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
           </p>}
           {/* Art, books, music, people: the answer's own-language name, only when it's written differently (Достоевский, 葛飾北斎). */}
           {revealed && c.layer === 'art' && say && fold(sayText!) !== fold(f.answer) && <div className="local"><span className="native" title={say.lang}><bdi>{say.name}</bdi>{(say.roman ?? (c.zh && say.name === c.zh.han ? c.zh.pinyin : null)) && <span className="py">{say.roman ?? c.zh!.pinyin}</span>}<Say text={sayText!} code={say.code} /></span></div>}
-          {revealed && c.layer !== 'art' && !(item.ref.kind === 'note' && say && !c.species) && (!/^(currency|senator|note)/.test(item.ref.kind) || (item.ref.kind === 'note' && (!!c.native?.length || !!c.species))) && (
+          {revealed && !f.listen && c.layer !== 'art' && !(item.ref.kind === 'note' && say && !c.species) && (!/^(currency|senator|note)/.test(item.ref.kind) || (item.ref.kind === 'note' && (!!c.native?.length || !!c.species))) && (
             <div className="local">
               {c.species && <i className="species" title="Scientific name">{c.species}</i>}
               {item.ref.kind.startsWith('largestCity') && c.largestCity && !c.largestCity.isCapital ? <LocalName place={c} capital={c.largestCity as unknown as typeof cap} showLang />
