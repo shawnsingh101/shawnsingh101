@@ -1,6 +1,6 @@
 # Languages
 
-Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, then vocabulary tiers). Russian is the first; Urdu is a five-word test (see below).
+Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, then vocabulary tiers). Russian is the first; Hindi is the speaking course (see below).
 
 - **Two cards per word, cloze both ways**: `“book” in Russian is {{кни́га|which word?}}.` and `In Russian, кни́га means {{book|in English?}}.`
   (the audit refuses front :: back cards, so a vocabulary line is written twice). Edit the `.md` files directly.
@@ -17,9 +17,9 @@ Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, t
   (OpenRussian.org, Wiktionary; neither is reachable from the build sandbox) before a tier is called done.
 - **Music**: Settings → Music, then "Folk music for Russian and Chinese" (default on): while the card on screen is in Languages or Poetry and the folder starts with Russian or Chinese, the music is folk-style plucked strings made in the browser (`startFolk` in `src/sound.ts`), otherwise the usual calm music. Not recordings and not one named song: it is composed as it plays from A minor (Russian) or the D pentatonic scale (Chinese), so it loops with no seam. To use a real recording later, it must be CC0 or public domain, credited in `public/sfx/LICENSE.txt`.
 
-## Urdu
+## Hindi
 
-Aim: the owner's FSO language test in Urdu, speaking (target ILR 3), so vocabulary is public affairs and discussion topics rather than tourist words. `1 Test words` only checks that the speaker button works (the device voice, `ur`); do not build more until the owner has heard it. `native: حکومت hukoomat (Urdu)`; gender and plural in the note. Words are from the author's knowledge, not yet checked against a dictionary.
+Aim: the owner's FSO speaking test in Hindi (target ILR 3), so speaking comes first. Folders: `1 Starter words` (both directions), `2 Everyday speaking` (English to spoken Hindi, one direction), `3 Professional topics` (words, both directions), `4 Speaking test` (argument frames, model answers one sentence per card, interview questions). All decks are open (no `depth: deep`). Forms are masculine, with the feminine in the note. A `native:` line must not end the Devanagari or the romanization with `?` (the romanization split breaks). The text is from the author's knowledge and has not been checked by a Hindi speaker or dictionary. Urdu was tried first and dropped: the owner's device had no voice for it.
 
 ## Punjabi voice
 

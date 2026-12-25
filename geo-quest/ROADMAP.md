@@ -15,7 +15,7 @@ in `src/changelog.ts`; finished plans and their build notes are in `archive/ROAD
 
 ## In progress
 
-**Urdu** (owner request 2026-12-25; v1.187.0): five-word test deck in `decks/Languages/Urdu/` for FSO speaking prep (ILR 3). NEXT: owner to tap the speaker on their own devices. If it speaks Urdu well, plan speaking-focused decks; if not, consider recorded or generated clips (owner listens to a pilot first).
+**Hindi** (owner request 2026-12-25; v1.188.0): starter speaking course in `decks/Languages/Hindi/` for the FSO speaking test (ILR 3); replaces the Urdu test (no device voice). NEXT: owner to try the speaker and the decks; then more model answers and topics, and a Hindi speaker to check the text.
 
 **Periodic table** (owner request 2026-12-22; v1.185.0, not yet reviewed): explore chart on the Science page (`src/components/PeriodicTable.tsx`, data in `src/elements.ts`) and `[table: …]` cards in `decks/Science/Chemistry/` (7 decks, under the Chemistry banner; partial credit = right picks minus wrong). The question sits in a normal card above the table (in its empty top middle on a phone); after answering, hover or tap any element for its card (facts in `data/elements.json`, `scripts/sync-elements.mjs`). A phone held upright shows the table turned sideways. NEXT: owner to try the drag on a real phone; more questions or a timed "name them all" mode if wanted.
 

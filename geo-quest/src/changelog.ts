@@ -1,5 +1,6 @@
 // Shown on the home screen. Add a line at the top with each update (and bump package.json "version").
 export const CHANGELOG: { version: string; notes: string }[] = [
+  { version: '1.188.0', notes: 'Languages now has Hindi in place of the Urdu test: starter words, everyday speaking, professional topics and speaking test practice with model answers, all with speaker buttons.' },
   { version: '1.187.0', notes: 'Languages now has Urdu: a small test deck of five public affairs words with speaker buttons, to check that your device can say Urdu.' },
   { version: '1.186.0', notes: 'Periodic table: it now stays still while the card above it changes size, group and period numbers run along its top and side, and the blank-table Where each element sits questions are gone.' },
   { version: '1.185.0', notes: 'Periodic table: open it on the Science page to explore all 118 elements by family, or answer about 70 questions right on it (Science, Chemistry). Tap or drag to select, say the noble gases or the rare earths, and submit for full, partial or no credit. The question sits on a card above the table, and once you have answered you can hover or tap any element to read about it: picture, where the name comes from, a few facts and its Wikipedia page. Selecting an element now clicks (turn it off with sound effects, or pick another in Settings, Sound lab).' },
