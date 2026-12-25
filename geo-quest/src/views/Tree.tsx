@@ -15,6 +15,7 @@ import type { Dataset } from '../types';
 import { COLLECTION_SUBJECTS } from '../collections';
 import { GeoTime } from '../components/GeoTime';
 import { PeriodicPanel } from '../components/PeriodicTable';
+import { HindiAlphabetPanel } from '../components/HindiAlphabet';
 import { BudgetChart } from '../components/Budget';
 import { BlackjackPanel } from '../components/Blackjack';
 import { PolicyMap } from '../components/PolicyMap';
@@ -370,6 +371,7 @@ export function Tree({ ds, startQuiz, startStudy, startAuto, startCards, goDashb
         const cards = GROUPS.flatMap(g => g.topics.flatMap(t => cardsForNode(ds, nodeId(g.id, t.id)))).filter(c => face(c).table);
         return <PeriodicPanel count={cards.length} onQuiz={() => startQuiz({ key: 'periodic-table', title: 'Periodic table', draw: () => [...cards].sort(() => Math.random() - 0.5).slice(0, 10) })} />;
       })()}
+      {subject.name === 'Languages' && <HindiAlphabetPanel />}
       {subject.name === 'Games' && <BlackjackPanel />}
       {subject.name === 'Policy' && <PolicyMap onDeck={id => { const g = groupById('n-' + id); if (g) setSel(nodeId(g.id, g.topics[0].id)); }} />}
       {(subject.name === 'Policy' || subject.name === 'Economics') && <BudgetChart />}

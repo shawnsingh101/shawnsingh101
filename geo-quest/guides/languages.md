@@ -21,6 +21,8 @@ Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, t
 
 Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and reading only supports them; no handwriting. About 4,000 words by unit 12 (20 new words a day, 6 days a week, from 2026-12-28).
 
+**Alphabet chart**: top of the Languages page (`src/components/HindiAlphabet.tsx`, one entry per letter or mark in `src/hindiAlphabet.ts`); a reference, not cards, so it has no progress.
+
 Folders: `0 Script`, `1 Starter words` (both directions), `2 Unit 1`, `3 Unit 2` (word decks, grammar decks, listening), `4 Everyday speaking` (English to spoken Hindi), `5 Professional topics` (words), `6 Speaking test` (argument frames, model answers, interview questions). The number in front only orders them. All decks are open (no `depth: deep`).
 
 - **Words**: two cards each; `native: देवनागरी romanization (Hindi)`, neither part ending in `?`. The note gives noun gender, or for a verb the infinitive and whether it takes ने in the past, then one short example sentence. Prefer what an educated speaker says aloud; put the formal or news word in the note.
