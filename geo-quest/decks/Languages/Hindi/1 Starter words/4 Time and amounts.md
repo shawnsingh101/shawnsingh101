@@ -28,16 +28,22 @@ native: कभी-कभी kabhee kabhee (Hindi)
 native: कभी-कभी kabhee kabhee (Hindi)
 - “year” in Hindi is {{साल|which word?}}.
 native: साल saal (Hindi)
+> Noun, masculine.
 - In Hindi, साल means {{year|in English?}}.
 native: साल saal (Hindi)
+> Noun, masculine.
 - “month” in Hindi is {{महीना|which word?}}.
 native: महीना maheenaa (Hindi)
+> Noun, masculine.
 - In Hindi, महीना means {{month|in English?}}.
 native: महीना maheenaa (Hindi)
+> Noun, masculine.
 - “week” in Hindi is {{हफ़्ता|which word?}}.
 native: हफ़्ता haftaa (Hindi)
+> Noun, masculine.
 - In Hindi, हफ़्ता means {{week|in English?}}.
 native: हफ़्ता haftaa (Hindi)
+> Noun, masculine.
 ## Counting
 - “one” in Hindi is {{एक|which word?}}.
 native: एक ek (Hindi)

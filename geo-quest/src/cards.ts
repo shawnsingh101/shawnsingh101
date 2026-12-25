@@ -341,6 +341,7 @@ export interface CardFace {
   promptFlag?: boolean;           // show the flag as the question
   map: 'none' | 'highlight' | 'tap' | 'reveal'; // reveal: map shows the wider area, then zooms to the answer when flipped
   picture?: { file?: string | null; wiki?: string | null; url?: string | null; caption: string; single?: boolean; width?: number };
+  listen?: { text: string; code?: string; roman?: string }; // a listening card: spoken first, its text hidden until the flip
   frontBack?: boolean;            // a note card's front :: back: the answer appears below the question
   promptPicture?: boolean; // show the picture as the question (World Heritage photo cards)
   parts?: (string | { answer: string; hint?: string })[]; // a sentence with several blanks hidden together
@@ -406,6 +407,7 @@ function rawFace(ref: CardRef): CardFace {
   if (ref.kind === 'note' && c.card) {
     // Note decks: a cloze ("Equal parts {{gin}}, Campari…") or a front :: back card.
     const n = c.card;
+    if (n.listen) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, listen: { text: n.listen, code: n.native[0]?.code, roman: n.native[0]?.roman } };
     if (n.table) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, table: n.table };
     if (n.strata) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, strata: n.strata };
     if (n.form1040) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, form1040: n.form1040, link: n.link, asOf: n.asOf };

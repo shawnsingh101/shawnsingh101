@@ -19,6 +19,7 @@ export interface NoteCard {
   pictureFirst?: boolean;
   hint?: string;                               // what the blank says before you flip: {{Milan|what city?}} → "what city?"
   parts?: (string | { answer: string; hint?: string })[]; // a grouped cloze ({{c1::…}}): the sentence with several blanks
+  listen?: string;                             // "[listen] नमस्ते :: Hello": the first part is only spoken until the flip; you answer with the meaning
   strata?: string;                             // "[strata: Phanerozoic]": a geologic time card showing the unit's blocks (src/geotime.ts)
   table?: TableQ;                              // "[table: He Ne Ar]": answered by selecting elements on the periodic table (src/elements.ts)
   budget?: string;                             // "[budget: spending]": the federal budget as blocks, names blank (src/budget.ts)
@@ -316,6 +317,10 @@ export function parseDeck(file: string, text: string): Deck {
     // "[picture]" in a cloze: the heading's picture is shown as the question.
     const picFirst = /\[picture\]/i.test(t) && /\{\{/.test(t);
     if (picFirst) t = t.replace(/\s*\[picture\]\s*/i, ' ').trim();
+    // "[listen] आप कहाँ रहते हैं? :: Where do you live?": the Hindi is played with its text hidden and you answer with the
+    // meaning. "[listen: Which word is it?] …" changes the question. The id comes from what is spoken.
+    const ls = /^\[listen(?::\s*([^\]]+))?\]\s*(.+?)\s+::\s+(.+)$/i.exec(t);
+    if (ls) { add({ pre: ls[1]?.trim() || 'What does it mean?', answer: ls[3], post: '', front: true, listen: ls[2].trim() }, 'listen:' + ls[2].trim()); continue; }
     const fb = /^(.*?)\s+(:::|::)\s+(.*)$/.exec(t);
     if (fb) {
       // "What is made from this? [picture] :: gin": the picture is shown as the question.

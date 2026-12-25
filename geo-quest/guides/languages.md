@@ -19,7 +19,38 @@ Home: `decks/Languages/<Language>/`, numbered folders for the order (alphabet, t
 
 ## Hindi
 
-Aim: the owner's FSO speaking test in Hindi (target ILR 3), so speaking comes first. Folders: `1 Starter words` (both directions), `2 Everyday speaking` (English to spoken Hindi, one direction), `3 Professional topics` (words, both directions), `4 Speaking test` (argument frames, model answers one sentence per card, interview questions). All decks are open (no `depth: deep`). Forms are masculine, with the feminine in the note. A `native:` line must not end the Devanagari or the romanization with `?` (the romanization split breaks). The text is from the author's knowledge and has not been checked by a Hindi speaker or dictionary. Urdu was tried first and dropped: the owner's device had no voice for it.
+Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and reading only supports them; no handwriting. About 4,000 words by unit 12 (20 new words a day, 6 days a week, from 2026-12-28).
+
+Folders: `0 Script`, `1 Starter words` (both directions), `2 Unit 1`, `3 Unit 2` (word decks, grammar decks, listening), `4 Everyday speaking` (English to spoken Hindi), `5 Professional topics` (words), `6 Speaking test` (argument frames, model answers, interview questions). The number in front only orders them. All decks are open (no `depth: deep`).
+
+- **Words**: two cards each; `native: देवनागरी romanization (Hindi)`, neither part ending in `?`. The note gives noun gender, or for a verb the infinitive and whether it takes ने in the past, then one short example sentence. Prefer what an educated speaker says aloud; put the formal or news word in the note.
+- **One word deck = one day** (about 20 words). Search all Hindi decks before adding a word.
+- **Grammar**: one deck per pattern, a short `:::lesson` then 8 to 12 “Say in Hindi” cards using words already taught.
+- **Listening**: `- [listen] हिंदी :: English` plus its own `native:` line (decks/README.md).
+- Forms are masculine, with the feminine where it matters.
+- **Checking**: words are checked for spelling, gender and meaning against the Hindi entries of English Wiktionary (the site is blocked here; a copy is on Hugging Face, `DataDock/wiktextract`, filter `lang_code` `hi`). Sentences are not checked. Everything uncertain goes in `data/hindi-review.csv` for the tutor. Never say a speaker checked something when none did.
+
+| Weeks | Days | Decks |
+| --- | --- | --- |
+| 1–2 | 12 | Starter words (4 days), Unit 1 word decks (6), Professional topics (2), with Script, Unit 1 grammar and listening alongside |
+| 3–4 | 12 | Unit 2 word decks, one a day, with Unit 2 grammar and listening alongside |
+
+| Unit | Weeks | Topic | Grammar | Total words |
+| --- | --- | --- | --- | --- |
+| 1 ✓ | 1–2 | Script, sounds, introductions | Gender, plurals, है, postpositions | 240 |
+| 2 ✓ | 3–4 | Daily life and work | Present tenses, सकना, चाहना, को | 480 |
+| 3 | 5–7 | Telling what happened | Past tenses, ने | 840 |
+| 4 | 8–9 | Plans and problems | Future, चाहिए, पड़ना, subjunctive | 1,080 |
+| 5 | 10–12 | Opinions and comparisons | जो … वह clauses, compound verbs | 1,440 |
+| 6 | 13–14 | American life, immigration, culture | Passive | 1,680 |
+| 7 | 15–17 | Economy: jobs, prices, trade, taxes | If-then, including unreal cases | 2,040 |
+| 8 | 18–19 | Economy: energy, technology, development | Causatives, participles | 2,280 |
+| 9 | 20–21 | Government, elections, law, rights | Reported speech | 2,520 |
+| 10 | 22–23 | Diplomacy, security, India–U.S. ties | Formal register | 2,760 |
+| 11 | 24–26 | Health, schools, environment, media | Conceding and hedging | 3,120 |
+| 12 | 27–33 | Niche topics and rehearsal | Repair, talking around a missing word | 4,000 |
+
+Word mix overall: about 2,000 everyday, 1,000 connecting and abstract, 1,000 professional. From unit 5, three opinion topics per unit (to about 30), each an outline to adapt: view, reason, example, other side, conclusion, two follow-up questions.
 
 ## Punjabi voice
 

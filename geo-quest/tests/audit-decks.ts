@@ -85,7 +85,9 @@ for (const { f, d } of decks) {
     if (c.lineup) { const lab = aiLab(c.lineup.lab); if (!lab) issues.push(`LINEUP ${f}: no lab "${c.lineup.lab}" in src/aimodels.ts`); else if (!aiModel(lab, c.lineup.model)) issues.push(`LINEUP ${f}: ${lab.name} has no model "${c.lineup.model}" in src/aimodels.ts`); }
     if (c.form1040 && !c.answer) issues.push(`1040 ${f}: line ${c.form1040} has no "fill" (how to fill it in) in src/form1040.ts`);
     if (c.budget && !c.answer) issues.push(`BUDGET ${f}: no budget picture "${c.budget}" (src/budget.ts BUDGET_CARDS)`);
-    if (c.front && !c.table && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand && !c.granth) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
+    if (c.front && !c.table && !c.strata && !c.budget && !c.form1040 && !c.pictureFirst && !c.recall && !c.bureau && !c.members && !c.hand && !c.granth && !c.listen) issues.push(`FRONT/BACK ${f}: ${c.pre.slice(0, 70)}`);
+    // A listening card needs its own native: line, so the device knows which voice reads it and the flip shows the respelling.
+    if (c.listen && !c.native.some(x => x.code)) issues.push(`LISTEN no native line ${f}: ${c.listen.slice(0, 50)}`);
     // The question must not give the answer away: an acronym answer followed by its spelled-out name, "{{DNS}} (Domain
     // Name System)", or the answer written out elsewhere on the card. The expansion belongs in the answer, shown on the flip.
     if (!c.front && !c.practice && !c.parts) {
@@ -156,6 +158,8 @@ for (const { f, d } of decks) {
     if (c.native.length && !c.front && ans && !c.native.some(() => true)) {}
   }
 }
+// A "- [listen] …" line without " :: " would become a silent note.
+for (const { f, d } of decks) { const lines = files.find(x => x[0] === f)![1].split('\n').filter(l => /^\s*[-*]\s+\[listen/i.test(l)).length; if (lines !== d.cards.filter(c => c.card.listen).length) issues.push(`UNREAD CARD ${f}: a [listen] line was not read (write - [listen] Hindi :: English)`); }
 // A special card line ("- [members: …]", "- [hand: …]") that the parser didn't read becomes a silent note: refuse it.
 for (const [f, t] of files) for (const l of t.split('\n')) {
   const m = /^[-*]\s+\[(members|whose|bureau|hand|strata|budget|1040|practice|granth)[:\]]\s*([^\]]*)\]?\s*(.*)$/i.exec(l.trim());
