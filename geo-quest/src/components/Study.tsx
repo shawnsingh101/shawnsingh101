@@ -589,7 +589,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
           {revealed && c.incoming && <Incoming inc={c.incoming} current={c.name} />}
           {revealed && item.ref.kind.startsWith('flag') && <Lookalikes ds={ds} place={c} />}
           {wrongName && <p className="miss">You tapped <b>{wrongName}</b>.</p>}
-          {revealed && f.note && !c.music && <p className="note"><Icon name="info" size={15} /> <Rich before={f.note} /></p>}
+          {revealed && f.note && !c.music && <CardNote note={f.note} code={item.ref.kind === 'note' ? c.native?.[0]?.code : undefined} />}
           {revealed && c.card?.eq && equationDef(c.card.eq.name) && <EquationPanel def={equationDef(c.card.eq.name)!} />}
           {revealed && group?.lesson && <button className="btn small ghost lesson-link" onClick={e => { e.stopPropagation(); setLesson(true); }}><Icon name="book" size={15} /> Read the lesson</button>}
           {revealed && f.source && <a className="code-source" href={REPO_FILE(f.source)} target="_blank" rel="noreferrer" onClick={e => e.stopPropagation()}>See it in the code: <code>{f.source}</code> ↗</a>}
@@ -651,4 +651,20 @@ function useWide() {
   const [wide, setWide] = useState(() => typeof window !== 'undefined' && window.matchMedia(q).matches);
   useEffect(() => { const m = window.matchMedia(q); const h = () => setWide(m.matches); m.addEventListener('change', h); return () => m.removeEventListener('change', h); }, []);
   return wide;
+}
+
+/** The note under an answer. Example sentences ("Example: …", one per meaning) each get their own line, with a speaker
+ *  when the card's language has one. */
+function CardNote({ note, code }: { note: string; code?: string }) {
+  const [lead, ...examples] = note.split(/\s*Example:\s*/);
+  return (
+    <>
+      {lead && <p className="note"><Icon name="info" size={15} /> <Rich before={lead} /></p>}
+      {examples.map((x, i) => {
+        const m = /^(.*?)\s*\(([^)]*)\)\s*“(.*)”\s*$/.exec(x);
+        if (!m) return <p key={i} className="note"><Rich before={x} /></p>;
+        return <p key={i} className="note example"><bdi lang={code}>{m[1]}</bdi>{code && <Say text={m[1]} code={code} />}<i>{m[2]}</i><span>“{m[3]}”</span></p>;
+      })}
+    </>
+  );
 }

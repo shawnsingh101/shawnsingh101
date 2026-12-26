@@ -19,9 +19,11 @@ native: पत्नी patnee (Hindi)
 - “son” in Hindi is {{बेटा|which word?}}.
 native: बेटा betaa (Hindi)
 > Noun, masculine. Example: उनका बेटा छोटा है। (unkaa betaa chhotaa hai) “Their son is small.”
+![son](commons:Panjabi father and son.jpg)
 - In Hindi, बेटा means {{son|in English?}}.
 native: बेटा betaa (Hindi)
 > Noun, masculine. Example: उनका बेटा छोटा है। (unkaa betaa chhotaa hai) “Their son is small.”
+![son](commons:Panjabi father and son.jpg)
 - “daughter” in Hindi is {{बेटी|which word?}}.
 native: बेटी betee (Hindi)
 > Noun, feminine. Example: उनकी बेटी बड़ी है। (unkee betee baree hai) “Their daughter is grown up.”
@@ -31,27 +33,35 @@ native: बेटी betee (Hindi)
 - “grandfather (father's father)” in Hindi is {{दादा|which word?}}.
 native: दादा daadaa (Hindi)
 > Noun, masculine. Example: मेरे दादा गाँव में रहते हैं। (mere daadaa gaanv mein rahte hain) “My grandfather lives in the village.”
+![grandfather](commons:The Favorite by Georgios Iakovidis.jpg)
 - In Hindi, दादा means {{grandfather (father's father)|in English?}}.
 native: दादा daadaa (Hindi)
 > Noun, masculine. Example: मेरे दादा गाँव में रहते हैं। (mere daadaa gaanv mein rahte hain) “My grandfather lives in the village.”
+![grandfather](commons:The Favorite by Georgios Iakovidis.jpg)
 - “grandmother (father's mother)” in Hindi is {{दादी|which word?}}.
 native: दादी daadee (Hindi)
 > Noun, feminine. Example: मेरी दादी बहुत अच्छी हैं। (meree daadee bahut achchhee hain) “My grandmother is very good.”
+![grandmother](commons:The Favorite by Georgios Iakovidis.jpg)
 - In Hindi, दादी means {{grandmother (father's mother)|in English?}}.
 native: दादी daadee (Hindi)
 > Noun, feminine. Example: मेरी दादी बहुत अच्छी हैं। (meree daadee bahut achchhee hain) “My grandmother is very good.”
+![grandmother](commons:The Favorite by Georgios Iakovidis.jpg)
 - “grandfather (mother's father)” in Hindi is {{नाना|which word?}}.
 native: नाना naanaa (Hindi)
 > Noun, masculine. Example: मेरे नाना शहर में हैं। (mere naanaa shahar mein hain) “My grandfather is in the city.”
+![grandfather](commons:The Favorite by Georgios Iakovidis.jpg)
 - In Hindi, नाना means {{grandfather (mother's father)|in English?}}.
 native: नाना naanaa (Hindi)
 > Noun, masculine. Example: मेरे नाना शहर में हैं। (mere naanaa shahar mein hain) “My grandfather is in the city.”
+![grandfather](commons:The Favorite by Georgios Iakovidis.jpg)
 - “grandmother (mother's mother)” in Hindi is {{नानी|which word?}}.
 native: नानी naanee (Hindi)
 > Noun, feminine. Example: नानी का घर बड़ा है। (naanee kaa ghar baraa hai) “Grandma's house is big.”
+![grandmother](commons:The Favorite by Georgios Iakovidis.jpg)
 - In Hindi, नानी means {{grandmother (mother's mother)|in English?}}.
 native: नानी naanee (Hindi)
 > Noun, feminine. Example: नानी का घर बड़ा है। (naanee kaa ghar baraa hai) “Grandma's house is big.”
+![grandmother](commons:The Favorite by Georgios Iakovidis.jpg)
 - “uncle (father's younger brother)” in Hindi is {{चाचा|which word?}}.
 native: चाचा chaachaa (Hindi)
 > Noun, masculine. Example: मेरे चाचा का व्यापार है। (mere chaachaa kaa vyaapaar hai) “My uncle has a business.”
@@ -67,9 +77,11 @@ native: मामा maamaa (Hindi)
 - “parents” in Hindi is {{माता-पिता|which word?}}.
 native: माता-पिता maataa pitaa (Hindi)
 > Noun, masculine plural. माँ-बाप is the casual form. Example: मेरे माता-पिता घर पर हैं। (mere maataa pitaa ghar par hain) “My parents are at home.”
+![parents](commons:TSgt Pattee meets daughter.jpg)
 - In Hindi, माता-पिता means {{parents|in English?}}.
 native: माता-पिता maataa pitaa (Hindi)
 > Noun, masculine plural. माँ-बाप is the casual form. Example: मेरे माता-पिता घर पर हैं। (mere maataa pitaa ghar par hain) “My parents are at home.”
+![parents](commons:TSgt Pattee meets daughter.jpg)
 - “relative” in Hindi is {{रिश्तेदार|which word?}}.
 native: रिश्तेदार rishtedaar (Hindi)
 > Noun, masculine. Example: हमारे रिश्तेदार पंजाब में हैं। (hamaare rishtedaar panjaab mein hain) “Our relatives are in Punjab.”

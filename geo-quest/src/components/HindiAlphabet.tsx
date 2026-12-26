@@ -7,7 +7,7 @@ import { Say, speakNative, useVoice } from './Native';
 import { Icon } from './Icons';
 
 const ALL = LETTER_GROUPS.flatMap(g => g.letters.map(l => ({ l, g })));
-const CONSONANTS = new Set(['k', 'ch', 'tt', 't', 'p', 'y', 's', 'dot', 'join']);
+const CONSONANTS = new Set(['k', 'ch', 'tt', 't', 'p', 'y', 's', 'dot', 'conj', 'irr']);
 // The five rows of five share their columns, so the columns are named once, above the first.
 const COLUMNS = ['plain', 'with a puff', 'voiced', 'voiced + puff', 'nasal'];
 const MARKS: [string, string][] = [['', 'a'], ['ा', 'aa'], ['ि', 'i'], ['ी', 'ee'], ['ु', 'u'], ['ू', 'oo'], ['े', 'e'], ['ै', 'ai'], ['ो', 'o'], ['ौ', 'au'], ['ं', 'an']];
@@ -41,7 +41,7 @@ function Detail({ at, go }: { at: number; go: (ch: string) => void }) {
         </button>
         <div>
           <p className="hx-ro">{l.ro}</p>
-          <p className="muted">{l.name} · {g.name.toLowerCase()}</p>
+          <p className="muted">{l.name} · {g.name.toLowerCase()}{l.share && ` · ${l.share}% of joined letters`}</p>
           <p>{l.say}</p>
         </div>
       </div>
