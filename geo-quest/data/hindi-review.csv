@@ -71,3 +71,6 @@ Hindi time and amounts,कभी-कभी,sometimes,Reduplicated form not a dic
 Hindi economy,बेरोज़गारी,unemployment,No entry in the dictionary used; confirm spelling and gender (card says feminine)
 Hindi security and diplomacy,विदेश नीति,foreign policy,Phrase not a dictionary headword (नीति is)
 Hindi alphabet chart,(whole chart),69 letters and marks,"Sound descriptions, sample sentences and romanization not checked by a speaker (spelling of the sample words matched a dictionary)"
+All Hindi decks,(example sentences),added 2026-12-26,"Sentences and romanization written without a speaker's check; some added for a second meaning"
+Speaking test practice,(all prompts and model answers),src/hindiSpeaking.ts,"Not checked by a speaker"
+Hindi alphabet chart,(50 joined letters),sample words and sentences,"Not checked; क़िस्मत, ब्रश and ठण्डा spellings not matched in the dictionary as written"

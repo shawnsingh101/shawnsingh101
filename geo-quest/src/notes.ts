@@ -41,6 +41,7 @@ export interface NoteCard {
   link?: string;                               // a "source: https://…" line: where the fact comes from (shown on the back)
   context: string | null;                      // the ## heading it sits under
   picture: { file?: string | null; url?: string | null; caption: string; width?: number } | null; // width: `![caption|300](…)`, at most that many pixels wide
+  picture2?: { file?: string | null; url?: string | null; caption: string }; // a second picture line under the same card
   note: string | null;                         // a "> …" line: shown after the answer
   related: string[];                           // a "related: A, B" line under the heading: links to other things you're learning
   native: { name: string; lang: string; code?: string; roman?: string; for?: string }[]; // a "native: الكعبة (Arabic)" line: the name in its own language
@@ -263,7 +264,8 @@ export function parseDeck(file: string, text: string): Deck {
       const sized = /^(.*?)\s*\|\s*(\d{2,4})$/.exec(img[1]), cap = (sized ? sized[1] : img[1]) || context || '', width = sized ? { width: +sized[2] } : {};
       const src = img[2], pic = src.startsWith('commons:') ? { file: src.slice(8), caption: cap, ...width } : { url: src, caption: cap, ...width };
       // Right after a card: that card's own picture (the oracle bone on the card about Shang writing). Otherwise the heading's.
-      if (wasCard) { for (const c of lastCards()) c.card.picture = pic; lastWasCard = true; continue; }
+      // A second picture line under the same card adds a second photo (a word with two meanings).
+      if (wasCard) { for (const c of lastCards()) { if (c.card.picture && c.card.picture !== picture) c.card.picture2 = pic; else c.card.picture = pic; } lastWasCard = true; continue; }
       picture = pic; continue;
     }
     // "also in: Philadelphia, New Jersey" after a card: it also appears in those decks (by title), e.g. History by place.

@@ -1844,7 +1844,7 @@ body { overflow-x: clip; }
 .hx-cell small { font-size: .68rem; color: var(--muted); line-height: 1.1; text-align: center; }
 .hx-cell.on { outline: 3px solid var(--ink); outline-offset: -1px; }
 .hx-vowels { --fam: #e8664a; } .hx-signs { --fam: #e8a23c; } .hx-marks { --fam: #8a909e; } .hx-k { --fam: #5b8def; } .hx-ch { --fam: #4fa3a5; }
-.hx-tt { --fam: #7aa94f; } .hx-t { --fam: #2f9e7a; } .hx-p { --fam: #b56bc9; } .hx-y { --fam: #7c6fd6; } .hx-s { --fam: #d46a92; } .hx-dot { --fam: #a9745b; } .hx-join { --fam: #5b8def; }
+.hx-tt { --fam: #7aa94f; } .hx-t { --fam: #2f9e7a; } .hx-p { --fam: #b56bc9; } .hx-y { --fam: #7c6fd6; } .hx-s { --fam: #d46a92; } .hx-dot { --fam: #a9745b; } .hx-conj { --fam: #5b8def; } .hx-irr { --fam: #e8664a; }
 .hx-detail p { margin: 0 0 .25rem; font-size: .92rem; }
 .hx-head { display: flex; gap: .9rem; align-items: flex-start; margin-bottom: .4rem; }
 .hx-glyph { flex: none; position: relative; width: 7rem; min-height: 7rem; display: grid; place-items: center; font: inherit; font-size: 4.2rem; line-height: 1.4; border-radius: 16px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
@@ -1868,3 +1868,30 @@ body { overflow-x: clip; }
   .hx-side { grid-column: 2; grid-row: 2; margin: 0 1rem 1rem 0; padding: 1.2rem; }
   .hx-glyph { width: 10rem; min-height: 10rem; font-size: 6.2rem; }
 }
+
+/* An example sentence under a vocabulary answer (components/Study.tsx CardNote). */
+.note.example { display: block; margin: .35rem 0; }
+.note.example bdi { font-size: 1.15rem; color: var(--ink); margin-right: .3rem; }
+.note.example i, .note.example span { display: block; }
+
+/* Hindi speaking practice (components/HindiSpeaking.tsx) */
+.sp-sheet { position: fixed; inset: 0; z-index: 60; background: var(--bg); color: var(--ink); display: flex; flex-direction: column; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.sp-body { flex: 1; overflow-y: auto; width: 100%; max-width: 38rem; margin: 0 auto; box-sizing: border-box; padding: .4rem .9rem 3rem; display: flex; flex-direction: column; align-items: stretch; gap: .7rem; }
+.sp-body > * { flex: none; margin: 0; }
+.sp-body .pt-launch { flex: none; }
+.sp-heard, .sp-rec, .sp-rate, .sp-clock, .sp-pick { display: flex; flex-direction: column; gap: .5rem; }
+.sp-heard p { margin: 0; display: flex; flex-direction: column; gap: .2rem; }
+.sp-hi { font-size: 1.5rem; line-height: 1.5; }
+.sp-clock { align-items: center; text-align: center; }
+.sp-clock b { font-size: 3rem; font-variant-numeric: tabular-nums; line-height: 1; }
+.sp-clock .mini-bar, .sp-clock .btn { align-self: stretch; }
+.sp-rec audio { width: 100%; }
+.sp-on { border-color: var(--wrong); color: var(--wrong); }
+.sp-task { font-weight: 700; font-size: 1.1rem; }
+.sp-score { display: flex; align-items: center; gap: .3rem; }
+.sp-score span { flex: 1; }
+.sp-score .chip { min-width: 2.2rem; }
+.sp-body label { display: flex; flex-direction: column; gap: .25rem; font-size: .9rem; }
+.sp-body textarea { font: inherit; width: 100%; box-sizing: border-box; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: .5rem; }
+.sp-attempt { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; text-align: left; cursor: auto; }
+.sp-attempt p { margin: 0; }

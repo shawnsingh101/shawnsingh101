@@ -68,7 +68,15 @@ food-and-drink, home-systems, people, art, games, policy, religion, foreign-serv
 17. **Give a person's full name** in the answer (René Descartes, Philippa Foot), not the surname alone; a first-name-and-surname
     answer is what the reader needs when the name is new to them.
 
+18. **A vocabulary word always comes with a sentence.** Every card that teaches what a word means has
+    `> Example: sentence (romanization) “English”` after it. A word with more than one meaning gets one sentence per
+    meaning, three at most. `npm run audit` checks language decks have at least one.
+
 ## 2. Pictures
+
+- **Vocabulary: always try to add a photo** (owner's rule: words are learned by sight as well as sound), and two when
+  the word has two picturable meanings (ताल: a tabla and a pond; two picture lines under the card). Skip only when no
+  honest picture exists. This overrides the "skip abstract ideas" line below for vocabulary.
 
 - **The thing itself is shown whole, never cropped** (artworks on a dark "gallery wall", banknotes, plants, cocktails,
   signs). A place's gallery keeps the wide strip.
