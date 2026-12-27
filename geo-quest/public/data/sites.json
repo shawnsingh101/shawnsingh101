@@ -520,6 +520,26 @@
    "admin1": "Northern District"
   },
   {
+   "id": "Q45178",
+   "layer": "site",
+   "name": "Sydney Opera House",
+   "group": "u-icons",
+   "lon": 151.215,
+   "lat": -33.857,
+   "image": "Sydney Opera House Sails.jpg",
+   "wiki": "Sydney_Opera_House",
+   "whsId": "166",
+   "country": "Q408",
+   "countryName": "Australia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #166 · New South Wales, Australia",
+   "admin1Ids": [
+    "Q3224"
+   ],
+   "admin1": "New South Wales"
+  },
+  {
    "id": "Q5725",
    "layer": "site",
    "name": "Mohenjo-daro",
@@ -547,24 +567,20 @@
    "admin1": "Sindh"
   },
   {
-   "id": "Q45178",
+   "id": "Q131198",
    "layer": "site",
-   "name": "Sydney Opera House",
+   "name": "Heard Island and McDonald Islands",
    "group": "u-icons",
-   "lon": 151.215,
-   "lat": -33.857,
-   "image": "Sydney Opera House Sails.jpg",
-   "wiki": "Sydney_Opera_House",
-   "whsId": "166",
+   "lon": 73.507,
+   "lat": -53.078,
+   "image": "Heard Island.jpg",
+   "wiki": "Heard_Island_and_McDonald_Islands",
+   "whsId": "577",
    "country": "Q408",
    "countryName": "Australia",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #166 · New South Wales, Australia",
-   "admin1Ids": [
-    "Q3224"
-   ],
-   "admin1": "New South Wales"
+   "facts": "UNESCO World Heritage Site #577 · Australia"
   },
   {
    "id": "Q131013",
@@ -592,22 +608,6 @@
     "Q758056"
    ],
    "admin1": "Attica Region"
-  },
-  {
-   "id": "Q131198",
-   "layer": "site",
-   "name": "Heard Island and McDonald Islands",
-   "group": "u-icons",
-   "lon": 73.507,
-   "lat": -53.078,
-   "image": "Heard Island.jpg",
-   "wiki": "Heard_Island_and_McDonald_Islands",
-   "whsId": "577",
-   "country": "Q408",
-   "countryName": "Australia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #577 · Australia"
   },
   {
    "id": "Q170047",
@@ -3597,6 +3597,26 @@
    "admin1": "Nampula Province"
   },
   {
+   "id": "Q151545",
+   "layer": "site",
+   "name": "Wartburg",
+   "group": "u-eu",
+   "lon": 10.306,
+   "lat": 50.966,
+   "image": "Thuringia Eisenach asv2020-07 img23 Wartburg Castle.jpg",
+   "wiki": "Wartburg",
+   "whsId": "897",
+   "country": "Q183",
+   "countryName": "Germany",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #897 · Thuringia, Germany",
+   "admin1Ids": [
+    "Q1205"
+   ],
+   "admin1": "Thuringia"
+  },
+  {
    "id": "Q374096",
    "layer": "site",
    "name": "Chauvet Cave",
@@ -3785,26 +3805,6 @@
    "admin1": "Berlin"
   },
   {
-   "id": "Q151545",
-   "layer": "site",
-   "name": "Wartburg",
-   "group": "u-eu",
-   "lon": 10.306,
-   "lat": 50.966,
-   "image": "Thuringia Eisenach asv2020-07 img23 Wartburg Castle.jpg",
-   "wiki": "Wartburg",
-   "whsId": "897",
-   "country": "Q183",
-   "countryName": "Germany",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #897 · Thuringia, Germany",
-   "admin1Ids": [
-    "Q1205"
-   ],
-   "admin1": "Thuringia"
-  },
-  {
    "id": "Q213237",
    "layer": "site",
    "name": "Valdés Peninsula",
@@ -3823,6 +3823,33 @@
     "Q45007"
    ],
    "admin1": "Chubut Province"
+  },
+  {
+   "id": "Q156011",
+   "layer": "site",
+   "name": "Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe",
+   "group": "u-eu",
+   "lon": 15,
+   "lat": 49,
+   "image": "Tysa Rakhiv.jpg",
+   "wiki": "Ancient_and_Primeval_Beech_Forests_of_the_Carpathians_and_Other_Regions_of_Europe",
+   "whsId": "1133",
+   "country": "Q225",
+   "countryName": "Bosnia and Herzegovina, Croatia, Albania, North Macedonia, Bulgaria, Romania, Slovenia, Slovakia, Czechia, Ukraine, Germany, France, Austria, Switzerland, Italy, Poland, Belgium and Spain",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1133 · Bosnia and Herzegovina, Croatia, Albania, North Macedonia, Bulgaria, Romania, Slovenia, Slovakia, Czechia, Ukraine, Germany, France, Austria, Switzerland, Italy, Poland, Belgium, Spain",
+   "native": [
+    {
+     "name": "Iskonske bukove šume Karpata i drugih regija Evrope",
+     "lang": "Bosnian",
+     "code": "bs"
+    }
+   ],
+   "admin1Ids": [
+    "Q54175"
+   ],
+   "admin1": "Podkarpackie Voivodeship"
   },
   {
    "id": "Q214827",
@@ -4019,33 +4046,6 @@
    "admin1": "Central Region"
   },
   {
-   "id": "Q156011",
-   "layer": "site",
-   "name": "Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe",
-   "group": "u-eu",
-   "lon": 15,
-   "lat": 49,
-   "image": "Tysa Rakhiv.jpg",
-   "wiki": "Ancient_and_Primeval_Beech_Forests_of_the_Carpathians_and_Other_Regions_of_Europe",
-   "whsId": "1133",
-   "country": "Q225",
-   "countryName": "Bosnia and Herzegovina, Croatia, Albania, North Macedonia, Bulgaria, Romania, Slovenia, Slovakia, Czechia, Ukraine, Germany, France, Austria, Switzerland, Italy, Poland, Belgium and Spain",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1133 · Bosnia and Herzegovina, Croatia, Albania, North Macedonia, Bulgaria, Romania, Slovenia, Slovakia, Czechia, Ukraine, Germany, France, Austria, Switzerland, Italy, Poland, Belgium, Spain",
-   "native": [
-    {
-     "name": "Iskonske bukove šume Karpata i drugih regija Evrope",
-     "lang": "Bosnian",
-     "code": "bs"
-    }
-   ],
-   "admin1Ids": [
-    "Q54175"
-   ],
-   "admin1": "Podkarpackie Voivodeship"
-  },
-  {
    "id": "Q504315",
    "layer": "site",
    "name": "Simien Mountains National Park",
@@ -4129,11 +4129,11 @@
    "image": "Lava-streaming-into-ocean.jpg",
    "wiki": "Hawaiʻi_Volcanoes_National_Park",
    "whsId": "409",
-   "country": "Q30",
-   "countryName": "United States",
+   "country": "Q16",
+   "countryName": "Canada",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #409 · Hawaii, United States",
+   "facts": "UNESCO World Heritage Site #409 · Hawaii, Canada",
    "admin1Ids": [
     "Q782"
    ],

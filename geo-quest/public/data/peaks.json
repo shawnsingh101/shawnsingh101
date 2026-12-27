@@ -999,6 +999,33 @@
    "admin1": "Central Luzon"
   },
   {
+   "id": "Q5059",
+   "layer": "peak",
+   "name": "Aoraki / Mount Cook",
+   "group": "m-oc",
+   "lon": 170.142,
+   "lat": -43.595,
+   "image": "00 0985 Mount Cook - New Zealand Alps.jpg",
+   "wiki": "Aoraki_/_Mount_Cook",
+   "elevation": 3724,
+   "country": "Q664",
+   "countryName": "New Zealand",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "3,724 m · Southern Alps / Kā Tiritiri o te Moana · Canterbury Region, New Zealand",
+   "native": [
+    {
+     "name": "Aoraki",
+     "lang": "Māori",
+     "code": "mi"
+    }
+   ],
+   "admin1Ids": [
+    "Q657004"
+   ],
+   "admin1": "Canterbury Region"
+  },
+  {
    "id": "Q194057",
    "layer": "peak",
    "name": "Mount Rainier",
@@ -1045,33 +1072,6 @@
     "Q201063"
    ],
    "admin1": "Aragatsotn Province, Shirak Province"
-  },
-  {
-   "id": "Q5059",
-   "layer": "peak",
-   "name": "Aoraki / Mount Cook",
-   "group": "m-oc",
-   "lon": 170.142,
-   "lat": -43.595,
-   "image": "00 0985 Mount Cook - New Zealand Alps.jpg",
-   "wiki": "Aoraki_/_Mount_Cook",
-   "elevation": 3724,
-   "country": "Q664",
-   "countryName": "New Zealand",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "3,724 m · Southern Alps / Kā Tiritiri o te Moana · Canterbury Region, New Zealand",
-   "native": [
-    {
-     "name": "Aoraki",
-     "lang": "Māori",
-     "code": "mi"
-    }
-   ],
-   "admin1Ids": [
-    "Q657004"
-   ],
-   "admin1": "Canterbury Region"
   },
   {
    "id": "Q181476",
@@ -1675,26 +1675,6 @@
    "admin1": "Caldas Department, Tolima Department"
   },
   {
-   "id": "Q158526",
-   "layer": "peak",
-   "name": "Monte Titano",
-   "group": "m-eu",
-   "lon": 12.452,
-   "lat": 43.928,
-   "image": "San marino, veduta del monte titano 02.jpg",
-   "wiki": "Monte_Titano",
-   "elevation": 756,
-   "country": "Q238",
-   "countryName": "San Marino",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "756 m · Apennines of Rimini · San Marino, San Marino",
-   "admin1Ids": [
-    "Q1848"
-   ],
-   "admin1": "San Marino"
-  },
-  {
    "id": "Q503433",
    "layer": "peak",
    "name": "Toubkal",
@@ -1720,6 +1700,26 @@
     "Q19951125"
    ],
    "admin1": "Marrakesh-Safi"
+  },
+  {
+   "id": "Q158526",
+   "layer": "peak",
+   "name": "Monte Titano",
+   "group": "m-eu",
+   "lon": 12.452,
+   "lat": 43.928,
+   "image": "San marino, veduta del monte titano 02.jpg",
+   "wiki": "Monte_Titano",
+   "elevation": 756,
+   "country": "Q238",
+   "countryName": "San Marino",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "756 m · Apennines of Rimini · San Marino, San Marino",
+   "admin1Ids": [
+    "Q1848"
+   ],
+   "admin1": "San Marino"
   },
   {
    "id": "Q724367",
@@ -2563,6 +2563,33 @@
    "admin1": "California"
   },
   {
+   "id": "Q822326",
+   "layer": "peak",
+   "name": "Mount Tahat",
+   "group": "m-af",
+   "lon": 5.534,
+   "lat": 23.289,
+   "image": "Tahat matin.jpg",
+   "wiki": "Mount_Tahat",
+   "elevation": 3003,
+   "country": "Q262",
+   "countryName": "Algeria",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "3,003 m · Atakor · Tamanrasset Province, Algeria",
+   "native": [
+    {
+     "name": "تاهات",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q229467"
+   ],
+   "admin1": "Tamanrasset Province"
+  },
+  {
    "id": "Q148521",
    "layer": "peak",
    "name": "Illimani",
@@ -2679,33 +2706,6 @@
      "code": "fr"
     }
    ]
-  },
-  {
-   "id": "Q822326",
-   "layer": "peak",
-   "name": "Mount Tahat",
-   "group": "m-af",
-   "lon": 5.534,
-   "lat": 23.289,
-   "image": "Tahat matin.jpg",
-   "wiki": "Mount_Tahat",
-   "elevation": 3003,
-   "country": "Q262",
-   "countryName": "Algeria",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "3,003 m · Atakor · Tamanrasset Province, Algeria",
-   "native": [
-    {
-     "name": "تاهات",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q229467"
-   ],
-   "admin1": "Tamanrasset Province"
   },
   {
    "id": "Q870063",

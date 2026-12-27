@@ -677,11 +677,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aliaksandr%20Tur%C4%8Dyn.png?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q56235580",
    "noFace": false,
-   "facts": "Prime Minister of Belarus"
+   "facts": "Prime Minister of Belarus · Independent politician"
   },
   {
    "id": "L-Q31-king",
@@ -787,11 +787,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Romuald%20Wadagni%20in%20June%202026.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q24951128",
    "noFace": false,
-   "facts": "President of Benin"
+   "facts": "President of Benin · Independent politician"
   },
   {
    "id": "L-Q917-king",
@@ -853,11 +853,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rodrigo%20Paz%20enero%202026.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "Christian Democratic Party",
+   "partyLong": "Christian Democratic Party",
    "wikidata": "Q110520817",
    "noFace": false,
-   "facts": "President of Bolivia"
+   "facts": "President of Bolivia · Christian Democratic Party"
   },
   {
    "id": "L-Q963-president",
@@ -2107,11 +2107,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Russell%20Dlamini%20official%20portrait.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q123342092",
    "noFace": false,
-   "facts": "Prime Minister of Eswatini"
+   "facts": "Prime Minister of Eswatini · Independent politician"
   },
   {
    "id": "L-Q1050-queen-mother",
@@ -2151,11 +2151,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Taye%20Atske%20Selassie%20MFA%20Portrait.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q124831090",
    "noFace": false,
-   "facts": "President of Ethiopia"
+   "facts": "President of Ethiopia · Independent politician"
   },
   {
    "id": "L-Q115-prime-minister",
@@ -2613,11 +2613,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mamadi%20Doumbouya%202022.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q108418519",
    "noFace": false,
-   "facts": "President of Guinea"
+   "facts": "President of Guinea · Independent politician"
   },
   {
    "id": "L-Q1006-prime-minister",
@@ -2679,11 +2679,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilidio%20Vieira%20Te%202026%20(cropped).png?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "Party for Social Renewal",
+   "partyLong": "Party for Social Renewal",
    "wikidata": "Q96966766",
    "noFace": false,
-   "facts": "Prime Minister of Guinea-Bissau"
+   "facts": "Prime Minister of Guinea-Bissau · Party for Social Renewal"
   },
   {
    "id": "L-Q734-president",
@@ -3295,11 +3295,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/HE%20Jafar%20Hassan%20(cropped).jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q97011032",
    "noFace": false,
-   "facts": "Prime Minister of Jordan"
+   "facts": "Prime Minister of Jordan · Independent politician"
   },
   {
    "id": "L-Q232-president",
@@ -3559,11 +3559,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikos%20Christodoulides%20meets%20with%20Joseph%20Aoun%20(cropped).jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q29033962",
    "noFace": false,
-   "facts": "President of Lebanon"
+   "facts": "President of Lebanon · Independent politician"
   },
   {
    "id": "L-Q822-prime-minister",
@@ -3581,11 +3581,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nawaf%20Salam.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q638463",
    "noFace": false,
-   "facts": "Prime Minister of Lebanon"
+   "facts": "Prime Minister of Lebanon · Independent politician"
   },
   {
    "id": "L-Q1013-king",
@@ -4503,11 +4503,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20Ram%20Chandra%20Poudel%2C%20Official%20portrait%20(January%202024).jpg?width=450",
-   "party": "independent politician",
-   "partyLong": "independent politician",
+   "party": "Nepali Congress",
+   "partyLong": "Nepali Congress",
    "wikidata": "Q3183124",
    "noFace": false,
-   "facts": "President of Nepal · Independent politician"
+   "facts": "President of Nepal · Nepali Congress"
   },
   {
    "id": "L-Q837-prime-minister",
@@ -4656,11 +4656,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdourahamane%20Tchiani%20in%202025%20(cropped).jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q120965176",
    "noFace": false,
-   "facts": "Leader of the National Council for the Safeguard of the Homeland"
+   "facts": "Leader of the National Council for the Safeguard of the Homeland · Independent politician"
   },
   {
    "id": "L-Q1032-prime-minister",
@@ -5052,11 +5052,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro%20Alliana%202026.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "Colorado Party",
+   "partyLong": "Colorado Party",
    "wikidata": "Q51885479",
    "noFace": false,
-   "facts": "President of Paraguay"
+   "facts": "President of Paraguay · Colorado Party"
   },
   {
    "id": "L-Q419-president",
@@ -6526,11 +6526,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sara%20Zaafarani%20Moscow%202026.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q108892374",
    "noFace": false,
-   "facts": "Prime Minister of Tunisia"
+   "facts": "Prime Minister of Tunisia · Independent politician"
   },
   {
    "id": "L-Q43-president",
@@ -6636,11 +6636,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Feleti%20Teo%202024.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q5441662",
    "noFace": false,
-   "facts": "Prime Minister of Tuvalu"
+   "facts": "Prime Minister of Tuvalu · Independent politician"
   },
   {
    "id": "L-Q1036-president",
@@ -7053,11 +7053,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%AA%20Minh%20H%C6%B0ng%2002052026.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "Communist Party of Vietnam",
+   "partyLong": "Communist Party of Vietnam",
    "wikidata": "Q24254499",
    "noFace": false,
-   "facts": "Prime Minister of Vietnam"
+   "facts": "Prime Minister of Vietnam · Communist Party of Vietnam"
   },
   {
    "id": "L-Q805-president-of-the-presidential-leadership-council",
@@ -7096,9 +7096,10 @@
    "lat": 15.5,
    "capitals": [],
    "capitalAnswer": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamish%20Falconer%20at%20the%20United%20Nations%20Two-State%20Solution%20Conference%20-%2054684657787%20(cropped).jpg?width=450",
    "party": null,
    "partyLong": null,
-   "wikidata": null,
+   "wikidata": "Q7460973",
    "noFace": false,
    "facts": "Prime Minister of Yemen"
   },
@@ -7184,11 +7185,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Justina%20Pula%20Shiroka%20Portrait.jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q124608726",
    "noFace": false,
-   "facts": "President of Kosovo"
+   "facts": "President of Kosovo · Independent politician"
   },
   {
    "id": "L-Q1246-prime-minister",
@@ -7426,11 +7427,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%8F%D0%B3%D1%83%20%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87%20(cropped%2002).jpg?width=450",
-   "party": null,
-   "partyLong": null,
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q108872339",
    "noFace": false,
-   "facts": "President of Transnistria"
+   "facts": "President of Transnistria · Independent politician"
   },
   {
    "id": "L-Q907112-prime-minister",
@@ -7644,7 +7645,7 @@
    "lat": 53.528,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sviatlana%20Tsikhanouskaya%20(2025)%20(cropped).jpg?width=450",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit%20of%20Sviatlana%20Tsikhanouskaya%2C%20Leader%20of%20the%20Belarusian%20democratic%20opposition%2C%20to%20the%20EC%20(P-069184-00-01)%20(cropped).jpg?width=450",
    "party": "independent politician",
    "partyLong": "independent politician",
    "wikidata": "Q97010473",

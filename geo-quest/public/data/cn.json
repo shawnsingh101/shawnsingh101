@@ -116,6 +116,12 @@
     "pinyin": "Fújiàn"
    },
    "capitalAnswer": "Fuzhou",
+   "audio": {
+    "zh": [
+     "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/LL-Q9192_(cmn)-Kokhanloong2019-%E7%A6%8F%E5%BB%BA.wav/LL-Q9192_(cmn)-Kokhanloong2019-%E7%A6%8F%E5%BB%BA.wav.mp3",
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/LL-Q9192_(cmn)-Kokhanloong2019-%E7%A6%8F%E5%BB%BA.wav"
+    ]
+   },
    "population": 41540086,
    "populationYear": 2020
   },

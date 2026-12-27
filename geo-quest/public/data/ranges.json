@@ -757,6 +757,27 @@
    "capitalAnswer": null
   },
   {
+   "id": "Q155322",
+   "layer": "range",
+   "name": "Sikhote-Alin",
+   "image": "Sopka in south Sikhote-Alin.JPG",
+   "lon": 136.167,
+   "lat": 45.333,
+   "wiki": "Sikhote-Alin",
+   "group": "m-ranges2",
+   "nameThe": "the Sikhote-Alin",
+   "facts": "Russia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "Сихотэ-Алинь",
+     "lang": "Russian",
+     "code": "ru"
+    }
+   ]
+  },
+  {
    "id": "Q207692",
    "layer": "range",
    "name": "Wuyi Mountains",
@@ -780,27 +801,6 @@
     "han": "武夷山",
     "pinyin": "Wǔyí Shān"
    }
-  },
-  {
-   "id": "Q155322",
-   "layer": "range",
-   "name": "Sikhote-Alin",
-   "image": "Sopka in south Sikhote-Alin.JPG",
-   "lon": 136.167,
-   "lat": 45.333,
-   "wiki": "Sikhote-Alin",
-   "group": "m-ranges2",
-   "nameThe": "the Sikhote-Alin",
-   "facts": "Russia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "Сихотэ-Алинь",
-     "lang": "Russian",
-     "code": "ru"
-    }
-   ]
   },
   {
    "id": "Q215917",
@@ -866,27 +866,6 @@
    ]
   },
   {
-   "id": "Q660304",
-   "layer": "range",
-   "name": "Pacific Coast Ranges",
-   "image": "Canadian Coast Range.jpg",
-   "lon": -125.25,
-   "lat": 51.383,
-   "wiki": "Pacific_Coast_Ranges",
-   "group": "m-ranges2",
-   "nameThe": "the Pacific Coast Ranges",
-   "facts": "Canada, United States, Mexico",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "Cadena costera del Pacífico",
-     "lang": "Spanish",
-     "code": "es"
-    }
-   ]
-  },
-  {
    "id": "Q584279",
    "layer": "range",
    "name": "High Atlas",
@@ -904,6 +883,27 @@
      "name": "الأطلس الكبير",
      "lang": "Arabic",
      "code": "ar"
+    }
+   ]
+  },
+  {
+   "id": "Q660304",
+   "layer": "range",
+   "name": "Pacific Coast Ranges",
+   "image": "Canadian Coast Range.jpg",
+   "lon": -125.25,
+   "lat": 51.383,
+   "wiki": "Pacific_Coast_Ranges",
+   "group": "m-ranges2",
+   "nameThe": "the Pacific Coast Ranges",
+   "facts": "Canada, United States, Mexico",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "Cadena costera del Pacífico",
+     "lang": "Spanish",
+     "code": "es"
     }
    ]
   },
@@ -929,6 +929,41 @@
    ]
   },
   {
+   "id": "Q1898305",
+   "layer": "range",
+   "name": "Saharan Atlas",
+   "image": "Atlas-Mountains-Labeled-2.jpg",
+   "lon": 2,
+   "lat": 34,
+   "wiki": "Saharan_Atlas",
+   "group": "m-ranges2",
+   "nameThe": "the Saharan Atlas",
+   "facts": "Algeria",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "الأطلس الصحراوي",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ]
+  },
+  {
+   "id": "Q1124584",
+   "layer": "range",
+   "name": "Sierra Madre Occidental",
+   "image": "Sierra Madre Occidental.jpg",
+   "lon": -108.058,
+   "lat": 26.746,
+   "wiki": "Sierra_Madre_Occidental",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Madre Occidental",
+   "facts": "Mexico",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
    "id": "Q682334",
    "layer": "range",
    "name": "Altyn-Tagh",
@@ -952,41 +987,6 @@
     "han": "阿尔金山脉",
     "pinyin": "Ā'ěrjīn Shānmài"
    }
-  },
-  {
-   "id": "Q1124584",
-   "layer": "range",
-   "name": "Sierra Madre Occidental",
-   "image": "Sierra Madre Occidental.jpg",
-   "lon": -108.058,
-   "lat": 26.746,
-   "wiki": "Sierra_Madre_Occidental",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Madre Occidental",
-   "facts": "Mexico",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
-   "id": "Q1898305",
-   "layer": "range",
-   "name": "Saharan Atlas",
-   "image": "Atlas-Mountains-Labeled-2.jpg",
-   "lon": 2,
-   "lat": 34,
-   "wiki": "Saharan_Atlas",
-   "group": "m-ranges2",
-   "nameThe": "the Saharan Atlas",
-   "facts": "Algeria",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "الأطلس الصحراوي",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ]
   },
   {
    "id": "Q804330",
