@@ -7,9 +7,11 @@ Rent, repairs and the books.
 - “rent, fare” in Hindi is {{किराया|which word?}}.
 native: किराया kiraayaa (Hindi)
 > Noun, masculine. Example: दुकान का किराया ज़्यादा है। (dukaan kaa kiraayaa zyaadaa hai) “The rent of the shop is high.”
+> Example: बस का किराया बीस रुपये है। (bas kaa kiraayaa bees rupaye hai) “The bus fare is twenty rupees.”
 - In Hindi, किराया means {{rent, fare|in English?}}.
 native: किराया kiraayaa (Hindi)
 > Noun, masculine. Example: दुकान का किराया ज़्यादा है। (dukaan kaa kiraayaa zyaadaa hai) “The rent of the shop is high.”
+> Example: बस का किराया बीस रुपये है। (bas kaa kiraayaa bees rupaye hai) “The bus fare is twenty rupees.”
 - “tenant” in Hindi is {{किरायेदार|which word?}}.
 native: किरायेदार kiraayedaar (Hindi)
 > Noun, masculine. Example: हमारे किरायेदार अच्छे हैं। (hamaare kiraayedaar achchhe hain) “Our tenants are good.”
@@ -19,9 +21,11 @@ native: किरायेदार kiraayedaar (Hindi)
 - “house, a building one rents out” in Hindi is {{मकान|which word?}}.
 native: मकान makaan (Hindi)
 > Noun, masculine. Example: यह मकान किराये पर है। (yah makaan kiraaye par hai) “This house is rented out.”
+![house, a building one rents out](commons:Ranch style home in Salinas, California.JPG)
 - In Hindi, मकान means {{house, a building one rents out|in English?}}.
 native: मकान makaan (Hindi)
 > Noun, masculine. Example: यह मकान किराये पर है। (yah makaan kiraaye par hai) “This house is rented out.”
+![house, a building one rents out](commons:Ranch style home in Salinas, California.JPG)
 - “building” in Hindi is {{इमारत|which word?}}.
 native: इमारत imaarat (Hindi)
 > Noun, feminine. Example: यह इमारत पुरानी है। (yah imaarat puraanee hai) “This building is old.”
@@ -31,15 +35,19 @@ native: इमारत imaarat (Hindi)
 - “land, ground” in Hindi is {{ज़मीन|which word?}}.
 native: ज़मीन zameen (Hindi)
 > Noun, feminine. Example: गाँव में हमारी ज़मीन है। (gaanv mein hamaaree zameen hai) “We have land in the village.”
+![land, ground](commons:Stagnogley.JPG)
 - In Hindi, ज़मीन means {{land, ground|in English?}}.
 native: ज़मीन zameen (Hindi)
 > Noun, feminine. Example: गाँव में हमारी ज़मीन है। (gaanv mein hamaaree zameen hai) “We have land in the village.”
+![land, ground](commons:Stagnogley.JPG)
 - “bill” in Hindi is {{बिल|which word?}}.
 native: बिल bil (Hindi)
 > Noun, masculine. Example: बिजली का बिल आ गया है। (bijlee kaa bil aa gayaa hai) “The electricity bill has come.”
+![bill](commons:Augustiner Neuhausen Rechnung 2020.JPG)
 - In Hindi, बिल means {{bill|in English?}}.
 native: बिल bil (Hindi)
 > Noun, masculine. Example: बिजली का बिल आ गया है। (bijlee kaa bil aa gayaa hai) “The electricity bill has come.”
+![bill](commons:Augustiner Neuhausen Rechnung 2020.JPG)
 - “receipt” in Hindi is {{रसीद|which word?}}.
 native: रसीद raseed (Hindi)
 > Noun, feminine. Example: कृपया मुझे रसीद दीजिए। (kripayaa mujhe raseed deejiye) “Please give me a receipt.”
@@ -55,33 +63,43 @@ native: नकद nakad (Hindi)
 - “electricity” in Hindi is {{बिजली|which word?}}.
 native: बिजली bijlee (Hindi)
 > Noun, feminine. Example: आज सुबह बिजली नहीं थी। (aaj subah bijlee naheen thee) “There was no power this morning.”
+![electricity](commons:Lightning 02.jpg)
 - In Hindi, बिजली means {{electricity|in English?}}.
 native: बिजली bijlee (Hindi)
 > Noun, feminine. Example: आज सुबह बिजली नहीं थी। (aaj subah bijlee naheen thee) “There was no power this morning.”
+![electricity](commons:Lightning 02.jpg)
 - “machine” in Hindi is {{मशीन|which word?}}.
 native: मशीन masheen (Hindi)
 > Noun, feminine. Example: यह मशीन खराब है। (yah masheen kharaab hai) “This machine is broken.”
+![machine](commons:Bonsack machine.png)
 - In Hindi, मशीन means {{machine|in English?}}.
 native: मशीन masheen (Hindi)
 > Noun, feminine. Example: यह मशीन खराब है। (yah masheen kharaab hai) “This machine is broken.”
+![machine](commons:Bonsack machine.png)
 - “bad, out of order” in Hindi is {{खराब|which word?}}.
 native: खराब kharaab (Hindi)
 > Adjective. Example: मेरा फ़ोन खराब है। (meraa fon kharaab hai) “My phone is not working.”
+> Example: आज मौसम खराब है। (aaj mausam kharaab hai) “The weather is bad today.” Example: मेरा फ़ोन खराब है। (meraa fon kharaab hai) “My phone is out of order.”
 - In Hindi, खराब means {{bad, out of order|in English?}}.
 native: खराब kharaab (Hindi)
 > Adjective. Example: मेरा फ़ोन खराब है। (meraa fon kharaab hai) “My phone is not working.”
+> Example: आज मौसम खराब है। (aaj mausam kharaab hai) “The weather is bad today.” Example: मेरा फ़ोन खराब है। (meraa fon kharaab hai) “My phone is out of order.”
 - “repair” in Hindi is {{मरम्मत|which word?}}.
 native: मरम्मत marammat (Hindi)
 > Noun, feminine. Example: छत की मरम्मत ज़रूरी है। (chhat kee marammat zarooree hai) “The roof needs repair.”
+![repair](commons:Bundesarchiv Bild 183-E0208-0005-001, Reparatur eines Traktors.jpg)
 - In Hindi, मरम्मत means {{repair|in English?}}.
 native: मरम्मत marammat (Hindi)
 > Noun, feminine. Example: छत की मरम्मत ज़रूरी है। (chhat kee marammat zarooree hai) “The roof needs repair.”
+![repair](commons:Bundesarchiv Bild 183-E0208-0005-001, Reparatur eines Traktors.jpg)
 - “roof” in Hindi is {{छत|which word?}}.
 native: छत chhat (Hindi)
 > Noun, feminine. Example: बच्चे छत पर हैं। (bachche chhat par hain) “The children are on the roof.”
+![roof](commons:Am Markt, Pirna 120449116.jpg)
 - In Hindi, छत means {{roof|in English?}}.
 native: छत chhat (Hindi)
 > Noun, feminine. Example: बच्चे छत पर हैं। (bachche chhat par hain) “The children are on the roof.”
+![roof](commons:Am Markt, Pirna 120449116.jpg)
 - “document” in Hindi is {{दस्तावेज़|which word?}}.
 native: दस्तावेज़ dastaavez (Hindi)
 > Noun, masculine. Example: ये ज़रूरी दस्तावेज़ हैं। (ye zarooree dastaavez hain) “These are important documents.”
@@ -91,9 +109,11 @@ native: दस्तावेज़ dastaavez (Hindi)
 - “profit, benefit” in Hindi is {{फ़ायदा|which word?}}.
 native: फ़ायदा faaydaa (Hindi)
 > Noun, masculine. Example: इस साल फ़ायदा कम हुआ। (is saal faaydaa kam huaa) “The profit was smaller this year.”
+> Example: इस साल दुकान को अच्छा फ़ायदा हुआ। (is saal dukaan ko achchhaa faaydaa huaa) “The shop made a good profit this year.” Example: व्यायाम से बहुत फ़ायदा होता है। (vyaayaam se bahut faaydaa hotaa hai) “Exercise is very beneficial.”
 - In Hindi, फ़ायदा means {{profit, benefit|in English?}}.
 native: फ़ायदा faaydaa (Hindi)
 > Noun, masculine. Example: इस साल फ़ायदा कम हुआ। (is saal faaydaa kam huaa) “The profit was smaller this year.”
+> Example: इस साल दुकान को अच्छा फ़ायदा हुआ। (is saal dukaan ko achchhaa faaydaa huaa) “The shop made a good profit this year.” Example: व्यायाम से बहुत फ़ायदा होता है। (vyaayaam se bahut faaydaa hotaa hai) “Exercise is very beneficial.”
 - “loss, harm” in Hindi is {{नुकसान|which word?}}.
 native: नुकसान nuksaan (Hindi)
 > Noun, masculine. Example: बारिश से नुकसान हुआ। (baarish se nuksaan huaa) “The rain caused damage.”

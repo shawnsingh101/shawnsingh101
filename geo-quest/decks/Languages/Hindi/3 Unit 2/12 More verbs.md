@@ -13,9 +13,11 @@ native: रखना rakhnaa (Hindi)
 - “to bring” in Hindi is {{लाना|which word?}}.
 native: लाना laanaa (Hindi)
 > Verb (infinitive). No ने in the past. No ने in the past, even though it takes an object. Example: वह बाज़ार से फल लाया। (vah baazaar se phal laayaa) “He brought fruit from the market.”
+![to bring](commons:Mailman bringing letter.svg)
 - In Hindi, लाना means {{to bring|in English?}}.
 native: लाना laanaa (Hindi)
 > Verb (infinitive). No ने in the past. No ने in the past, even though it takes an object. Example: वह बाज़ार से फल लाया। (vah baazaar se phal laayaa) “He brought fruit from the market.”
+![to bring](commons:Mailman bringing letter.svg)
 - “to take away, to carry off” in Hindi is {{ले जाना|which word?}}.
 native: ले जाना le jaanaa (Hindi)
 > Verb (infinitive). No ने in the past. Example: यह सामान अंदर ले जाइए। (yah saamaan andar le jaaiye) “Take these things inside.”
@@ -31,9 +33,11 @@ native: मिलाना milaanaa (Hindi)
 - “to open (something)” in Hindi is {{खोलना|which word?}}.
 native: खोलना kholnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: उसने दरवाज़ा खोला। (usne darvaazaa kholaa) “He opened the door.”
+![to open](commons:Doors 23 01 56 018000.jpeg)
 - In Hindi, खोलना means {{to open (something)|in English?}}.
 native: खोलना kholnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: उसने दरवाज़ा खोला। (usne darvaazaa kholaa) “He opened the door.”
+![to open](commons:Doors 23 01 56 018000.jpeg)
 - “to forget” in Hindi is {{भूलना|which word?}}.
 native: भूलना bhoolnaa (Hindi)
 > Verb (infinitive). No ने in the past. Example: मैं आपका नाम भूल गया। (main aapkaa naam bhool gayaa) “I forgot your name.”
@@ -43,21 +47,27 @@ native: भूलना bhoolnaa (Hindi)
 - “to remember, to memorize” in Hindi is {{याद करना|which word?}}.
 native: याद करना yaad karnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: मैं रोज़ बीस शब्द याद करता हूँ। (main roz bees shabd yaad kartaa hoon) “I memorize twenty words a day.”
+> Example: बच्चे कविता याद करते हैं। (bachche kavitaa yaad karte hain) “The children memorize the poem.”
 - In Hindi, याद करना means {{to remember, to memorize|in English?}}.
 native: याद करना yaad karnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: मैं रोज़ बीस शब्द याद करता हूँ। (main roz bees shabd yaad kartaa hoon) “I memorize twenty words a day.”
+> Example: बच्चे कविता याद करते हैं। (bachche kavitaa yaad karte hain) “The children memorize the poem.”
 - “to learn” in Hindi is {{सीखना|which word?}}.
 native: सीखना seekhnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: मैं हिंदी सीखता हूँ। (main hindee seekhtaa hoon) “I am learning Hindi.”
+![to learn](commons:10th students Crescent camp of University of Nishapur 09.jpg)
 - In Hindi, सीखना means {{to learn|in English?}}.
 native: सीखना seekhnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: मैं हिंदी सीखता हूँ। (main hindee seekhtaa hoon) “I am learning Hindi.”
+![to learn](commons:10th students Crescent camp of University of Nishapur 09.jpg)
 - “to teach” in Hindi is {{सिखाना|which word?}}.
 native: सिखाना sikhaanaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: दादी मुझे पंजाबी सिखाती हैं। (daadee mujhe panjaabee sikhaatee hain) “My grandmother teaches me Punjabi.”
+![to teach](commons:Classroom at a seconday school in Pendembu Sierra Leone.jpg)
 - In Hindi, सिखाना means {{to teach|in English?}}.
 native: सिखाना sikhaanaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: दादी मुझे पंजाबी सिखाती हैं। (daadee mujhe panjaabee sikhaatee hain) “My grandmother teaches me Punjabi.”
+![to teach](commons:Classroom at a seconday school in Pendembu Sierra Leone.jpg)
 - “to tell” in Hindi is {{बताना|which word?}}.
 native: बताना bataanaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: मुझे अपना पता बताइए। (mujhe apnaa pataa bataaiye) “Tell me your address.”
@@ -73,9 +83,11 @@ native: दिखाना dikhaanaa (Hindi)
 - “to look for” in Hindi is {{ढूँढना|which word?}}.
 native: ढूँढना dhoondhnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: मैं अपनी चाबी ढूँढ रहा हूँ। (main apnee chaabee dhoondh rahaa hoon) “I am looking for my key.”
+![to look for](commons:Magnifying glass.jpg)
 - In Hindi, ढूँढना means {{to look for|in English?}}.
 native: ढूँढना dhoondhnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: मैं अपनी चाबी ढूँढ रहा हूँ। (main apnee chaabee dhoondh rahaa hoon) “I am looking for my key.”
+![to look for](commons:Magnifying glass.jpg)
 - “to get, to obtain” in Hindi is {{पाना|which word?}}.
 native: पाना paanaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: वह अच्छी नौकरी पाना चाहता है। (vah achchhee naukaree paanaa chaahtaa hai) “He wants to get a good job.”
@@ -85,9 +97,11 @@ native: पाना paanaa (Hindi)
 - “to choose, to elect” in Hindi is {{चुनना|which word?}}.
 native: चुनना chunnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: लोग अपनी सरकार चुनते हैं। (log apnee sarkaar chunte hain) “People choose their government.”
+> Example: लोग अपना नेता चुनते हैं। (log apnaa netaa chunte hain) “People elect their leader.”
 - In Hindi, चुनना means {{to choose, to elect|in English?}}.
 native: चुनना chunnaa (Hindi)
 > Verb (infinitive). Takes ने in the past. Example: लोग अपनी सरकार चुनते हैं। (log apnee sarkaar chunte hain) “People choose their government.”
+> Example: लोग अपना नेता चुनते हैं। (log apnaa netaa chunte hain) “People elect their leader.”
 - “to change” in Hindi is {{बदलना|which word?}}.
 native: बदलना badalnaa (Hindi)
 > Verb (infinitive). No ने in the past. Example: मौसम बदल रहा है। (mausam badal rahaa hai) “The weather is changing.”
@@ -97,9 +111,11 @@ native: बदलना badalnaa (Hindi)
 - “to increase, to grow” in Hindi is {{बढ़ना|which word?}}.
 native: बढ़ना barhnaa (Hindi)
 > Verb (infinitive). No ने in the past. Example: दाम बढ़ रहे हैं। (daam barh rahe hain) “Prices are rising.”
+> Example: बच्चे का बढ़ना देखकर खुशी होती है। (bachche kaa barhnaa dekhkar khushee hotee hai) “It is a joy to watch a child grow.”
 - In Hindi, बढ़ना means {{to increase, to grow|in English?}}.
 native: बढ़ना barhnaa (Hindi)
 > Verb (infinitive). No ने in the past. Example: दाम बढ़ रहे हैं। (daam barh rahe hain) “Prices are rising.”
+> Example: बच्चे का बढ़ना देखकर खुशी होती है। (bachche kaa barhnaa dekhkar khushee hotee hai) “It is a joy to watch a child grow.”
 - “to decrease” in Hindi is {{घटना|which word?}}.
 native: घटना ghatnaa (Hindi)
 > Verb (infinitive). No ने in the past. Example: आबादी घट रही है। (aabaadee ghat rahee hai) “The population is falling.”

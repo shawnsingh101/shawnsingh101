@@ -91,27 +91,35 @@ native: पहला pahlaa (Hindi)
 - “second, other” in Hindi is {{दूसरा|which word?}}.
 native: दूसरा doosraa (Hindi)
 > Adjective. Changes to match the noun. Example: दूसरा कमरा बड़ा है। (doosraa kamraa baraa hai) “The second room is big.”
+> Example: मुझे दूसरा रंग दिखाइए। (mujhe doosraa rang dikhaaiye) “Show me another color.”
 - In Hindi, दूसरा means {{second, other|in English?}}.
 native: दूसरा doosraa (Hindi)
 > Adjective. Changes to match the noun. Example: दूसरा कमरा बड़ा है। (doosraa kamraa baraa hai) “The second room is big.”
+> Example: मुझे दूसरा रंग दिखाइए। (mujhe doosraa rang dikhaaiye) “Show me another color.”
 - “how much, how many” in Hindi is {{कितना|which word?}}.
 native: कितना kitnaa (Hindi)
 > Pronoun. Example: यह कितना है? (yah kitnaa hai) “How much is this?”
+> Example: आपके पास कितना समय है? (aapke paas kitnaa samay hai) “How much time do you have?” Example: कितने लोग आए? (kitne log aae) “How many people came?”
 - In Hindi, कितना means {{how much, how many|in English?}}.
 native: कितना kitnaa (Hindi)
 > Pronoun. Example: यह कितना है? (yah kitnaa hai) “How much is this?”
+> Example: आपके पास कितना समय है? (aapke paas kitnaa samay hai) “How much time do you have?” Example: कितने लोग आए? (kitne log aae) “How many people came?”
 - “some, something” in Hindi is {{कुछ|which word?}}.
 native: कुछ kuchh (Hindi)
 > Pronoun. Example: घर में कुछ लोग हैं। (ghar mein kuchh log hain) “There are some people in the house.”
+> Example: मुझे कुछ खाना है। (mujhe kuchh khaanaa hai) “I want to eat something.”
 - In Hindi, कुछ means {{some, something|in English?}}.
 native: कुछ kuchh (Hindi)
 > Pronoun. Example: घर में कुछ लोग हैं। (ghar mein kuchh log hain) “There are some people in the house.”
+> Example: मुझे कुछ खाना है। (mujhe kuchh khaanaa hai) “I want to eat something.”
 - “all, everyone” in Hindi is {{सब|which word?}}.
 native: सब sab (Hindi)
 > Pronoun. Example: सब लोग आ गए। (sab log aa gae) “Everyone has arrived.”
+> Example: सब आ गए हैं। (sab aa gae hain) “Everyone has arrived.”
 - In Hindi, सब means {{all, everyone|in English?}}.
 native: सब sab (Hindi)
 > Pronoun. Example: सब लोग आ गए। (sab log aa gae) “Everyone has arrived.”
+> Example: सब आ गए हैं। (sab aa gae hain) “Everyone has arrived.”
 - “less, few” in Hindi is {{कम|which word?}}.
 native: कम kam (Hindi)
 > Adjective. Example: यहाँ लोग कम हैं। (yahaan log kam hain) “There are few people here.”
@@ -121,6 +129,8 @@ native: कम kam (Hindi)
 - “more, too much” in Hindi is {{ज़्यादा|which word?}}.
 native: ज़्यादा zyaadaa (Hindi)
 > Adjective. Example: आज काम ज़्यादा है। (aaj kaam zyaadaa hai) “There is more work today.”
+> Example: चाय में चीनी ज़्यादा है। (chaay mein cheenee zyaadaa hai) “There is too much sugar in the tea.”
 - In Hindi, ज़्यादा means {{more, too much|in English?}}.
 native: ज़्यादा zyaadaa (Hindi)
 > Adjective. Example: आज काम ज़्यादा है। (aaj kaam zyaadaa hai) “There is more work today.”
+> Example: चाय में चीनी ज़्यादा है। (chaay mein cheenee zyaadaa hai) “There is too much sugar in the tea.”

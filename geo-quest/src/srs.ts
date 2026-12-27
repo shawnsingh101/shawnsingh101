@@ -26,6 +26,8 @@ interface Day { reviews: number; fresh: number; correct: number; bonus?: number;
  *  and 1 at the end when it was given in a quiz. Kept for Reports (Me); travels in backups. */
 export type LogEntry = [t: number, id: string, grade: number, xp: number, quiz?: 1];
 export interface QuizBest { best: number; total: number; date: string }
+/** One saved speaking attempt. `scores` are the learner's own 1-5 ratings (0: not rated). */
+export interface Attempt { id: string; date: string; part: 'conversation' | 'statement' | 'interview' | 'random'; title: string; scores: number[]; notes: string }
 export interface Progress {
   v: 1;
   cards: Record<string, CardRec>;
@@ -38,6 +40,7 @@ export interface Progress {
   clipStarts?: Record<string, number>; // music: where you chose a clip should start ("file@listed start" → seconds)
   pins?: string[];           // searches pinned in the Library (just the words: matching cards are found fresh each time)
   log: LogEntry[];           // every answer, oldest first (saved under its own key: see save())
+  speaking?: Attempt[];      // Hindi speaking practice: self-ratings and notes (the audio stays on the device: speakingStore.ts)
   myDecks?: { file: string; text: string }[]; // decks made in the app, on this device only (read at start-up by notes.ts)
 }
 

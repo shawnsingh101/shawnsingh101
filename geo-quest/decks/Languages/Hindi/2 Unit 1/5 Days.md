@@ -7,39 +7,51 @@ When things happen.
 - “day” in Hindi is {{दिन|which word?}}.
 native: दिन din (Hindi)
 > Noun, masculine. Example: आज अच्छा दिन है। (aaj achchhaa din hai) “Today is a good day.”
+![day](commons:GreenwUhrWelt.jpg)
 - In Hindi, दिन means {{day|in English?}}.
 native: दिन din (Hindi)
 > Noun, masculine. Example: आज अच्छा दिन है। (aaj achchhaa din hai) “Today is a good day.”
+![day](commons:GreenwUhrWelt.jpg)
 - “night” in Hindi is {{रात|which word?}}.
 native: रात raat (Hindi)
 > Noun, feminine. Example: रात ठंडी है। (raat thandee hai) “The night is cold.”
+![night](commons:Night View-Moon-Star.jpg)
 - In Hindi, रात means {{night|in English?}}.
 native: रात raat (Hindi)
 > Noun, feminine. Example: रात ठंडी है। (raat thandee hai) “The night is cold.”
+![night](commons:Night View-Moon-Star.jpg)
 - “morning” in Hindi is {{सुबह|which word?}}.
 native: सुबह subah (Hindi)
 > Noun, feminine. Example: मैं सुबह चाय पीता हूँ। (main subah chaay peetaa hoon) “I drink tea in the morning.”
+![morning](commons:Dülmen, Rorup, NSG Roruper Holz -- 2021 -- 8130.jpg)
 - In Hindi, सुबह means {{morning|in English?}}.
 native: सुबह subah (Hindi)
 > Noun, feminine. Example: मैं सुबह चाय पीता हूँ। (main subah chaay peetaa hoon) “I drink tea in the morning.”
+![morning](commons:Dülmen, Rorup, NSG Roruper Holz -- 2021 -- 8130.jpg)
 - “afternoon, noon” in Hindi is {{दोपहर|which word?}}.
 native: दोपहर dopahar (Hindi)
 > Noun, feminine. Example: दोपहर में गर्मी होती है। (dopahar mein garmee hotee hai) “It is hot in the afternoon.”
+![afternoon, noon](commons:Big Ben um 12 Uhr.jpg)
 - In Hindi, दोपहर means {{afternoon, noon|in English?}}.
 native: दोपहर dopahar (Hindi)
 > Noun, feminine. Example: दोपहर में गर्मी होती है। (dopahar mein garmee hotee hai) “It is hot in the afternoon.”
+![afternoon, noon](commons:Big Ben um 12 Uhr.jpg)
 - “evening” in Hindi is {{शाम|which word?}}.
 native: शाम shaam (Hindi)
 > Noun, feminine. Example: शाम को हम घर पर होते हैं। (shaam ko ham ghar par hote hain) “We are at home in the evening.”
+![evening](commons:Water mill Rosenmühle in Lower Saxony, Germany.jpg)
 - In Hindi, शाम means {{evening|in English?}}.
 native: शाम shaam (Hindi)
 > Noun, feminine. Example: शाम को हम घर पर होते हैं। (shaam ko ham ghar par hote hain) “We are at home in the evening.”
+![evening](commons:Water mill Rosenmühle in Lower Saxony, Germany.jpg)
 - “time” in Hindi is {{समय|which word?}}.
 native: समय samay (Hindi)
 > Noun, masculine. टाइम (taaim) is common in casual speech. Example: अभी समय नहीं है। (abhee samay naheen hai) “There is no time now.”
+![time](commons:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg)
 - In Hindi, समय means {{time|in English?}}.
 native: समय samay (Hindi)
 > Noun, masculine. टाइम (taaim) is common in casual speech. Example: अभी समय नहीं है। (abhee samay naheen hai) “There is no time now.”
+![time](commons:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg)
 - “o'clock” in Hindi is {{बजे|which word?}}.
 native: बजे baje (Hindi)
 > Adverb. Example: मैं पाँच बजे आता हूँ। (main paanch baje aataa hoon) “I come at five o'clock.”

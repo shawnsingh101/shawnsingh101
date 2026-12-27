@@ -13,9 +13,11 @@ native: या yaa (Hindi)
 - “then, so” in Hindi is {{तो|which word?}}.
 native: तो to (Hindi)
 > Joining word. Example: अगर आप आएँ, तो अच्छा होगा। (agar aap aaen, to achchhaa hogaa) “If you come, it will be good.”
+> Example: आप आएँगे तो खुशी होगी। (aap aaenge to khushee hogee) “If you come, we will be glad.”
 - In Hindi, तो means {{then, so|in English?}}.
 native: तो to (Hindi)
 > Joining word. Example: अगर आप आएँ, तो अच्छा होगा। (agar aap aaen, to achchhaa hogaa) “If you come, it will be good.”
+> Example: आप आएँगे तो खुशी होगी। (aap aaenge to khushee hogee) “If you come, we will be glad.”
 - “that (joins clauses)” in Hindi is {{कि|which word?}}.
 native: कि ki (Hindi)
 > Joining word. Example: मुझे लगता है कि वह घर पर है। (mujhe lagtaa hai ki vah ghar par hai) “I think that he is at home.”
@@ -55,9 +57,11 @@ native: बाद में baad mein (Hindi)
 - “again, then” in Hindi is {{फिर|which word?}}.
 native: फिर phir (Hindi)
 > Adverb. Example: फिर कहिए। (phir kahiye) “Say it again.”
+> Example: फिर कहिए। (phir kahiye) “Please say it again.” Example: पहले खाना खाइए, फिर जाइए। (pahle khaanaa khaaiye, phir jaaiye) “Eat first, then go.”
 - In Hindi, फिर means {{again, then|in English?}}.
 native: फिर phir (Hindi)
 > Adverb. Example: फिर कहिए। (phir kahiye) “Say it again.”
+> Example: फिर कहिए। (phir kahiye) “Please say it again.” Example: पहले खाना खाइए, फिर जाइए। (pahle khaanaa khaaiye, phir jaaiye) “Eat first, then go.”
 - “only” in Hindi is {{सिर्फ़|which word?}}.
 native: सिर्फ़ sirf (Hindi)
 > Adverb. Example: मेरे पास सिर्फ़ दस रुपये हैं। (mere paas sirf das rupaye hain) “I have only ten rupees.”
@@ -121,6 +125,8 @@ native: बात baat (Hindi)
 - “word” in Hindi is {{शब्द|which word?}}.
 native: शब्द shabd (Hindi)
 > Noun, masculine. Example: यह नया शब्द है। (yah nayaa shabd hai) “This is a new word.”
+![word](commons:Codex claromontanus latin (The S.S. Teacher's Edition-The Holy Bible - Plate XXVIII).jpg)
 - In Hindi, शब्द means {{word|in English?}}.
 native: शब्द shabd (Hindi)
 > Noun, masculine. Example: यह नया शब्द है। (yah nayaa shabd hai) “This is a new word.”
+![word](commons:Codex claromontanus latin (The S.S. Teacher's Edition-The Holy Bible - Plate XXVIII).jpg)

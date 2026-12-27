@@ -407,12 +407,14 @@ function rawFace(ref: CardRef): CardFace {
   if (ref.kind === 'note' && c.card) {
     // Note decks: a cloze ("Equal parts {{gin}}, Campari…") or a front :: back card.
     const n = c.card;
-    if (n.listen) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, listen: { text: n.listen, code: n.native[0]?.code, roman: n.native[0]?.roman } };
+    if (n.listen) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, width: n.picture.width } : undefined,
+      picture2: n.picture2?.file ? { file: n.picture2.file, caption: n.picture2.caption, prompt: false } : undefined, listen: { text: n.listen, code: n.native[0]?.code, roman: n.native[0]?.roman } };
     if (n.table) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, table: n.table };
     if (n.strata) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, strata: n.strata };
     if (n.form1040) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, form1040: n.form1040, link: n.link, asOf: n.asOf };
     if (n.budget) return { mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, frontBack: true, budget: n.budget, link: n.link, asOf: n.asOf };
-    const code = { code: n.code, source: n.source, link: n.link, practice: n.practice, asOf: n.asOf, recall: n.recall, bureau: n.bureau, lineup: n.lineup, members: n.members, hand: n.hand, granth: n.granth };
+    const second = n.picture2?.file ? { picture2: { file: n.picture2.file, caption: n.picture2.caption, prompt: false } } : {};
+    const code = { ...second, code: n.code, source: n.source, link: n.link, practice: n.practice, asOf: n.asOf, recall: n.recall, bureau: n.bureau, lineup: n.lineup, members: n.members, hand: n.hand, granth: n.granth };
     return n.front
       ? { ...code, mode: 'reveal', pre: n.pre, blank: '', post: '', answer: n.answer, map: 'none', note: n.note, picture: n.picture ? { file: n.picture.file, url: n.picture.url, caption: n.picture.caption, single: n.pictureFirst, width: n.picture.width } : undefined, frontBack: true, promptPicture: !!(n.pictureFirst && n.picture) }
       : { ...code, mode: 'reveal', pre: n.pre, blank: n.hint ?? 'what?', post: n.post, answer: n.answer, map: 'none', note: n.note, parts: n.parts,

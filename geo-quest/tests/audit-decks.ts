@@ -214,4 +214,10 @@ for (const b of boxes().filter(x => !x.ok)) issues.push(`BLACKJACK chart says ${
 console.log(`${decks.length} decks, ${n} cards`);
 console.log(issues.join('\n') || 'no issues');
 require('fs').writeFileSync(join(process.cwd(), 'tests/.deck-pics.json'), JSON.stringify({ files: [...pics], urls: [...urls] }));
+// Vocabulary in a language deck (a single word or short phrase with its own-language line) needs an example sentence.
+// The letter decks and the listening and speaking decks, which are sentences already, are left out.
+for (const { f, d } of decks) if (d.subject === 'Languages' && !/Listening|Model answers|0 Script\/[12] /.test(f)) for (const { card: c } of d.cards) {
+  const word = c.native[0]?.name;
+  if (word && !/Say in /.test(c.pre) && !/Example:/.test(c.note ?? '')) issues.push(`EXAMPLE ${f}: no "> Example:" sentence for ${word}`);
+}
 if (issues.length) process.exitCode = 1;

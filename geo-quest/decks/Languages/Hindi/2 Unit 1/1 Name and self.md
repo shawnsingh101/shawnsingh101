@@ -19,9 +19,11 @@ native: उम्र umr (Hindi)
 - “address” in Hindi is {{पता|which word?}}.
 native: पता pataa (Hindi)
 > Noun, masculine. Example: मेरा पता नया है। (meraa pataa nayaa hai) “My address is new.”
+![address](commons:Bring Citymail- "Cityman".jpg)
 - In Hindi, पता means {{address|in English?}}.
 native: पता pataa (Hindi)
 > Noun, masculine. Example: मेरा पता नया है। (meraa pataa nayaa hai) “My address is new.”
+![address](commons:Bring Citymail- "Cityman".jpg)
 - “language” in Hindi is {{भाषा|which word?}}.
 native: भाषा bhaashaa (Hindi)
 > Noun, feminine. Example: हिंदी अच्छी भाषा है। (hindee achchhee bhaashaa hai) “Hindi is a good language.”
@@ -73,9 +75,11 @@ native: माफ़ कीजिए maaf keejiye (Hindi)
 - “fine, all right” in Hindi is {{ठीक|which word?}}.
 native: ठीक theek (Hindi)
 > Adjective. Example: सब ठीक है। (sab theek hai) “Everything is fine.”
+> Example: अब मेरी तबीयत ठीक है। (ab meree tabeeyat theek hai) “I am feeling all right now.”
 - In Hindi, ठीक means {{fine, all right|in English?}}.
 native: ठीक theek (Hindi)
 > Adjective. Example: सब ठीक है। (sab theek hai) “Everything is fine.”
+> Example: अब मेरी तबीयत ठीक है। (ab meree tabeeyat theek hai) “I am feeling all right now.”
 - “here” in Hindi is {{यहाँ|which word?}}.
 native: यहाँ yahaan (Hindi)
 > Adverb. Example: मेरा घर यहाँ है। (meraa ghar yahaan hai) “My house is here.”
@@ -109,15 +113,19 @@ native: लड़का larkaa (Hindi)
 - “girl” in Hindi is {{लड़की|which word?}}.
 native: लड़की larkee (Hindi)
 > Noun, feminine. Example: लड़की अच्छी है। (larkee achchhee hai) “The girl is good.”
+![girl](commons:Young girl smiling in sunshine (2).jpg)
 - In Hindi, लड़की means {{girl|in English?}}.
 native: लड़की larkee (Hindi)
 > Noun, feminine. Example: लड़की अच्छी है। (larkee achchhee hai) “The girl is good.”
+![girl](commons:Young girl smiling in sunshine (2).jpg)
 - “child” in Hindi is {{बच्चा|which word?}}.
 native: बच्चा bachchaa (Hindi)
 > Noun, masculine. Example: बच्चा छोटा है। (bachchaa chhotaa hai) “The child is small.”
+![child](commons:Little girl of Don Som.jpg)
 - In Hindi, बच्चा means {{child|in English?}}.
 native: बच्चा bachchaa (Hindi)
 > Noun, masculine. Example: बच्चा छोटा है। (bachchaa chhotaa hai) “The child is small.”
+![child](commons:Little girl of Don Som.jpg)
 - “American” in Hindi is {{अमेरिकी|which word?}}.
 native: अमेरिकी amrikee (Hindi)
 > Adjective. Also said अमरीकी. Example: मैं अमेरिकी नागरिक हूँ। (main amrikee naagarik hoon) “I am an American citizen.”
