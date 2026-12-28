@@ -5,7 +5,7 @@ import { createPortal } from 'react-dom';
 import { CONVERSATIONS, STATEMENTS, INTERVIEWS, RANDOM_TOPICS, type Line } from '../hindiSpeaking';
 import { speakNative, useVoice } from './Native';
 import { QUESTIONS } from '../hindiImmersion';
-import { DECKS } from '../notes';
+import { vocabulary } from '../vocab';
 import { audioIds, deleteAudio, loadAudio, saveAudio } from '../speakingStore';
 import { update, useProgress, type Attempt } from '../srs';
 import { Icon, type IconName } from './Icons';
@@ -126,25 +126,13 @@ function Questions({ list, done }: { list: Line[]; done: () => void }) {
 
 /** One thing to hear: a question with a sample answer, or an example sentence. Either way it holds `word`. */
 interface Item { word: string; meaning: string; line: Line; answer?: Line }
-/** Every Hindi vocabulary word with its meaning, its example sentences and whether it has been studied. */
-function vocabulary(studied: Set<string>) {
-  const words = new Map<string, { meaning: string; examples: Line[]; seen: boolean }>();
-  for (const d of DECKS) if (d.subject === 'Languages' && d.file.includes('/Hindi/')) for (const { id, card } of d.cards) {
-    const word = card.native[0]?.name;
-    if (!word || !card.pre.startsWith('In Hindi,')) continue;
-    const examples = [...(card.note ?? '').matchAll(/Example:\s*(.*?)\s*\([^)]*\)\s*“(.*?)”(?=\s*Example:|\s*$)/g)].map(m => [m[1], m[2]] as Line);
-    const was = words.get(word);
-    words.set(word, { meaning: was?.meaning ?? card.answer, examples: was?.examples.length ? was.examples : examples, seen: !!was?.seen || studied.has(id) });
-  }
-  return words;
-}
 const shuffle = <T,>(a: T[]) => a.map(x => [Math.random(), x] as const).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 /** Ten items, words you have studied first. */
 function draw(kind: 'questions' | 'sentences', studied: Set<string>) {
-  const words = vocabulary(studied);
+  const words = new Map(vocabulary('Hindi').map(w => [w.word, { ...w, seen: w.ids.some(id => studied.has(id)) }]));
   const pool: (Item & { seen: boolean })[] = kind === 'questions'
     ? QUESTIONS.flatMap(([word, q, qEn, a, aEn]) => { const w = words.get(word); return w ? [{ word, meaning: w.meaning, seen: w.seen, line: [q, qEn] as Line, answer: [a, aEn] as Line }] : []; })
-    : [...words].flatMap(([word, w]) => w.examples.map(line => ({ word, meaning: w.meaning, seen: w.seen, line })));
+    : [...words.values()].flatMap(w => w.examples.map(line => ({ word: w.word, meaning: w.meaning, seen: w.seen, line })));
   return [...shuffle(pool.filter(x => x.seen)), ...shuffle(pool.filter(x => !x.seen))].slice(0, 10) as (Item & { seen: boolean })[];
 }
 

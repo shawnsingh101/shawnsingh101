@@ -1897,3 +1897,8 @@ body { overflow-x: clip; }
 .sp-attempt p { margin: 0; }
 .sp-line { display: flex; flex-direction: column; gap: .2rem; align-items: flex-start; margin: 0; }
 .sp-word { margin: 0; font-weight: 700; }
+.vc { display: flex; flex-direction: column; gap: .3rem; margin-bottom: .6rem; }
+.vc-nums { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.vc-table { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .85rem; }
+.vc-table th, .vc-table td { text-align: right; padding: .2rem .3rem; }
+.vc-table th:first-child, .vc-table td:first-child { text-align: left; }
