@@ -27,7 +27,7 @@ Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and
 
 **Alphabet chart**: top of the Languages page (`src/components/HindiAlphabet.tsx`, one entry per letter or mark in `src/hindiAlphabet.ts`); a reference, not cards, so it has no progress.
 
-Folders: `0 Script`, `1 Starter words` (both directions), `2 Unit 1`, `3 Unit 2` (word decks, grammar decks, listening), `4 Everyday speaking` (English to spoken Hindi), `5 Professional topics` (words), `6 Speaking test` (argument frames, model answers, interview questions). The number in front only orders them. All decks are open (no `depth: deep`).
+Folders: `0 Script`, `1 Starter words` (both directions), `2 Unit 1`, `3 Unit 2`, `4 Unit 3` (word decks, grammar decks, listening; later units follow and the folders after them move down a number), `5 Everyday speaking` (English to spoken Hindi), `6 Professional topics` (words), `7 Speaking test` (argument frames, model answers, interview questions). The number in front only orders them. All decks are open (no `depth: deep`).
 
 - **Words**: two cards each; `native: देवनागरी romanization (Hindi)`, neither part ending in `?`. The note gives noun gender, or for a verb the infinitive and whether it takes ने in the past, then one short example sentence. Prefer what an educated speaker says aloud; put the formal or news word in the note.
 - **One word deck = one day** (about 20 words). Search all Hindi decks before adding a word.
@@ -40,12 +40,13 @@ Folders: `0 Script`, `1 Starter words` (both directions), `2 Unit 1`, `3 Unit 2`
 | --- | --- | --- |
 | 1–2 | 12 | Starter words (4 days), Unit 1 word decks (6), Professional topics (2), with Script, Unit 1 grammar and listening alongside |
 | 3–4 | 12 | Unit 2 word decks, one a day, with Unit 2 grammar and listening alongside |
+| 5–7 | 18 | Unit 3 word decks, one a day, with its grammar and listening alongside |
 
 | Unit | Weeks | Topic | Grammar | Total words |
 | --- | --- | --- | --- | --- |
 | 1 ✓ | 1–2 | Script, sounds, introductions | Gender, plurals, है, postpositions | 240 |
 | 2 ✓ | 3–4 | Daily life and work | Present tenses, सकना, चाहना, को | 480 |
-| 3 | 5–7 | Telling what happened | Past tenses, ने | 840 |
+| 3 ✓ | 5–7 | Telling what happened | Past tenses, ने | 840 |
 | 4 | 8–9 | Plans and problems | Future, चाहिए, पड़ना, subjunctive | 1,080 |
 | 5 | 10–12 | Opinions and comparisons | जो … वह clauses, compound verbs | 1,440 |
 | 6 | 13–14 | American life, immigration, culture | Passive | 1,680 |
