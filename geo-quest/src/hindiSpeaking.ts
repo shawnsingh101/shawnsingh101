@@ -14,6 +14,17 @@ export const CONVERSATIONS: { name: string; questions: Line[] }[] = [
     ['आपको क्या लगता है, तकनीक से लोगों का जीवन बेहतर हुआ है?', 'Do you think technology has made people’s lives better?'],
     ['सरकार को सबसे पहले किस समस्या पर ध्यान देना चाहिए, और क्यों?', 'Which problem should the government attend to first, and why?'],
   ] },
+  { name: 'Telling what happened', questions: [
+    ['कल आपने क्या-क्या किया?', 'What did you do yesterday?'],
+    ['आपका बचपन कहाँ और कैसे बीता?', 'Where and how did you spend your childhood?'],
+    ['स्कूल के दिनों की कोई घटना सुनाइए।', 'Tell me about something that happened in your school days.'],
+    ['आप अमेरिका कब और क्यों आए?', 'When and why did you come to America?'],
+    ['आपने आखिरी शादी में क्या देखा?', 'What did you see at the last wedding you attended?'],
+    ['क्या कभी आपकी गाड़ी रास्ते में खराब हुई? फिर क्या हुआ?', 'Has your car ever broken down on the way? What happened then?'],
+    ['अपने काम की कोई मुश्किल घटना बताइए। आपने क्या किया?', 'Describe a difficult incident at work. What did you do?'],
+    ['पिछले हफ़्ते की कोई बड़ी खबर क्या थी?', 'What was a big news story last week?'],
+    ['बीस साल पहले आपका शहर कैसा था, और अब कैसा है?', 'What was your town like twenty years ago, and how is it now?'],
+  ] },
   { name: 'Food, travel and society', questions: [
     ['आपका पसंदीदा खाना क्या है?', 'What is your favorite food?'],
     ['क्या आपको खाना बनाना आता है?', 'Do you know how to cook?'],
@@ -34,6 +45,13 @@ export const STATEMENTS: { topic: string; points: string[]; followUps: Line[] }[
     ['पिछले साल के मुकाबले काम कैसा चल रहा है?', 'How is business compared with last year?'],
     ['लेकिन कुछ लोग कहते हैं कि छोटी दुकानों का समय खत्म हो गया है। आप क्या कहेंगे?', 'But some say the time of small shops is over. What would you say?'],
     ['अगर आपका खर्च अचानक दुगना हो जाए तो आप क्या करेंगे?', 'What if your costs suddenly doubled?'],
+  ] },
+  { topic: 'A day something went wrong', points: ['When and where it happened', 'What happened, in order', 'What you did and how it ended'], followUps: [
+    ['यह घटना कब हुई थी?', 'When did this happen?'],
+    ['सबसे पहले आपने क्या किया?', 'What did you do first?'],
+    ['किसने आपकी मदद की?', 'Who helped you?'],
+    ['मुझे लगता है कि गलती आपकी ही थी। आप क्या कहेंगे?', 'I think the mistake was yours. What would you say?'],
+    ['अगर आप वहाँ नहीं होते तो क्या होता?', 'What if you had not been there?'],
   ] },
   { topic: 'Rising prices', points: ['What has become expensive', 'Who is hurt most, and why', 'What the government or families can do'], followUps: [
     ['किन चीज़ों के दाम सबसे ज़्यादा बढ़े हैं?', 'Which prices have risen most?'],
@@ -78,6 +96,12 @@ export const INTERVIEWS: Interview[] = [
     { ask: 'Ask how many students are in a class.', question: ['एक कक्षा में कितने बच्चे होते हैं?', 'How many children are in a class?'], answer: ['लगभग पचास बच्चे होते हैं। हर बच्चे पर ध्यान देना मुश्किल है।', 'About fifty. It is hard to give each child attention.'], points: ['About fifty per class', 'Hard to give individual attention'] },
     { ask: 'Ask what the school lacks.', question: ['स्कूल में किस चीज़ की कमी है?', 'What is the school short of?'], answer: ['प्रयोगशाला है, पर सामान कम है। इंटरनेट भी अक्सर बंद रहता है।', 'There is a laboratory, but little equipment. The internet is also often down.'], points: ['Laboratory with little equipment', 'Internet often down'] },
     { ask: 'Ask what would help most.', question: ['सबसे ज़्यादा किस चीज़ से मदद मिलेगी?', 'What would help most?'], answer: ['दो और अध्यापक मिल जाएँ तो कक्षाएँ छोटी हो जाएँगी और नतीजे बेहतर होंगे।', 'With two more teachers, classes would be smaller and results better.'], points: ['Two more teachers', 'Smaller classes, better results'] },
+  ] },
+  { who: 'A neighbor after a theft', about: 'Find out what happened last night.', turns: [
+    { ask: 'Ask what happened.', question: ['कल रात क्या हुआ था?', 'What happened last night?'], answer: ['रात को करीब दो बजे हमारे घर में चोर घुसा। मैं आवाज़ सुनकर जागा।', 'Around two at night a thief got into our house. The noise woke me.'], points: ['About 2 a.m.', 'Woken by a noise'] },
+    { ask: 'Ask what was taken.', question: ['चोर क्या-क्या ले गया?', 'What did the thief take?'], answer: ['वह मेरी पत्नी के गहने और एक पुराना फ़ोन ले गया, पर पैसे बच गए।', 'He took my wife’s jewelry and an old phone, but the money was safe.'], points: ['Jewelry and an old phone', 'Money not taken'] },
+    { ask: 'Ask what they did next.', question: ['फिर आपने क्या किया?', 'What did you do then?'], answer: ['मैंने तुरंत पुलिस को फ़ोन किया, लेकिन वे एक घंटे बाद पहुँचे।', 'I called the police at once, but they arrived an hour later.'], points: ['Called police immediately', 'They came an hour later'] },
+    { ask: 'Ask whether anyone was caught.', question: ['क्या कोई पकड़ा गया?', 'Was anyone caught?'], answer: ['अभी नहीं। पड़ोसी के कैमरे में एक आदमी दिखा है और जाँच चल रही है।', 'Not yet. A man shows on a neighbor’s camera and the inquiry is going on.'], points: ['No arrest yet', 'Man seen on a neighbor’s camera'] },
   ] },
   { who: 'An economist', about: 'Find out their view of the economy.', turns: [
     { ask: 'Ask how the economy is doing.', question: ['आजकल अर्थव्यवस्था की हालत कैसी है?', 'How is the economy these days?'], answer: ['विकास तेज़ है, लेकिन इसका फ़ायदा सब तक बराबर नहीं पहुँच रहा है।', 'Growth is fast, but its benefit is not reaching everyone equally.'], points: ['Fast growth', 'Benefits uneven'] },

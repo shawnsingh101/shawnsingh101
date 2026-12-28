@@ -1,15 +1,19 @@
-// Hindi speaking test practice: conversation, a prepared work statement, an interview you lead, and a random topic.
+// Hindi speaking test practice: listening immersion, conversation, a prepared work statement, an interview you lead, and a random topic.
 // Recording is optional and stays on the device; attempts (self-ratings and notes, no audio) travel in backups.
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { CONVERSATIONS, STATEMENTS, INTERVIEWS, RANDOM_TOPICS, type Line } from '../hindiSpeaking';
 import { speakNative, useVoice } from './Native';
+import { QUESTIONS } from '../hindiImmersion';
+import { vocabulary } from '../vocab';
+import { useStudyTime } from '../studyTime';
 import { audioIds, deleteAudio, loadAudio, saveAudio } from '../speakingStore';
 import { update, useProgress, type Attempt } from '../srs';
 import { Icon, type IconName } from './Icons';
 
-type Part = 'conversation' | 'statement' | 'interview' | 'random' | 'history';
+type Part = 'immersion' | 'conversation' | 'statement' | 'interview' | 'random' | 'history';
 const PARTS: [Part, string, string, IconName][] = [
+  ['immersion', 'Listening immersion', 'Hear Hindi with your words in it. Understand it, answer it, then check.', 'sound'],
   ['conversation', 'Conversation', 'Nine questions, from daily life to current events. Listen and answer aloud.', 'people'],
   ['statement', 'Work statement', 'Pick a topic, prepare for 5 minutes, speak for 3 to 5, then take questions.', 'mic'],
   ['interview', 'Interview', 'You ask in Hindi, listen, and report the answer in English.', 'search'],
@@ -121,6 +125,48 @@ function Questions({ list, done }: { list: Line[]; done: () => void }) {
   );
 }
 
+/** One thing to hear: a question with a sample answer, or an example sentence. Either way it holds `word`. */
+interface Item { word: string; meaning: string; line: Line; answer?: Line }
+const shuffle = <T,>(a: T[]) => a.map(x => [Math.random(), x] as const).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+/** Ten items, words you have studied first. */
+function draw(kind: 'questions' | 'sentences', studied: Set<string>) {
+  const words = new Map(vocabulary('Hindi').map(w => [w.word, { ...w, seen: w.ids.some(id => studied.has(id)) }]));
+  const pool: (Item & { seen: boolean })[] = kind === 'questions'
+    ? QUESTIONS.flatMap(([word, q, qEn, a, aEn]) => { const w = words.get(word); return w ? [{ word, meaning: w.meaning, seen: w.seen, line: [q, qEn] as Line, answer: [a, aEn] as Line }] : []; })
+    : [...words.values()].flatMap(w => w.examples.map(line => ({ word: w.word, meaning: w.meaning, seen: w.seen, line })));
+  return [...shuffle(pool.filter(x => x.seen)), ...shuffle(pool.filter(x => !x.seen))].slice(0, 10) as (Item & { seen: boolean })[];
+}
+
+function Immersion() {
+  const cards = useProgress().cards;
+  const [items, setItems] = useState<ReturnType<typeof draw> | null>(null), [i, setI] = useState(0), [shown, setShown] = useState(false);
+  const voice = useVoice('hi');
+  const start = (kind: 'questions' | 'sentences') => { setItems(draw(kind, new Set(Object.keys(cards)))); setI(0); setShown(false); };
+  const t = items?.[i];
+  useEffect(() => { if (t) speakNative(t.line[0], 'hi'); }, [t]);
+  if (!items) return <>
+    <p className="muted">Nothing tells you which word is being tested. Words you have studied come first.</p>
+    <div className="sp-pick">
+      <button type="button" className="btn" onClick={() => start('questions')}>Answer questions (unit 3 words)</button>
+      <button type="button" className="btn" onClick={() => start('sentences')}>Understand sentences (all words)</button>
+    </div>
+  </>;
+  if (!t) return <><p>Done: {items.length} heard.</p><button type="button" className="btn primary" onClick={() => setItems(null)}>Go again</button></>;
+  return <>
+    <p className="muted small">{i + 1} of {items.length}{t.seen ? '' : ' · uses a word you have not studied yet'}. {t.answer ? 'Answer aloud in Hindi.' : 'Say in your head what it means.'}</p>
+    <button type="button" className="btn primary" data-sfx="none" onClick={() => speakNative(t.line[0], 'hi')}><Icon name="sound" size={16} /> Play</button>
+    {voice === false && <p className="muted small">This device has no Hindi voice, so the text is shown instead.</p>}
+    {(shown || voice === false) && <p className="sp-line"><bdi lang="hi" className="sp-hi">{t.line[0]}</bdi>{shown && <span className="muted">{t.line[1]}</span>}</p>}
+    {!shown ? <button type="button" className="btn" onClick={() => setShown(true)}>Show the answer</button> : <>
+      <p className="sp-word">Word: <bdi lang="hi">{t.word}</bdi> <span className="muted">{t.meaning}</span></p>
+      {t.answer && <div className="sp-line"><small className="muted">One way to answer</small>
+        <bdi lang="hi" className="sp-hi">{t.answer[0]}</bdi><span className="muted">{t.answer[1]}</span>
+        <button type="button" className="btn small" data-sfx="none" onClick={() => speakNative(t.answer![0], 'hi')}><Icon name="sound" size={14} /> Hear it</button></div>}
+      <button type="button" className="btn primary" onClick={() => { setI(i + 1); setShown(false); }}>Next</button>
+    </>}
+  </>;
+}
+
 function Conversation({ done }: { done: () => void }) {
   const [set, setSet] = useState<number | null>(null), [over, setOver] = useState(false), [take, setTake] = useState<Blob | null>(null);
   if (set === null) return <Pick items={CONVERSATIONS.map(c => c.name)} go={setSet} />;
@@ -217,6 +263,7 @@ function History() {
 
 function Practice({ onClose }: { onClose: () => void }) {
   const [part, setPart] = useState<Part | null>(null);
+  useStudyTime(part === 'immersion' ? 'listen' : part && part !== 'history' ? 'speak' : null, part === 'immersion' ? 90 : 360); // speaking has long stretches without a touch
   useEffect(() => {
     const was = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
@@ -234,6 +281,7 @@ function Practice({ onClose }: { onClose: () => void }) {
           <button key={id} type="button" className="pt-launch" onClick={() => setPart(id)}><span className="node-icon"><Icon name={icon} /></span><span><b>{name}</b><small>{about}</small></span></button>
         ))}
         {part && <h2>{PARTS.find(p => p[0] === part)![1]}</h2>}
+        {part === 'immersion' && <Immersion />}
         {part === 'conversation' && <Conversation done={() => setPart('history')} />}
         {part === 'statement' && <Statement done={() => setPart('history')} />}
         {part === 'interview' && <InterviewPart done={() => setPart('history')} />}

@@ -1895,3 +1895,12 @@ body { overflow-x: clip; }
 .sp-body textarea { font: inherit; width: 100%; box-sizing: border-box; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: .5rem; }
 .sp-attempt { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; text-align: left; cursor: auto; }
 .sp-attempt p { margin: 0; }
+.sp-line { display: flex; flex-direction: column; gap: .2rem; align-items: flex-start; margin: 0; }
+.sp-word { margin: 0; font-weight: 700; }
+.vc { display: flex; flex-direction: column; gap: .3rem; margin-bottom: .6rem; }
+.vc-nums { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.vc-table { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .85rem; }
+.vc-table th, .vc-table td { text-align: right; padding: .2rem .3rem; }
+.vc-table th:first-child, .vc-table td:first-child { text-align: left; }
+.vc-add { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .6rem; font-size: .85rem; }
+.vc-add input { width: 5rem; }
