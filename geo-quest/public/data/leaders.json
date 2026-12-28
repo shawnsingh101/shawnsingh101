@@ -5719,6 +5719,28 @@
    "facts": "Prime Minister of Serbia · Independent politician"
   },
   {
+   "id": "L-Q403-presidentelect",
+   "topic": "leaders",
+   "layer": "senate",
+   "label": "President-elect of Serbia",
+   "name": "Radomir Saičić",
+   "wiki": "Radomir Saičić",
+   "place": "Q403",
+   "placeName": "Serbia",
+   "office": "President-elect of Serbia",
+   "rolePrefix": "President-elect of",
+   "lon": 20.933,
+   "lat": 43.95,
+   "capitals": [],
+   "capitalAnswer": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Radomir%20Sai%C4%8Di%C4%87%20(2026-11).png?width=450",
+   "party": "Students' List",
+   "partyLong": "Students' List",
+   "wikidata": "Q64039235",
+   "noFace": false,
+   "facts": "President-elect of Serbia · Students' List"
+  },
+  {
    "id": "L-Q1042-president",
    "topic": "leaders",
    "layer": "senate",
@@ -6350,11 +6372,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Xanana%202011.jpg?width=450",
-   "party": "Revolutionary Front for an Independent East Timor",
-   "partyLong": "Revolutionary Front for an Independent East Timor",
+   "party": "National Congress for Timorese Reconstruction",
+   "partyLong": "National Congress for Timorese Reconstruction",
    "wikidata": "Q11509",
    "noFace": false,
-   "facts": "Prime Minister of Timor-Leste · Revolutionary Front for an Independent East Timor"
+   "facts": "Prime Minister of Timor-Leste · National Congress for Timorese Reconstruction"
   },
   {
    "id": "L-Q945-president",
@@ -7426,7 +7448,7 @@
    "lat": 47.3,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%8F%D0%B3%D1%83%20%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87%20(cropped%2002).jpg?width=450",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%20%D0%9F%D0%9C%D0%A0%20%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9%20%D0%9D%D1%8F%D0%B3%D1%83%20-%2005.jpg?width=450",
    "party": "independent politician",
    "partyLong": "independent politician",
    "wikidata": "Q108872339",

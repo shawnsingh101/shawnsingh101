@@ -3076,6 +3076,33 @@
    "admin1": "Eastern Equatoria"
   },
   {
+   "id": "Q1232136",
+   "layer": "peak",
+   "name": "Jebel ech Chambi",
+   "group": "m-af",
+   "lon": 8.683,
+   "lat": 35.207,
+   "image": "Djebel Chambi.jpg",
+   "wiki": "Jebel_ech_Chambi",
+   "elevation": 1544,
+   "country": "Q948",
+   "countryName": "Tunisia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "1,544 m · Dorsale · Kasserine Governorate, Tunisia",
+   "native": [
+    {
+     "name": "جبل الشعانبي",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q388047"
+   ],
+   "admin1": "Kasserine Governorate"
+  },
+  {
    "id": "Q1542459",
    "layer": "peak",
    "name": "Mount Tabwemasana",
@@ -3134,33 +3161,6 @@
     "Q463959"
    ],
    "admin1": "Taraba State"
-  },
-  {
-   "id": "Q1232136",
-   "layer": "peak",
-   "name": "Jebel ech Chambi",
-   "group": "m-af",
-   "lon": 8.683,
-   "lat": 35.207,
-   "image": "Djebel Chambi.jpg",
-   "wiki": "Jebel_ech_Chambi",
-   "elevation": 1544,
-   "country": "Q948",
-   "countryName": "Tunisia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "1,544 m · Dorsale · Kasserine Governorate, Tunisia",
-   "native": [
-    {
-     "name": "جبل الشعانبي",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q388047"
-   ],
-   "admin1": "Kasserine Governorate"
   },
   {
    "id": "Q1471391",
@@ -3710,7 +3710,7 @@
    "countryName": "New Zealand",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "2,885 m · Inland Kaikōura Range · Marlborough District, Canterbury Region, New Zealand",
+   "facts": "2,885 m · Kaikōura Ranges · Marlborough District, Canterbury Region, New Zealand",
    "admin1Ids": [
     "Q140083",
     "Q657004"
