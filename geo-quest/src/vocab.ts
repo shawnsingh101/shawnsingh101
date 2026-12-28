@@ -13,6 +13,6 @@ export function vocabulary(language: string): Word[] {
     const examples = [...(card.note ?? '').matchAll(/Example:\s*(.*?)\s*\([^)]*\)\s*“(.*?)”(?=\s*Example:|\s*$)/g)].map(m => [m[1], m[2]] as [string, string]);
     words.set(word, { word, meaning: card.answer, ids: [], examples, section: d.path[1] ?? d.title });
   }
-  for (const d of decks) for (const { id, card } of d.cards) words.get(card.native[0]?.name ?? '')?.ids.push(id);
+  for (const d of decks) for (const { id, card } of d.cards) words.get(card.native[0]?.name ?? '')?.ids.push(`${id}:note`); // the id progress is saved under
   return [...words.values()];
 }

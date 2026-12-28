@@ -6,6 +6,7 @@ import { CONVERSATIONS, STATEMENTS, INTERVIEWS, RANDOM_TOPICS, type Line } from 
 import { speakNative, useVoice } from './Native';
 import { QUESTIONS } from '../hindiImmersion';
 import { vocabulary } from '../vocab';
+import { useStudyTime } from '../studyTime';
 import { audioIds, deleteAudio, loadAudio, saveAudio } from '../speakingStore';
 import { update, useProgress, type Attempt } from '../srs';
 import { Icon, type IconName } from './Icons';
@@ -140,7 +141,7 @@ function Immersion() {
   const cards = useProgress().cards;
   const [items, setItems] = useState<ReturnType<typeof draw> | null>(null), [i, setI] = useState(0), [shown, setShown] = useState(false);
   const voice = useVoice('hi');
-  const start = (kind: 'questions' | 'sentences') => { setItems(draw(kind, new Set(Object.keys(cards).map(k => k.split(':')[0])))); setI(0); setShown(false); };
+  const start = (kind: 'questions' | 'sentences') => { setItems(draw(kind, new Set(Object.keys(cards)))); setI(0); setShown(false); };
   const t = items?.[i];
   useEffect(() => { if (t) speakNative(t.line[0], 'hi'); }, [t]);
   if (!items) return <>
@@ -262,6 +263,7 @@ function History() {
 
 function Practice({ onClose }: { onClose: () => void }) {
   const [part, setPart] = useState<Part | null>(null);
+  useStudyTime(part === 'immersion' ? 'listen' : part && part !== 'history' ? 'speak' : null, part === 'immersion' ? 90 : 360); // speaking has long stretches without a touch
   useEffect(() => {
     const was = document.body.style.overflow;
     document.body.style.overflow = 'hidden';

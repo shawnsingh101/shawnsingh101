@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useStudyTime } from '../studyTime';
 import { Lineage } from './Lineage';
 import { CodeBlock, REPO_FILE, Rich, blankTex } from './Code';
 import { BureauMap } from './BureauMap';
@@ -102,6 +103,7 @@ export function Study({ ds, onExit: exit, quiz, goQuiz, goOpen, nodes, cards, au
   const history = useRef<{ queue: Item[]; done: number; results: typeof results; sessionXp: number; progress: Progress }[]>([]);
   const [canUndo, setCanUndo] = useState(false);
   const item = queue[0];
+  useStudyTime(item?.ref.id.startsWith('N-languages-hindi-') && !away && !paused ? 'cards' : null, auto ? Infinity : 90);
   // A shuffle as the deck comes out (once per session).
   useEffect(() => { if (s.sound && queue.length) sounds.shuffle(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // "Find it on the map" cards can be flipped like flashcards instead of tapped (Settings → map questions).

@@ -21,7 +21,7 @@ export interface Settings {
   targetBox: boolean;                 // lock-on brackets around the place in question   // how "find it on the map" cards work
 }
 interface CardRec { c: Card; fp: string }
-interface Day { reviews: number; fresh: number; correct: number; bonus?: number; xp?: number /* XP earned that day (recorded from v1.41) */ }
+interface Day { reviews: number; fresh: number; correct: number; bonus?: number; xp?: number /* XP earned that day (recorded from v1.41) */; hi?: { cards?: number; listen?: number; speak?: number; other?: number } /* seconds of Hindi: studyTime.ts */ }
 /** One answer: when (Unix seconds), which card, the grade (1 again · 2 hard · 3 good · 4 easy), the XP it earned,
  *  and 1 at the end when it was given in a quiz. Kept for Reports (Me); travels in backups. */
 export type LogEntry = [t: number, id: string, grade: number, xp: number, quiz?: 1];

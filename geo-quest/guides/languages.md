@@ -27,6 +27,8 @@ Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and
 
 **Word count** (owner, 2026-12-28): the Languages page shows words in the app, learned and in progress (`src/vocab.ts`, `components/VocabCount.tsx`).
 
+**Hindi goal** (owner, 2026-12-28): 1,000 hours of practice and 10,000 words learned by 2027-12-31, with daily and weekly goals (`components/HindiProgress.tsx`; time is recorded by `src/studyTime.ts`). The course plan stops at 4,000 words, so reaching the goal needs more words after unit 12.
+
 **Speaking test practice**: `src/components/HindiSpeaking.tsx`, prompts in `src/hindiSpeaking.ts`; attempts are saved in progress (`speaking`), recordings only in the browser's database (`src/speakingStore.ts`), never in backups. Each new unit adds prompts there.
 
 **Alphabet chart**: top of the Languages page (`src/components/HindiAlphabet.tsx`, one entry per letter or mark in `src/hindiAlphabet.ts`); a reference, not cards, so it has no progress.
