@@ -23,6 +23,8 @@ Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and
 
 **Vocabulary rules** (owner, 2026-12-26): every word-meaning card has `> Example: sentence (romanization) “English”`, one per meaning, three at most (the audit checks there is at least one; each shows with its own speaker). Always try to add a photo, `![caption](commons:File.jpg)` under the card, two lines for two meanings. Look at each picture before committing it. Wikipedia's API rate-limits this sandbox; one Wikidata query-service request (image, P18, by English article title) covers a whole list.
 
+**Listening immersion** (owner, 2026-12-28: listening and speaking matter most): after plain cards, hear a word inside a question or sentence with nothing pointing it out. Sentences come from the cards’ examples; questions with sample answers are in `src/hindiImmersion.ts` (unit 3 so far: add a few per deck with each new unit, and backfill units 1 and 2). No spaced repetition yet.
+
 **Speaking test practice**: `src/components/HindiSpeaking.tsx`, prompts in `src/hindiSpeaking.ts`; attempts are saved in progress (`speaking`), recordings only in the browser's database (`src/speakingStore.ts`), never in backups. Each new unit adds prompts there.
 
 **Alphabet chart**: top of the Languages page (`src/components/HindiAlphabet.tsx`, one entry per letter or mark in `src/hindiAlphabet.ts`); a reference, not cards, so it has no progress.

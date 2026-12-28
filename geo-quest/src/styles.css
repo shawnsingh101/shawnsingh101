@@ -1895,3 +1895,5 @@ body { overflow-x: clip; }
 .sp-body textarea { font: inherit; width: 100%; box-sizing: border-box; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: .5rem; }
 .sp-attempt { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; text-align: left; cursor: auto; }
 .sp-attempt p { margin: 0; }
+.sp-line { display: flex; flex-direction: column; gap: .2rem; align-items: flex-start; margin: 0; }
+.sp-word { margin: 0; font-weight: 700; }
