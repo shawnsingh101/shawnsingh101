@@ -1,5 +1,6 @@
 // A one-file report for a Hindi tutor: the grammar being studied, the words being learned, the words to take on this
-// week to keep pace, and the words already learned. Plain HTML, so it opens anywhere and prints. No name is in it.
+// week to keep pace, and the words already learned. Downloaded as a PDF (built as simple HTML, then drawn by pdf.ts). No name is in it.
+import { htmlToPdf } from './pdf';
 import { QUESTIONS } from './hindiImmersion';
 import { LESSON_HI, SECTION_HI } from './hindiReportHi';
 import { DECKS, type Deck } from './notes';
@@ -104,8 +105,9 @@ ${spoken.length ? `<h2>${t.spoken}</h2><ul>${spoken.map(a => `<li>${esc(date(a.d
 </body></html>`;
 }
 
-export function downloadReport(p: Progress, words: Word[], toGo: number, weekEnds: string, lang: ReportLang) {
+export async function downloadReport(p: Progress, words: Word[], toGo: number, weekEnds: string, lang: ReportLang) {
+  const pdf = await htmlToPdf(reportHtml(p, words, toGo, weekEnds, lang));
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([reportHtml(p, words, toGo, weekEnds, lang)], { type: 'text/html;charset=utf-8' }));
-  a.download = `hindi-report-${lang === 'hi' ? 'hindi-only' : 'english'}-${today()}.html`; a.click();
+  a.href = URL.createObjectURL(pdf);
+  a.download = `hindi-report-${lang === 'hi' ? 'hindi-only' : 'english'}-${today()}.pdf`; a.click();
 }
