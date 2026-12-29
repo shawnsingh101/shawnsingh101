@@ -567,22 +567,6 @@
    "admin1": "Sindh"
   },
   {
-   "id": "Q131198",
-   "layer": "site",
-   "name": "Heard Island and McDonald Islands",
-   "group": "u-icons",
-   "lon": 73.507,
-   "lat": -53.078,
-   "image": "Heard Island.jpg",
-   "wiki": "Heard_Island_and_McDonald_Islands",
-   "whsId": "577",
-   "country": "Q408",
-   "countryName": "Australia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #577 · Australia"
-  },
-  {
    "id": "Q131013",
    "layer": "site",
    "name": "Acropolis of Athens",
@@ -608,6 +592,22 @@
     "Q758056"
    ],
    "admin1": "Attica Region"
+  },
+  {
+   "id": "Q131198",
+   "layer": "site",
+   "name": "Heard Island and McDonald Islands",
+   "group": "u-icons",
+   "lon": 73.507,
+   "lat": -53.078,
+   "image": "Heard Island.jpg",
+   "wiki": "Heard_Island_and_McDonald_Islands",
+   "whsId": "577",
+   "country": "Q408",
+   "countryName": "Australia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #577 · Australia"
   },
   {
    "id": "Q170047",
@@ -1844,6 +1844,34 @@
    "admin1": "Hiroshima Prefecture"
   },
   {
+   "id": "Q191763",
+   "layer": "site",
+   "name": "Itsukushima Shrine",
+   "group": "u-as",
+   "lon": 132.32,
+   "lat": 34.296,
+   "image": "Itsukushima Gate.jpg",
+   "wiki": "Itsukushima_Shrine",
+   "whsId": "776",
+   "country": "Q17",
+   "countryName": "Japan",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #776 · Hiroshima Prefecture, Japan",
+   "native": [
+    {
+     "name": "厳島神社",
+     "lang": "Japanese",
+     "code": "ja",
+     "roman": "Itsukushima Jinja"
+    }
+   ],
+   "admin1Ids": [
+    "Q617375"
+   ],
+   "admin1": "Hiroshima Prefecture"
+  },
+  {
    "id": "Q125445",
    "layer": "site",
    "name": "Temple of Heaven",
@@ -2095,34 +2123,6 @@
     "Q22807284"
    ],
    "admin1": "Thessaly Region"
-  },
-  {
-   "id": "Q191763",
-   "layer": "site",
-   "name": "Itsukushima Shrine",
-   "group": "u-as",
-   "lon": 132.32,
-   "lat": 34.296,
-   "image": "Itsukushima Gate.jpg",
-   "wiki": "Itsukushima_Shrine",
-   "whsId": "776",
-   "country": "Q17",
-   "countryName": "Japan",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #776 · Hiroshima Prefecture, Japan",
-   "native": [
-    {
-     "name": "厳島神社",
-     "lang": "Japanese",
-     "code": "ja",
-     "roman": "Itsukushima Jinja"
-    }
-   ],
-   "admin1Ids": [
-    "Q617375"
-   ],
-   "admin1": "Hiroshima Prefecture"
   },
   {
    "id": "Q192518",
@@ -2970,6 +2970,34 @@
    "admin1": "Nineveh Governorate"
   },
   {
+   "id": "Q194504",
+   "layer": "site",
+   "name": "Church of the Nativity",
+   "group": "u-as",
+   "lon": 35.208,
+   "lat": 31.704,
+   "image": "Church of the Nativity (7703592746).jpg",
+   "wiki": "Church_of_the_Nativity",
+   "whsId": "1433",
+   "country": "Q219060",
+   "countryName": "Palestine",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #1433 · Bethlehem Governorate, Judea and Samaria Area, Palestine",
+   "native": [
+    {
+     "name": "كنيسة المهد",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q247037",
+    "Q513200"
+   ],
+   "admin1": "Bethlehem Governorate, Judea and Samaria Area"
+  },
+  {
    "id": "Q192666",
    "layer": "site",
    "name": "Białowieża Forest",
@@ -3094,34 +3122,6 @@
     "Q204796"
    ],
    "admin1": "Southern Region"
-  },
-  {
-   "id": "Q194504",
-   "layer": "site",
-   "name": "Church of the Nativity",
-   "group": "u-as",
-   "lon": 35.208,
-   "lat": 31.704,
-   "image": "Church of the Nativity (7703592746).jpg",
-   "wiki": "Church_of_the_Nativity",
-   "whsId": "1433",
-   "country": "Q219060",
-   "countryName": "Palestine",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1433 · Bethlehem Governorate, Judea and Samaria Area, Palestine",
-   "native": [
-    {
-     "name": "كنيسة المهد",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q247037",
-    "Q513200"
-   ],
-   "admin1": "Bethlehem Governorate, Judea and Samaria Area"
   },
   {
    "id": "Q189417",
@@ -4459,6 +4459,27 @@
    "admin1": "Illinois"
   },
   {
+   "id": "Q391338",
+   "layer": "site",
+   "name": "Wood Buffalo National Park",
+   "group": "u-am",
+   "lon": -112.983,
+   "lat": 59.383,
+   "image": "Wood-Buffalo-NP Waldbison 98-07-02.jpg",
+   "wiki": "Wood_Buffalo_National_Park",
+   "whsId": "256",
+   "country": "Q16",
+   "countryName": "Canada",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #256 · Northwest Territories, Alberta, Canada",
+   "admin1Ids": [
+    "Q2007",
+    "Q1951"
+   ],
+   "admin1": "Northwest Territories, Alberta"
+  },
+  {
    "id": "Q464942",
    "layer": "site",
    "name": "Garajonay National Park",
@@ -4532,27 +4553,6 @@
     "Q20980366"
    ],
    "admin1": "Bas-Sassandra District, Montagnes District"
-  },
-  {
-   "id": "Q391338",
-   "layer": "site",
-   "name": "Wood Buffalo National Park",
-   "group": "u-am",
-   "lon": -112.983,
-   "lat": 59.383,
-   "image": "Wood-Buffalo-NP Waldbison 98-07-02.jpg",
-   "wiki": "Wood_Buffalo_National_Park",
-   "whsId": "256",
-   "country": "Q16",
-   "countryName": "Canada",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #256 · Northwest Territories, Alberta, Canada",
-   "admin1Ids": [
-    "Q2007",
-    "Q1951"
-   ],
-   "admin1": "Northwest Territories, Alberta"
   },
   {
    "id": "Q277540",

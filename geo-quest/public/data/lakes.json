@@ -741,22 +741,6 @@
    ]
   },
   {
-   "id": "Q178741",
-   "layer": "lake",
-   "name": "Great Salt Lake",
-   "image": "Great Salt Lake by Sentinel-2.jpg",
-   "lon": -112.583,
-   "lat": 41.167,
-   "wiki": "Great_Salt_Lake",
-   "countries": [
-    "Q30"
-   ],
-   "group": "l-am",
-   "nameThe": "the Great Salt Lake",
-   "facts": "4,400 km² · United States",
-   "size": 4400
-  },
-  {
    "id": "Q192770",
    "layer": "lake",
    "name": "Saimaa",
@@ -770,6 +754,22 @@
    "group": "l-eu",
    "nameThe": "Saimaa",
    "facts": "4,400 km² · Finland",
+   "size": 4400
+  },
+  {
+   "id": "Q178741",
+   "layer": "lake",
+   "name": "Great Salt Lake",
+   "image": "Great Salt Lake by Sentinel-2.jpg",
+   "lon": -112.583,
+   "lat": 41.167,
+   "wiki": "Great_Salt_Lake",
+   "countries": [
+    "Q30"
+   ],
+   "group": "l-am",
+   "nameThe": "the Great Salt Lake",
+   "facts": "4,400 km² · United States",
    "size": 4400
   },
   {
@@ -1344,22 +1344,6 @@
    ]
   },
   {
-   "id": "Q304933",
-   "layer": "lake",
-   "name": "Lake Abaya",
-   "image": "Lake Abaya.jpg",
-   "lon": 37.832,
-   "lat": 6.236,
-   "wiki": "Lake_Abaya",
-   "countries": [
-    "Q115"
-   ],
-   "group": "l-af",
-   "nameThe": "Lake Abaya",
-   "facts": "1,250 km² · Ethiopia",
-   "size": 1250
-  },
-  {
    "id": "Q1315765",
    "layer": "lake",
    "name": "Vygozero",
@@ -1381,6 +1365,22 @@
      "code": "ru"
     }
    ]
+  },
+  {
+   "id": "Q304933",
+   "layer": "lake",
+   "name": "Lake Abaya",
+   "image": "Lake Abaya.jpg",
+   "lon": 37.832,
+   "lat": 6.236,
+   "wiki": "Lake_Abaya",
+   "countries": [
+    "Q115"
+   ],
+   "group": "l-af",
+   "nameThe": "Lake Abaya",
+   "facts": "1,250 km² · Ethiopia",
+   "size": 1250
   },
   {
    "id": "Q770141",

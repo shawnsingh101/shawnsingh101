@@ -1745,6 +1745,34 @@
    ]
   },
   {
+   "id": "Q128841",
+   "layer": "peak",
+   "name": "Sakurajima",
+   "group": "m-as",
+   "lon": 130.658,
+   "lat": 31.581,
+   "image": "Kagoshima and Sakurajima.jpg",
+   "wiki": "Sakurajima",
+   "elevation": 1117,
+   "country": "Q17",
+   "countryName": "Japan",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "1,117 m · Kagoshima Prefecture, Japan",
+   "native": [
+    {
+     "name": "桜島",
+     "lang": "Japanese",
+     "code": "ja",
+     "roman": "Sakurajima"
+    }
+   ],
+   "admin1Ids": [
+    "Q15701"
+   ],
+   "admin1": "Kagoshima Prefecture"
+  },
+  {
    "id": "Q203942",
    "layer": "peak",
    "name": "Galdhøpiggen",
@@ -1860,34 +1888,6 @@
     "han": "玉山主峰",
     "pinyin": "Yùshān Zhǔfēng"
    }
-  },
-  {
-   "id": "Q128841",
-   "layer": "peak",
-   "name": "Sakurajima",
-   "group": "m-as",
-   "lon": 130.658,
-   "lat": 31.581,
-   "image": "Kagoshima and Sakurajima.jpg",
-   "wiki": "Sakurajima",
-   "elevation": 1117,
-   "country": "Q17",
-   "countryName": "Japan",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "1,117 m · Kagoshima Prefecture, Japan",
-   "native": [
-    {
-     "name": "桜島",
-     "lang": "Japanese",
-     "code": "ja",
-     "roman": "Sakurajima"
-    }
-   ],
-   "admin1Ids": [
-    "Q15701"
-   ],
-   "admin1": "Kagoshima Prefecture"
   },
   {
    "id": "Q272593",
@@ -2258,7 +2258,7 @@
   {
    "id": "Q825347",
    "layer": "peak",
-   "name": "Colima",
+   "name": "Volcán de Colima",
    "group": "m-am",
    "lon": -103.618,
    "lat": 19.511,
@@ -2270,13 +2270,6 @@
    "capitals": [],
    "capitalAnswer": null,
    "facts": "3,850 m · Trans-Mexican Volcanic Belt · Jalisco, Colima, Mexico",
-   "native": [
-    {
-     "name": "Volcán de Colima",
-     "lang": "Spanish",
-     "code": "es"
-    }
-   ],
    "admin1Ids": [
     "Q13160",
     "Q61309"
@@ -2302,6 +2295,34 @@
     "Q3304454"
    ],
    "admin1": "Žabljak Municipality"
+  },
+  {
+   "id": "Q620860",
+   "layer": "peak",
+   "name": "Mount Unzen",
+   "group": "m-as",
+   "lon": 130.299,
+   "lat": 32.761,
+   "image": "Unzen pyroclastic and lahar deposits.jpg",
+   "wiki": "Mount_Unzen",
+   "elevation": 1486,
+   "country": "Q17",
+   "countryName": "Japan",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "1,486 m · Nagasaki Prefecture, Japan",
+   "native": [
+    {
+     "name": "雲仙岳",
+     "lang": "Japanese",
+     "code": "ja",
+     "roman": "Unzendake"
+    }
+   ],
+   "admin1Ids": [
+    "Q169376"
+   ],
+   "admin1": "Nagasaki Prefecture"
   },
   {
    "id": "Q736047",
@@ -2402,34 +2423,6 @@
      "code": "fr"
     }
    ]
-  },
-  {
-   "id": "Q620860",
-   "layer": "peak",
-   "name": "Mount Unzen",
-   "group": "m-as",
-   "lon": 130.299,
-   "lat": 32.761,
-   "image": "Unzen pyroclastic and lahar deposits.jpg",
-   "wiki": "Mount_Unzen",
-   "elevation": 1486,
-   "country": "Q17",
-   "countryName": "Japan",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "1,486 m · Nagasaki Prefecture, Japan",
-   "native": [
-    {
-     "name": "雲仙岳",
-     "lang": "Japanese",
-     "code": "ja",
-     "roman": "Unzendake"
-    }
-   ],
-   "admin1Ids": [
-    "Q169376"
-   ],
-   "admin1": "Nagasaki Prefecture"
   },
   {
    "id": "Q732838",
@@ -3710,7 +3703,7 @@
    "countryName": "New Zealand",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "2,885 m · Kaikōura Ranges · Marlborough District, Canterbury Region, New Zealand",
+   "facts": "2,885 m · Inland Kaikōura Range · Marlborough District, Canterbury Region, New Zealand",
    "admin1Ids": [
     "Q140083",
     "Q657004"

@@ -278,41 +278,6 @@
    "capitalAnswer": null
   },
   {
-   "id": "Q5955",
-   "layer": "range",
-   "name": "Altai Mountains",
-   "image": "Berg Belucha.jpg",
-   "lon": 89,
-   "lat": 49,
-   "wiki": "Altai_Mountains",
-   "group": "m-ranges",
-   "nameThe": "the Altai Mountains",
-   "facts": "China, Russia, Kazakhstan, Mongolia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "阿尔泰山脉",
-     "lang": "Chinese",
-     "code": "zh-hans"
-    },
-    {
-     "name": "Алтайские горы",
-     "lang": "Russian",
-     "code": "ru"
-    },
-    {
-     "name": "Алтай таулары",
-     "lang": "Kazakh",
-     "code": "kk"
-    }
-   ],
-   "zh": {
-    "han": "阿尔泰山脉",
-    "pinyin": "Ā'ěrtài Shānmài"
-   }
-  },
-  {
    "id": "Q161750",
    "layer": "range",
    "name": "Pamir Mountains",
@@ -345,6 +310,41 @@
    "zh": {
     "han": "帕米尔高原",
     "pinyin": "Pàmǐ'ěr Gāoyuán"
+   }
+  },
+  {
+   "id": "Q5955",
+   "layer": "range",
+   "name": "Altai Mountains",
+   "image": "Berg Belucha.jpg",
+   "lon": 89,
+   "lat": 49,
+   "wiki": "Altai_Mountains",
+   "group": "m-ranges",
+   "nameThe": "the Altai Mountains",
+   "facts": "China, Russia, Kazakhstan, Mongolia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "阿尔泰山脉",
+     "lang": "Chinese",
+     "code": "zh-hans"
+    },
+    {
+     "name": "Алтайские горы",
+     "lang": "Russian",
+     "code": "ru"
+    },
+    {
+     "name": "Алтай таулары",
+     "lang": "Kazakh",
+     "code": "kk"
+    }
+   ],
+   "zh": {
+    "han": "阿尔泰山脉",
+    "pinyin": "Ā'ěrtài Shānmài"
    }
   },
   {
@@ -513,20 +513,6 @@
    ]
   },
   {
-   "id": "Q929910",
-   "layer": "range",
-   "name": "Brooks Range",
-   "image": "Brooks Range Mountains ANWR.jpg",
-   "lon": -143.802,
-   "lat": 69.202,
-   "wiki": "Brooks_Range",
-   "group": "m-ranges",
-   "nameThe": "the Brooks Range",
-   "facts": "Canada, United States",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q920070",
    "layer": "range",
    "name": "Coast Mountains",
@@ -537,6 +523,20 @@
    "group": "m-ranges",
    "nameThe": "the Coast Mountains",
    "facts": "Canada",
+   "capitals": [],
+   "capitalAnswer": null
+  },
+  {
+   "id": "Q929910",
+   "layer": "range",
+   "name": "Brooks Range",
+   "image": "Brooks Range Mountains ANWR.jpg",
+   "lon": -143.802,
+   "lat": 69.202,
+   "wiki": "Brooks_Range",
+   "group": "m-ranges",
+   "nameThe": "the Brooks Range",
+   "facts": "Canada, United States",
    "capitals": [],
    "capitalAnswer": null
   },
@@ -929,20 +929,6 @@
    ]
   },
   {
-   "id": "Q1124584",
-   "layer": "range",
-   "name": "Sierra Madre Occidental",
-   "image": "Sierra Madre Occidental.jpg",
-   "lon": -108.058,
-   "lat": 26.746,
-   "wiki": "Sierra_Madre_Occidental",
-   "group": "m-ranges2",
-   "nameThe": "the Sierra Madre Occidental",
-   "facts": "Mexico",
-   "capitals": [],
-   "capitalAnswer": null
-  },
-  {
    "id": "Q1898305",
    "layer": "range",
    "name": "Saharan Atlas",
@@ -987,6 +973,20 @@
     "han": "阿尔金山脉",
     "pinyin": "Ā'ěrjīn Shānmài"
    }
+  },
+  {
+   "id": "Q1124584",
+   "layer": "range",
+   "name": "Sierra Madre Occidental",
+   "image": "Sierra Madre Occidental.jpg",
+   "lon": -108.058,
+   "lat": 26.746,
+   "wiki": "Sierra_Madre_Occidental",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Madre Occidental",
+   "facts": "Mexico",
+   "capitals": [],
+   "capitalAnswer": null
   },
   {
    "id": "Q804330",
@@ -1339,6 +1339,27 @@
    ]
   },
   {
+   "id": "Q26955",
+   "layer": "range",
+   "name": "Sierra Nevada (Spain)",
+   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
+   "lon": -3.311,
+   "lat": 37.053,
+   "wiki": "Sierra_Nevada_(Spain)",
+   "group": "m-ranges2",
+   "nameThe": "the Sierra Nevada (Spain)",
+   "facts": "Spain",
+   "capitals": [],
+   "capitalAnswer": null,
+   "native": [
+    {
+     "name": "Sierra Nevada",
+     "lang": "Spanish",
+     "code": "es"
+    }
+   ]
+  },
+  {
    "id": "Q216593",
    "layer": "range",
    "name": "Lesser Caucasus",
@@ -1370,25 +1391,18 @@
    ]
   },
   {
-   "id": "Q26955",
+   "id": "Q519263",
    "layer": "range",
-   "name": "Sierra Nevada (Spain)",
-   "image": "Sierra Nevada desde el embalse del Cubillas, en Atarfe (Granada).jpg",
-   "lon": -3.311,
-   "lat": 37.053,
-   "wiki": "Sierra_Nevada_(Spain)",
+   "name": "Pontic Mountains",
+   "image": "Sumela Showing Location.JPG",
+   "lon": 41.159,
+   "lat": 40.837,
+   "wiki": "Pontic_Mountains",
    "group": "m-ranges2",
-   "nameThe": "the Sierra Nevada (Spain)",
-   "facts": "Spain",
+   "nameThe": "the Pontic Mountains",
+   "facts": "Türkiye",
    "capitals": [],
-   "capitalAnswer": null,
-   "native": [
-    {
-     "name": "Sierra Nevada",
-     "lang": "Spanish",
-     "code": "es"
-    }
-   ]
+   "capitalAnswer": null
   },
   {
    "id": "Q189915",
@@ -1420,20 +1434,6 @@
      "code": "hr"
     }
    ]
-  },
-  {
-   "id": "Q519263",
-   "layer": "range",
-   "name": "Pontic Mountains",
-   "image": "Sumela Showing Location.JPG",
-   "lon": 41.159,
-   "lat": 40.837,
-   "wiki": "Pontic_Mountains",
-   "group": "m-ranges2",
-   "nameThe": "the Pontic Mountains",
-   "facts": "Türkiye",
-   "capitals": [],
-   "capitalAnswer": null
   },
   {
    "id": "Q208076",
