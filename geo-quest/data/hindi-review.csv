@@ -127,3 +127,4 @@ Unit 3 Village days,बिजली कटौती,"power cut","Not matched in 
 Unit 3 Village days,मुर्गा,"rooster","Not matched in the dictionary as written"
 Unit 3 (all decks),(sentences grammar listening and prompts),added 2026-12-28,"Not checked by a speaker"
 Listening immersion,(questions and sample answers),src/hindiImmersion.ts,"Not checked by a speaker"
+Tutor report,(Hindi headings and grammar explanations),src/hindiReportHi.ts,"Not checked by a speaker"

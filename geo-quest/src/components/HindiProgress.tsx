@@ -5,6 +5,8 @@ import { State, createEmptyCard, type Grade } from 'ts-fsrs';
 import { addTime, type TimeKind } from '../studyTime';
 import { level, scheduler, today, update, useProgress, type Progress } from '../srs';
 import { vocabulary } from '../vocab';
+import { downloadReport } from '../hindiReport';
+import { Icon } from './Icons';
 
 export const HINDI_GOAL = { from: '2026-12-28', by: '2027-12-31', hours: 1000, words: 10000 };
 const KINDS: [TimeKind, string][] = [['cards', 'Cards'], ['listen', 'Listening'], ['speak', 'Speaking'], ['other', 'Added by you (tutor, shows, talking)']];
@@ -14,7 +16,7 @@ const num = (date: string) => Math.round(Date.parse(date + 'T00:00:00Z') / DAY);
 const iso = (n: number) => new Date(n * DAY).toISOString().slice(0, 10);
 
 /** The day each learned word was learned: the answers are replayed until every card of the word reached review. */
-function learnedDates(p: Progress, words: ReturnType<typeof vocabulary>) {
+export function learnedDates(p: Progress, words: ReturnType<typeof vocabulary>) {
   const answers = new Map<string, [number, number][]>();
   for (const [t, id, grade] of p.log) { if (!id.startsWith('N-languages-hindi-') || !p.cards[id]) continue; const a = answers.get(id); if (a) a.push([t, grade]); else answers.set(id, [[t, grade]]); }
   const reached = (id: string) => {
@@ -29,7 +31,7 @@ function learnedDates(p: Progress, words: ReturnType<typeof vocabulary>) {
 }
 
 /** Numbers for one goal. `byDay`: amount done on each date. */
-function pace(byDay: Map<string, number>, target: number) {
+export function pace(byDay: Map<string, number>, target: number) {
   const from = num(HINDI_GOAL.from), by = num(HINDI_GOAL.by), now = Math.min(Math.max(num(today()), from), by);
   const sum = (a: number, b: number) => [...byDay].reduce((t, [d, v]) => t + (num(d) >= a && num(d) <= b ? v : 0), 0);
   const all = [...byDay.values()].reduce((a, b) => a + b, 0);
@@ -80,6 +82,11 @@ export function HindiProgressPanel() {
         <thead><tr><th>Time by kind</th><th>Total</th></tr></thead>
         <tbody>{KINDS.map(([k, label]) => <tr key={k}><td>{label}</td><td>{hm(byKind(k))}</td></tr>)}</tbody>
       </table>
+      <div className="vc-add">
+        <span>Tutor report:</span>
+        {([['en', 'English'], ['hi', 'Hindi only (हिंदी)']] as const).map(([lang, label]) =>
+          <button key={lang} type="button" className="btn small" onClick={() => downloadReport(p, words, w.weekGoal - w.weekDone, w.weekEnds, lang)}><Icon name="save" size={14} /> {label}</button>)}
+      </div>
       <form className="vc-add" onSubmit={e => { e.preventDefault(); add(); }}>
         <label htmlFor="hi-minutes">Add practice done elsewhere (minutes)</label>
         <input id="hi-minutes" type="number" inputMode="numeric" value={minutes} onChange={e => setMinutes(e.target.value)} />
