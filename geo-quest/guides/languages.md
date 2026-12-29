@@ -29,7 +29,7 @@ Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and
 
 **Hindi goal** (owner, 2026-12-28): 1,000 hours of practice and 10,000 words learned by 2027-12-31, with daily and weekly goals (`components/HindiProgress.tsx`; time is recorded by `src/studyTime.ts`). The course plan stops at 4,000 words, so reaching the goal needs more words after unit 12.
 
-**Tutor report** (owner, 2026-12-29): a button in the Hindi goal panel downloads one HTML file a tutor can scan (`src/hindiReport.ts`). No name in it.
+**Tutor report** (owner, 2026-12-29): a button in the Hindi goal panel downloads one HTML file a tutor can scan (`src/hindiReport.ts`), in English or all in Hindi for a tutor who speaks no English (Hindi grammar explanations in `src/hindiReportHi.ts`: add one with each new grammar deck). No name in it.
 
 **Speaking test practice**: `src/components/HindiSpeaking.tsx`, prompts in `src/hindiSpeaking.ts`; attempts are saved in progress (`speaking`), recordings only in the browser's database (`src/speakingStore.ts`), never in backups. Each new unit adds prompts there.
 

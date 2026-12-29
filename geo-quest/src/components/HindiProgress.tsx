@@ -82,7 +82,11 @@ export function HindiProgressPanel() {
         <thead><tr><th>Time by kind</th><th>Total</th></tr></thead>
         <tbody>{KINDS.map(([k, label]) => <tr key={k}><td>{label}</td><td>{hm(byKind(k))}</td></tr>)}</tbody>
       </table>
-      <button type="button" className="btn" onClick={() => downloadReport(p, words, w.weekGoal - w.weekDone, w.weekEnds)}><Icon name="save" size={16} /> Download tutor report</button>
+      <div className="vc-add">
+        <span>Tutor report:</span>
+        {([['en', 'English'], ['hi', 'Hindi only (हिंदी)']] as const).map(([lang, label]) =>
+          <button key={lang} type="button" className="btn small" onClick={() => downloadReport(p, words, w.weekGoal - w.weekDone, w.weekEnds, lang)}><Icon name="save" size={14} /> {label}</button>)}
+      </div>
       <form className="vc-add" onSubmit={e => { e.preventDefault(); add(); }}>
         <label htmlFor="hi-minutes">Add practice done elsewhere (minutes)</label>
         <input id="hi-minutes" type="number" inputMode="numeric" value={minutes} onChange={e => setMinutes(e.target.value)} />
