@@ -297,22 +297,6 @@
    "admin1": "Çanakkale Province"
   },
   {
-   "id": "Q351",
-   "layer": "site",
-   "name": "Yellowstone National Park",
-   "group": "u-icons",
-   "lon": -110.5,
-   "lat": 44.6,
-   "image": "Grand Prismatic Spring 2013.jpg",
-   "wiki": "Yellowstone_National_Park",
-   "whsId": "28",
-   "country": "Q30",
-   "countryName": "United States",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #28 · United States"
-  },
-  {
    "id": "Q5582862",
    "layer": "site",
    "name": "Cusco",
@@ -338,6 +322,22 @@
     "Q205057"
    ],
    "admin1": "Cusco Department"
+  },
+  {
+   "id": "Q351",
+   "layer": "site",
+   "name": "Yellowstone National Park",
+   "group": "u-icons",
+   "lon": -110.5,
+   "lat": 44.6,
+   "image": "Grand Prismatic Spring 2013.jpg",
+   "wiki": "Yellowstone_National_Park",
+   "whsId": "28",
+   "country": "Q30",
+   "countryName": "United States",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #28 · United States"
   },
   {
    "id": "Q5788",

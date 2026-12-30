@@ -1917,6 +1917,37 @@
    "admin1": "Oruro Department"
   },
   {
+   "id": "Q120314",
+   "layer": "peak",
+   "name": "Mount Wutai",
+   "group": "m-as",
+   "lon": 113.567,
+   "lat": 39.081,
+   "image": "Wutai 2009 431.jpg",
+   "wiki": "Mount_Wutai",
+   "elevation": 3061,
+   "country": "Q148",
+   "countryName": "China",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "3,061 m · Shanxi, China",
+   "native": [
+    {
+     "name": "五台山",
+     "lang": "Chinese",
+     "code": "zh-hans"
+    }
+   ],
+   "admin1Ids": [
+    "Q46913"
+   ],
+   "admin1": "Shanxi",
+   "zh": {
+    "han": "五台山",
+    "pinyin": "Wǔtái Shān"
+   }
+  },
+  {
    "id": "Q200935",
    "layer": "peak",
    "name": "Huascarán",
@@ -1975,37 +2006,6 @@
     "Q188076"
    ],
    "admin1": "Võru County"
-  },
-  {
-   "id": "Q120314",
-   "layer": "peak",
-   "name": "Mount Wutai",
-   "group": "m-as",
-   "lon": 113.567,
-   "lat": 39.081,
-   "image": "Wutai 2009 431.jpg",
-   "wiki": "Mount_Wutai",
-   "elevation": 3061,
-   "country": "Q148",
-   "countryName": "China",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "3,061 m · Shanxi, China",
-   "native": [
-    {
-     "name": "五台山",
-     "lang": "Chinese",
-     "code": "zh-hans"
-    }
-   ],
-   "admin1Ids": [
-    "Q46913"
-   ],
-   "admin1": "Shanxi",
-   "zh": {
-    "han": "五台山",
-    "pinyin": "Wǔtái Shān"
-   }
   },
   {
    "id": "Q494645",
@@ -2354,7 +2354,7 @@
    "countryName": "Hungary",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "1,014 m · North Hungarian Mountains · Heves County, Hungary",
+   "facts": "1,014 m · Mátra · Heves County, Hungary",
    "admin1Ids": [
     "Q191604"
    ],

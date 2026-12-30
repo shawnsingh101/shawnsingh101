@@ -1337,11 +1337,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahamat%20D%C3%A9by.jpg?width=450",
-   "party": "independent politician",
-   "partyLong": "independent politician",
+   "party": "Patriotic Salvation Movement",
+   "partyLong": "Patriotic Salvation Movement",
    "wikidata": "Q16206405",
    "noFace": false,
-   "facts": "President of Chad · Independent politician"
+   "facts": "President of Chad · Patriotic Salvation Movement"
   },
   {
    "id": "L-Q657-prime-minister",
@@ -6812,11 +6812,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Andy%20Burnham%20portrait%20(cropped).jpg?width=450",
-   "party": "Co-operative Party",
-   "partyLong": "Co-operative Party",
+   "party": "Labour Party",
+   "partyLong": "Labour Party",
    "wikidata": "Q269909",
    "noFace": false,
-   "facts": "Prime Minister of the United Kingdom · Co-operative Party"
+   "facts": "Prime Minister of the United Kingdom · Labour Party"
   },
   {
    "id": "L-Q30-president",
@@ -6856,11 +6856,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamand%C3%BA%20Orsi.jpg?width=450",
-   "party": "Movement of Popular Participation",
-   "partyLong": "Movement of Popular Participation",
+   "party": "Broad Front",
+   "partyLong": "Broad Front",
    "wikidata": "Q19946921",
    "noFace": false,
-   "facts": "President of Uruguay · Movement of Popular Participation"
+   "facts": "President of Uruguay · Broad Front"
   },
   {
    "id": "L-Q265-president",
@@ -7262,8 +7262,8 @@
    "topic": "leaders",
    "layer": "senate",
    "label": "Prime Minister of Northern Cyprus",
-   "name": "Ünal Üstel",
-   "wiki": "Ünal Üstel",
+   "name": "Sıla Usar İncirli",
+   "wiki": "Sıla Usar İncirli",
    "place": "Q23681",
    "placeName": "Northern Cyprus",
    "office": "Prime Minister of Northern Cyprus",
@@ -7272,12 +7272,12 @@
    "lat": 35.182,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%9Cnal%20%C3%9Cstel%202026.jpg?width=450",
-   "party": null,
-   "partyLong": null,
-   "wikidata": "Q12812869",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C4%B1la%20Usar%20%C4%B0ncirli%202026%20S%C3%B6z%20Gen%C3%A7te.jpg?width=450",
+   "party": "Republican Turkish Party",
+   "partyLong": "Republican Turkish Party",
+   "wikidata": "Q47188791",
    "noFace": false,
-   "facts": "Prime Minister of Northern Cyprus"
+   "facts": "Prime Minister of Northern Cyprus · Republican Turkish Party"
   },
   {
    "id": "L-Q40362-president",
