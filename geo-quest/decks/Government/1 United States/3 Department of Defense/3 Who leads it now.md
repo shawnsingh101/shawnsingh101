@@ -2,7 +2,7 @@
 title: Who leads the Pentagon now
 icon: person
 follows: United States Department of Defense; Joint Chiefs of Staff; Department of War (name)
-checked: 2026-12-23
+checked: 2026-12-30
 ---
 The people at the top of the Defense Department today. A live topic: the Wikipedia articles it follows are checked every Wednesday, and these cards are rewritten when someone changes.
 
