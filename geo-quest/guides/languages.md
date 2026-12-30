@@ -31,6 +31,8 @@ Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and
 
 **Tutor report** (owner, 2026-12-29): a button in the Hindi goal panel downloads a PDF a tutor can scan (`src/hindiReport.ts`), in English or all in Hindi for a tutor who speaks no English (Hindi grammar explanations in `src/hindiReportHi.ts`: add one with each new grammar deck). No name in it.
 
+**Verb practice** (owner, 2026-12-30): one verb at a time until mastered, organized by the job each form does, not tense names; questions by voice, a full reference guide on the answer side (`src/hindiVerbs.ts`, `components/HindiVerbs.tsx`). होना is the pilot; add the other FOUNDATION verbs after the owner has tried it.
+
 **Speaking test practice**: `src/components/HindiSpeaking.tsx`, prompts in `src/hindiSpeaking.ts`; attempts are saved in progress (`speaking`), recordings only in the browser's database (`src/speakingStore.ts`), never in backups. Each new unit adds prompts there.
 
 **Alphabet chart**: top of the Languages page (`src/components/HindiAlphabet.tsx`, one entry per letter or mark in `src/hindiAlphabet.ts`); a reference, not cards, so it has no progress.

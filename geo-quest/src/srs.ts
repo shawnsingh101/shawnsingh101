@@ -40,6 +40,7 @@ export interface Progress {
   clipStarts?: Record<string, number>; // music: where you chose a clip should start ("file@listed start" → seconds)
   pins?: string[];           // searches pinned in the Library (just the words: matching cards are found fresh each time)
   log: LogEntry[];           // every answer, oldest first (saved under its own key: see save())
+  verbs?: Record<string, string[]>; // Hindi verb practice: question → the days you got it (components/HindiVerbs.tsx)
   speaking?: Attempt[];      // Hindi speaking practice: self-ratings and notes (the audio stays on the device: speakingStore.ts)
   myDecks?: { file: string; text: string }[]; // decks made in the app, on this device only (read at start-up by notes.ts)
 }
