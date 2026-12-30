@@ -1916,3 +1916,12 @@ body { overflow-x: clip; }
 .vb-table { margin-top: .2rem; }
 .vb-table td:last-child { text-align: left; }
 .vb-ex { display: flex; flex-direction: column; }
+/* Hindi numbers */
+.nb-card { display: flex; flex-direction: column; align-items: center; gap: .6rem; min-height: 13rem; justify-content: center; text-align: center; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1rem; }
+button.nb-card { cursor: pointer; }
+.nb-card > b { font-size: 2.4rem; font-variant-numeric: tabular-nums; white-space: pre-wrap; }
+.nb-grid { display: flex; flex-wrap: wrap; gap: .4rem; }
+.nb-listen { display: flex; flex-direction: column; gap: .7rem; }
+.sp-body input { font: inherit; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: .4rem .6rem; box-sizing: border-box; max-width: 100%; }
+.sp-body .vc-add label { flex-direction: row; align-items: center; }
+.sp-body .vc-add input { width: 7rem; }
