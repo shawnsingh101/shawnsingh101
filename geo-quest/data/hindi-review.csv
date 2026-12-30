@@ -129,3 +129,5 @@ Unit 3 (all decks),(sentences grammar listening and prompts),added 2026-12-28,"N
 Listening immersion,(questions and sample answers),src/hindiImmersion.ts,"Not checked by a speaker"
 Tutor report,(Hindi headings and grammar explanations),src/hindiReportHi.ts,"Not checked by a speaker"
 Verb practice होना,(forms questions and answers),src/hindiVerbs.ts,"Not checked by a speaker"
+Verb practice (23 verbs),(rule-made forms questions and answers),src/hindiVerbsMore.ts,"Not checked by a speaker"
+Verb pairs,(everyday and professional),src/hindiPairs.ts,"Not checked by a speaker; professional register especially"
