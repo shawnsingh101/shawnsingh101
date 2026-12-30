@@ -6,10 +6,12 @@ export type Form = [who: string, form: string, roman: string];
 export interface Question { q: string; qRoman: string; qEn: string; a: string; aRoman: string; aEn: string; words: [string, string, string][] }
 export interface Job { id: string; name: string; use: string; forms: Form[]; tip?: string; questions: Question[] }
 export interface Verb { id: string; hi: string; roman: string; meaning: string; about: string; jobs: Job[] }
+import { conjugate } from './hindiConjugate';
+import { MORE } from './hindiVerbsMore';
 
 const q = (q: string, qRoman: string, qEn: string, a: string, aRoman: string, aEn: string, ...words: [string, string, string][]): Question => ({ q, qRoman, qEn, a, aRoman, aEn, words });
 
-/** The verbs to learn first, in this order. Only those in VERBS can be practiced yet. */
+/** The verbs to learn first, in this order. */
 export const FOUNDATION: [string, string, string][] = [
   ['होना', 'honaa', 'to be, happen, become'], ['करना', 'karnaa', 'to do'], ['जाना', 'jaanaa', 'to go'], ['आना', 'aanaa', 'to come'],
   ['देना', 'denaa', 'to give'], ['लेना', 'lenaa', 'to take'], ['कहना', 'kahnaa', 'to say'], ['रहना', 'rahnaa', 'to stay, live'],
@@ -19,7 +21,7 @@ export const FOUNDATION: [string, string, string][] = [
   ['पीना', 'peenaa', 'to drink'], ['चलना', 'chalnaa', 'to walk, move'], ['रखना', 'rakhnaa', 'to put, keep'], ['पड़ना', 'parnaa', 'to fall, have to'],
 ];
 
-export const VERBS: Verb[] = [{
+const HONA: Verb = {
   id: 'hona', hi: 'होना', roman: 'honaa', meaning: 'to be, to happen, to become',
   about: 'Learn this first: it is also the helper inside most other verb forms.',
   jobs: [
@@ -117,4 +119,16 @@ export const VERBS: Verb[] = [{
         q('आज आप देर से क्यों जाएँगे?', 'aaj aap der se kyon jaaenge', 'Why will you leave late today?', 'मुझे बैंक जाना है।', 'mujhe baink jaanaa hai', 'I have to go to the bank.', ['देर से', 'der se', 'late']),
       ] },
   ],
-}];
+};
+
+/** A verb from its short entry: tables from the rules, questions from its lines. Only jobs with a question are practiced. */
+function build(v: (typeof MORE)[number]): Verb {
+  const jobs = conjugate(v);
+  for (const line of v.questions.trim().split('\n')) {
+    const [job, ask, askRoman, askEn, a, aRoman, aEn, words] = line.split('|');
+    jobs.find(j => j.id === job)!.questions.push(q(ask, askRoman, askEn, a, aRoman, aEn, ...words.split(';').map(w => w.split(':') as [string, string, string])));
+  }
+  return { id: v.roman, hi: v.hi, roman: v.roman, meaning: v.meaning, about: v.tip ?? 'Tables follow the regular pattern.', jobs };
+}
+
+export const VERBS: Verb[] = [HONA, ...MORE.map(build)];
