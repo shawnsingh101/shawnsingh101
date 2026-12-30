@@ -90,8 +90,8 @@ function Round({ all, extra, more, done }: { all: Item[]; extra: boolean; more: 
         <bdi lang="hi" className="sp-hi">{t.a}</bdi><i>{t.aRoman}</i><span className="muted">{t.aEn}</span><Say text={t.a} /></div>}
       <table className="vc-table vb-table"><tbody>{t.words.map(([w, r, m]) => <tr key={w}><td><bdi lang="hi">{w}</bdi> <i>{r}</i></td><td>{m}</td></tr>)}</tbody></table>
       {extra ? <button type="button" className="btn primary" onClick={() => next(items.slice(1))}>Next</button> : <div className="vb-grade">
-        <button type="button" className="btn" onClick={() => mark(false)}>Not yet</button>
-        <button type="button" className="btn primary" onClick={() => mark(true)}>Got it</button>
+        <button type="button" className="grade g1" onClick={() => mark(false)}><b>Not yet</b></button>
+        <button type="button" className="grade g3" onClick={() => mark(true)}><b>Got it</b></button>
       </div>}
       {t.guide && <Guide verb={t.guide.verb} open={t.guide.job} />}
     </>}

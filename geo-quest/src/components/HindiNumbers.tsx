@@ -9,8 +9,10 @@ import { Icon } from './Icons';
 
 const play = (text: string) => speakNative(text, 'hi');
 const rand = (a: number, b: number) => a + Math.floor(Math.random() * (b - a + 1));
-/** Digits grouped the English way, plus the Indian way when it differs. */
-const digits = (n: number) => { const us = n.toLocaleString('en-US'), hi = n.toLocaleString('en-IN'); return us === hi ? us : `${us}  (${hi})`; };
+/** Western digits written as Devanagari ones. */
+const deva = (s: string) => s.replace(/\d/g, d => '०१२३४५६७८९'[+d]);
+/** The number as English writes it, then as Hindi does: Devanagari digits, grouped by लाख and करोड़. */
+const digits = (n: number) => `${n.toLocaleString('en-US')} · ${deva(n.toLocaleString('en-IN'))}`;
 
 interface Card { shown: string; said: Said }
 const card = (n: number): Card => ({ shown: digits(n), said: sayNumber(n) });
@@ -43,28 +45,26 @@ function useKeys(next: () => void, miss?: () => void) {
   }, [next, miss]);
 }
 
-/** Count from one number to another. A miss goes back to the start of that ten. */
+/** Count from one number to another, one press each: the number comes with its words and sound. A miss goes back to
+ *  the start of that ten. */
 function Run({ from, to }: { from: number; to: number }) {
-  const [s, setS] = useState({ n: from, shown: false, back: false });
+  const [s, setS] = useState({ n: from, back: false, turn: 0 }); // turn: say it again even if the number is the same
   const said = s.n <= to ? sayNumber(s.n) : null;
-  const next = useCallback(() => setS(x => {
-    if (x.n > to) return { n: from, shown: false, back: false };
-    return x.shown ? { n: x.n + 1, shown: false, back: false } : { ...x, shown: true };
-  }), [from, to]);
-  const miss = useCallback(() => setS(x => ({ n: Math.max(Math.min(from, 1), Math.floor(Math.min(x.n, to) / 10) * 10), shown: false, back: true })), [from, to]);
+  const next = useCallback(() => setS(x => ({ n: x.n > to ? from : x.n + 1, back: false, turn: x.turn + 1 })), [from, to]);
+  const miss = useCallback(() => setS(x => ({ n: Math.max(Math.min(from, 1), Math.floor(Math.min(x.n, to) / 10) * 10), back: true, turn: x.turn + 1 })), [from, to]);
   useKeys(next, miss);
-  useEffect(() => { if (s.shown && said) play(said.hi); }, [s.shown, s.n]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (said) play(said.hi); }, [s.turn]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!said) return <><p>You reached {digits(to)}.</p><button type="button" className="btn primary" onClick={next}>Go again</button></>;
   return <>
-    <p className="muted small">{digits(from)} to {digits(to)}. Say it, then flip.{s.back ? ' Back to the start of that ten.' : ''}</p>
+    <p className="muted small">{digits(from)} to {digits(to)}.{s.back ? ' Back to the start of that ten.' : ''}</p>
     <button type="button" className="nb-card" data-sfx="none" onClick={next}>
       <b>{digits(s.n)}</b>
-      {s.shown && <><bdi lang="hi" className="sp-hi">{said.hi}</bdi><i>{said.roman}</i></>}
-      <small className="muted">{s.shown ? 'Tap for the next number' : 'Tap to flip'}</small>
+      <bdi lang="hi" className="sp-hi">{said.hi}</bdi><i>{said.roman}</i>
+      <small className="muted">Tap for the next number</small>
     </button>
     <div className="vb-grade">
-      <button type="button" className="btn" data-sfx="none" onClick={miss}>Missed (1)</button>
-      <button type="button" className="btn primary" data-sfx="none" onClick={next}>{s.shown ? 'Next' : 'Flip'} (space or 3)</button>
+      <button type="button" className="grade g1" data-sfx="none" onClick={miss}><b>Missed</b><small>press 1</small></button>
+      <button type="button" className="grade g3" data-sfx="none" onClick={next}><b>Next</b><small>space or 3</small></button>
     </div>
   </>;
 }
@@ -89,7 +89,7 @@ function Listen({ max }: { max: number }) {
   const said = sayNumber(n), voice = useVoice('hi');
   useEffect(() => { play(sayNumber(n).hi); }, [n]);
   if (voice === false) return <p>This device has no Hindi voice, so listening practice is not available here.</p>;
-  const right = Number(typed.replace(/[,\s]/g, '')) === n;
+  const right = Number(typed.replace(/[,\s]/g, '').replace(/[०-९]/g, d => String('०१२३४५६७८९'.indexOf(d)))) === n;
   return <form className="nb-listen" onSubmit={e => { e.preventDefault(); if (checked) { let m = anySize(max); if (m === n) m = (m + 1) % max; setN(m); setTyped(''); setChecked(false); } else if (typed) setChecked(true); }}>
     <button type="button" className="btn primary" data-sfx="none" onClick={() => play(said.hi)}><Icon name="sound" size={16} /> Play</button>
     <label>Type the number you heard<input inputMode="numeric" value={typed} readOnly={checked} onChange={e => setTyped(e.target.value)} /></label>
@@ -98,8 +98,8 @@ function Listen({ max }: { max: number }) {
   </form>;
 }
 
-const randomYear = (): Card => { const y = Math.random() < .5 ? rand(1900, 1999) : rand(2000, 2035); return { shown: String(y), said: sayYear(y) }; };
-const randomDate = (): Card => { const d = sayDate(rand(1, 28), rand(0, 11), Math.random() < .5 ? rand(1900, 1999) : rand(2000, 2035)); return { shown: d.shown, said: d }; };
+const randomYear = (): Card => { const y = Math.random() < .5 ? rand(1900, 1999) : rand(2000, 2035); return { shown: `${y} · ${deva(String(y))}`, said: sayYear(y) }; };
+const randomDate = (): Card => { const d = sayDate(rand(1, 28), rand(0, 11), Math.random() < .5 ? rand(1900, 1999) : rand(2000, 2035)); const [day, , year] = d.shown.split(' '); return { shown: `${d.shown} · ${deva(day)} ${d.hi.split(' ')[1]} ${deva(year)}`, said: d }; };
 
 function Menu({ start }: { start: (m: Mode) => void }) {
   const [range, setRange] = useState<[string, number, number] | null>(null);
@@ -111,7 +111,7 @@ function Menu({ start }: { start: (m: Mode) => void }) {
     <p className="muted small">Each of these is its own word, so learn them ten at a time.</p>
     <div className="nb-grid">{RANGES.map(r => <button key={r[0]} type="button" className={'btn small' + (range === r ? ' primary' : '')} onClick={() => setRange(range === r ? null : r)}>{r[0]}</button>)}</div>
     {range && <>
-      <table className="vc-table vb-table"><tbody>{Array.from({ length: range[2] - range[1] + 1 }, (_, i) => range[1] + i).map(x => { const s = sayNumber(x); return <tr key={x}><td>{x}</td><td><bdi lang="hi">{s.hi}</bdi> <i>{s.roman}</i></td><td><button type="button" className="btn small ghost icon-btn" data-sfx="none" aria-label={`Hear ${x}`} onClick={() => play(s.hi)}><Icon name="sound" size={14} /></button></td></tr>; })}</tbody></table>
+      <table className="vc-table vb-table"><tbody>{Array.from({ length: range[2] - range[1] + 1 }, (_, i) => range[1] + i).map(x => { const s = sayNumber(x); return <tr key={x}><td>{x}<br /><span className="muted">{deva(String(x))}</span></td><td><bdi lang="hi">{s.hi}</bdi> <i>{s.roman}</i></td><td><button type="button" className="btn small ghost icon-btn" data-sfx="none" aria-label={`Hear ${x}`} onClick={() => play(s.hi)}><Icon name="sound" size={14} /></button></td></tr>; })}</tbody></table>
       <div className="vb-grade">
         <button type="button" className="btn" onClick={() => start({ kind: 'run', from: range[1], to: range[2] })}>In order</button>
         <button type="button" className="btn primary" onClick={() => start({ kind: 'random', title: range[0], make: () => card(rand(range[1], range[2])) })}>Shuffled</button>
@@ -145,7 +145,7 @@ function Menu({ start }: { start: (m: Mode) => void }) {
 
     <h3>100 to a trillion</h3>
     <p className="muted small">Hindi counts in लाख (100,000) and करोड़ (10 million), not millions and billions.</p>
-    <table className="vc-table vb-table"><tbody>{BIG.map(([x, english]) => { const s = sayNumber(x); return <tr key={x}><td>{x.toLocaleString('en-US')}<br /><span className="muted">{english}</span></td><td><bdi lang="hi">{s.hi}</bdi> <i>{s.roman}</i></td><td><button type="button" className="btn small ghost icon-btn" data-sfx="none" aria-label={`Hear ${english}`} onClick={() => play(s.hi)}><Icon name="sound" size={14} /></button></td></tr>; })}</tbody></table>
+    <table className="vc-table vb-table"><tbody>{BIG.map(([x, english]) => { const s = sayNumber(x); return <tr key={x}><td>{x.toLocaleString('en-US')}<br /><bdi lang="hi">{deva(x.toLocaleString('en-IN'))}</bdi><br /><span className="muted">{english}</span></td><td><bdi lang="hi">{s.hi}</bdi> <i>{s.roman}</i></td><td><button type="button" className="btn small ghost icon-btn" data-sfx="none" aria-label={`Hear ${english}`} onClick={() => play(s.hi)}><Icon name="sound" size={14} /></button></td></tr>; })}</tbody></table>
   </>;
 }
 
