@@ -4,7 +4,7 @@ cap: 1600, 1608, 1606, 1602
 crs: Armed Forces and National Security
 icon: flag
 follows: National Defense Authorization Act for Fiscal Year 2026; National Defense Authorization Act for Fiscal Year 2027
-checked: 2026-12-23
+checked: 2026-12-30
 ---
 The yearly defense policy law, the latest one enacted (December 2025), broken down in the same format as every bill here: what it does, how it passed, title by title, money by area, the CBO score, and the arguments. Next year's bill is at the end.
 
@@ -62,7 +62,9 @@ the appropriations bills provide the money. Its mandatory effects (changes to be
 ## Next: fiscal 2027
 The House passed the fiscal 2027 NDAA, **$1.15 trillion**, by **216–212** on July 22, 2026. In the Senate, a motion to
 take it up failed 50–46 on July 14 (60 needed), with Democrats objecting over the war with Iran and new US–Israel
-defense cooperation (Section 219). As of November 2026 it is not law.
+defense cooperation (Section 219). On December 20 a motion to advance the Senate bill failed 56–42, with most
+Democrats voting no because they wanted binding funding limits on operations in the Iran war; that left the bill to
+the next Congress. As of December 2026 it is not law.
 :::
 
 ## What it does
@@ -109,7 +111,7 @@ D :: funding tables
 ## Next year's bill
 - The House passed the fiscal 2027 NDAA by {{216–212|what vote?}} in July 2026.
 > $1.15 trillion.
-- In the Senate, the fiscal 2027 NDAA is held up mainly by {{Democrats|which party?}}, over the war with Iran and US–Israel defense cooperation.
-as of: November 2026
+- In December 2026 the fiscal 2027 NDAA failed to advance in the Senate, with most {{Democrats|which party?}} voting no to demand binding funding limits on military operations in the Iran war.
+> The motion failed 56–42, four votes short of the 60 needed.
 - As of November 2026 the fiscal 2027 NDAA {{is not|is or isn't?}} law.
 as of: November 2026

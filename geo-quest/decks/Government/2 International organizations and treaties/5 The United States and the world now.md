@@ -2,7 +2,7 @@
 title: The United States and the world now
 icon: flag
 follows: Withdrawal of the United States from the Paris Agreement; 2026 United Nations Secretary-General selection; New START
-checked: 2026-12-23
+checked: 2026-12-30
 ---
 Where the United States stands with the big international bodies and treaties today: what it has left, what has lapsed, and what is being decided. A live topic: these cards are checked every Wednesday and rewritten when things change. Neutral and attributed: each side's reasons in its own words.
 
@@ -14,7 +14,7 @@ In January 2025 the new administration announced it would leave the **World Heal
 **New START**, the last treaty limiting US and Russian strategic nuclear weapons, expired on **February 5, 2026**. Russia had offered to keep its limits for a year if the US did the same; the US, saying any new deal should include China, gave no formal answer.
 
 ## A choice
-**António Guterres**'s second term as UN Secretary-General ends on **December 31, 2026**. By custom it is Latin America's turn, and many members want the first woman. The Security Council has been holding straw polls since July 2026; the P5's veto decides.
+**António Guterres**'s second term as UN Secretary-General ends on **December 31, 2026**. By custom it is Latin America's turn, and many members want the first woman. The Security Council has been holding straw polls since July 2026; the P5's veto decides. After months of deadlock, the Council on December 21, 2026 recommended **Catherine Pollard** of Guyana as caretaker Secretary-General for January and February 2027.
 :::
 
 ## Leaving
@@ -41,3 +41,4 @@ as of: November 2026
 ![United Nations Headquarters - Security Council chamber, straight-on view](commons:United Nations Headquarters - Security Council chamber, straight-on view.jpg)
 - By the informal rotation, the next UN Secretary-General is expected to come from {{Latin America and the Caribbean|which region?}}.
 as of: November 2026
+- With the race to succeed António Guterres deadlocked, in December 2026 the Security Council recommended {{Catherine Pollard|who?}} of Guyana as caretaker UN Secretary-General for the first two months of 2027.
