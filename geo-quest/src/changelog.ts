@@ -1,5 +1,6 @@
 // Shown on the home screen. Add a line at the top with each update (and bump package.json "version").
 export const CHANGELOG: { version: string; notes: string }[] = [
+  { version: '1.196.0', notes: 'New Hindi numbers practice: 1 to 100 in tens, a run from any number to any other, random numbers up to a trillion, hear a number and type it, and years and dates.' },
   { version: '1.195.0', notes: 'Hindi verbs: all 24 first verbs, extra practice any time without changing your progress, and everyday verbs paired with the professional words for them.' },
   { version: '1.194.0', notes: 'New Hindi verbs practice, starting with the verb to be: hear a question, answer aloud, then see a sample answer, the words in it and a reference guide to every form, organized by what the form does.' },
   { version: '1.193.0', notes: 'Download a PDF report for your Hindi tutor, in English or all in Hindi: the grammar you are studying, words in progress, words to learn this week to keep pace, words learned, and questions to practice aloud.' },

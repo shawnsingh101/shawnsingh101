@@ -33,6 +33,8 @@ Aim: a speaking-only Hindi test at ILR 3, so hearing and speaking come first and
 
 **Verb practice** (owner, 2026-12-30): one verb at a time until mastered, organized by the job each form does, not tense names; questions by voice, a full reference guide on the answer side (`src/hindiVerbs.ts`, `components/HindiVerbs.tsx`). Scaling to about 1,000 verbs (the owner’s goal): a verb is one entry in `src/hindiVerbsMore.ts` (tables come from `src/hindiConjugate.ts`; होना is hand-written), and an everyday/professional pair is one line in `src/hindiPairs.ts`. Everyday first, the professional word unlocks right after. Extra practice never changes progress.
 
+**Numbers** (owner, 2026-12-30): its own practice (`src/hindiNumbers.ts`, `components/HindiNumbers.tsx`). In a run, a miss (key 1) goes back to the start of that ten; space or 3 flips and advances.
+
 **Speaking test practice**: `src/components/HindiSpeaking.tsx`, prompts in `src/hindiSpeaking.ts`; attempts are saved in progress (`speaking`), recordings only in the browser's database (`src/speakingStore.ts`), never in backups. Each new unit adds prompts there.
 
 **Alphabet chart**: top of the Languages page (`src/components/HindiAlphabet.tsx`, one entry per letter or mark in `src/hindiAlphabet.ts`); a reference, not cards, so it has no progress.
