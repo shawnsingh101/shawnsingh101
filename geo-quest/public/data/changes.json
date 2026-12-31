@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-31",
+  "id": "Q324394",
+  "name": "Sarnath",
+  "field": "added",
+  "from": null,
+  "to": "Sarnath"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "Q48472",
+  "name": "Köneürgenç",
+  "field": "removed",
+  "from": "Köneürgenç",
+  "to": null
+ },
+ {
   "date": "2026-12-30",
   "id": "L-Q23681-prime-minister",
   "name": "Prime Minister of Northern Cyprus",

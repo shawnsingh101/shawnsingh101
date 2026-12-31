@@ -434,7 +434,7 @@
    "lat": 40.3,
    "capitals": [],
    "capitalAnswer": null,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilham%20Aliyev%2C%20December%202025%20(cropped).jpg?width=450",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilham%20Aliyev%202026%20portrait.jpg?width=450",
    "party": "New Azerbaijan Party",
    "partyLong": "New Azerbaijan Party",
    "wikidata": "Q57371",
@@ -875,11 +875,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Duma%20Boko%202025%20(cropped).jpg?width=450",
-   "party": "Umbrella for Democratic Change",
-   "partyLong": "Umbrella for Democratic Change",
+   "party": "Botswana National Front",
+   "partyLong": "Botswana National Front",
    "wikidata": "Q18618881",
    "noFace": false,
-   "facts": "President of Botswana · Umbrella for Democratic Change"
+   "facts": "President of Botswana · Botswana National Front"
   },
   {
    "id": "L-Q155-president",
@@ -3141,11 +3141,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alassane%20Ouattara%20-%202024%20(cropped).jpg?width=450",
-   "party": "Democratic Party of Côte d'Ivoire – African Democratic Rally",
-   "partyLong": "Democratic Party of Côte d'Ivoire – African Democratic Rally",
+   "party": "Rally of the Republicans",
+   "partyLong": "Rally of the Republicans",
    "wikidata": "Q57413",
    "noFace": false,
-   "facts": "President of Ivory Coast · Democratic Party of Côte d'Ivoire – African Democratic Rally"
+   "facts": "President of Ivory Coast · Rally of the Republicans"
   },
   {
    "id": "L-Q1008-prime-minister",
@@ -4503,11 +4503,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20Ram%20Chandra%20Poudel%2C%20Official%20portrait%20(January%202024).jpg?width=450",
-   "party": "Nepali Congress",
-   "partyLong": "Nepali Congress",
+   "party": "independent politician",
+   "partyLong": "independent politician",
    "wikidata": "Q3183124",
    "noFace": false,
-   "facts": "President of Nepal · Nepali Congress"
+   "facts": "President of Nepal · Independent politician"
   },
   {
    "id": "L-Q837-prime-minister",
@@ -6130,11 +6130,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dissanayake%202026.jpg?width=450",
-   "party": "National People's Power",
-   "partyLong": "National People's Power",
+   "party": "Janatha Vimukthi Peramuna",
+   "partyLong": "Janatha Vimukthi Peramuna",
    "wikidata": "Q4777855",
    "noFace": false,
-   "facts": "President of Sri Lanka · National People's Power"
+   "facts": "President of Sri Lanka · Janatha Vimukthi Peramuna"
   },
   {
    "id": "L-Q730-president",
@@ -6372,11 +6372,11 @@
    "capitals": [],
    "capitalAnswer": null,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Xanana%202011.jpg?width=450",
-   "party": "Revolutionary Front for an Independent East Timor",
-   "partyLong": "Revolutionary Front for an Independent East Timor",
+   "party": "National Congress for Timorese Reconstruction",
+   "partyLong": "National Congress for Timorese Reconstruction",
    "wikidata": "Q11509",
    "noFace": false,
-   "facts": "Prime Minister of Timor-Leste · Revolutionary Front for an Independent East Timor"
+   "facts": "Prime Minister of Timor-Leste · National Congress for Timorese Reconstruction"
   },
   {
    "id": "L-Q945-president",

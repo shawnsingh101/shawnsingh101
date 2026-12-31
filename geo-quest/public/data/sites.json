@@ -1094,6 +1094,33 @@
    "admin1": "England"
   },
   {
+   "id": "Q179570",
+   "layer": "site",
+   "name": "Kairouan",
+   "group": "u-icons",
+   "lon": 10.1,
+   "lat": 35.683,
+   "image": "View of Kairouan from the Minaret of the Great Mosque - Tunisia - 1899.jpg",
+   "wiki": "Kairouan",
+   "whsId": "499",
+   "country": "Q948",
+   "countryName": "Tunisia",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #499 · Kairouan Governorate, Tunisia",
+   "native": [
+    {
+     "name": "القيروان",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q276574"
+   ],
+   "admin1": "Kairouan Governorate"
+  },
+  {
    "id": "Q29317",
    "layer": "site",
    "name": "Bagan",
@@ -1157,33 +1184,6 @@
     "Q1057124"
    ],
    "admin1": "North Central Province"
-  },
-  {
-   "id": "Q179570",
-   "layer": "site",
-   "name": "Kairouan",
-   "group": "u-icons",
-   "lon": 10.1,
-   "lat": 35.683,
-   "image": "View of Kairouan from the Minaret of the Great Mosque - Tunisia - 1899.jpg",
-   "wiki": "Kairouan",
-   "whsId": "499",
-   "country": "Q948",
-   "countryName": "Tunisia",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #499 · Kairouan Governorate, Tunisia",
-   "native": [
-    {
-     "name": "القيروان",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q276574"
-   ],
-   "admin1": "Kairouan Governorate"
   },
   {
    "id": "Q200200",
@@ -3077,31 +3077,31 @@
    "admin1": "Ituri Province"
   },
   {
-   "id": "Q48472",
+   "id": "Q324394",
    "layer": "site",
-   "name": "Köneürgenç",
+   "name": "Sarnath",
    "group": "u-as",
-   "lon": 59.153,
-   "lat": 42.326,
-   "image": "KonyeUrgenchMausoleum.jpg",
-   "wiki": "Konye-Urgench",
-   "whsId": "1199",
-   "country": "Q874",
-   "countryName": "Turkmenistan",
+   "lon": 83.021,
+   "lat": 25.381,
+   "image": "Sarnath1.jpg",
+   "wiki": "Sarnath",
+   "whsId": "927",
+   "country": "Q668",
+   "countryName": "India",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #1199 · Daşoguz Region, Turkmenistan",
+   "facts": "UNESCO World Heritage Site #927 · Uttar Pradesh, India",
    "native": [
     {
-     "name": "Кёнеургенч",
-     "lang": "Russian",
-     "code": "ru"
+     "name": "सारनाथ",
+     "lang": "Hindi",
+     "code": "hi"
     }
    ],
    "admin1Ids": [
-    "Q487393"
+    "Q1498"
    ],
-   "admin1": "Daşoguz Region"
+   "admin1": "Uttar Pradesh"
   },
   {
    "id": "Q178124",

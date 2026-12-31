@@ -1419,7 +1419,7 @@
    "countryName": "Poland and Czechia",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "1,603 m · Giant Mountains · Poland, Czechia",
+   "facts": "1,603 m · Sudetes · Poland, Czechia",
    "native": [
     {
      "name": "Śnieżka",
@@ -1631,6 +1631,33 @@
    "admin1": "Sofia Province"
   },
   {
+   "id": "Q503433",
+   "layer": "peak",
+   "name": "Toubkal",
+   "group": "m-af",
+   "lon": -7.916,
+   "lat": 31.062,
+   "image": "Toubkal 7.90965W 31.05231N.jpg",
+   "wiki": "Toubkal",
+   "elevation": 4167,
+   "country": "Q1028",
+   "countryName": "Morocco",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "4,167 m · High Atlas · Marrakesh-Safi, Morocco",
+   "native": [
+    {
+     "name": "توبقال",
+     "lang": "Arabic",
+     "code": "ar"
+    }
+   ],
+   "admin1Ids": [
+    "Q19951125"
+   ],
+   "admin1": "Marrakesh-Safi"
+  },
+  {
    "id": "Q217457",
    "layer": "peak",
    "name": "Shkhara",
@@ -1673,33 +1700,6 @@
     "Q234501"
    ],
    "admin1": "Caldas Department, Tolima Department"
-  },
-  {
-   "id": "Q503433",
-   "layer": "peak",
-   "name": "Toubkal",
-   "group": "m-af",
-   "lon": -7.916,
-   "lat": 31.062,
-   "image": "Toubkal 7.90965W 31.05231N.jpg",
-   "wiki": "Toubkal",
-   "elevation": 4167,
-   "country": "Q1028",
-   "countryName": "Morocco",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "4,167 m · High Atlas · Marrakesh-Safi, Morocco",
-   "native": [
-    {
-     "name": "توبقال",
-     "lang": "Arabic",
-     "code": "ar"
-    }
-   ],
-   "admin1Ids": [
-    "Q19951125"
-   ],
-   "admin1": "Marrakesh-Safi"
   },
   {
    "id": "Q158526",
