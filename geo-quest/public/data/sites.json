@@ -3597,6 +3597,33 @@
    "admin1": "Nampula Province"
   },
   {
+   "id": "Q71279",
+   "layer": "site",
+   "name": "Malbork Castle",
+   "group": "u-eu",
+   "lon": 19.028,
+   "lat": 54.04,
+   "image": "Panorama of Malbork Castle, part 4.jpg",
+   "wiki": "Malbork_Castle",
+   "whsId": "847",
+   "country": "Q36",
+   "countryName": "Poland",
+   "capitals": [],
+   "capitalAnswer": null,
+   "facts": "UNESCO World Heritage Site #847 · Pomeranian Voivodeship, Poland",
+   "native": [
+    {
+     "name": "Zamek w Malborku",
+     "lang": "Polish",
+     "code": "pl"
+    }
+   ],
+   "admin1Ids": [
+    "Q54180"
+   ],
+   "admin1": "Pomeranian Voivodeship"
+  },
+  {
    "id": "Q151545",
    "layer": "site",
    "name": "Wartburg",
@@ -3749,33 +3776,6 @@
     "Q1438"
    ],
    "admin1": "Campania"
-  },
-  {
-   "id": "Q71279",
-   "layer": "site",
-   "name": "Malbork Castle",
-   "group": "u-eu",
-   "lon": 19.028,
-   "lat": 54.04,
-   "image": "Panorama of Malbork Castle, part 4.jpg",
-   "wiki": "Malbork_Castle",
-   "whsId": "847",
-   "country": "Q36",
-   "countryName": "Poland",
-   "capitals": [],
-   "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #847 · Pomeranian Voivodeship, Poland",
-   "native": [
-    {
-     "name": "Zamek w Malborku",
-     "lang": "Polish",
-     "code": "pl"
-    }
-   ],
-   "admin1Ids": [
-    "Q54180"
-   ],
-   "admin1": "Pomeranian Voivodeship"
   },
   {
    "id": "Q151963",
@@ -4392,11 +4392,11 @@
    "countryName": "Denmark",
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "UNESCO World Heritage Site #696 · Capital Region of Denmark, Denmark",
+   "facts": "UNESCO World Heritage Site #696 · Eastern Denmark, Denmark",
    "admin1Ids": [
-    "Q26073"
+    "Q131281582"
    ],
-   "admin1": "Capital Region of Denmark"
+   "admin1": "Eastern Denmark"
   },
   {
    "id": "Q503823",

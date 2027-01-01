@@ -3454,7 +3454,7 @@
    "topic": "governors",
    "layer": "senate",
    "label": "Governor of Michigan",
-   "name": "Gretchen Whitmer",
+   "name": "Jocelyn Benson",
    "place": "Q1166",
    "placeName": "Michigan",
    "group": "us-mw",
@@ -3462,20 +3462,14 @@
    "rolePrefix": "Governor of",
    "party": "Democrat",
    "partyLong": "Democrat",
-   "since": "2019-01-01",
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/8R4A9872%20(53367444225)%20(Whitmer1).jpg?width=450",
-   "wiki": "Gretchen Whitmer",
+   "since": "2027-01-01",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SOS%20Jocelyn%20Benson%20web%20(cropped).jpg?width=450",
+   "wiki": "Jocelyn Benson",
    "lon": -85.58,
    "lat": 44.34,
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "Democrat · Governor since Jan 2019",
-   "incoming": {
-    "name": "Jocelyn Benson",
-    "party": "Democrat",
-    "wiki": "Jocelyn Benson",
-    "from": "January 2027"
-   }
+   "facts": "Democrat · Governor since Jan 2027"
   },
   {
    "id": "G-MN",
@@ -3670,7 +3664,7 @@
    "topic": "governors",
    "layer": "senate",
    "label": "Governor of New Mexico",
-   "name": "Michelle Lujan Grisham",
+   "name": "Deb Haaland",
    "place": "Q1522",
    "placeName": "New Mexico",
    "group": "us-w",
@@ -3678,20 +3672,14 @@
    "rolePrefix": "Governor of",
    "party": "Democrat",
    "partyLong": "Democrat",
-   "since": "2019-01-01",
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Lujan%20Grisham%202026%20(cropped).jpg?width=450",
-   "wiki": "Michelle Lujan Grisham",
+   "since": "2027-01-01",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Deb%20Haaland%2C%20official%20headshot.jpg?width=450",
+   "wiki": "Deb Haaland",
    "lon": -106,
    "lat": 34,
    "capitals": [],
    "capitalAnswer": null,
-   "facts": "Democrat · Governor since Jan 2019",
-   "incoming": {
-    "name": "Deb Haaland",
-    "party": "Democrat",
-    "wiki": "Deb Haaland",
-    "from": "January 2027"
-   }
+   "facts": "Democrat · Governor since Jan 2027"
   },
   {
    "id": "G-NY",
